@@ -3,7 +3,7 @@ name: Bug report
 about: Report a reproducible website or API problem
 ---
 
-Please use synthetic examples. For sensitive issues, follow SECURITY.md.
+Please use synthetic examples. For sensitive issues, follow [the security guide](https://github.com/rahul2999/openhealth/blob/main/docs/SECURITY.md).
 
 ## What happened?
 

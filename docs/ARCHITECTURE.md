@@ -1,0 +1,19 @@
+# Architecture
+
+OpenHealth produces a static website and a read-only JSON API. Both use the same YAML records. No application server or database runs in production.
+
+## Build path
+
+1. [load.ts](../scripts/load.ts) discovers YAML files, checks paths, parses the records and preserves the collection order. [Zod](../schemas/library.ts) defines the accepted fields.
+2. [library.ts](../scripts/library.ts) enforces unique IDs, resolves references and builds reverse relationships. Invalid links or unlinked symptoms and tests stop the build.
+3. [build.ts](../scripts/build.ts) regenerates [public/api/v1](../public/api/v1/), including a manifest, collections, individual records and reverse lookups.
+4. [Astro](../src/pages/index.astro) reads the three collections at build time, renders HTML and passes a snapshot to [React](../src/components/App.tsx). Static assets and JSON are copied into `dist/`.
+5. [GitHub Actions](../.github/workflows/site.yml) builds the app, checks TypeScript, runs tests and checks for stale generated files. Passing builds on the main branch deploy to GitHub Pages.
+
+## Browser behavior
+
+[MiniSearch and the explorer](../src/lib/library.ts) operate in memory. For a nonempty selection, a condition is included only if its symptom IDs contain every selected ID. The [explorer](../src/components/Explorer.tsx) lists matching conditions alphabetically and resolves their test IDs separately. Clearing the selection returns to the initial view.
+
+This design loads all collections up front. As the library grows, measure initial page size before switching to a smaller index and on-demand record downloads. Existing API paths should remain stable.
+
+See [API examples](API.md), [privacy](PRIVACY.md) and the [data guide](../data/README.md).

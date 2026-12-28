@@ -2,7 +2,7 @@
 
 [Manifest](https://rahul2999.github.io/openhealth/api/v1/index.json) · [Interactive examples](https://rahul2999.github.io/openhealth/#api) · [Medical limitations](DISCLAIMER.md)
 
-Use HTTP GET under `https://rahul2999.github.io/openhealth/api/v1/`. Files are also [committed in Git](public/api/v1) for offline use or pinning to a commit.
+Use HTTP GET under `https://rahul2999.github.io/openhealth/api/v1/`. Files are also [committed in Git](../public/api/v1) for offline use or pinning to a commit.
 
 | File | Contents |
 | --- | --- |
@@ -42,4 +42,4 @@ for (const condition of shared) {
 }
 ```
 
-The current example returns hyperthyroidism and type 2 diabetes. Tests remain grouped by condition. Every entry is a draft. Show the manifest's `notice` alongside results, including empty results. Record identifiers and fields are described in the [data guide](data/README.md).
+The current example returns hyperthyroidism and type 2 diabetes. Tests remain grouped by condition. Every entry is a draft. Show the manifest's `notice` alongside results, including empty results. Record identifiers and fields are described in the [data guide](../data/README.md).

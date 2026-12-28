@@ -47,6 +47,7 @@ openhealth/
 │   ├── biomarkers/       # Reserved
 │   ├── risk-factors/     # Reserved
 │   └── references/
+├── docs/                 # Guides and project policies
 ├── schemas/              # Zod validation
 ├── scripts/              # Load YAML and build JSON
 ├── src/                  # Astro, React and TypeScript
@@ -57,16 +58,16 @@ openhealth/
 
 ## Read the API
 
-Start with the [manifest](https://rahul2999.github.io/openhealth/api/v1/index.json) or try the [fatigue lookup](https://rahul2999.github.io/openhealth/api/v1/by-symptom/fatigue.json). See [API.md](API.md) for endpoints and a multi-symptom example.
+Start with the [manifest](https://rahul2999.github.io/openhealth/api/v1/index.json) or try the [fatigue lookup](https://rahul2999.github.io/openhealth/api/v1/by-symptom/fatigue.json). See [API.md](docs/API.md) for endpoints and a multi-symptom example.
 
 ## Contribute
 
-Each [data record](data/README.md) lives in its own YAML file. Follow the [contribution guide](CONTRIBUTING.md) to propose changes. Run `npm test` and commit regenerated JSON alongside edits. GitHub Actions verifies pull requests and publishes passing builds on the main branch to GitHub Pages.
+Each [data record](data/README.md) lives in its own YAML file. Follow the [contribution guide](docs/CONTRIBUTING.md) to propose changes. Run `npm test` and commit regenerated JSON alongside edits. GitHub Actions verifies pull requests and publishes passing builds on the main branch to GitHub Pages.
 
-## Project guides
+## [Project guides](docs/)
 
 | Topic | Read |
 | --- | --- |
-| Design and plans | [Architecture](ARCHITECTURE.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) |
-| Using the library | [Medical limitations](DISCLAIMER.md) · [Privacy](PRIVACY.md) |
-| Community | [Support](SUPPORT.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) |
+| Design and plans | [Architecture](docs/ARCHITECTURE.md) · [Roadmap](docs/ROADMAP.md) · [Changelog](CHANGELOG.md) |
+| Using the library | [Medical limitations](docs/DISCLAIMER.md) · [Privacy](docs/PRIVACY.md) |
+| Community | [Support](docs/SUPPORT.md) · [Code of conduct](docs/CODE_OF_CONDUCT.md) · [Security](docs/SECURITY.md) |
