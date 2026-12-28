@@ -30,37 +30,43 @@ npm start
 
 Open http://localhost:4173/. Use `npm run dev` for live editing, restarting after YAML changes. Run `npm run build` to generate `dist/`. GitHub Actions uses the `/openhealth` base path. Adjust `astro.config.ts` for another subdirectory. The build recreates `dist/` and `public/api/v1/` from scratch.
 
-## Read the API
+## Repository layout
 
-Use HTTP GET under `https://rahul2999.github.io/openhealth/api/v1/`. Files are also [committed in Git](public/api/v1) for offline use or pinning to a commit.
-
-| File | Contents |
-| --- | --- |
-| `index.json` | Version, notice, paths and counts |
-| `diseases.json`, `symptoms.json`, `tests.json` | Arrays of complete entries |
-| `diseases/hypothyroidism.json` | Condition with symptom and test IDs |
-| `symptoms/fatigue.json`, `tests/tsh.json` | Individual records with linked disease IDs |
-| `by-symptom/fatigue.json`, `by-test/tsh.json` | Reverse lookups with ID, notice and disease IDs |
-
-```js
-const base = 'https://rahul2999.github.io/openhealth/api/v1/'
-const read = async path => {
-  const response = await fetch(base + path + '.json')
-  if (!response.ok) throw Error(String(response.status))
-  return response.json()
-}
-const { diseases, notice } = await read('by-symptom/fatigue')
-const entries = await Promise.all(diseases.map(id => read('diseases/' + id)))
-console.log(notice, entries.map(entry => entry.name))
+```text
+openhealth/
+├── data/
+│   ├── diseases/         # One subfolder per specialty
+│   │   ├── autoimmune/
+│   │   ├── cardiovascular/
+│   │   ├── endocrine/
+│   │   ├── hematology/
+│   │   ├── infectious/
+│   │   └── neurological/
+│   ├── symptoms/
+│   ├── tests/
+│   ├── biomarkers/       # Reserved
+│   ├── risk-factors/     # Reserved
+│   └── references/
+├── schemas/              # Zod validation
+├── scripts/              # Load YAML and build JSON
+├── src/                  # Astro, React and TypeScript
+├── public/api/v1/        # Generated files committed to Git
+├── test/                 # Data, API and explorer tests
+└── .github/              # CI, deployment and contribution templates
 ```
 
-IDs are stable lowercase slugs. Lookups contain no ranking. Combine lists client-side. There are no query parameters or write endpoints.
+## Read the API
 
-## Contribute a record
+Start with the [manifest](https://rahul2999.github.io/openhealth/api/v1/index.json) or try the [fatigue lookup](https://rahul2999.github.io/openhealth/api/v1/by-symptom/fatigue.json). See [API.md](API.md) for endpoints and a multi-symptom example.
 
-1. Add authoritative references to [sources.yaml](data/sources.yaml). Summarize in your own words and cite evidence for each relationship.
-2. Edit the relevant array in [data](data/). Use a unique ID, a plain-language summary, aliases, source keys and `review_status: draft`. Only conditions define links to symptoms and tests. Reverse links are generated.
-3. Check the [schema](scripts/library.ts). Run `npm test` and commit both YAML and regenerated `public/api/v1` files. Do not edit generated files manually.
-4. Open a pull request describing the evidence and limitations. Automated checks verify structure and links, never clinical accuracy.
+## Contribute
 
-GitHub Actions checks pull requests and publishes passing builds on main to GitHub Pages. To host a fork, select **GitHub Actions** as the Pages source and update site and repository URLs.
+Each [data record](data/README.md) lives in its own YAML file. Follow the [contribution guide](CONTRIBUTING.md) to propose changes. Run `npm test` and commit regenerated JSON alongside edits. GitHub Actions verifies pull requests and publishes passing builds on the main branch to GitHub Pages.
+
+## Project guides
+
+| Topic | Read |
+| --- | --- |
+| Design and plans | [Architecture](ARCHITECTURE.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) |
+| Using the library | [Medical limitations](DISCLAIMER.md) · [Privacy](PRIVACY.md) |
+| Community | [Support](SUPPORT.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) |

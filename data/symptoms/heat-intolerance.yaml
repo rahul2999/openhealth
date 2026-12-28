@@ -1,0 +1,9 @@
+id: heat-intolerance
+name: Heat intolerance
+aliases:
+  - Heat sensitivity
+summary: Feeling unusually uncomfortable in warm environments.
+sources:
+  - hyper
+review_status: draft
+order: 100

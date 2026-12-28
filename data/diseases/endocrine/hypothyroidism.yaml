@@ -1,0 +1,22 @@
+id: hypothyroidism
+name: Hypothyroidism
+aliases:
+  - Underactive thyroid
+category: Thyroid
+summary: The thyroid makes too little thyroid hormone. Many body functions slow down, and changes
+  can develop gradually over months or years.
+symptoms:
+  - fatigue
+  - cold-intolerance
+  - weight-gain
+  - dry-skin
+  - hair-thinning
+tests:
+  - tsh
+  - free-t4
+sources:
+  - hypo
+  - tsh
+  - t4
+review_status: draft
+order: 20

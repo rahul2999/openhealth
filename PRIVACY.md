@@ -1,0 +1,9 @@
+# Privacy
+
+OpenHealth has no accounts, analytics scripts or application database. The browser filters public records locally. Search terms and multi-symptom selections stay in memory and are not added to the URL. Use **Clear all** to clear selections or reload to reset the app.
+
+Opening an individual record puts its public identifier in the URL fragment. This may appear in browser history or a copied link. Hosting providers receive ordinary requests for pages and files, including individual JSON files you open. External reference sites have their own privacy practices.
+
+**Copy AI context** places a public record, its linked records and a limitation notice on the clipboard. OpenHealth does not send this content to an AI service. Review clipboard content before sharing it elsewhere.
+
+Do not submit personal medical information to this public repository. See [security reporting](SECURITY.md) for confidential concerns.

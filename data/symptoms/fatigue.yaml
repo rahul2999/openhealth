@@ -1,0 +1,12 @@
+id: fatigue
+name: Fatigue
+aliases:
+  - Tiredness
+summary: A persistent lack of energy that can make ordinary tasks feel demanding.
+sources:
+  - anemia
+  - hypo
+  - hyper
+  - diabetes
+review_status: draft
+order: 10

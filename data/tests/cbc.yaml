@@ -1,0 +1,12 @@
+id: cbc
+name: Complete blood count
+aliases:
+  - CBC
+  - Full blood count
+summary: A panel that counts blood cells and measures hemoglobin. Low hemoglobin can indicate
+  anemia, but a CBC alone cannot identify iron deficiency as the cause.
+sources:
+  - cbc
+  - anemia
+review_status: draft
+order: 10

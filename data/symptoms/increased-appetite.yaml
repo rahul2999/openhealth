@@ -1,0 +1,10 @@
+id: increased-appetite
+name: Increased appetite
+aliases:
+  - Hunger
+summary: Feeling hungrier than usual.
+sources:
+  - hyper
+  - diabetes
+review_status: draft
+order: 120

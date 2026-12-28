@@ -1,0 +1,9 @@
+id: tremor
+name: Shaky hands
+aliases:
+  - Hand tremor
+summary: Involuntary trembling in one or both hands.
+sources:
+  - hyper
+review_status: draft
+order: 130

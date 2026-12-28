@@ -1,0 +1,11 @@
+id: blood-glucose
+name: Blood glucose
+aliases:
+  - Blood sugar
+  - Plasma glucose
+summary: Measures the glucose concentration in a blood sample at one point in time. Interpretation
+  depends in part on whether the sample was taken after fasting.
+sources:
+  - glucose
+review_status: draft
+order: 60

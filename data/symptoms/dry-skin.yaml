@@ -1,0 +1,9 @@
+id: dry-skin
+name: Dry skin
+aliases:
+  - Xerosis
+summary: Skin feels rough or tight and may flake.
+sources:
+  - hypo
+review_status: draft
+order: 80

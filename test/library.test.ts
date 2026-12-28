@@ -1,22 +1,12 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { parse } from 'yaml'
-import {
-  compile,
-  groups,
-  type RawLibrary,
-  type LibraryData,
-} from '../scripts/library.ts'
+import { loadLibrary } from '../scripts/load.ts'
+import { compile, groups, type LibraryData } from '../scripts/library.ts'
 
 const read = (name: string) => readFileSync(name, 'utf8')
 const api = <K extends keyof LibraryData>(path: K): LibraryData[K] =>
   JSON.parse(read('dist/api/v1/' + path + '.json'))
-const input = () =>
-  Object.fromEntries(
-    [...groups, 'sources'].map((g) => [g, parse(read('data/' + g + '.yaml'))]),
-  )
-
 test('manifest, collection files and individual records agree', () => {
   const { collections } = JSON.parse(read('dist/api/v1/index.json')) as {
     collections: { name: keyof LibraryData; count: number }[]
@@ -55,7 +45,7 @@ test('reverse lookups agree with every forward link', () => {
     }
   }
 })
-const cases: [string, (d: RawLibrary) => void, RegExp][] = [
+const cases: [string, (d: ReturnType<typeof loadLibrary>) => void, RegExp][] = [
   [
     'unknown symptoms',
     (d) => d.diseases[0].symptoms.push('missing'),
@@ -85,7 +75,7 @@ const cases: [string, (d: RawLibrary) => void, RegExp][] = [
 ]
 for (const [name, change, error] of cases) {
   test('rejects ' + name, () => {
-    const raw = input() as RawLibrary
+    const raw = loadLibrary()
     change(raw)
     assert.throws(() => compile(raw), error)
   })

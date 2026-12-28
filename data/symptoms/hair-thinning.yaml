@@ -1,0 +1,9 @@
+id: hair-thinning
+name: Thinning hair
+aliases:
+  - Hair thinning
+summary: A noticeable decrease in hair density.
+sources:
+  - hypo
+review_status: draft
+order: 90

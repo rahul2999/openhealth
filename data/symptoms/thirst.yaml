@@ -1,0 +1,9 @@
+id: thirst
+name: Increased thirst
+aliases:
+  - Polydipsia
+summary: A stronger or more frequent urge to drink than usual.
+sources:
+  - diabetes
+review_status: draft
+order: 140

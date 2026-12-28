@@ -1,14 +1,8 @@
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
-import { parse } from 'yaml'
+import { mkdirSync, rmSync, writeFileSync } from 'node:fs'
+import { loadLibrary } from './load.ts'
 import { compile, groups, notice } from './library.ts'
 
-const input = Object.fromEntries(
-  [...groups, 'sources'].map((group) => [
-    group,
-    parse(readFileSync('data/' + group + '.yaml', 'utf8')),
-  ]),
-)
-const data = compile(input)
+const data = compile(loadLibrary())
 const api = 'public/api/v1/'
 const write = (path: string, value: unknown) =>
   writeFileSync(api + path + '.json', JSON.stringify(value, null, 2) + '\n')

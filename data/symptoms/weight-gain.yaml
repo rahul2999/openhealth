@@ -1,0 +1,9 @@
+id: weight-gain
+name: Weight gain
+aliases:
+  - Increased weight
+summary: An increase in body weight over time.
+sources:
+  - hypo
+review_status: draft
+order: 70

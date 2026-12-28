@@ -1,0 +1,12 @@
+id: hba1c
+name: Hemoglobin A1c
+aliases:
+  - HbA1c
+  - A1C
+  - Glycated hemoglobin
+summary: Estimates average blood sugar over about three months by measuring the fraction of
+  hemoglobin with glucose attached. Some blood disorders can affect accuracy.
+sources:
+  - a1c
+review_status: draft
+order: 50

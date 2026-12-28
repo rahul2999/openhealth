@@ -1,0 +1,11 @@
+id: tsh
+name: Thyroid-stimulating hormone
+aliases:
+  - TSH
+  - Thyrotropin
+summary: Measures the signal the pituitary sends to the thyroid. Clinicians often consider TSH
+  alongside thyroid hormone levels to assess thyroid function.
+sources:
+  - tsh
+review_status: draft
+order: 30

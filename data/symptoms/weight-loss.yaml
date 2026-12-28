@@ -1,0 +1,10 @@
+id: weight-loss
+name: Unintentional weight loss
+aliases:
+  - Unexplained weight loss
+summary: Losing weight without trying to do so.
+sources:
+  - hyper
+  - diabetes
+review_status: draft
+order: 110

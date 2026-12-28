@@ -1,0 +1,9 @@
+id: cold-extremities
+name: Cold hands and feet
+aliases:
+  - Cold extremities
+summary: Hands or feet feel unusually cold.
+sources:
+  - anemia
+review_status: draft
+order: 30

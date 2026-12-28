@@ -1,0 +1,9 @@
+id: frequent-urination
+name: Frequent urination
+aliases:
+  - Urinary frequency
+summary: Needing to urinate more often than usual.
+sources:
+  - diabetes
+review_status: draft
+order: 150

@@ -1,0 +1,9 @@
+id: pallor
+name: Pale skin
+aliases:
+  - Pallor
+summary: Skin looks lighter than its usual tone.
+sources:
+  - anemia
+review_status: draft
+order: 40

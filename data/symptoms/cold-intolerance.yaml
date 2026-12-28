@@ -1,0 +1,9 @@
+id: cold-intolerance
+name: Cold intolerance
+aliases:
+  - Sensitivity to cold
+summary: Feeling unusually cold in temperatures others find comfortable.
+sources:
+  - hypo
+review_status: draft
+order: 60

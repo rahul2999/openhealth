@@ -1,10 +1,17 @@
 {
-  "extends":"astro/tsconfigs/strict",
-  "include":[".astro/types.d.ts","src/**/*","scripts/**/*.ts","test/**/*.ts","astro.config.ts"],
-  "compilerOptions":{
-    "jsx":"react-jsx",
-    "jsxImportSource":"react",
-    "allowImportingTsExtensions":true,
-    "types":["node","astro/client"]
+  "extends": "astro/tsconfigs/strict",
+  "include": [
+    ".astro/types.d.ts",
+    "src/**/*",
+    "scripts/**/*.ts",
+    "schemas/**/*.ts",
+    "test/**/*.ts",
+    "astro.config.ts"
+  ],
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "jsxImportSource": "react",
+    "allowImportingTsExtensions": true,
+    "types": ["node", "astro/client"]
   }
 }

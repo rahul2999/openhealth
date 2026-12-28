@@ -1,0 +1,21 @@
+id: iron-deficiency-anemia
+name: Iron-deficiency anemia
+aliases:
+  - IDA
+  - Iron deficiency anaemia
+category: Blood
+summary: Without enough iron, the body makes less hemoglobin, the protein that carries oxygen in red
+  blood cells. Mild cases can go unnoticed.
+symptoms:
+  - fatigue
+  - dizziness
+  - cold-extremities
+  - pallor
+  - breathlessness
+tests:
+  - cbc
+  - ferritin
+sources:
+  - anemia
+review_status: draft
+order: 10

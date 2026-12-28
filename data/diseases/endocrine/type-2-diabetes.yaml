@@ -1,0 +1,23 @@
+id: type-2-diabetes
+name: Type 2 diabetes
+aliases:
+  - T2D
+  - Type 2 diabetes mellitus
+category: Metabolic
+summary: Blood sugar rises when the body has trouble using insulin and cannot make enough to
+  compensate. Symptoms can be subtle or absent for years.
+symptoms:
+  - fatigue
+  - thirst
+  - frequent-urination
+  - increased-appetite
+  - weight-loss
+tests:
+  - hba1c
+  - blood-glucose
+sources:
+  - diabetes
+  - a1c
+  - glucose
+review_status: draft
+order: 40

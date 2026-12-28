@@ -1,0 +1,10 @@
+id: breathlessness
+name: Shortness of breath
+aliases:
+  - Dyspnea
+  - Breathlessness
+summary: A sensation of struggling to get enough air.
+sources:
+  - anemia
+review_status: draft
+order: 50

@@ -1,0 +1,12 @@
+id: free-t4
+name: Free thyroxine
+aliases:
+  - Free T4
+  - FT4
+summary: Measures circulating thyroxine that is not bound to proteins. This helps clarify what an
+  unusual TSH result means.
+sources:
+  - t4
+  - tsh
+review_status: draft
+order: 40

@@ -1,52 +1,15 @@
-import { z } from 'zod'
-
-const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/)
-const label = z.string().trim().min(1)
-const unique = (schema: z.ZodString) =>
-  z
-    .array(schema)
-    .min(1)
-    .refine(
-      (values) => new Set(values).size === values.length,
-      'Duplicate value',
-    )
-const record = z.strictObject({
-  id: slug,
-  name: label,
-  aliases: unique(label),
-  summary: label,
-  review_status: z.literal('draft'),
-  sources: unique(slug),
-})
-const schema = z.strictObject({
-  sources: z.record(
-    slug,
-    z.strictObject({ title: label, url: z.url({ protocol: /^https$/ }) }),
-  ),
-  diseases: z
-    .array(
-      record.extend({
-        category: label,
-        symptoms: unique(slug),
-        tests: unique(slug),
-      }),
-    )
-    .min(1),
-  symptoms: z.array(record).min(1),
-  tests: z.array(record).min(1),
-})
+import { schema, type RawRecord, type RawLibrary } from '../schemas/library.ts'
 
 export const groups = ['diseases', 'symptoms', 'tests'] as const
 export const notice =
   'Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.'
 
-export type RawLibrary = z.infer<typeof schema>
 export type Group = (typeof groups)[number]
 
 export function compile(raw: unknown) {
   const data = schema.parse(raw)
   const ids = new Set<string>()
-  function resolve<T extends z.infer<typeof record>>(
+  function resolve<T extends RawRecord>(
     item: T,
   ): Omit<T, 'sources'> & { sources: RawLibrary['sources'][string][] } {
     if (ids.has(item.id)) throw Error('Duplicate ID ' + item.id)

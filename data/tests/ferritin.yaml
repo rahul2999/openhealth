@@ -1,0 +1,11 @@
+id: ferritin
+name: Ferritin
+aliases:
+  - Serum ferritin
+summary: Measures an iron storage protein. Low ferritin can indicate depleted iron stores.
+  Inflammation can raise ferritin and complicate interpretation.
+sources:
+  - ferritin
+  - anemia
+review_status: draft
+order: 20

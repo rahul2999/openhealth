@@ -1,0 +1,9 @@
+id: dizziness
+name: Dizziness
+aliases:
+  - Lightheadedness
+summary: Feeling unsteady or as though you might faint.
+sources:
+  - anemia
+review_status: draft
+order: 20
