@@ -1,0 +1,25 @@
+---
+import App from '../components/App'
+import '../style.css'
+import { readFileSync } from 'node:fs'
+import type { LibraryData } from '../../scripts/library'
+
+// Embed a snapshot for instant, entirely local exploration of the public API.
+function collection<K extends keyof LibraryData>(group: K): LibraryData[K] {
+  return JSON.parse(readFileSync('public/api/v1/' + group + '.json','utf8'))
+}
+const data = {diseases:collection('diseases'),symptoms:collection('symptoms'),tests:collection('tests')}
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>OpenHealth · Health library</title>
+<link rel="icon" href="./mark.svg"/>
+</head>
+<body>
+<App client:load data={data}/>
+<footer class="wrap">Educational drafts without clinical review. This library cannot diagnose or rule out a condition or tell you which tests to get.</footer>
+</body>
+</html>

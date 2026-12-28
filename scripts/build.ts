@@ -1,6 +1,6 @@
-import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { parse } from 'yaml'
-import { compile, groups, notice } from './library.js'
+import { compile, groups, notice } from './library.ts'
 
 const input = Object.fromEntries(
   [...groups, 'sources'].map((group) => [
@@ -10,7 +10,7 @@ const input = Object.fromEntries(
 )
 const data = compile(input)
 const api = 'public/api/v1/'
-const write = (path, value) =>
+const write = (path: string, value: unknown) =>
   writeFileSync(api + path + '.json', JSON.stringify(value, null, 2) + '\n')
 rmSync(api, { recursive: true, force: true })
 mkdirSync(api, { recursive: true })
@@ -28,11 +28,13 @@ write('index', {
 for (const group of groups) {
   mkdirSync(api + group)
   write(group, data[group])
-  const reverse = { symptoms: 'by-symptom', tests: 'by-test' }[group]
+  const reverse = { diseases: null, symptoms: 'by-symptom', tests: 'by-test' }[
+    group
+  ]
   if (reverse) mkdirSync(api + reverse)
   for (const item of data[group]) {
     write(group + '/' + item.id, item)
-    if (reverse)
+    if (reverse && 'diseases' in item)
       write(reverse + '/' + item.id, {
         id: item.id,
         notice,
@@ -40,7 +42,4 @@ for (const group of groups) {
       })
   }
 }
-rmSync('dist', { recursive: true, force: true })
-cpSync('web', 'dist', { recursive: true })
-cpSync('public', 'dist', { recursive: true })
 console.log('Built ' + groups.map((g) => data[g].length + ' ' + g).join(', '))

@@ -3,14 +3,38 @@
   "version": "0.1.0",
   "description": "Static health reference library and generated JSON API",
   "scripts": {
-    "test": "npm run build && node --test",
-    "build": "node scripts/build.js",
-    "start": "npm run build && python3 -m http.server 4173 --bind 127.0.0.1 --directory dist"
+    "test": "npm run build && astro check && node --test test/*.test.ts",
+    "build": "npm run generate && astro build",
+    "start": "npm run build && astro preview --port 4173",
+    "generate": "node scripts/build.ts",
+    "dev": "npm run generate && astro dev"
   },
   "type": "module",
   "dependencies": {
+    "@astrojs/react": "^7.1.11",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.3",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.96.0",
+    "minisearch": "^7.3.0",
+    "radix-ui": "^1.10.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.3",
+    "tailwindcss": "^4.3.5",
     "yaml": "^2.9.1",
     "zod": "^4.6.7"
   },
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=24.14.1"
+  }
 }
