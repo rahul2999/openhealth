@@ -1,0 +1,21 @@
+{
+  "id": "dengue-pcr",
+  "name": "Dengue molecular test",
+  "aliases": [
+    "Dengue PCR"
+  ],
+  "summary": "Looks for viral genetic material in blood. Timing relative to the start of symptoms affects detection.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Dengue fever tests",
+      "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+    }
+  ],
+  "diseases": [
+    "dengue"
+  ],
+  "biomarkers": [
+    "dengue-rna"
+  ]
+}

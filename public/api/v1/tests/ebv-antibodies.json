@@ -1,0 +1,21 @@
+{
+  "id": "ebv-antibodies",
+  "name": "Epstein-Barr virus antibodies",
+  "aliases": [
+    "EBV serology"
+  ],
+  "summary": "Examines antibodies to viral proteins. Patterns can help distinguish a recent infection from an earlier exposure.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Mononucleosis tests",
+      "url": "https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/"
+    }
+  ],
+  "diseases": [
+    "mononucleosis"
+  ],
+  "biomarkers": [
+    "ebv-antibody"
+  ]
+}

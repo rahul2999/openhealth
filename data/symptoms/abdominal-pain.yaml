@@ -1,0 +1,10 @@
+id: abdominal-pain
+name: Abdominal pain
+aliases:
+  - Belly pain
+summary: Pain in the area between the chest and pelvis.
+sources:
+  - lipase
+  - hepatitis
+  - celiac
+review_status: draft

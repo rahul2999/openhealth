@@ -1,0 +1,22 @@
+{
+  "id": "thyroxine",
+  "name": "Free T4",
+  "aliases": [
+    "FT4"
+  ],
+  "summary": "Thyroxine circulating without being attached to a carrier protein.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Thyroxine",
+      "url": "https://medlineplus.gov/lab-tests/thyroxine-t4-test/"
+    },
+    {
+      "title": "MedlinePlus • TSH",
+      "url": "https://medlineplus.gov/lab-tests/tsh-thyroid-stimulating-hormone-test/"
+    }
+  ],
+  "tests": [
+    "free-t4"
+  ]
+}

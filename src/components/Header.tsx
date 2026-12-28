@@ -1,4 +1,17 @@
+import { useState } from 'react'
+import { Menu, X } from 'lucide-react'
+const pages = [
+  ['library', 'Library', 'home'],
+  ['directory', 'Disease directory', 'directory-link'],
+  ['explorer', 'Symptom explorer', 'explore'],
+  ['tests', 'Blood tests', 'tests-link'],
+  ['biomarkers', 'Biomarkers', 'markers-link'],
+  ['graph', 'Knowledge graph', 'graph-link'],
+  ['developers', 'Developers', 'docs'],
+]
 export function Header({ page }: { page: string }) {
+  const [open, toggle] = useState(false)
+  const current = pages.some(([key]) => key === page) ? page : 'library'
   return (
     <header>
       <div className="wrap">
@@ -6,20 +19,29 @@ export function Header({ page }: { page: string }) {
           <img width="34" src="./mark.svg" alt="" />
           OpenHealth
         </a>
-        <nav>
-          <a
-            href="#library"
-            id="home"
-            aria-current={page !== 'api' && page !== 'explorer'}
-          >
-            Library
-          </a>
-          <a href="#explorer" id="explore" aria-current={page === 'explorer'}>
-            Symptom explorer
-          </a>
-          <a href="#api" id="docs" aria-current={page === 'api'}>
-            API docs
-          </a>
+        <button
+          id="menu"
+          aria-controls="navigation"
+          aria-expanded={open}
+          onClick={() => toggle(!open)}
+        >
+          {open ? <X /> : <Menu />} Menu
+        </button>
+        <nav
+          id="navigation"
+          className={open ? 'expanded' : ''}
+          onClick={() => toggle(false)}
+        >
+          {pages.map(([key, name, id]) => (
+            <a
+              key={key}
+              href={'#' + key}
+              id={id}
+              aria-current={current === key}
+            >
+              {name}
+            </a>
+          ))}
           <a
             className="github"
             aria-label="GitHub"

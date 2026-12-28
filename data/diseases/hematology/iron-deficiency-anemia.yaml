@@ -15,7 +15,10 @@ symptoms:
 tests:
   - cbc
   - ferritin
+  - iron-panel
 sources:
   - anemia
+  - iron
 review_status: draft
 order: 10
+doid: DOID:11758

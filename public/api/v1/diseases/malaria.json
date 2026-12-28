@@ -1,0 +1,28 @@
+{
+  "id": "malaria",
+  "name": "Malaria",
+  "aliases": [
+    "Plasmodium infection"
+  ],
+  "summary": "Mosquitoes can transmit parasites that infect red blood cells. Early illness can resemble other infections.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Malaria tests",
+      "url": "https://medlineplus.gov/lab-tests/malaria-tests/"
+    }
+  ],
+  "category": "Infection",
+  "doid": "DOID:12365",
+  "symptoms": [
+    "fever",
+    "chills",
+    "fatigue",
+    "headache",
+    "muscle-pain",
+    "nausea"
+  ],
+  "tests": [
+    "malaria-smear"
+  ]
+}

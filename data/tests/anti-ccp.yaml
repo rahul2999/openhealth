@@ -1,0 +1,9 @@
+id: anti-ccp
+name: CCP antibody test
+aliases:
+  - Anti-CCP
+summary: Checks for antibodies associated with rheumatoid arthritis. Results are interpreted with joint
+  findings and other evidence.
+sources:
+  - ccp
+review_status: draft

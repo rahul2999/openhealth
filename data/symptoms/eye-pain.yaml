@@ -1,0 +1,8 @@
+id: eye-pain
+name: Eye pain
+aliases:
+  - Pain behind the eyes
+summary: Discomfort in or behind an eye.
+sources:
+  - dengue
+review_status: draft

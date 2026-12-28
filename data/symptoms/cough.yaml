@@ -1,0 +1,10 @@
+id: cough
+name: Cough
+aliases:
+  - Coughing
+summary: A sudden expulsion of air from the airways.
+sources:
+  - bnp
+  - tb
+  - clots
+review_status: draft

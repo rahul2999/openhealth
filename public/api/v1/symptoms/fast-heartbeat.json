@@ -1,0 +1,28 @@
+{
+  "id": "fast-heartbeat",
+  "name": "Rapid heartbeat",
+  "aliases": [
+    "Racing heart"
+  ],
+  "summary": "The heart beats faster than usual.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lipase",
+      "url": "https://medlineplus.gov/lab-tests/lipase-tests/"
+    },
+    {
+      "title": "MedlinePlus • D-dimer",
+      "url": "https://medlineplus.gov/lab-tests/d-dimer-test/"
+    },
+    {
+      "title": "MedlinePlus • Procalcitonin",
+      "url": "https://medlineplus.gov/lab-tests/procalcitonin-test/"
+    }
+  ],
+  "diseases": [
+    "pulmonary-embolism",
+    "acute-pancreatitis",
+    "bacterial-sepsis"
+  ]
+}

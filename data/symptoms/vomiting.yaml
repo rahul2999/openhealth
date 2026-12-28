@@ -1,0 +1,9 @@
+id: vomiting
+name: Vomiting
+aliases:
+  - Throwing up
+summary: Stomach contents come back up through the mouth.
+sources:
+  - lipase
+  - troponin
+review_status: draft

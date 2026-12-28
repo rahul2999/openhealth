@@ -1,0 +1,26 @@
+{
+  "id": "pulmonary-embolism",
+  "name": "Pulmonary embolism",
+  "aliases": [
+    "PE"
+  ],
+  "summary": "A clot blocks blood flow in a lung artery. Suspected pulmonary embolism is an emergency.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • D-dimer",
+      "url": "https://medlineplus.gov/lab-tests/d-dimer-test/"
+    }
+  ],
+  "category": "Lung",
+  "doid": "DOID:9477",
+  "symptoms": [
+    "breathlessness",
+    "cough",
+    "chest-pain",
+    "fast-heartbeat"
+  ],
+  "tests": [
+    "d-dimer-test"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "lipase",
+  "name": "Lipase",
+  "aliases": [
+    "Pancreatic lipase"
+  ],
+  "summary": "An enzyme involved in breaking down dietary fats.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lipase",
+      "url": "https://medlineplus.gov/lab-tests/lipase-tests/"
+    }
+  ],
+  "tests": [
+    "lipase-test"
+  ]
+}

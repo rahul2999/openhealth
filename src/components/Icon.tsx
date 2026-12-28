@@ -1,11 +1,13 @@
-import { Activity, Droplet, TestTubeDiagonal } from 'lucide-react'
+import { Activity, Atom, Droplet, TestTubeDiagonal } from 'lucide-react'
 import type { Entry } from '../lib/library'
 
 export function Icon({ item }: { item: Entry }) {
   const key = item.group === 'diseases' ? item.category : item.group
   return (
     <span className={'icon ' + key}>
-      {key === 'Blood' ? (
+      {key === 'biomarkers' ? (
+        <Atom />
+      ) : key === 'Blood' ? (
         <Droplet />
       ) : key === 'tests' ? (
         <TestTubeDiagonal />

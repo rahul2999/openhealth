@@ -1,0 +1,15 @@
+{
+  "id": "headache",
+  "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
+  "diseases": [
+    "celiac-disease",
+    "common-cold",
+    "covid-19",
+    "dengue",
+    "influenza",
+    "lyme-disease",
+    "malaria",
+    "mononucleosis",
+    "migraine"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "heartburn",
+  "name": "Heartburn",
+  "aliases": [
+    "Burning behind breastbone"
+  ],
+  "summary": "A burning sensation behind the breastbone that can extend toward the throat.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NIDDK • Gastroesophageal reflux disease",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes"
+    }
+  ],
+  "diseases": [
+    "gerd"
+  ]
+}

@@ -1,0 +1,8 @@
+id: leg-pain
+name: Leg pain
+aliases:
+  - Leg tenderness
+summary: Pain or tenderness in part of a leg.
+sources:
+  - clots
+review_status: draft

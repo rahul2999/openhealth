@@ -1,0 +1,25 @@
+{
+  "id": "chills",
+  "name": "Chills",
+  "aliases": [
+    "Shivering"
+  ],
+  "summary": "A feeling of cold that may come with shaking.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Malaria tests",
+      "url": "https://medlineplus.gov/lab-tests/malaria-tests/"
+    },
+    {
+      "title": "MedlinePlus • Procalcitonin",
+      "url": "https://medlineplus.gov/lab-tests/procalcitonin-test/"
+    }
+  ],
+  "diseases": [
+    "bacterial-sepsis",
+    "covid-19",
+    "influenza",
+    "malaria"
+  ]
+}

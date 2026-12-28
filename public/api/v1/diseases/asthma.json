@@ -1,0 +1,24 @@
+{
+  "id": "asthma",
+  "name": "Asthma",
+  "aliases": [
+    "Bronchial asthma"
+  ],
+  "summary": "This chronic airway condition can cause episodes of difficult breathing. Symptoms may vary with triggers and time of day.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NHLBI • Asthma",
+      "url": "https://www.nhlbi.nih.gov/health/asthma/symptoms"
+    }
+  ],
+  "category": "Lung",
+  "doid": "DOID:2841",
+  "symptoms": [
+    "wheezing",
+    "chest-tightness",
+    "breathlessness",
+    "cough"
+  ],
+  "tests": []
+}

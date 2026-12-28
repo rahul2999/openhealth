@@ -109,7 +109,7 @@
     padding: 38px 44px 42px;
     border-radius: 21px;
   }
-  canvas {
+  .hero canvas {
     position: absolute;
     right: 0;
     top: 0;
@@ -445,7 +445,7 @@
       max-width: 84%;
       margin-bottom: 18px;
     }
-    canvas {
+    .hero canvas {
       width: 68%;
       opacity: 0.42;
       right: -21%;
@@ -714,6 +714,390 @@
     }
     .match .links svg {
       flex: none;
+    }
+  }
+}
+
+@layer base {
+  nav {
+    gap: 18px;
+    font-size: 13px;
+  }
+  #menu {
+    display: none;
+  }
+  .github {
+    padding: 7px;
+  }
+  .github span {
+    display: none;
+  }
+  .hero.compact {
+    padding: 28px 34px;
+  }
+  .hero.compact h1,
+  #graph h1 {
+    font-size: 38px;
+  }
+  .hero.compact p {
+    max-width: 760px;
+    margin: 8px 0 0;
+  }
+  .compact .search {
+    margin-top: 18px;
+  }
+  .directory-jump,
+  .detail-link,
+  .jump a {
+    color: var(--green);
+    font-weight: 550;
+    font-size: 14px;
+  }
+  .directory-jump {
+    margin: -6px 0 20px;
+  }
+  .biomarkers {
+    color: #a93465;
+    background: #fce6ef;
+  }
+  #tabs {
+    overflow: auto;
+    white-space: nowrap;
+  }
+  #tabs button {
+    margin-bottom: 0;
+  }
+  .dev-grid,
+  .graph-layout {
+    display: grid;
+    align-items: start;
+    gap: 20px;
+    margin-top: 24px;
+  }
+  .dev-grid {
+    grid-template-columns: 35% minmax(0, 1fr);
+  }
+  .resource,
+  .term-list a,
+  .connections a,
+  .graph-results a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--line);
+    padding: 11px 4px;
+  }
+  .resource svg {
+    color: var(--green);
+  }
+  .resource a,
+  #developers a {
+    border: none;
+    padding: 0;
+  }
+  #developers #paths {
+    font-family: inherit;
+    font-weight: 600;
+    margin: 10px 0 20px;
+  }
+  #developers label,
+  .term details {
+    display: block;
+    margin-top: 20px;
+  }
+  #developers p:not(.hero p),
+  #graph p {
+    color: var(--muted);
+    margin-top: 13px;
+    line-height: 1.6;
+  }
+  #endpoint {
+    width: 100%;
+    padding: 10px;
+    border-radius: 9px;
+    background: #fff;
+    color: var(--ink);
+    border: 1px solid var(--line);
+    margin-top: 8px;
+    font-size: 15px;
+  }
+  #developers pre {
+    font-size: 14px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  #developers .links a {
+    color: var(--green);
+    font-size: 14px;
+    font-weight: 550;
+    padding: 6px;
+  }
+  .term-list,
+  .scroll-links,
+  .connections,
+  .graph-results {
+    max-height: 520px;
+    overflow: auto;
+  }
+  .term-list a[aria-current='true'],
+  .term-list a:hover,
+  .connections a:hover,
+  .graph-results a:hover {
+    background: #ecf9f4;
+    color: var(--green);
+  }
+  .term-list button {
+    padding: 12px;
+    color: var(--green);
+  }
+  .term-list svg {
+    flex: none;
+  }
+  .term h2,
+  .graph-layout h2 {
+    margin-top: 12px;
+    overflow-wrap: anywhere;
+  }
+  .term,
+  .term-list,
+  .graph-layout aside {
+    overflow-wrap: anywhere;
+    min-width: 0;
+  }
+  .scroll-links {
+    max-height: 230px;
+  }
+  .term details a {
+    display: block;
+  }
+  .graph-layout {
+    grid-template-columns: minmax(0, 1fr) 330px;
+  }
+  .modes,
+  .graph-tools,
+  .pager,
+  .filters {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .modes {
+    background: #e9efed;
+    padding: 4px;
+    border-radius: 11px;
+    font-weight: 550;
+    font-size: 13px;
+  }
+  .modes a,
+  .filters button {
+    padding: 8px 11px;
+    border-radius: 8px;
+  }
+  .modes a[aria-current='true'],
+  .filters button[aria-pressed='true'] {
+    background: var(--green);
+    color: white;
+  }
+  .stage {
+    padding: 0;
+    overflow: hidden;
+  }
+  .visual {
+    position: relative;
+    background:
+      radial-gradient(#dce7e3 0.85px, transparent 1px) 0 0/18px 18px,
+      #fbfdfc;
+  }
+  .graph-canvas {
+    height: clamp(440px, 57vh, 640px);
+    cursor: grab;
+    position: relative;
+  }
+  .graph-tools {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    background: white;
+    border: 1px solid var(--line);
+    padding: 3px;
+    border-radius: 9px;
+    box-shadow: 0 3px 10px #13343110;
+  }
+  .graph-tools button {
+    padding: 7px;
+  }
+  .graph-tools svg {
+    width: 18px;
+    height: 18px;
+  }
+  .filters {
+    padding: 14px;
+    flex-wrap: wrap;
+    font-size: 13px;
+    border-bottom: 1px solid var(--line);
+  }
+  .filters i,
+  .connections i {
+    flex: none;
+    display: block;
+    border-radius: 50%;
+    height: 9px;
+    width: 9px;
+  }
+  .filters button[aria-pressed='true'] i {
+    outline: 1px solid white;
+  }
+  .graph-note {
+    color: var(--muted);
+    font-size: 13px;
+    padding: 14px 18px;
+    border-top: 1px solid var(--line);
+  }
+  .graph-layout .search {
+    width: 100%;
+    border: 1px solid var(--line);
+    height: 44px;
+    padding: 0 10px;
+  }
+  .graph-layout .badge {
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+    margin-top: 20px;
+    padding: 5px 10px;
+  }
+  .graph-layout p {
+    font-size: 14px;
+    margin-bottom: 12px;
+    max-height: 150px;
+    overflow: auto;
+  }
+  .connections a,
+  .graph-results a {
+    font-size: 14px;
+    gap: 6px;
+  }
+  .connections small,
+  .graph-results small {
+    white-space: nowrap;
+    margin-left: auto;
+    font-size: 11px;
+  }
+  .connections {
+    max-height: 258px;
+  }
+  .pager {
+    font-size: 12px;
+    color: var(--green);
+  }
+  .pager button:disabled {
+    color: #788987;
+    cursor: default;
+  }
+  @media (max-width: 1080px) {
+    #menu {
+      display: flex;
+      font-size: 14px;
+    }
+    header div {
+      height: auto;
+      min-height: 66px;
+      flex-wrap: wrap;
+      padding: 12px 0;
+    }
+    nav {
+      display: none;
+    }
+    nav.expanded {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0;
+      font-size: 14px;
+    }
+    nav a {
+      padding: 10px 0;
+    }
+    .github {
+      border: none;
+      padding: 0;
+    }
+    .github span {
+      display: block;
+    }
+  }
+  @media (max-width: 840px) {
+    .graph-layout,
+    .dev-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    #graph > .title {
+      display: block;
+    }
+    .modes {
+      width: fit-content;
+      margin-top: 18px;
+    }
+    .graph-canvas {
+      height: clamp(275px, 73vw, 470px);
+    }
+    .term-list {
+      max-height: 235px;
+    }
+    .hero.compact {
+      padding: 22px;
+    }
+    .hero.compact h1,
+    #graph h1 {
+      font-size: 31px;
+      letter-spacing: -1px;
+    }
+    .hero.compact .search {
+      width: 100%;
+    }
+    .filters {
+      padding: 10px;
+      gap: 2px;
+    }
+    .filters button {
+      padding: 6px 8px;
+    }
+    .graph-tools {
+      right: 6px;
+      bottom: 5px;
+    }
+    .graph-tools button {
+      padding: 5px;
+    }
+  }
+}
+@layer base {
+  #graph > .title > .modes {
+    flex: none;
+  }
+  .scope-note {
+    font-size: 14px;
+    margin-top: 16px;
+    color: var(--muted);
+  }
+  .scope-note a {
+    display: inline;
+    color: var(--green);
+    text-decoration: underline;
+  }
+  .hero.compact {
+    background:
+      radial-gradient(circle at 90% 0, #157460, transparent 50%), #073832;
+  }
+  @media (max-width: 520px) {
+    .graph-canvas {
+      height: 430px;
+    }
+    .graph-tools {
+      bottom: 3px;
+    }
+    .hero.compact h1 {
+      letter-spacing: -1px;
     }
   }
 }

@@ -1,0 +1,51 @@
+{
+  "id": "nausea",
+  "name": "Nausea",
+  "aliases": [
+    "Queasiness"
+  ],
+  "summary": "An unsettled feeling that you may vomit.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lipase",
+      "url": "https://medlineplus.gov/lab-tests/lipase-tests/"
+    },
+    {
+      "title": "MedlinePlus • Natriuretic peptide tests",
+      "url": "https://medlineplus.gov/lab-tests/natriuretic-peptide-tests-bnp-nt-probnp/"
+    },
+    {
+      "title": "MedlinePlus • Kidney filtration estimates",
+      "url": "https://medlineplus.gov/lab-tests/glomerular-filtration-rate-gfr-test/"
+    },
+    {
+      "title": "MedlinePlus • Hepatitis testing",
+      "url": "https://medlineplus.gov/lab-tests/hepatitis-panel/"
+    },
+    {
+      "title": "MedlinePlus • Malaria tests",
+      "url": "https://medlineplus.gov/lab-tests/malaria-tests/"
+    },
+    {
+      "title": "MedlinePlus • Dengue fever tests",
+      "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+    },
+    {
+      "title": "MedlinePlus • Troponin",
+      "url": "https://medlineplus.gov/lab-tests/troponin-test/"
+    }
+  ],
+  "diseases": [
+    "heart-failure",
+    "myocardial-infarction",
+    "acute-pancreatitis",
+    "gerd",
+    "covid-19",
+    "dengue",
+    "hepatitis-b",
+    "malaria",
+    "migraine",
+    "chronic-kidney-disease"
+  ]
+}

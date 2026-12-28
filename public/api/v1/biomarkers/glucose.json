@@ -1,0 +1,23 @@
+{
+  "id": "glucose",
+  "name": "Glucose",
+  "aliases": [
+    "Blood sugar"
+  ],
+  "summary": "A sugar that circulates in blood and supplies energy to cells.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Comprehensive metabolic panel",
+      "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+    },
+    {
+      "title": "MedlinePlus • Blood glucose",
+      "url": "https://medlineplus.gov/lab-tests/blood-glucose-test/"
+    }
+  ],
+  "tests": [
+    "cmp",
+    "blood-glucose"
+  ]
+}

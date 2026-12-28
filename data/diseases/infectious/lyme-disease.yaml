@@ -1,0 +1,20 @@
+id: lyme-disease
+name: Lyme disease
+aliases:
+  - Lyme borreliosis
+summary: Certain ticks transmit bacteria that cause Lyme disease. An expanding rash may appear early.
+  Joint symptoms can develop later.
+sources:
+  - lyme
+review_status: draft
+category: Infection
+symptoms:
+  - rash
+  - fever
+  - fatigue
+  - muscle-pain
+  - joint-pain
+  - headache
+tests:
+  - lyme-serology
+doid: DOID:11729

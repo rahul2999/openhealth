@@ -1,0 +1,22 @@
+id: chronic-kidney-disease
+name: Chronic kidney disease
+aliases:
+  - CKD
+summary: Long-term kidney damage can reduce the ability to filter waste. Many people notice no symptoms early on.
+sources:
+  - egfr
+  - creatinine
+  - cmp
+review_status: draft
+category: Kidney
+symptoms:
+  - fatigue
+  - leg-swelling
+  - dry-skin
+  - nausea
+  - muscle-cramps
+tests:
+  - serum-creatinine
+  - kidney-filtration
+  - cmp
+doid: DOID:784

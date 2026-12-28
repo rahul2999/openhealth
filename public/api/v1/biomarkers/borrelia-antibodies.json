@@ -1,0 +1,18 @@
+{
+  "id": "borrelia-antibodies",
+  "name": "Borrelia antibodies",
+  "aliases": [
+    "Lyme antibodies"
+  ],
+  "summary": "Immune proteins that recognize bacteria associated with Lyme disease.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lyme disease testing",
+      "url": "https://medlineplus.gov/lab-tests/lyme-disease-tests/"
+    }
+  ],
+  "tests": [
+    "lyme-serology"
+  ]
+}

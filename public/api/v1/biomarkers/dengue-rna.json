@@ -1,0 +1,18 @@
+{
+  "id": "dengue-rna",
+  "name": "Dengue viral RNA",
+  "aliases": [
+    "DENV RNA"
+  ],
+  "summary": "Genetic material from dengue virus that molecular testing can detect.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Dengue fever tests",
+      "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+    }
+  ],
+  "tests": [
+    "dengue-pcr"
+  ]
+}

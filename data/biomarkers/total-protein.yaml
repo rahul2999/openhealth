@@ -1,0 +1,10 @@
+id: total-protein
+name: Total protein
+aliases:
+  - Serum total protein
+summary: The combined concentration of albumin and other proteins in serum.
+sources:
+  - cmp
+review_status: draft
+tests:
+  - cmp

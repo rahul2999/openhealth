@@ -1,0 +1,24 @@
+{
+  "id": "vomiting",
+  "name": "Vomiting",
+  "aliases": [
+    "Throwing up"
+  ],
+  "summary": "Stomach contents come back up through the mouth.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lipase",
+      "url": "https://medlineplus.gov/lab-tests/lipase-tests/"
+    },
+    {
+      "title": "MedlinePlus • Troponin",
+      "url": "https://medlineplus.gov/lab-tests/troponin-test/"
+    }
+  ],
+  "diseases": [
+    "myocardial-infarction",
+    "acute-pancreatitis",
+    "migraine"
+  ]
+}

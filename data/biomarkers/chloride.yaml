@@ -1,0 +1,10 @@
+id: chloride
+name: Chloride
+aliases:
+  - Cl
+summary: An electrolyte involved in fluid and acid-base balance.
+sources:
+  - cmp
+review_status: draft
+tests:
+  - cmp

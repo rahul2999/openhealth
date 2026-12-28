@@ -1,0 +1,8 @@
+id: malaria-smear
+name: Malaria blood smear
+aliases:
+  - Malaria microscopy
+summary: A laboratory examines stained blood under a microscope for parasites.
+sources:
+  - malaria
+review_status: draft

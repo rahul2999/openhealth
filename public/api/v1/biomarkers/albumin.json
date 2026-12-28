@@ -1,0 +1,18 @@
+{
+  "id": "albumin",
+  "name": "Albumin",
+  "aliases": [
+    "Serum albumin"
+  ],
+  "summary": "A protein produced by the liver that circulates in the bloodstream.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Comprehensive metabolic panel",
+      "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+    }
+  ],
+  "tests": [
+    "cmp"
+  ]
+}

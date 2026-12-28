@@ -1,0 +1,10 @@
+id: bnp
+name: B-type natriuretic peptide
+aliases:
+  - BNP
+summary: A hormone released by the heart in response to increased strain.
+sources:
+  - bnp
+review_status: draft
+tests:
+  - natriuretic-peptides

@@ -1,0 +1,16 @@
+id: fever
+name: Fever
+aliases:
+  - Raised temperature
+summary: Body temperature rises above its usual range.
+sources:
+  - rf
+  - lipase
+  - hepatitis
+  - lyme
+  - mono
+  - malaria
+  - dengue
+  - tb
+  - pct
+review_status: draft

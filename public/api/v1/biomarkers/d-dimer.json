@@ -1,0 +1,18 @@
+{
+  "id": "d-dimer",
+  "name": "D-dimer",
+  "aliases": [
+    "Fibrin breakdown fragment"
+  ],
+  "summary": "A protein fragment released as a blood clot breaks down.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • D-dimer",
+      "url": "https://medlineplus.gov/lab-tests/d-dimer-test/"
+    }
+  ],
+  "tests": [
+    "d-dimer-test"
+  ]
+}

@@ -18,6 +18,13 @@
     }
   ],
   "diseases": [
-    "iron-deficiency-anemia"
+    "iron-deficiency-anemia",
+    "mononucleosis"
+  ],
+  "biomarkers": [
+    "erythrocytes",
+    "hemoglobin",
+    "leukocytes",
+    "platelets"
   ]
 }

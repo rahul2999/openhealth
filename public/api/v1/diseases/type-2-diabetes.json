@@ -22,6 +22,7 @@
     }
   ],
   "category": "Metabolic",
+  "doid": "DOID:9352",
   "symptoms": [
     "fatigue",
     "thirst",

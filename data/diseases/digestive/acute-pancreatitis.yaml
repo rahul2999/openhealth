@@ -1,0 +1,20 @@
+id: acute-pancreatitis
+name: Acute pancreatitis
+aliases:
+  - Acute pancreatic inflammation
+summary: Inflammation of the pancreas begins suddenly. Abdominal pain can extend to the back.
+sources:
+  - lipase
+  - amylase
+review_status: draft
+category: Pancreas
+symptoms:
+  - abdominal-pain
+  - vomiting
+  - nausea
+  - fever
+  - fast-heartbeat
+tests:
+  - lipase-test
+  - amylase-test
+doid: DOID:2913

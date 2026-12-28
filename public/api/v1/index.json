@@ -1,24 +1,38 @@
 {
+  "ontology": {
+    "path": "ontology.json",
+    "count": 12479,
+    "defined": 10209,
+    "release": "2026-12-22",
+    "upstream": "https://github.com/DiseaseOntology/HumanDiseaseOntology/blob/cdfe5a384de6618e6d2dca8016d17835520448e9/src/ontology/doid.obo",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
   "version": 1,
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
   "collections": [
     {
       "name": "diseases",
-      "count": 4,
+      "count": 26,
       "path": "diseases.json",
       "record": "diseases/{id}.json"
     },
     {
       "name": "symptoms",
-      "count": 15,
+      "count": 47,
       "path": "symptoms.json",
       "record": "symptoms/{id}.json"
     },
     {
       "name": "tests",
-      "count": 6,
+      "count": 26,
       "path": "tests.json",
       "record": "tests/{id}.json"
+    },
+    {
+      "name": "biomarkers",
+      "count": 41,
+      "path": "biomarkers.json",
+      "record": "biomarkers/{id}.json"
     }
   ],
   "lookups": [

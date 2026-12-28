@@ -1,0 +1,28 @@
+{
+  "id": "leg-swelling",
+  "name": "Leg swelling",
+  "aliases": [
+    "Swollen legs"
+  ],
+  "summary": "One or both legs appear puffy or enlarged.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Natriuretic peptide tests",
+      "url": "https://medlineplus.gov/lab-tests/natriuretic-peptide-tests-bnp-nt-probnp/"
+    },
+    {
+      "title": "MedlinePlus • Kidney filtration estimates",
+      "url": "https://medlineplus.gov/lab-tests/glomerular-filtration-rate-gfr-test/"
+    },
+    {
+      "title": "MedlinePlus • D-dimer",
+      "url": "https://medlineplus.gov/lab-tests/d-dimer-test/"
+    }
+  ],
+  "diseases": [
+    "deep-vein-thrombosis",
+    "heart-failure",
+    "chronic-kidney-disease"
+  ]
+}

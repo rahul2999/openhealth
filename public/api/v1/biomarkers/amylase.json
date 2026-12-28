@@ -1,0 +1,18 @@
+{
+  "id": "amylase",
+  "name": "Amylase",
+  "aliases": [
+    "Alpha amylase"
+  ],
+  "summary": "An enzyme involved in digesting starch.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Amylase",
+      "url": "https://medlineplus.gov/lab-tests/amylase-test/"
+    }
+  ],
+  "tests": [
+    "amylase-test"
+  ]
+}

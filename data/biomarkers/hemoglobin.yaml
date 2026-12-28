@@ -1,0 +1,11 @@
+id: hemoglobin
+name: Hemoglobin
+aliases:
+  - Hb
+summary: The protein in red blood cells that carries oxygen.
+sources:
+  - cbc
+  - anemia
+review_status: draft
+tests:
+  - cbc

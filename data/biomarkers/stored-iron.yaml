@@ -1,0 +1,11 @@
+id: stored-iron
+name: Ferritin protein
+aliases:
+  - Ferritin
+summary: An iron storage protein. Its concentration can also increase during inflammation.
+sources:
+  - ferritin
+  - anemia
+review_status: draft
+tests:
+  - ferritin

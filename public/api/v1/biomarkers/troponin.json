@@ -1,0 +1,18 @@
+{
+  "id": "troponin",
+  "name": "Cardiac troponin",
+  "aliases": [
+    "cTn"
+  ],
+  "summary": "A heart muscle protein that can enter the bloodstream when heart cells are injured.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Troponin",
+      "url": "https://medlineplus.gov/lab-tests/troponin-test/"
+    }
+  ],
+  "tests": [
+    "cardiac-troponin"
+  ]
+}

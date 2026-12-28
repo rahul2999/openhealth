@@ -1,0 +1,10 @@
+id: calcium
+name: Calcium
+aliases:
+  - Ca
+summary: A mineral involved in muscle and nerve function and bone structure.
+sources:
+  - cmp
+review_status: draft
+tests:
+  - cmp

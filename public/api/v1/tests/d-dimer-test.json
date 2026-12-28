@@ -1,0 +1,22 @@
+{
+  "id": "d-dimer-test",
+  "name": "D-dimer blood test",
+  "aliases": [
+    "D-dimer"
+  ],
+  "summary": "Checks for evidence of clot breakdown. Elevated results have many causes and cannot confirm or locate a clot.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • D-dimer",
+      "url": "https://medlineplus.gov/lab-tests/d-dimer-test/"
+    }
+  ],
+  "diseases": [
+    "deep-vein-thrombosis",
+    "pulmonary-embolism"
+  ],
+  "biomarkers": [
+    "d-dimer"
+  ]
+}

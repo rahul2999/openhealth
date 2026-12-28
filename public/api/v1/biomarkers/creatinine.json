@@ -1,0 +1,28 @@
+{
+  "id": "creatinine",
+  "name": "Creatinine",
+  "aliases": [
+    "Serum creatinine"
+  ],
+  "summary": "A waste product from muscle activity that the kidneys filter out of blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Creatinine",
+      "url": "https://medlineplus.gov/lab-tests/creatinine-test/"
+    },
+    {
+      "title": "MedlinePlus • Kidney filtration estimates",
+      "url": "https://medlineplus.gov/lab-tests/glomerular-filtration-rate-gfr-test/"
+    },
+    {
+      "title": "MedlinePlus • Comprehensive metabolic panel",
+      "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+    }
+  ],
+  "tests": [
+    "serum-creatinine",
+    "kidney-filtration",
+    "cmp"
+  ]
+}

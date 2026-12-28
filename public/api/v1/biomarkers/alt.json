@@ -1,0 +1,18 @@
+{
+  "id": "alt",
+  "name": "Alanine aminotransferase",
+  "aliases": [
+    "ALT"
+  ],
+  "summary": "An enzyme found mainly in liver cells.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Comprehensive metabolic panel",
+      "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+    }
+  ],
+  "tests": [
+    "cmp"
+  ]
+}

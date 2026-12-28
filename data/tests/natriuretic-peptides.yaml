@@ -1,0 +1,8 @@
+id: natriuretic-peptides
+name: Natriuretic peptide tests
+aliases:
+  - BNP or NT-proBNP
+summary: Measures one of two markers released under cardiac strain. The two measurements have different scales.
+sources:
+  - bnp
+review_status: draft

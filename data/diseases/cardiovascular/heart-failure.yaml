@@ -1,0 +1,17 @@
+id: heart-failure
+name: Heart failure
+aliases:
+  - HF
+summary: The heart struggles to supply enough blood to the body. Fluid can build up in the lungs or limbs.
+sources:
+  - bnp
+review_status: draft
+category: Heart
+symptoms:
+  - breathlessness
+  - fatigue
+  - leg-swelling
+  - cough
+  - nausea
+tests:
+  - natriuretic-peptides

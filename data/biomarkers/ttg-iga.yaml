@@ -1,0 +1,10 @@
+id: ttg-iga
+name: Tissue transglutaminase IgA
+aliases:
+  - tTG-IgA
+summary: An antibody directed against tissue transglutaminase, used in celiac serology.
+sources:
+  - celiac
+review_status: draft
+tests:
+  - celiac-serology

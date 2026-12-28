@@ -1,0 +1,18 @@
+{
+  "id": "calcium",
+  "name": "Calcium",
+  "aliases": [
+    "Ca"
+  ],
+  "summary": "A mineral involved in muscle and nerve function and bone structure.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Comprehensive metabolic panel",
+      "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+    }
+  ],
+  "tests": [
+    "cmp"
+  ]
+}

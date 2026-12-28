@@ -1,0 +1,10 @@
+id: congestion
+name: Nasal congestion
+aliases:
+  - Stuffy nose
+summary: Nasal passages feel blocked, making it harder to breathe through the nose.
+sources:
+  - common-cold
+  - influenza
+  - covid-19
+review_status: draft

@@ -2,13 +2,25 @@ import { mkdirSync, rmSync, writeFileSync } from 'node:fs'
 import { loadLibrary } from './load.ts'
 import { compile, groups, notice } from './library.ts'
 
+import { ontology } from './ontology.ts'
 const data = compile(loadLibrary())
+const directory = ontology(data.diseases)
 const api = 'public/api/v1/'
 const write = (path: string, value: unknown) =>
   writeFileSync(api + path + '.json', JSON.stringify(value, null, 2) + '\n')
 rmSync(api, { recursive: true, force: true })
 mkdirSync(api, { recursive: true })
+writeFileSync(api + 'ontology.json', JSON.stringify(directory))
+const { count, defined, release, upstream, license } = directory
 write('index', {
+  ontology: {
+    path: 'ontology.json',
+    count,
+    defined,
+    release,
+    upstream,
+    license,
+  },
   version: 1,
   notice,
   collections: groups.map((group) => ({
@@ -22,9 +34,12 @@ write('index', {
 for (const group of groups) {
   mkdirSync(api + group)
   write(group, data[group])
-  const reverse = { diseases: null, symptoms: 'by-symptom', tests: 'by-test' }[
-    group
-  ]
+  const reverse = {
+    diseases: null,
+    symptoms: 'by-symptom',
+    tests: 'by-test',
+    biomarkers: null,
+  }[group]
   if (reverse) mkdirSync(api + reverse)
   for (const item of data[group]) {
     write(group + '/' + item.id, item)

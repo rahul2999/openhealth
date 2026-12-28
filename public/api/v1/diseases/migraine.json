@@ -1,0 +1,24 @@
+{
+  "id": "migraine",
+  "name": "Migraine",
+  "aliases": [
+    "Migraine headache"
+  ],
+  "summary": "Episodes of head pain may involve nausea and heightened sensitivity to light or sound.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Migraine",
+      "url": "https://medlineplus.gov/migraine.html"
+    }
+  ],
+  "category": "Neurological",
+  "doid": "DOID:6364",
+  "symptoms": [
+    "headache",
+    "nausea",
+    "vomiting",
+    "light-sensitivity"
+  ],
+  "tests": []
+}

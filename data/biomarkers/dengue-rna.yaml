@@ -1,0 +1,10 @@
+id: dengue-rna
+name: Dengue viral RNA
+aliases:
+  - DENV RNA
+summary: Genetic material from dengue virus that molecular testing can detect.
+sources:
+  - dengue
+review_status: draft
+tests:
+  - dengue-pcr

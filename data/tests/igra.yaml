@@ -1,0 +1,9 @@
+id: igra
+name: TB blood screening
+aliases:
+  - IGRA
+summary: Measures an immune response to tuberculosis bacteria. A positive screen requires further
+  evaluation to distinguish active disease from latent infection.
+sources:
+  - tb
+review_status: draft

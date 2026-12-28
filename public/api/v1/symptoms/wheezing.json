@@ -1,0 +1,18 @@
+{
+  "id": "wheezing",
+  "name": "Wheezing",
+  "aliases": [
+    "Whistling breath"
+  ],
+  "summary": "A high-pitched sound during breathing, often when breathing out.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NHLBI • Asthma",
+      "url": "https://www.nhlbi.nih.gov/health/asthma/symptoms"
+    }
+  ],
+  "diseases": [
+    "asthma"
+  ]
+}

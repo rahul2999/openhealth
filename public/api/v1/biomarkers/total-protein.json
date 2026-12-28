@@ -1,0 +1,18 @@
+{
+  "id": "total-protein",
+  "name": "Total protein",
+  "aliases": [
+    "Serum total protein"
+  ],
+  "summary": "The combined concentration of albumin and other proteins in serum.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Comprehensive metabolic panel",
+      "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+    }
+  ],
+  "tests": [
+    "cmp"
+  ]
+}

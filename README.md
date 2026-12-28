@@ -1,16 +1,30 @@
 # OpenHealth
 
-[Health library](https://rahul2999.github.io/openhealth/) · [Symptom explorer](https://rahul2999.github.io/openhealth/#explorer) · [API docs](https://rahul2999.github.io/openhealth/#api) · [JSON manifest](https://rahul2999.github.io/openhealth/api/v1/index.json)
+[Health library](https://rahul2999.github.io/openhealth/) · [Symptom explorer](https://rahul2999.github.io/openhealth/#explorer) · [Disease directory](https://rahul2999.github.io/openhealth/#directory) · [Graph](https://rahul2999.github.io/openhealth/#graph) · [Developers](https://rahul2999.github.io/openhealth/#developers) · [JSON manifest](https://rahul2999.github.io/openhealth/api/v1/index.json)
 
-A static web app for exploring relationships between conditions, symptoms and blood tests. YAML records generate both the website's data and a versioned JSON API. No database, server-side application, accounts or AI credentials are required.
+A static web app for exploring relationships between conditions, symptoms and blood tests. YAML profiles and a pinned Disease Ontology snapshot power the website and a versioned JSON API. No database, server-side application, accounts or AI credentials are required.
 
 **Educational drafts only.** These entries have not been clinically reviewed. The library is intentionally incomplete. Associations do not indicate likelihood, establish or exclude a diagnosis, or recommend tests. Consult a qualified professional for personal medical questions.
 
+## Coverage
+
+| Collection | What it contains |
+| --- | --- |
+| [Disease directory](data/ontology/) | 12,479 terms including subtypes and broader categories. All link to their Disease Ontology record. 10,209 have a definition and citations. |
+| [Condition profiles](data/diseases/) | 26 separately authored drafts used for symptom matching. 24 have explicit directory links. |
+| [Symptoms](data/symptoms/) | 47 entries with names and aliases |
+| [Blood tests](data/tests/) | 26 tests and panels |
+| [Biomarkers](data/biomarkers/) | 41 measurements, estimates and findings |
+
+The collections overlap. A directory term does not automatically have clinical links.
+
 ## Try it
+
+Open the [Cytoscape.js graph](https://rahul2999.github.io/openhealth/#graph/chronic-kidney-disease), choose **Comprehensive metabolic panel**, then **Creatinine**. The connections list offers keyboard navigation and pages through larger neighborhoods. Switch to **Disease hierarchy** to view broader and narrower terms.
 
 Search for **tired** and open **Fatigue**. Follow **Hypothyroidism** to **Thyroid-stimulating hormone** to see which other conditions share that test. Each entry links to its sources and raw JSON.
 
-In the **Symptom explorer**, select **Fatigue** and **Increased appetite**. The current library lists both under hyperthyroidism and type 2 diabetes. Add **Increased thirst** to narrow the list. Each result links to its own blood tests. Only records containing every selected symptom appear, in alphabetical order. No shared record means the combination is missing from this small dataset. It cannot rule out a condition.
+In the **Symptom explorer**, select **Fatigue** and **Increased appetite**. The current library lists both under hyperthyroidism and type 2 diabetes. Add **Increased thirst** to narrow the list. Results link to blood tests where the record documents them. Only records containing every selected symptom appear, in alphabetical order. No shared record means the combination is missing from this small dataset. It cannot rule out a condition.
 
 Selections stay in memory as you open a condition or test and return. Clear them with **Clear all** or reload the page. Selections are never added to the URL or stored by the app.
 
@@ -38,20 +52,25 @@ openhealth/
 │   ├── diseases/         # One subfolder per specialty
 │   │   ├── autoimmune/
 │   │   ├── cardiovascular/
+│   │   ├── digestive/
 │   │   ├── endocrine/
 │   │   ├── hematology/
 │   │   ├── infectious/
-│   │   └── neurological/
+│   │   ├── neurological/
+│   │   ├── renal/
+│   │   ├── respiratory/
+│   │   └── rheumatology/
 │   ├── symptoms/
 │   ├── tests/
-│   ├── biomarkers/       # Reserved
+│   ├── biomarkers/
+│   ├── ontology/         # Pinned CC0 release
 │   ├── risk-factors/     # Reserved
 │   └── references/
 ├── docs/                 # Guides and project policies
 ├── schemas/              # Zod validation
 ├── scripts/              # Load YAML and build JSON
 ├── src/                  # Astro, React and TypeScript
-├── public/api/v1/        # Generated files committed to Git
+├── public/api/v1/        # Generated static endpoints
 ├── test/                 # Data, API and explorer tests
 └── .github/              # CI, deployment and contribution templates
 ```

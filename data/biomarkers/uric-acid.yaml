@@ -1,0 +1,10 @@
+id: uric-acid
+name: Uric acid
+aliases:
+  - Urate
+summary: A product of purine breakdown. Urate can form crystals in joints.
+sources:
+  - urate
+review_status: draft
+tests:
+  - serum-urate

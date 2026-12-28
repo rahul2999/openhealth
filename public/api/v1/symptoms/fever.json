@@ -1,0 +1,61 @@
+{
+  "id": "fever",
+  "name": "Fever",
+  "aliases": [
+    "Raised temperature"
+  ],
+  "summary": "Body temperature rises above its usual range.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Rheumatoid factor",
+      "url": "https://medlineplus.gov/lab-tests/rheumatoid-factor-rf-test/"
+    },
+    {
+      "title": "MedlinePlus • Lipase",
+      "url": "https://medlineplus.gov/lab-tests/lipase-tests/"
+    },
+    {
+      "title": "MedlinePlus • Hepatitis testing",
+      "url": "https://medlineplus.gov/lab-tests/hepatitis-panel/"
+    },
+    {
+      "title": "MedlinePlus • Lyme disease testing",
+      "url": "https://medlineplus.gov/lab-tests/lyme-disease-tests/"
+    },
+    {
+      "title": "MedlinePlus • Mononucleosis tests",
+      "url": "https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/"
+    },
+    {
+      "title": "MedlinePlus • Malaria tests",
+      "url": "https://medlineplus.gov/lab-tests/malaria-tests/"
+    },
+    {
+      "title": "MedlinePlus • Dengue fever tests",
+      "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+    },
+    {
+      "title": "MedlinePlus • Tuberculosis screening",
+      "url": "https://medlineplus.gov/lab-tests/tuberculosis-screening/"
+    },
+    {
+      "title": "MedlinePlus • Procalcitonin",
+      "url": "https://medlineplus.gov/lab-tests/procalcitonin-test/"
+    }
+  ],
+  "diseases": [
+    "rheumatoid-arthritis",
+    "acute-pancreatitis",
+    "bacterial-sepsis",
+    "common-cold",
+    "covid-19",
+    "dengue",
+    "hepatitis-b",
+    "influenza",
+    "lyme-disease",
+    "malaria",
+    "mononucleosis",
+    "pulmonary-tuberculosis"
+  ]
+}

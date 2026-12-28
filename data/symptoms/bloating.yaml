@@ -1,0 +1,8 @@
+id: bloating
+name: Bloating
+aliases:
+  - Abdominal fullness
+summary: A feeling of pressure or fullness in the abdomen.
+sources:
+  - celiac
+review_status: draft

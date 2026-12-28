@@ -1,0 +1,18 @@
+{
+  "id": "thyrotropin",
+  "name": "Thyrotropin",
+  "aliases": [
+    "TSH"
+  ],
+  "summary": "A pituitary hormone that signals the thyroid to make hormones.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • TSH",
+      "url": "https://medlineplus.gov/lab-tests/tsh-thyroid-stimulating-hormone-test/"
+    }
+  ],
+  "tests": [
+    "tsh"
+  ]
+}

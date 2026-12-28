@@ -29,7 +29,18 @@
       "iron-deficiency-anemia",
       "hypothyroidism",
       "hyperthyroidism",
-      "type-2-diabetes"
+      "type-2-diabetes",
+      "celiac-disease",
+      "rheumatoid-arthritis",
+      "heart-failure",
+      "covid-19",
+      "hepatitis-b",
+      "influenza",
+      "lyme-disease",
+      "malaria",
+      "mononucleosis",
+      "pulmonary-tuberculosis",
+      "chronic-kidney-disease"
     ]
   },
   {
@@ -102,7 +113,13 @@
       }
     ],
     "diseases": [
-      "iron-deficiency-anemia"
+      "iron-deficiency-anemia",
+      "heart-failure",
+      "myocardial-infarction",
+      "pulmonary-embolism",
+      "bacterial-sepsis",
+      "covid-19",
+      "asthma"
     ]
   },
   {
@@ -156,7 +173,8 @@
       }
     ],
     "diseases": [
-      "hypothyroidism"
+      "hypothyroidism",
+      "chronic-kidney-disease"
     ]
   },
   {
@@ -215,7 +233,8 @@
     ],
     "diseases": [
       "hyperthyroidism",
-      "type-2-diabetes"
+      "type-2-diabetes",
+      "pulmonary-tuberculosis"
     ]
   },
   {
@@ -293,6 +312,809 @@
     ],
     "diseases": [
       "type-2-diabetes"
+    ]
+  },
+  {
+    "id": "abdominal-pain",
+    "name": "Abdominal pain",
+    "aliases": [
+      "Belly pain"
+    ],
+    "summary": "Pain in the area between the chest and pelvis.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lipase",
+        "url": "https://medlineplus.gov/lab-tests/lipase-tests/"
+      },
+      {
+        "title": "MedlinePlus • Hepatitis testing",
+        "url": "https://medlineplus.gov/lab-tests/hepatitis-panel/"
+      },
+      {
+        "title": "MedlinePlus • Celiac disease screening",
+        "url": "https://medlineplus.gov/lab-tests/celiac-disease-screening/"
+      }
+    ],
+    "diseases": [
+      "celiac-disease",
+      "acute-pancreatitis",
+      "hepatitis-b"
+    ]
+  },
+  {
+    "id": "bloating",
+    "name": "Bloating",
+    "aliases": [
+      "Abdominal fullness"
+    ],
+    "summary": "A feeling of pressure or fullness in the abdomen.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Celiac disease screening",
+        "url": "https://medlineplus.gov/lab-tests/celiac-disease-screening/"
+      }
+    ],
+    "diseases": [
+      "celiac-disease"
+    ]
+  },
+  {
+    "id": "chest-pain",
+    "name": "Chest pain",
+    "aliases": [
+      "Chest pressure"
+    ],
+    "summary": "Pain, pressure or tightness in the chest.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Troponin",
+        "url": "https://medlineplus.gov/lab-tests/troponin-test/"
+      },
+      {
+        "title": "MedlinePlus • Tuberculosis screening",
+        "url": "https://medlineplus.gov/lab-tests/tuberculosis-screening/"
+      },
+      {
+        "title": "MedlinePlus • D-dimer",
+        "url": "https://medlineplus.gov/lab-tests/d-dimer-test/"
+      }
+    ],
+    "diseases": [
+      "myocardial-infarction",
+      "pulmonary-embolism",
+      "pulmonary-tuberculosis"
+    ]
+  },
+  {
+    "id": "chest-tightness",
+    "name": "Chest tightness",
+    "aliases": [
+      "Tight chest"
+    ],
+    "summary": "A sensation of restriction or squeezing around the chest.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NHLBI • Asthma",
+        "url": "https://www.nhlbi.nih.gov/health/asthma/symptoms"
+      }
+    ],
+    "diseases": [
+      "asthma"
+    ]
+  },
+  {
+    "id": "chills",
+    "name": "Chills",
+    "aliases": [
+      "Shivering"
+    ],
+    "summary": "A feeling of cold that may come with shaking.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Malaria tests",
+        "url": "https://medlineplus.gov/lab-tests/malaria-tests/"
+      },
+      {
+        "title": "MedlinePlus • Procalcitonin",
+        "url": "https://medlineplus.gov/lab-tests/procalcitonin-test/"
+      }
+    ],
+    "diseases": [
+      "bacterial-sepsis",
+      "covid-19",
+      "influenza",
+      "malaria"
+    ]
+  },
+  {
+    "id": "congestion",
+    "name": "Nasal congestion",
+    "aliases": [
+      "Stuffy nose"
+    ],
+    "summary": "Nasal passages feel blocked, making it harder to breathe through the nose.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "CDC • Common cold",
+        "url": "https://www.cdc.gov/common-cold/about/index.html"
+      },
+      {
+        "title": "CDC • Influenza",
+        "url": "https://www.cdc.gov/flu/signs-symptoms/index.html"
+      },
+      {
+        "title": "CDC • COVID-19",
+        "url": "https://www.cdc.gov/covid/signs-symptoms/index.html"
+      }
+    ],
+    "diseases": [
+      "common-cold",
+      "covid-19",
+      "influenza"
+    ]
+  },
+  {
+    "id": "cough",
+    "name": "Cough",
+    "aliases": [
+      "Coughing"
+    ],
+    "summary": "A sudden expulsion of air from the airways.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Natriuretic peptide tests",
+        "url": "https://medlineplus.gov/lab-tests/natriuretic-peptide-tests-bnp-nt-probnp/"
+      },
+      {
+        "title": "MedlinePlus • Tuberculosis screening",
+        "url": "https://medlineplus.gov/lab-tests/tuberculosis-screening/"
+      },
+      {
+        "title": "MedlinePlus • D-dimer",
+        "url": "https://medlineplus.gov/lab-tests/d-dimer-test/"
+      }
+    ],
+    "diseases": [
+      "heart-failure",
+      "pulmonary-embolism",
+      "gerd",
+      "common-cold",
+      "covid-19",
+      "influenza",
+      "pulmonary-tuberculosis",
+      "asthma"
+    ]
+  },
+  {
+    "id": "eye-pain",
+    "name": "Eye pain",
+    "aliases": [
+      "Pain behind the eyes"
+    ],
+    "summary": "Discomfort in or behind an eye.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Dengue fever tests",
+        "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+      }
+    ],
+    "diseases": [
+      "dengue"
+    ]
+  },
+  {
+    "id": "fast-heartbeat",
+    "name": "Rapid heartbeat",
+    "aliases": [
+      "Racing heart"
+    ],
+    "summary": "The heart beats faster than usual.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lipase",
+        "url": "https://medlineplus.gov/lab-tests/lipase-tests/"
+      },
+      {
+        "title": "MedlinePlus • D-dimer",
+        "url": "https://medlineplus.gov/lab-tests/d-dimer-test/"
+      },
+      {
+        "title": "MedlinePlus • Procalcitonin",
+        "url": "https://medlineplus.gov/lab-tests/procalcitonin-test/"
+      }
+    ],
+    "diseases": [
+      "pulmonary-embolism",
+      "acute-pancreatitis",
+      "bacterial-sepsis"
+    ]
+  },
+  {
+    "id": "fever",
+    "name": "Fever",
+    "aliases": [
+      "Raised temperature"
+    ],
+    "summary": "Body temperature rises above its usual range.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Rheumatoid factor",
+        "url": "https://medlineplus.gov/lab-tests/rheumatoid-factor-rf-test/"
+      },
+      {
+        "title": "MedlinePlus • Lipase",
+        "url": "https://medlineplus.gov/lab-tests/lipase-tests/"
+      },
+      {
+        "title": "MedlinePlus • Hepatitis testing",
+        "url": "https://medlineplus.gov/lab-tests/hepatitis-panel/"
+      },
+      {
+        "title": "MedlinePlus • Lyme disease testing",
+        "url": "https://medlineplus.gov/lab-tests/lyme-disease-tests/"
+      },
+      {
+        "title": "MedlinePlus • Mononucleosis tests",
+        "url": "https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/"
+      },
+      {
+        "title": "MedlinePlus • Malaria tests",
+        "url": "https://medlineplus.gov/lab-tests/malaria-tests/"
+      },
+      {
+        "title": "MedlinePlus • Dengue fever tests",
+        "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+      },
+      {
+        "title": "MedlinePlus • Tuberculosis screening",
+        "url": "https://medlineplus.gov/lab-tests/tuberculosis-screening/"
+      },
+      {
+        "title": "MedlinePlus • Procalcitonin",
+        "url": "https://medlineplus.gov/lab-tests/procalcitonin-test/"
+      }
+    ],
+    "diseases": [
+      "rheumatoid-arthritis",
+      "acute-pancreatitis",
+      "bacterial-sepsis",
+      "common-cold",
+      "covid-19",
+      "dengue",
+      "hepatitis-b",
+      "influenza",
+      "lyme-disease",
+      "malaria",
+      "mononucleosis",
+      "pulmonary-tuberculosis"
+    ]
+  },
+  {
+    "id": "headache",
+    "name": "Headache",
+    "aliases": [
+      "Head pain"
+    ],
+    "summary": "Pain or pressure felt in the head.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lyme disease testing",
+        "url": "https://medlineplus.gov/lab-tests/lyme-disease-tests/"
+      },
+      {
+        "title": "MedlinePlus • Mononucleosis tests",
+        "url": "https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/"
+      },
+      {
+        "title": "MedlinePlus • Malaria tests",
+        "url": "https://medlineplus.gov/lab-tests/malaria-tests/"
+      },
+      {
+        "title": "MedlinePlus • Celiac disease screening",
+        "url": "https://medlineplus.gov/lab-tests/celiac-disease-screening/"
+      },
+      {
+        "title": "MedlinePlus • Dengue fever tests",
+        "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+      }
+    ],
+    "diseases": [
+      "celiac-disease",
+      "common-cold",
+      "covid-19",
+      "dengue",
+      "influenza",
+      "lyme-disease",
+      "malaria",
+      "mononucleosis",
+      "migraine"
+    ]
+  },
+  {
+    "id": "heartburn",
+    "name": "Heartburn",
+    "aliases": [
+      "Burning behind breastbone"
+    ],
+    "summary": "A burning sensation behind the breastbone that can extend toward the throat.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Gastroesophageal reflux disease",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes"
+      }
+    ],
+    "diseases": [
+      "gerd"
+    ]
+  },
+  {
+    "id": "jaundice",
+    "name": "Jaundice",
+    "aliases": [
+      "Yellow eyes"
+    ],
+    "summary": "The whites of the eyes or skin develop a yellow tint.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hepatitis testing",
+        "url": "https://medlineplus.gov/lab-tests/hepatitis-panel/"
+      }
+    ],
+    "diseases": [
+      "hepatitis-b"
+    ]
+  },
+  {
+    "id": "joint-pain",
+    "name": "Joint pain",
+    "aliases": [
+      "Arthralgia"
+    ],
+    "summary": "An ache or sharp pain felt in a joint.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Rheumatoid factor",
+        "url": "https://medlineplus.gov/lab-tests/rheumatoid-factor-rf-test/"
+      },
+      {
+        "title": "MedlinePlus • Uric acid",
+        "url": "https://medlineplus.gov/lab-tests/uric-acid-test/"
+      },
+      {
+        "title": "MedlinePlus • Hepatitis testing",
+        "url": "https://medlineplus.gov/lab-tests/hepatitis-panel/"
+      },
+      {
+        "title": "MedlinePlus • Lyme disease testing",
+        "url": "https://medlineplus.gov/lab-tests/lyme-disease-tests/"
+      },
+      {
+        "title": "MedlinePlus • Dengue fever tests",
+        "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+      }
+    ],
+    "diseases": [
+      "rheumatoid-arthritis",
+      "dengue",
+      "hepatitis-b",
+      "lyme-disease",
+      "gout"
+    ]
+  },
+  {
+    "id": "joint-stiffness",
+    "name": "Joint stiffness",
+    "aliases": [
+      "Stiff joints"
+    ],
+    "summary": "Difficulty moving a joint through its usual range.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Rheumatoid factor",
+        "url": "https://medlineplus.gov/lab-tests/rheumatoid-factor-rf-test/"
+      }
+    ],
+    "diseases": [
+      "rheumatoid-arthritis"
+    ]
+  },
+  {
+    "id": "joint-swelling",
+    "name": "Joint swelling",
+    "aliases": [
+      "Swollen joints"
+    ],
+    "summary": "A joint looks or feels fuller than usual.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Rheumatoid factor",
+        "url": "https://medlineplus.gov/lab-tests/rheumatoid-factor-rf-test/"
+      },
+      {
+        "title": "MedlinePlus • Uric acid",
+        "url": "https://medlineplus.gov/lab-tests/uric-acid-test/"
+      }
+    ],
+    "diseases": [
+      "rheumatoid-arthritis",
+      "gout"
+    ]
+  },
+  {
+    "id": "joint-warmth",
+    "name": "Warm joint",
+    "aliases": [
+      "Joint warmth"
+    ],
+    "summary": "Skin over a joint feels unusually warm.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Uric acid",
+        "url": "https://medlineplus.gov/lab-tests/uric-acid-test/"
+      }
+    ],
+    "diseases": [
+      "gout"
+    ]
+  },
+  {
+    "id": "leg-pain",
+    "name": "Leg pain",
+    "aliases": [
+      "Leg tenderness"
+    ],
+    "summary": "Pain or tenderness in part of a leg.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • D-dimer",
+        "url": "https://medlineplus.gov/lab-tests/d-dimer-test/"
+      }
+    ],
+    "diseases": [
+      "deep-vein-thrombosis"
+    ]
+  },
+  {
+    "id": "leg-swelling",
+    "name": "Leg swelling",
+    "aliases": [
+      "Swollen legs"
+    ],
+    "summary": "One or both legs appear puffy or enlarged.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Natriuretic peptide tests",
+        "url": "https://medlineplus.gov/lab-tests/natriuretic-peptide-tests-bnp-nt-probnp/"
+      },
+      {
+        "title": "MedlinePlus • Kidney filtration estimates",
+        "url": "https://medlineplus.gov/lab-tests/glomerular-filtration-rate-gfr-test/"
+      },
+      {
+        "title": "MedlinePlus • D-dimer",
+        "url": "https://medlineplus.gov/lab-tests/d-dimer-test/"
+      }
+    ],
+    "diseases": [
+      "deep-vein-thrombosis",
+      "heart-failure",
+      "chronic-kidney-disease"
+    ]
+  },
+  {
+    "id": "light-sensitivity",
+    "name": "Light sensitivity",
+    "aliases": [
+      "Photophobia"
+    ],
+    "summary": "Light feels unusually uncomfortable.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Migraine",
+        "url": "https://medlineplus.gov/migraine.html"
+      }
+    ],
+    "diseases": [
+      "migraine"
+    ]
+  },
+  {
+    "id": "muscle-cramps",
+    "name": "Muscle cramps",
+    "aliases": [
+      "Muscle spasms"
+    ],
+    "summary": "Muscles tighten involuntarily and painfully.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Kidney filtration estimates",
+        "url": "https://medlineplus.gov/lab-tests/glomerular-filtration-rate-gfr-test/"
+      }
+    ],
+    "diseases": [
+      "chronic-kidney-disease"
+    ]
+  },
+  {
+    "id": "muscle-pain",
+    "name": "Muscle pain",
+    "aliases": [
+      "Myalgia"
+    ],
+    "summary": "Aching or soreness in muscles.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lyme disease testing",
+        "url": "https://medlineplus.gov/lab-tests/lyme-disease-tests/"
+      },
+      {
+        "title": "MedlinePlus • Malaria tests",
+        "url": "https://medlineplus.gov/lab-tests/malaria-tests/"
+      },
+      {
+        "title": "MedlinePlus • Dengue fever tests",
+        "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+      }
+    ],
+    "diseases": [
+      "dengue",
+      "influenza",
+      "lyme-disease",
+      "malaria"
+    ]
+  },
+  {
+    "id": "nausea",
+    "name": "Nausea",
+    "aliases": [
+      "Queasiness"
+    ],
+    "summary": "An unsettled feeling that you may vomit.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lipase",
+        "url": "https://medlineplus.gov/lab-tests/lipase-tests/"
+      },
+      {
+        "title": "MedlinePlus • Natriuretic peptide tests",
+        "url": "https://medlineplus.gov/lab-tests/natriuretic-peptide-tests-bnp-nt-probnp/"
+      },
+      {
+        "title": "MedlinePlus • Kidney filtration estimates",
+        "url": "https://medlineplus.gov/lab-tests/glomerular-filtration-rate-gfr-test/"
+      },
+      {
+        "title": "MedlinePlus • Hepatitis testing",
+        "url": "https://medlineplus.gov/lab-tests/hepatitis-panel/"
+      },
+      {
+        "title": "MedlinePlus • Malaria tests",
+        "url": "https://medlineplus.gov/lab-tests/malaria-tests/"
+      },
+      {
+        "title": "MedlinePlus • Dengue fever tests",
+        "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+      },
+      {
+        "title": "MedlinePlus • Troponin",
+        "url": "https://medlineplus.gov/lab-tests/troponin-test/"
+      }
+    ],
+    "diseases": [
+      "heart-failure",
+      "myocardial-infarction",
+      "acute-pancreatitis",
+      "gerd",
+      "covid-19",
+      "dengue",
+      "hepatitis-b",
+      "malaria",
+      "migraine",
+      "chronic-kidney-disease"
+    ]
+  },
+  {
+    "id": "night-sweats",
+    "name": "Night sweats",
+    "aliases": [
+      "Sweating during sleep"
+    ],
+    "summary": "Unusually heavy sweating while asleep.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Tuberculosis screening",
+        "url": "https://medlineplus.gov/lab-tests/tuberculosis-screening/"
+      }
+    ],
+    "diseases": [
+      "pulmonary-tuberculosis"
+    ]
+  },
+  {
+    "id": "rash",
+    "name": "Skin rash",
+    "aliases": [
+      "Rash"
+    ],
+    "summary": "A visible change in the surface or color of the skin.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lyme disease testing",
+        "url": "https://medlineplus.gov/lab-tests/lyme-disease-tests/"
+      },
+      {
+        "title": "MedlinePlus • Mononucleosis tests",
+        "url": "https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/"
+      },
+      {
+        "title": "MedlinePlus • Dengue fever tests",
+        "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+      }
+    ],
+    "diseases": [
+      "dengue",
+      "lyme-disease",
+      "mononucleosis"
+    ]
+  },
+  {
+    "id": "regurgitation",
+    "name": "Regurgitation",
+    "aliases": [
+      "Food coming back up"
+    ],
+    "summary": "Stomach contents return to the throat or mouth.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Gastroesophageal reflux disease",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes"
+      }
+    ],
+    "diseases": [
+      "gerd"
+    ]
+  },
+  {
+    "id": "sneezing",
+    "name": "Sneezing",
+    "aliases": [
+      "Sternutation"
+    ],
+    "summary": "Air is expelled suddenly through the nose and mouth.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "CDC • Common cold",
+        "url": "https://www.cdc.gov/common-cold/about/index.html"
+      }
+    ],
+    "diseases": [
+      "common-cold"
+    ]
+  },
+  {
+    "id": "sore-throat",
+    "name": "Sore throat",
+    "aliases": [
+      "Throat pain"
+    ],
+    "summary": "Pain or irritation in the throat, sometimes worse when swallowing.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Mononucleosis tests",
+        "url": "https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/"
+      }
+    ],
+    "diseases": [
+      "common-cold",
+      "covid-19",
+      "influenza",
+      "mononucleosis"
+    ]
+  },
+  {
+    "id": "swollen-glands",
+    "name": "Swollen lymph nodes",
+    "aliases": [
+      "Swollen glands"
+    ],
+    "summary": "Enlarged lymph nodes may feel like lumps under the skin.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Mononucleosis tests",
+        "url": "https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/"
+      }
+    ],
+    "diseases": [
+      "mononucleosis"
+    ]
+  },
+  {
+    "id": "taste-smell-loss",
+    "name": "Loss of taste or smell",
+    "aliases": [
+      "Anosmia or ageusia"
+    ],
+    "summary": "A new inability to detect tastes or odors.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "CDC • COVID-19",
+        "url": "https://www.cdc.gov/covid/signs-symptoms/index.html"
+      }
+    ],
+    "diseases": [
+      "covid-19"
+    ]
+  },
+  {
+    "id": "vomiting",
+    "name": "Vomiting",
+    "aliases": [
+      "Throwing up"
+    ],
+    "summary": "Stomach contents come back up through the mouth.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lipase",
+        "url": "https://medlineplus.gov/lab-tests/lipase-tests/"
+      },
+      {
+        "title": "MedlinePlus • Troponin",
+        "url": "https://medlineplus.gov/lab-tests/troponin-test/"
+      }
+    ],
+    "diseases": [
+      "myocardial-infarction",
+      "acute-pancreatitis",
+      "migraine"
+    ]
+  },
+  {
+    "id": "wheezing",
+    "name": "Wheezing",
+    "aliases": [
+      "Whistling breath"
+    ],
+    "summary": "A high-pitched sound during breathing, often when breathing out.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NHLBI • Asthma",
+        "url": "https://www.nhlbi.nih.gov/health/asthma/symptoms"
+      }
+    ],
+    "diseases": [
+      "asthma"
     ]
   }
 ]

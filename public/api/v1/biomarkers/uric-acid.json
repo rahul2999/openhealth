@@ -1,0 +1,18 @@
+{
+  "id": "uric-acid",
+  "name": "Uric acid",
+  "aliases": [
+    "Urate"
+  ],
+  "summary": "A product of purine breakdown. Urate can form crystals in joints.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Uric acid",
+      "url": "https://medlineplus.gov/lab-tests/uric-acid-test/"
+    }
+  ],
+  "tests": [
+    "serum-urate"
+  ]
+}

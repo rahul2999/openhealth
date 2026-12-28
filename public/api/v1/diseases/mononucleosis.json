@@ -1,0 +1,29 @@
+{
+  "id": "mononucleosis",
+  "name": "Infectious mononucleosis",
+  "aliases": [
+    "Glandular fever"
+  ],
+  "summary": "Epstein-Barr virus commonly causes this illness, which can involve a sore throat and pronounced tiredness.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Mononucleosis tests",
+      "url": "https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/"
+    }
+  ],
+  "category": "Infection",
+  "doid": "DOID:8568",
+  "symptoms": [
+    "fever",
+    "sore-throat",
+    "swollen-glands",
+    "fatigue",
+    "headache",
+    "rash"
+  ],
+  "tests": [
+    "ebv-antibodies",
+    "cbc"
+  ]
+}

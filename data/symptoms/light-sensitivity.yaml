@@ -1,0 +1,8 @@
+id: light-sensitivity
+name: Light sensitivity
+aliases:
+  - Photophobia
+summary: Light feels unusually uncomfortable.
+sources:
+  - migraine
+review_status: draft

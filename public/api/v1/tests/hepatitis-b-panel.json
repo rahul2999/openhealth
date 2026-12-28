@@ -1,0 +1,21 @@
+{
+  "id": "hepatitis-b-panel",
+  "name": "Hepatitis B triple panel",
+  "aliases": [
+    "HBV panel"
+  ],
+  "summary": "Combines a viral surface antigen with two antibodies to help interpret exposure, current infection and immunity.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hepatitis testing",
+      "url": "https://medlineplus.gov/lab-tests/hepatitis-panel/"
+    }
+  ],
+  "diseases": [
+    "hepatitis-b"
+  ],
+  "biomarkers": [
+    "hbsag"
+  ]
+}

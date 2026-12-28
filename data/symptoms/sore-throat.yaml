@@ -1,0 +1,8 @@
+id: sore-throat
+name: Sore throat
+aliases:
+  - Throat pain
+summary: Pain or irritation in the throat, sometimes worse when swallowing.
+sources:
+  - mono
+review_status: draft

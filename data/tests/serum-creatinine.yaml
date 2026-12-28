@@ -1,0 +1,8 @@
+id: serum-creatinine
+name: Creatinine blood test
+aliases:
+  - Serum creatinine
+summary: Measures a waste product used in estimating kidney filtration. Muscle mass can affect results.
+sources:
+  - creatinine
+review_status: draft

@@ -16,5 +16,8 @@
   "diseases": [
     "hypothyroidism",
     "hyperthyroidism"
+  ],
+  "biomarkers": [
+    "thyrotropin"
   ]
 }

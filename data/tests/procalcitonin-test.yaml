@@ -1,0 +1,9 @@
+id: procalcitonin-test
+name: Procalcitonin test
+aliases:
+  - PCT
+summary: Measures a protein that can rise in serious bacterial infections. It cannot diagnose sepsis in
+  isolation.
+sources:
+  - pct
+review_status: draft

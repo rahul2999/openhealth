@@ -1,0 +1,9 @@
+id: cardiac-troponin
+name: Cardiac troponin test
+aliases:
+  - Troponin
+summary: Detects injury to heart muscle. Clinicians consider changes over time along with symptoms and
+  other findings.
+sources:
+  - troponin
+review_status: draft

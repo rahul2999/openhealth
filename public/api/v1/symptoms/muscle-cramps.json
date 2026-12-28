@@ -1,0 +1,18 @@
+{
+  "id": "muscle-cramps",
+  "name": "Muscle cramps",
+  "aliases": [
+    "Muscle spasms"
+  ],
+  "summary": "Muscles tighten involuntarily and painfully.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Kidney filtration estimates",
+      "url": "https://medlineplus.gov/lab-tests/glomerular-filtration-rate-gfr-test/"
+    }
+  ],
+  "diseases": [
+    "chronic-kidney-disease"
+  ]
+}

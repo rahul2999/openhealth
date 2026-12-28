@@ -1,0 +1,17 @@
+id: pulmonary-embolism
+name: Pulmonary embolism
+aliases:
+  - PE
+summary: A clot blocks blood flow in a lung artery. Suspected pulmonary embolism is an emergency.
+sources:
+  - clots
+review_status: draft
+category: Lung
+symptoms:
+  - breathlessness
+  - cough
+  - chest-pain
+  - fast-heartbeat
+tests:
+  - d-dimer-test
+doid: DOID:9477

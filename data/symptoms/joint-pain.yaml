@@ -1,0 +1,12 @@
+id: joint-pain
+name: Joint pain
+aliases:
+  - Arthralgia
+summary: An ache or sharp pain felt in a joint.
+sources:
+  - rf
+  - urate
+  - hepatitis
+  - lyme
+  - dengue
+review_status: draft

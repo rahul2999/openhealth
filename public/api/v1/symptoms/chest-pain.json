@@ -1,0 +1,28 @@
+{
+  "id": "chest-pain",
+  "name": "Chest pain",
+  "aliases": [
+    "Chest pressure"
+  ],
+  "summary": "Pain, pressure or tightness in the chest.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Troponin",
+      "url": "https://medlineplus.gov/lab-tests/troponin-test/"
+    },
+    {
+      "title": "MedlinePlus • Tuberculosis screening",
+      "url": "https://medlineplus.gov/lab-tests/tuberculosis-screening/"
+    },
+    {
+      "title": "MedlinePlus • D-dimer",
+      "url": "https://medlineplus.gov/lab-tests/d-dimer-test/"
+    }
+  ],
+  "diseases": [
+    "myocardial-infarction",
+    "pulmonary-embolism",
+    "pulmonary-tuberculosis"
+  ]
+}

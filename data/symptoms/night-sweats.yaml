@@ -1,0 +1,8 @@
+id: night-sweats
+name: Night sweats
+aliases:
+  - Sweating during sleep
+summary: Unusually heavy sweating while asleep.
+sources:
+  - tb
+review_status: draft

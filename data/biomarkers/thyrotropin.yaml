@@ -1,0 +1,10 @@
+id: thyrotropin
+name: Thyrotropin
+aliases:
+  - TSH
+summary: A pituitary hormone that signals the thyroid to make hormones.
+sources:
+  - tsh
+review_status: draft
+tests:
+  - tsh

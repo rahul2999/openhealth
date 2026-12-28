@@ -1,0 +1,21 @@
+id: mononucleosis
+name: Infectious mononucleosis
+aliases:
+  - Glandular fever
+summary: Epstein-Barr virus commonly causes this illness, which can involve a sore throat and pronounced
+  tiredness.
+sources:
+  - mono
+review_status: draft
+category: Infection
+symptoms:
+  - fever
+  - sore-throat
+  - swollen-glands
+  - fatigue
+  - headache
+  - rash
+tests:
+  - ebv-antibodies
+  - cbc
+doid: DOID:8568

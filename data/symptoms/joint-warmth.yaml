@@ -1,0 +1,8 @@
+id: joint-warmth
+name: Warm joint
+aliases:
+  - Joint warmth
+summary: Skin over a joint feels unusually warm.
+sources:
+  - urate
+review_status: draft

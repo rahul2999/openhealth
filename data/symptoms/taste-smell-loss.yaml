@@ -1,0 +1,8 @@
+id: taste-smell-loss
+name: Loss of taste or smell
+aliases:
+  - Anosmia or ageusia
+summary: A new inability to detect tastes or odors.
+sources:
+  - covid-19
+review_status: draft

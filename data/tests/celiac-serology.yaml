@@ -1,0 +1,9 @@
+id: celiac-serology
+name: Celiac antibody screening
+aliases:
+  - tTG-IgA
+summary: Measures antibodies associated with celiac disease. Total IgA can help clinicians interpret the
+  antibody result.
+sources:
+  - celiac
+review_status: draft

@@ -1,0 +1,779 @@
+[
+  {
+    "id": "albumin",
+    "name": "Albumin",
+    "aliases": [
+      "Serum albumin"
+    ],
+    "summary": "A protein produced by the liver that circulates in the bloodstream.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Comprehensive metabolic panel",
+        "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+      }
+    ],
+    "tests": [
+      "cmp"
+    ]
+  },
+  {
+    "id": "alp",
+    "name": "Alkaline phosphatase",
+    "aliases": [
+      "ALP"
+    ],
+    "summary": "An enzyme found in several tissues including liver and bone.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Comprehensive metabolic panel",
+        "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+      }
+    ],
+    "tests": [
+      "cmp"
+    ]
+  },
+  {
+    "id": "alt",
+    "name": "Alanine aminotransferase",
+    "aliases": [
+      "ALT"
+    ],
+    "summary": "An enzyme found mainly in liver cells.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Comprehensive metabolic panel",
+        "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+      }
+    ],
+    "tests": [
+      "cmp"
+    ]
+  },
+  {
+    "id": "amylase",
+    "name": "Amylase",
+    "aliases": [
+      "Alpha amylase"
+    ],
+    "summary": "An enzyme involved in digesting starch.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Amylase",
+        "url": "https://medlineplus.gov/lab-tests/amylase-test/"
+      }
+    ],
+    "tests": [
+      "amylase-test"
+    ]
+  },
+  {
+    "id": "ast",
+    "name": "Aspartate aminotransferase",
+    "aliases": [
+      "AST"
+    ],
+    "summary": "An enzyme found in the liver, muscles and other tissues.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Comprehensive metabolic panel",
+        "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+      }
+    ],
+    "tests": [
+      "cmp"
+    ]
+  },
+  {
+    "id": "bicarbonate",
+    "name": "Bicarbonate",
+    "aliases": [
+      "Total CO2"
+    ],
+    "summary": "A component of the system that buffers acids in blood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Comprehensive metabolic panel",
+        "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+      }
+    ],
+    "tests": [
+      "cmp"
+    ]
+  },
+  {
+    "id": "bilirubin",
+    "name": "Bilirubin",
+    "aliases": [
+      "Total bilirubin"
+    ],
+    "summary": "A pigment formed during the breakdown of red blood cells.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Comprehensive metabolic panel",
+        "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+      }
+    ],
+    "tests": [
+      "cmp"
+    ]
+  },
+  {
+    "id": "bnp",
+    "name": "B-type natriuretic peptide",
+    "aliases": [
+      "BNP"
+    ],
+    "summary": "A hormone released by the heart in response to increased strain.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Natriuretic peptide tests",
+        "url": "https://medlineplus.gov/lab-tests/natriuretic-peptide-tests-bnp-nt-probnp/"
+      }
+    ],
+    "tests": [
+      "natriuretic-peptides"
+    ]
+  },
+  {
+    "id": "borrelia-antibodies",
+    "name": "Borrelia antibodies",
+    "aliases": [
+      "Lyme antibodies"
+    ],
+    "summary": "Immune proteins that recognize bacteria associated with Lyme disease.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lyme disease testing",
+        "url": "https://medlineplus.gov/lab-tests/lyme-disease-tests/"
+      }
+    ],
+    "tests": [
+      "lyme-serology"
+    ]
+  },
+  {
+    "id": "bun",
+    "name": "Blood urea nitrogen",
+    "aliases": [
+      "BUN"
+    ],
+    "summary": "The nitrogen component of urea, a waste product removed by the kidneys.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Comprehensive metabolic panel",
+        "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+      }
+    ],
+    "tests": [
+      "cmp"
+    ]
+  },
+  {
+    "id": "calcium",
+    "name": "Calcium",
+    "aliases": [
+      "Ca"
+    ],
+    "summary": "A mineral involved in muscle and nerve function and bone structure.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Comprehensive metabolic panel",
+        "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+      }
+    ],
+    "tests": [
+      "cmp"
+    ]
+  },
+  {
+    "id": "ccp-antibody",
+    "name": "Anti-CCP antibodies",
+    "aliases": [
+      "ACPA"
+    ],
+    "summary": "Autoantibodies directed against citrullinated proteins.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • CCP antibodies",
+        "url": "https://medlineplus.gov/lab-tests/ccp-antibody-test/"
+      }
+    ],
+    "tests": [
+      "anti-ccp"
+    ]
+  },
+  {
+    "id": "chloride",
+    "name": "Chloride",
+    "aliases": [
+      "Cl"
+    ],
+    "summary": "An electrolyte involved in fluid and acid-base balance.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Comprehensive metabolic panel",
+        "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+      }
+    ],
+    "tests": [
+      "cmp"
+    ]
+  },
+  {
+    "id": "creatinine",
+    "name": "Creatinine",
+    "aliases": [
+      "Serum creatinine"
+    ],
+    "summary": "A waste product from muscle activity that the kidneys filter out of blood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Creatinine",
+        "url": "https://medlineplus.gov/lab-tests/creatinine-test/"
+      },
+      {
+        "title": "MedlinePlus • Kidney filtration estimates",
+        "url": "https://medlineplus.gov/lab-tests/glomerular-filtration-rate-gfr-test/"
+      },
+      {
+        "title": "MedlinePlus • Comprehensive metabolic panel",
+        "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+      }
+    ],
+    "tests": [
+      "serum-creatinine",
+      "kidney-filtration",
+      "cmp"
+    ]
+  },
+  {
+    "id": "d-dimer",
+    "name": "D-dimer",
+    "aliases": [
+      "Fibrin breakdown fragment"
+    ],
+    "summary": "A protein fragment released as a blood clot breaks down.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • D-dimer",
+        "url": "https://medlineplus.gov/lab-tests/d-dimer-test/"
+      }
+    ],
+    "tests": [
+      "d-dimer-test"
+    ]
+  },
+  {
+    "id": "dengue-rna",
+    "name": "Dengue viral RNA",
+    "aliases": [
+      "DENV RNA"
+    ],
+    "summary": "Genetic material from dengue virus that molecular testing can detect.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Dengue fever tests",
+        "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+      }
+    ],
+    "tests": [
+      "dengue-pcr"
+    ]
+  },
+  {
+    "id": "ebv-antibody",
+    "name": "Epstein-Barr antibodies",
+    "aliases": [
+      "EBV antibodies"
+    ],
+    "summary": "Immune proteins that recognize components of Epstein-Barr virus.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Mononucleosis tests",
+        "url": "https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/"
+      }
+    ],
+    "tests": [
+      "ebv-antibodies"
+    ]
+  },
+  {
+    "id": "egfr",
+    "name": "Estimated kidney filtration",
+    "aliases": [
+      "eGFR"
+    ],
+    "summary": "A calculated estimate of how much blood the kidneys filter over time.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Kidney filtration estimates",
+        "url": "https://medlineplus.gov/lab-tests/glomerular-filtration-rate-gfr-test/"
+      }
+    ],
+    "tests": [
+      "kidney-filtration"
+    ]
+  },
+  {
+    "id": "erythrocytes",
+    "name": "Red blood cell count",
+    "aliases": [
+      "RBC"
+    ],
+    "summary": "The number of red blood cells in a given volume of blood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Complete blood count",
+        "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/"
+      },
+      {
+        "title": "NHLBI • Iron-deficiency anemia",
+        "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+      }
+    ],
+    "tests": [
+      "cbc"
+    ]
+  },
+  {
+    "id": "glucose",
+    "name": "Glucose",
+    "aliases": [
+      "Blood sugar"
+    ],
+    "summary": "A sugar that circulates in blood and supplies energy to cells.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Comprehensive metabolic panel",
+        "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+      },
+      {
+        "title": "MedlinePlus • Blood glucose",
+        "url": "https://medlineplus.gov/lab-tests/blood-glucose-test/"
+      }
+    ],
+    "tests": [
+      "cmp",
+      "blood-glucose"
+    ]
+  },
+  {
+    "id": "glycated-hemoglobin",
+    "name": "Glycated hemoglobin",
+    "aliases": [
+      "HbA1c"
+    ],
+    "summary": "The fraction of hemoglobin with glucose attached, reflecting longer-term blood sugar exposure.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hemoglobin A1C",
+        "url": "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/"
+      }
+    ],
+    "tests": [
+      "hba1c"
+    ]
+  },
+  {
+    "id": "hbsag",
+    "name": "Hepatitis B surface antigen",
+    "aliases": [
+      "HBsAg"
+    ],
+    "summary": "A protein on the surface of hepatitis B virus.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hepatitis testing",
+        "url": "https://medlineplus.gov/lab-tests/hepatitis-panel/"
+      }
+    ],
+    "tests": [
+      "hepatitis-b-panel"
+    ]
+  },
+  {
+    "id": "hemoglobin",
+    "name": "Hemoglobin",
+    "aliases": [
+      "Hb"
+    ],
+    "summary": "The protein in red blood cells that carries oxygen.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Complete blood count",
+        "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/"
+      },
+      {
+        "title": "NHLBI • Iron-deficiency anemia",
+        "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+      }
+    ],
+    "tests": [
+      "cbc"
+    ]
+  },
+  {
+    "id": "leukocytes",
+    "name": "White blood cell count",
+    "aliases": [
+      "WBC"
+    ],
+    "summary": "The number of circulating white blood cells, which help defend against infection.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Complete blood count",
+        "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/"
+      },
+      {
+        "title": "NHLBI • Iron-deficiency anemia",
+        "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+      }
+    ],
+    "tests": [
+      "cbc"
+    ]
+  },
+  {
+    "id": "lipase",
+    "name": "Lipase",
+    "aliases": [
+      "Pancreatic lipase"
+    ],
+    "summary": "An enzyme involved in breaking down dietary fats.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lipase",
+        "url": "https://medlineplus.gov/lab-tests/lipase-tests/"
+      }
+    ],
+    "tests": [
+      "lipase-test"
+    ]
+  },
+  {
+    "id": "malaria-parasites",
+    "name": "Malaria parasites in blood",
+    "aliases": [
+      "Plasmodium detection"
+    ],
+    "summary": "A microscopy finding indicating whether malaria parasites are visible in the blood sample.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Malaria tests",
+        "url": "https://medlineplus.gov/lab-tests/malaria-tests/"
+      }
+    ],
+    "tests": [
+      "malaria-smear"
+    ]
+  },
+  {
+    "id": "nt-probnp",
+    "name": "NT-proBNP",
+    "aliases": [
+      "N-terminal pro-BNP"
+    ],
+    "summary": "A protein fragment released when the precursor of BNP is split.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Natriuretic peptide tests",
+        "url": "https://medlineplus.gov/lab-tests/natriuretic-peptide-tests-bnp-nt-probnp/"
+      }
+    ],
+    "tests": [
+      "natriuretic-peptides"
+    ]
+  },
+  {
+    "id": "platelets",
+    "name": "Platelet count",
+    "aliases": [
+      "PLT"
+    ],
+    "summary": "The number of blood cell fragments involved in forming clots.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Complete blood count",
+        "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/"
+      },
+      {
+        "title": "NHLBI • Iron-deficiency anemia",
+        "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+      }
+    ],
+    "tests": [
+      "cbc"
+    ]
+  },
+  {
+    "id": "potassium",
+    "name": "Potassium",
+    "aliases": [
+      "K"
+    ],
+    "summary": "An electrolyte involved in nerve signaling and muscle function.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Comprehensive metabolic panel",
+        "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+      }
+    ],
+    "tests": [
+      "cmp"
+    ]
+  },
+  {
+    "id": "procalcitonin",
+    "name": "Procalcitonin",
+    "aliases": [
+      "PCT"
+    ],
+    "summary": "A protein that can rise substantially during systemic bacterial infection.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Procalcitonin",
+        "url": "https://medlineplus.gov/lab-tests/procalcitonin-test/"
+      }
+    ],
+    "tests": [
+      "procalcitonin-test"
+    ]
+  },
+  {
+    "id": "rf-antibody",
+    "name": "Rheumatoid factor",
+    "aliases": [
+      "RF"
+    ],
+    "summary": "Antibodies that can bind to other antibodies and occur in several inflammatory conditions.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Rheumatoid factor",
+        "url": "https://medlineplus.gov/lab-tests/rheumatoid-factor-rf-test/"
+      }
+    ],
+    "tests": [
+      "rheumatoid-factor"
+    ]
+  },
+  {
+    "id": "serum-iron",
+    "name": "Circulating iron",
+    "aliases": [
+      "Serum iron"
+    ],
+    "summary": "Iron circulating in the blood, distinct from iron stored in tissues.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Iron tests",
+        "url": "https://medlineplus.gov/lab-tests/iron-tests/"
+      }
+    ],
+    "tests": [
+      "iron-panel"
+    ]
+  },
+  {
+    "id": "sodium",
+    "name": "Sodium",
+    "aliases": [
+      "Na"
+    ],
+    "summary": "An electrolyte involved in the distribution of water in the body.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Comprehensive metabolic panel",
+        "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+      }
+    ],
+    "tests": [
+      "cmp"
+    ]
+  },
+  {
+    "id": "stored-iron",
+    "name": "Ferritin protein",
+    "aliases": [
+      "Ferritin"
+    ],
+    "summary": "An iron storage protein. Its concentration can also increase during inflammation.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Ferritin",
+        "url": "https://medlineplus.gov/lab-tests/ferritin-blood-test/"
+      },
+      {
+        "title": "NHLBI • Iron-deficiency anemia",
+        "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+      }
+    ],
+    "tests": [
+      "ferritin"
+    ]
+  },
+  {
+    "id": "tb-response",
+    "name": "TB antigen response",
+    "aliases": [
+      "Interferon-gamma release"
+    ],
+    "summary": "An immune response measured after blood cells are exposed to tuberculosis antigens in a lab.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Tuberculosis screening",
+        "url": "https://medlineplus.gov/lab-tests/tuberculosis-screening/"
+      }
+    ],
+    "tests": [
+      "igra"
+    ]
+  },
+  {
+    "id": "thyrotropin",
+    "name": "Thyrotropin",
+    "aliases": [
+      "TSH"
+    ],
+    "summary": "A pituitary hormone that signals the thyroid to make hormones.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • TSH",
+        "url": "https://medlineplus.gov/lab-tests/tsh-thyroid-stimulating-hormone-test/"
+      }
+    ],
+    "tests": [
+      "tsh"
+    ]
+  },
+  {
+    "id": "thyroxine",
+    "name": "Free T4",
+    "aliases": [
+      "FT4"
+    ],
+    "summary": "Thyroxine circulating without being attached to a carrier protein.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Thyroxine",
+        "url": "https://medlineplus.gov/lab-tests/thyroxine-t4-test/"
+      },
+      {
+        "title": "MedlinePlus • TSH",
+        "url": "https://medlineplus.gov/lab-tests/tsh-thyroid-stimulating-hormone-test/"
+      }
+    ],
+    "tests": [
+      "free-t4"
+    ]
+  },
+  {
+    "id": "total-protein",
+    "name": "Total protein",
+    "aliases": [
+      "Serum total protein"
+    ],
+    "summary": "The combined concentration of albumin and other proteins in serum.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Comprehensive metabolic panel",
+        "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+      }
+    ],
+    "tests": [
+      "cmp"
+    ]
+  },
+  {
+    "id": "troponin",
+    "name": "Cardiac troponin",
+    "aliases": [
+      "cTn"
+    ],
+    "summary": "A heart muscle protein that can enter the bloodstream when heart cells are injured.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Troponin",
+        "url": "https://medlineplus.gov/lab-tests/troponin-test/"
+      }
+    ],
+    "tests": [
+      "cardiac-troponin"
+    ]
+  },
+  {
+    "id": "ttg-iga",
+    "name": "Tissue transglutaminase IgA",
+    "aliases": [
+      "tTG-IgA"
+    ],
+    "summary": "An antibody directed against tissue transglutaminase, used in celiac serology.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Celiac disease screening",
+        "url": "https://medlineplus.gov/lab-tests/celiac-disease-screening/"
+      }
+    ],
+    "tests": [
+      "celiac-serology"
+    ]
+  },
+  {
+    "id": "uric-acid",
+    "name": "Uric acid",
+    "aliases": [
+      "Urate"
+    ],
+    "summary": "A product of purine breakdown. Urate can form crystals in joints.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Uric acid",
+        "url": "https://medlineplus.gov/lab-tests/uric-acid-test/"
+      }
+    ],
+    "tests": [
+      "serum-urate"
+    ]
+  }
+]

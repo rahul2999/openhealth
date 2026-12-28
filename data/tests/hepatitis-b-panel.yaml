@@ -1,0 +1,9 @@
+id: hepatitis-b-panel
+name: Hepatitis B triple panel
+aliases:
+  - HBV panel
+summary: Combines a viral surface antigen with two antibodies to help interpret exposure, current
+  infection and immunity.
+sources:
+  - hepatitis
+review_status: draft

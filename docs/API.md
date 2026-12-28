@@ -2,14 +2,16 @@
 
 [Manifest](https://rahul2999.github.io/openhealth/api/v1/index.json) · [Interactive examples](https://rahul2999.github.io/openhealth/#api) · [Medical limitations](DISCLAIMER.md)
 
-Use HTTP GET under `https://rahul2999.github.io/openhealth/api/v1/`. Files are also [committed in Git](../public/api/v1) for offline use or pinning to a commit.
+Use HTTP GET under `https://rahul2999.github.io/openhealth/api/v1/`. The four profile collections are [committed in Git](../public/api/v1). Build with `npm run generate` to also reproduce the directory from its [pinned snapshot](../data/ontology/).
 
 | File | Contents |
 | --- | --- |
 | `index.json` | Version, notice, paths and counts |
-| `diseases.json`, `symptoms.json`, `tests.json` | Arrays of complete entries |
-| `diseases/hypothyroidism.json` | Condition with symptom and test IDs |
+| `diseases.json`, `symptoms.json`, `tests.json`, `biomarkers.json` | Arrays of complete entries |
+| `diseases/hypothyroidism.json` | Condition with symptom IDs, test IDs (possibly empty) and an optional DOID |
 | `symptoms/fatigue.json`, `tests/tsh.json` | Individual records with linked disease IDs |
+| `biomarkers/creatinine.json` | Measurement with linked tests. Test records include the reverse `biomarkers` links. |
+| `ontology.json` | Source release, attribution, counts and an array of terms with aliases, parents, children, source URL, original citations and optional definition and profile ID |
 | `by-symptom/fatigue.json`, `by-test/tsh.json` | Reverse lookups with ID, notice and disease IDs |
 
 ```js
@@ -24,7 +26,7 @@ const entries = await Promise.all(diseases.map(id => read('diseases/' + id)))
 console.log(notice, entries.map(entry => entry.name))
 ```
 
-IDs are stable lowercase slugs. Lookups contain no ranking. Combine lists client-side. There are no query parameters or write endpoints.
+YAML IDs are stable lowercase slugs. Directory IDs preserve the DOID prefix and leading zeros. The root DOID:4 is present for traversal and excluded from counts. Lookups contain no ranking. Combine lists client-side. There are no query parameters or write endpoints.
 
 ## Find conditions that list multiple symptoms
 

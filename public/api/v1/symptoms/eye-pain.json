@@ -1,0 +1,18 @@
+{
+  "id": "eye-pain",
+  "name": "Eye pain",
+  "aliases": [
+    "Pain behind the eyes"
+  ],
+  "summary": "Discomfort in or behind an eye.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Dengue fever tests",
+      "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+    }
+  ],
+  "diseases": [
+    "dengue"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "influenza",
+  "name": "Influenza",
+  "aliases": [
+    "Flu"
+  ],
+  "summary": "Influenza is a respiratory infection that often starts abruptly. Some people have no fever.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "CDC • Influenza",
+      "url": "https://www.cdc.gov/flu/signs-symptoms/index.html"
+    }
+  ],
+  "category": "Infection",
+  "doid": "DOID:8469",
+  "symptoms": [
+    "fever",
+    "chills",
+    "cough",
+    "sore-throat",
+    "congestion",
+    "muscle-pain",
+    "headache",
+    "fatigue"
+  ],
+  "tests": []
+}

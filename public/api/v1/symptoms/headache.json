@@ -1,0 +1,42 @@
+{
+  "id": "headache",
+  "name": "Headache",
+  "aliases": [
+    "Head pain"
+  ],
+  "summary": "Pain or pressure felt in the head.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lyme disease testing",
+      "url": "https://medlineplus.gov/lab-tests/lyme-disease-tests/"
+    },
+    {
+      "title": "MedlinePlus • Mononucleosis tests",
+      "url": "https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/"
+    },
+    {
+      "title": "MedlinePlus • Malaria tests",
+      "url": "https://medlineplus.gov/lab-tests/malaria-tests/"
+    },
+    {
+      "title": "MedlinePlus • Celiac disease screening",
+      "url": "https://medlineplus.gov/lab-tests/celiac-disease-screening/"
+    },
+    {
+      "title": "MedlinePlus • Dengue fever tests",
+      "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+    }
+  ],
+  "diseases": [
+    "celiac-disease",
+    "common-cold",
+    "covid-19",
+    "dengue",
+    "influenza",
+    "lyme-disease",
+    "malaria",
+    "mononucleosis",
+    "migraine"
+  ]
+}

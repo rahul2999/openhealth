@@ -1,0 +1,18 @@
+{
+  "id": "hbsag",
+  "name": "Hepatitis B surface antigen",
+  "aliases": [
+    "HBsAg"
+  ],
+  "summary": "A protein on the surface of hepatitis B virus.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hepatitis testing",
+      "url": "https://medlineplus.gov/lab-tests/hepatitis-panel/"
+    }
+  ],
+  "tests": [
+    "hepatitis-b-panel"
+  ]
+}

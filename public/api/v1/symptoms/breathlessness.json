@@ -14,6 +14,12 @@
     }
   ],
   "diseases": [
-    "iron-deficiency-anemia"
+    "iron-deficiency-anemia",
+    "heart-failure",
+    "myocardial-infarction",
+    "pulmonary-embolism",
+    "bacterial-sepsis",
+    "covid-19",
+    "asthma"
   ]
 }

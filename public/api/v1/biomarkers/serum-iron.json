@@ -1,0 +1,18 @@
+{
+  "id": "serum-iron",
+  "name": "Circulating iron",
+  "aliases": [
+    "Serum iron"
+  ],
+  "summary": "Iron circulating in the blood, distinct from iron stored in tissues.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Iron tests",
+      "url": "https://medlineplus.gov/lab-tests/iron-tests/"
+    }
+  ],
+  "tests": [
+    "iron-panel"
+  ]
+}

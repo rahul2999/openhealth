@@ -1,0 +1,10 @@
+id: amylase
+name: Amylase
+aliases:
+  - Alpha amylase
+summary: An enzyme involved in digesting starch.
+sources:
+  - amylase
+review_status: draft
+tests:
+  - amylase-test

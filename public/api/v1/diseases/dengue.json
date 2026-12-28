@@ -1,0 +1,29 @@
+{
+  "id": "dengue",
+  "name": "Dengue fever",
+  "aliases": [
+    "Dengue virus infection"
+  ],
+  "summary": "A mosquito-borne viral infection that may produce fever and pain behind the eyes. Some infections progress to severe illness.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Dengue fever tests",
+      "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+    }
+  ],
+  "category": "Infection",
+  "doid": "DOID:12205",
+  "symptoms": [
+    "fever",
+    "headache",
+    "eye-pain",
+    "joint-pain",
+    "muscle-pain",
+    "rash",
+    "nausea"
+  ],
+  "tests": [
+    "dengue-pcr"
+  ]
+}

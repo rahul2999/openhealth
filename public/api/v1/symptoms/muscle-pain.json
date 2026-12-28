@@ -1,0 +1,29 @@
+{
+  "id": "muscle-pain",
+  "name": "Muscle pain",
+  "aliases": [
+    "Myalgia"
+  ],
+  "summary": "Aching or soreness in muscles.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lyme disease testing",
+      "url": "https://medlineplus.gov/lab-tests/lyme-disease-tests/"
+    },
+    {
+      "title": "MedlinePlus • Malaria tests",
+      "url": "https://medlineplus.gov/lab-tests/malaria-tests/"
+    },
+    {
+      "title": "MedlinePlus • Dengue fever tests",
+      "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+    }
+  ],
+  "diseases": [
+    "dengue",
+    "influenza",
+    "lyme-disease",
+    "malaria"
+  ]
+}

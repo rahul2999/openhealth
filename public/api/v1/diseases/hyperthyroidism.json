@@ -21,6 +21,7 @@
     }
   ],
   "category": "Thyroid",
+  "doid": "DOID:7998",
   "symptoms": [
     "fatigue",
     "heat-intolerance",

@@ -1,0 +1,22 @@
+{
+  "id": "erythrocytes",
+  "name": "Red blood cell count",
+  "aliases": [
+    "RBC"
+  ],
+  "summary": "The number of red blood cells in a given volume of blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Complete blood count",
+      "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/"
+    },
+    {
+      "title": "NHLBI • Iron-deficiency anemia",
+      "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+    }
+  ],
+  "tests": [
+    "cbc"
+  ]
+}

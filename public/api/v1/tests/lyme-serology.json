@@ -1,0 +1,21 @@
+{
+  "id": "lyme-serology",
+  "name": "Lyme antibody testing",
+  "aliases": [
+    "Borrelia serology"
+  ],
+  "summary": "Looks for an immune response to Lyme bacteria. Antibodies can take time to appear after infection.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lyme disease testing",
+      "url": "https://medlineplus.gov/lab-tests/lyme-disease-tests/"
+    }
+  ],
+  "diseases": [
+    "lyme-disease"
+  ],
+  "biomarkers": [
+    "borrelia-antibodies"
+  ]
+}

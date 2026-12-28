@@ -1,0 +1,21 @@
+{
+  "id": "serum-creatinine",
+  "name": "Creatinine blood test",
+  "aliases": [
+    "Serum creatinine"
+  ],
+  "summary": "Measures a waste product used in estimating kidney filtration. Muscle mass can affect results.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Creatinine",
+      "url": "https://medlineplus.gov/lab-tests/creatinine-test/"
+    }
+  ],
+  "diseases": [
+    "chronic-kidney-disease"
+  ],
+  "biomarkers": [
+    "creatinine"
+  ]
+}

@@ -1,0 +1,10 @@
+id: lipase
+name: Lipase
+aliases:
+  - Pancreatic lipase
+summary: An enzyme involved in breaking down dietary fats.
+sources:
+  - lipase
+review_status: draft
+tests:
+  - lipase-test

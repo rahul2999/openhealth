@@ -1,0 +1,10 @@
+id: ebv-antibody
+name: Epstein-Barr antibodies
+aliases:
+  - EBV antibodies
+summary: Immune proteins that recognize components of Epstein-Barr virus.
+sources:
+  - mono
+review_status: draft
+tests:
+  - ebv-antibodies

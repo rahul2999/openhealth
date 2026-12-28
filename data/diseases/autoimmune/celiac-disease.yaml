@@ -1,0 +1,18 @@
+id: celiac-disease
+name: Celiac disease
+aliases:
+  - Coeliac disease
+summary: An immune reaction to gluten damages the lining of the small intestine. Symptoms can also occur
+  outside the digestive tract.
+sources:
+  - celiac
+review_status: draft
+category: Digestive
+symptoms:
+  - abdominal-pain
+  - bloating
+  - fatigue
+  - headache
+tests:
+  - celiac-serology
+doid: DOID:10608

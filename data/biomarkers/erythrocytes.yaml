@@ -1,0 +1,11 @@
+id: erythrocytes
+name: Red blood cell count
+aliases:
+  - RBC
+summary: The number of red blood cells in a given volume of blood.
+sources:
+  - cbc
+  - anemia
+review_status: draft
+tests:
+  - cbc

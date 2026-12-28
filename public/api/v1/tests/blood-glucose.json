@@ -15,5 +15,8 @@
   ],
   "diseases": [
     "type-2-diabetes"
+  ],
+  "biomarkers": [
+    "glucose"
   ]
 }

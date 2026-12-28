@@ -1,0 +1,22 @@
+{
+  "id": "kidney-filtration",
+  "name": "Estimated glomerular filtration rate",
+  "aliases": [
+    "eGFR"
+  ],
+  "summary": "A calculation based on blood measurements such as creatinine. A single estimate does not establish chronic disease.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Kidney filtration estimates",
+      "url": "https://medlineplus.gov/lab-tests/glomerular-filtration-rate-gfr-test/"
+    }
+  ],
+  "diseases": [
+    "chronic-kidney-disease"
+  ],
+  "biomarkers": [
+    "creatinine",
+    "egfr"
+  ]
+}

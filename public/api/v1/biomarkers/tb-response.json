@@ -1,0 +1,18 @@
+{
+  "id": "tb-response",
+  "name": "TB antigen response",
+  "aliases": [
+    "Interferon-gamma release"
+  ],
+  "summary": "An immune response measured after blood cells are exposed to tuberculosis antigens in a lab.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Tuberculosis screening",
+      "url": "https://medlineplus.gov/lab-tests/tuberculosis-screening/"
+    }
+  ],
+  "tests": [
+    "igra"
+  ]
+}

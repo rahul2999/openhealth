@@ -1,0 +1,9 @@
+id: joint-swelling
+name: Joint swelling
+aliases:
+  - Swollen joints
+summary: A joint looks or feels fuller than usual.
+sources:
+  - rf
+  - urate
+review_status: draft

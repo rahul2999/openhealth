@@ -1,0 +1,18 @@
+{
+  "id": "bun",
+  "name": "Blood urea nitrogen",
+  "aliases": [
+    "BUN"
+  ],
+  "summary": "The nitrogen component of urea, a waste product removed by the kidneys.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Comprehensive metabolic panel",
+      "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+    }
+  ],
+  "tests": [
+    "cmp"
+  ]
+}

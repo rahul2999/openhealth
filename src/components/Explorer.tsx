@@ -57,6 +57,18 @@ export function Explorer({
           blood tests linked to each condition.
         </p>
       </div>
+      <p className="scope-note">
+        Only {library.data.diseases.length} linked profiles are compared. This
+        tool cannot assess urgency. For a suspected medical emergency, call your
+        local emergency number.{' '}
+        <a
+          href="https://medlineplus.gov/ency/article/001927.htm"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Emergency signs ↗
+        </a>
+      </p>
       <div className="comparison">
         <section className="picker panel" aria-labelledby="pick-title">
           <div className="title">
@@ -194,7 +206,11 @@ export function Explorer({
                           <ChevronRight size={20} />
                         </a>
                       </h3>
-                      <p>Related blood tests</p>
+                      <p>
+                        {condition.tests.length
+                          ? 'Related blood tests'
+                          : 'No blood test links recorded.'}
+                      </p>
                       <div className="links">
                         {condition.tests.map((id) => {
                           const item = library.get(id)

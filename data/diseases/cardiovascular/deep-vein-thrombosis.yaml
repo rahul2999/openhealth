@@ -1,0 +1,14 @@
+id: deep-vein-thrombosis
+name: Deep vein thrombosis
+aliases:
+  - DVT
+summary: A clot forms in a deep vein, commonly in the leg. Part of the clot can travel to the lungs.
+sources:
+  - clots
+review_status: draft
+category: Vascular
+symptoms:
+  - leg-pain
+  - leg-swelling
+tests:
+  - d-dimer-test

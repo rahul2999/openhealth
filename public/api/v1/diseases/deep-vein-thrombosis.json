@@ -1,0 +1,23 @@
+{
+  "id": "deep-vein-thrombosis",
+  "name": "Deep vein thrombosis",
+  "aliases": [
+    "DVT"
+  ],
+  "summary": "A clot forms in a deep vein, commonly in the leg. Part of the clot can travel to the lungs.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • D-dimer",
+      "url": "https://medlineplus.gov/lab-tests/d-dimer-test/"
+    }
+  ],
+  "category": "Vascular",
+  "symptoms": [
+    "leg-pain",
+    "leg-swelling"
+  ],
+  "tests": [
+    "d-dimer-test"
+  ]
+}

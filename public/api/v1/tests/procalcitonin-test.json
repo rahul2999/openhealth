@@ -1,0 +1,21 @@
+{
+  "id": "procalcitonin-test",
+  "name": "Procalcitonin test",
+  "aliases": [
+    "PCT"
+  ],
+  "summary": "Measures a protein that can rise in serious bacterial infections. It cannot diagnose sepsis in isolation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Procalcitonin",
+      "url": "https://medlineplus.gov/lab-tests/procalcitonin-test/"
+    }
+  ],
+  "diseases": [
+    "bacterial-sepsis"
+  ],
+  "biomarkers": [
+    "procalcitonin"
+  ]
+}

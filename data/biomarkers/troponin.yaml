@@ -1,0 +1,10 @@
+id: troponin
+name: Cardiac troponin
+aliases:
+  - cTn
+summary: A heart muscle protein that can enter the bloodstream when heart cells are injured.
+sources:
+  - troponin
+review_status: draft
+tests:
+  - cardiac-troponin

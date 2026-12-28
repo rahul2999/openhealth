@@ -1,0 +1,11 @@
+id: leukocytes
+name: White blood cell count
+aliases:
+  - WBC
+summary: The number of circulating white blood cells, which help defend against infection.
+sources:
+  - cbc
+  - anemia
+review_status: draft
+tests:
+  - cbc

@@ -1,0 +1,22 @@
+{
+  "id": "stored-iron",
+  "name": "Ferritin protein",
+  "aliases": [
+    "Ferritin"
+  ],
+  "summary": "An iron storage protein. Its concentration can also increase during inflammation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Ferritin",
+      "url": "https://medlineplus.gov/lab-tests/ferritin-blood-test/"
+    },
+    {
+      "title": "NHLBI • Iron-deficiency anemia",
+      "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+    }
+  ],
+  "tests": [
+    "ferritin"
+  ]
+}

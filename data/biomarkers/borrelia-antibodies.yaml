@@ -1,0 +1,10 @@
+id: borrelia-antibodies
+name: Borrelia antibodies
+aliases:
+  - Lyme antibodies
+summary: Immune proteins that recognize bacteria associated with Lyme disease.
+sources:
+  - lyme
+review_status: draft
+tests:
+  - lyme-serology

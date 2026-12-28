@@ -1,0 +1,10 @@
+id: alt
+name: Alanine aminotransferase
+aliases:
+  - ALT
+summary: An enzyme found mainly in liver cells.
+sources:
+  - cmp
+review_status: draft
+tests:
+  - cmp

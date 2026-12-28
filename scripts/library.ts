@@ -1,6 +1,6 @@
 import { schema, type RawRecord, type RawLibrary } from '../schemas/library.ts'
 
-export const groups = ['diseases', 'symptoms', 'tests'] as const
+export const groups = ['diseases', 'symptoms', 'tests', 'biomarkers'] as const
 export const notice =
   'Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.'
 
@@ -42,6 +42,20 @@ export function compile(raw: unknown) {
     }
     return entries
   }
-  return { diseases, symptoms: reverse('symptoms'), tests: reverse('tests') }
+  const symptoms = reverse('symptoms')
+  const tests = reverse('tests').map((item) => ({
+    ...item,
+    biomarkers: [] as string[],
+  }))
+  const lookup = new Map(tests.map((t) => [t.id, t]))
+  const biomarkers = data.biomarkers.map((item) => {
+    for (const key of item.tests) {
+      const test = lookup.get(key)
+      if (!test) throw Error(item.id + ': unknown test ' + key)
+      test.biomarkers.push(item.id)
+    }
+    return resolve(item)
+  })
+  return { diseases, symptoms, tests, biomarkers }
 }
 export type LibraryData = ReturnType<typeof compile>

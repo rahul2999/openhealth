@@ -1,0 +1,18 @@
+{
+  "id": "ccp-antibody",
+  "name": "Anti-CCP antibodies",
+  "aliases": [
+    "ACPA"
+  ],
+  "summary": "Autoantibodies directed against citrullinated proteins.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • CCP antibodies",
+      "url": "https://medlineplus.gov/lab-tests/ccp-antibody-test/"
+    }
+  ],
+  "tests": [
+    "anti-ccp"
+  ]
+}

@@ -1,0 +1,18 @@
+id: bacterial-sepsis
+name: Bacterial sepsis
+aliases:
+  - Sepsis from bacterial infection
+summary: The body responds to a bacterial infection in a way that threatens organ function. Sepsis is an
+  emergency.
+sources:
+  - pct
+review_status: draft
+category: Infection
+symptoms:
+  - fever
+  - chills
+  - fast-heartbeat
+  - breathlessness
+tests:
+  - procalcitonin-test
+doid: DOID:0040085

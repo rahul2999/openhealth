@@ -1,0 +1,10 @@
+id: egfr
+name: Estimated kidney filtration
+aliases:
+  - eGFR
+summary: A calculated estimate of how much blood the kidneys filter over time.
+sources:
+  - egfr
+review_status: draft
+tests:
+  - kidney-filtration

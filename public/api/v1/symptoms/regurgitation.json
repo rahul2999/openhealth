@@ -1,0 +1,18 @@
+{
+  "id": "regurgitation",
+  "name": "Regurgitation",
+  "aliases": [
+    "Food coming back up"
+  ],
+  "summary": "Stomach contents return to the throat or mouth.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NIDDK • Gastroesophageal reflux disease",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes"
+    }
+  ],
+  "diseases": [
+    "gerd"
+  ]
+}

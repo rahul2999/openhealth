@@ -1,0 +1,20 @@
+id: rheumatoid-arthritis
+name: Rheumatoid arthritis
+aliases:
+  - RA
+summary: An immune response inflames joint tissue. Stiffness can be especially noticeable after waking.
+sources:
+  - rf
+  - ccp
+review_status: draft
+category: Autoimmune
+symptoms:
+  - joint-pain
+  - joint-swelling
+  - joint-stiffness
+  - fatigue
+  - fever
+tests:
+  - rheumatoid-factor
+  - anti-ccp
+doid: DOID:7148

@@ -12,9 +12,14 @@
       {
         "title": "NHLBI • Iron-deficiency anemia",
         "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+      },
+      {
+        "title": "MedlinePlus • Iron tests",
+        "url": "https://medlineplus.gov/lab-tests/iron-tests/"
       }
     ],
     "category": "Blood",
+    "doid": "DOID:11758",
     "symptoms": [
       "fatigue",
       "dizziness",
@@ -24,7 +29,8 @@
     ],
     "tests": [
       "cbc",
-      "ferritin"
+      "ferritin",
+      "iron-panel"
     ]
   },
   {
@@ -50,6 +56,7 @@
       }
     ],
     "category": "Thyroid",
+    "doid": "DOID:1459",
     "symptoms": [
       "fatigue",
       "cold-intolerance",
@@ -85,6 +92,7 @@
       }
     ],
     "category": "Thyroid",
+    "doid": "DOID:7998",
     "symptoms": [
       "fatigue",
       "heat-intolerance",
@@ -121,6 +129,7 @@
       }
     ],
     "category": "Metabolic",
+    "doid": "DOID:9352",
     "symptoms": [
       "fatigue",
       "thirst",
@@ -131,6 +140,611 @@
     "tests": [
       "hba1c",
       "blood-glucose"
+    ]
+  },
+  {
+    "id": "celiac-disease",
+    "name": "Celiac disease",
+    "aliases": [
+      "Coeliac disease"
+    ],
+    "summary": "An immune reaction to gluten damages the lining of the small intestine. Symptoms can also occur outside the digestive tract.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Celiac disease screening",
+        "url": "https://medlineplus.gov/lab-tests/celiac-disease-screening/"
+      }
+    ],
+    "category": "Digestive",
+    "doid": "DOID:10608",
+    "symptoms": [
+      "abdominal-pain",
+      "bloating",
+      "fatigue",
+      "headache"
+    ],
+    "tests": [
+      "celiac-serology"
+    ]
+  },
+  {
+    "id": "rheumatoid-arthritis",
+    "name": "Rheumatoid arthritis",
+    "aliases": [
+      "RA"
+    ],
+    "summary": "An immune response inflames joint tissue. Stiffness can be especially noticeable after waking.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Rheumatoid factor",
+        "url": "https://medlineplus.gov/lab-tests/rheumatoid-factor-rf-test/"
+      },
+      {
+        "title": "MedlinePlus • CCP antibodies",
+        "url": "https://medlineplus.gov/lab-tests/ccp-antibody-test/"
+      }
+    ],
+    "category": "Autoimmune",
+    "doid": "DOID:7148",
+    "symptoms": [
+      "joint-pain",
+      "joint-swelling",
+      "joint-stiffness",
+      "fatigue",
+      "fever"
+    ],
+    "tests": [
+      "rheumatoid-factor",
+      "anti-ccp"
+    ]
+  },
+  {
+    "id": "deep-vein-thrombosis",
+    "name": "Deep vein thrombosis",
+    "aliases": [
+      "DVT"
+    ],
+    "summary": "A clot forms in a deep vein, commonly in the leg. Part of the clot can travel to the lungs.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • D-dimer",
+        "url": "https://medlineplus.gov/lab-tests/d-dimer-test/"
+      }
+    ],
+    "category": "Vascular",
+    "symptoms": [
+      "leg-pain",
+      "leg-swelling"
+    ],
+    "tests": [
+      "d-dimer-test"
+    ]
+  },
+  {
+    "id": "heart-failure",
+    "name": "Heart failure",
+    "aliases": [
+      "HF"
+    ],
+    "summary": "The heart struggles to supply enough blood to the body. Fluid can build up in the lungs or limbs.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Natriuretic peptide tests",
+        "url": "https://medlineplus.gov/lab-tests/natriuretic-peptide-tests-bnp-nt-probnp/"
+      }
+    ],
+    "category": "Heart",
+    "symptoms": [
+      "breathlessness",
+      "fatigue",
+      "leg-swelling",
+      "cough",
+      "nausea"
+    ],
+    "tests": [
+      "natriuretic-peptides"
+    ]
+  },
+  {
+    "id": "myocardial-infarction",
+    "name": "Heart attack",
+    "aliases": [
+      "Myocardial infarction"
+    ],
+    "summary": "A loss of blood flow injures heart muscle. Suspected heart attack is an emergency.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Troponin",
+        "url": "https://medlineplus.gov/lab-tests/troponin-test/"
+      }
+    ],
+    "category": "Heart",
+    "doid": "DOID:5844",
+    "symptoms": [
+      "chest-pain",
+      "breathlessness",
+      "nausea",
+      "vomiting"
+    ],
+    "tests": [
+      "cardiac-troponin"
+    ]
+  },
+  {
+    "id": "pulmonary-embolism",
+    "name": "Pulmonary embolism",
+    "aliases": [
+      "PE"
+    ],
+    "summary": "A clot blocks blood flow in a lung artery. Suspected pulmonary embolism is an emergency.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • D-dimer",
+        "url": "https://medlineplus.gov/lab-tests/d-dimer-test/"
+      }
+    ],
+    "category": "Lung",
+    "doid": "DOID:9477",
+    "symptoms": [
+      "breathlessness",
+      "cough",
+      "chest-pain",
+      "fast-heartbeat"
+    ],
+    "tests": [
+      "d-dimer-test"
+    ]
+  },
+  {
+    "id": "acute-pancreatitis",
+    "name": "Acute pancreatitis",
+    "aliases": [
+      "Acute pancreatic inflammation"
+    ],
+    "summary": "Inflammation of the pancreas begins suddenly. Abdominal pain can extend to the back.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lipase",
+        "url": "https://medlineplus.gov/lab-tests/lipase-tests/"
+      },
+      {
+        "title": "MedlinePlus • Amylase",
+        "url": "https://medlineplus.gov/lab-tests/amylase-test/"
+      }
+    ],
+    "category": "Pancreas",
+    "doid": "DOID:2913",
+    "symptoms": [
+      "abdominal-pain",
+      "vomiting",
+      "nausea",
+      "fever",
+      "fast-heartbeat"
+    ],
+    "tests": [
+      "lipase-test",
+      "amylase-test"
+    ]
+  },
+  {
+    "id": "gerd",
+    "name": "Gastroesophageal reflux disease",
+    "aliases": [
+      "GERD"
+    ],
+    "summary": "Repeated reflux of stomach contents can irritate the esophagus. Some people have throat symptoms without heartburn.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Gastroesophageal reflux disease",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes"
+      }
+    ],
+    "category": "Digestive",
+    "doid": "DOID:8534",
+    "symptoms": [
+      "heartburn",
+      "regurgitation",
+      "nausea",
+      "cough"
+    ],
+    "tests": []
+  },
+  {
+    "id": "bacterial-sepsis",
+    "name": "Bacterial sepsis",
+    "aliases": [
+      "Sepsis from bacterial infection"
+    ],
+    "summary": "The body responds to a bacterial infection in a way that threatens organ function. Sepsis is an emergency.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Procalcitonin",
+        "url": "https://medlineplus.gov/lab-tests/procalcitonin-test/"
+      }
+    ],
+    "category": "Infection",
+    "doid": "DOID:0040085",
+    "symptoms": [
+      "fever",
+      "chills",
+      "fast-heartbeat",
+      "breathlessness"
+    ],
+    "tests": [
+      "procalcitonin-test"
+    ]
+  },
+  {
+    "id": "common-cold",
+    "name": "Common cold",
+    "aliases": [
+      "Viral upper respiratory infection"
+    ],
+    "summary": "Several viruses can cause this upper respiratory infection. Nasal symptoms are common.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "CDC • Common cold",
+        "url": "https://www.cdc.gov/common-cold/about/index.html"
+      }
+    ],
+    "category": "Infection",
+    "doid": "DOID:10459",
+    "symptoms": [
+      "congestion",
+      "cough",
+      "sneezing",
+      "sore-throat",
+      "headache",
+      "fever"
+    ],
+    "tests": []
+  },
+  {
+    "id": "covid-19",
+    "name": "COVID-19",
+    "aliases": [
+      "Coronavirus disease 2019"
+    ],
+    "summary": "An illness caused by SARS-CoV-2. Its symptoms can overlap with other respiratory infections.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "CDC • COVID-19",
+        "url": "https://www.cdc.gov/covid/signs-symptoms/index.html"
+      }
+    ],
+    "category": "Infection",
+    "doid": "DOID:0080600",
+    "symptoms": [
+      "fever",
+      "chills",
+      "cough",
+      "breathlessness",
+      "sore-throat",
+      "congestion",
+      "fatigue",
+      "headache",
+      "taste-smell-loss",
+      "nausea"
+    ],
+    "tests": []
+  },
+  {
+    "id": "dengue",
+    "name": "Dengue fever",
+    "aliases": [
+      "Dengue virus infection"
+    ],
+    "summary": "A mosquito-borne viral infection that may produce fever and pain behind the eyes. Some infections progress to severe illness.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Dengue fever tests",
+        "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+      }
+    ],
+    "category": "Infection",
+    "doid": "DOID:12205",
+    "symptoms": [
+      "fever",
+      "headache",
+      "eye-pain",
+      "joint-pain",
+      "muscle-pain",
+      "rash",
+      "nausea"
+    ],
+    "tests": [
+      "dengue-pcr"
+    ]
+  },
+  {
+    "id": "hepatitis-b",
+    "name": "Hepatitis B",
+    "aliases": [
+      "HBV infection"
+    ],
+    "summary": "Hepatitis B virus can inflame the liver. Infection may be silent, and blood markers can help distinguish different stages.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hepatitis testing",
+        "url": "https://medlineplus.gov/lab-tests/hepatitis-panel/"
+      }
+    ],
+    "category": "Liver",
+    "doid": "DOID:2043",
+    "symptoms": [
+      "jaundice",
+      "fatigue",
+      "fever",
+      "nausea",
+      "abdominal-pain",
+      "joint-pain"
+    ],
+    "tests": [
+      "hepatitis-b-panel"
+    ]
+  },
+  {
+    "id": "influenza",
+    "name": "Influenza",
+    "aliases": [
+      "Flu"
+    ],
+    "summary": "Influenza is a respiratory infection that often starts abruptly. Some people have no fever.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "CDC • Influenza",
+        "url": "https://www.cdc.gov/flu/signs-symptoms/index.html"
+      }
+    ],
+    "category": "Infection",
+    "doid": "DOID:8469",
+    "symptoms": [
+      "fever",
+      "chills",
+      "cough",
+      "sore-throat",
+      "congestion",
+      "muscle-pain",
+      "headache",
+      "fatigue"
+    ],
+    "tests": []
+  },
+  {
+    "id": "lyme-disease",
+    "name": "Lyme disease",
+    "aliases": [
+      "Lyme borreliosis"
+    ],
+    "summary": "Certain ticks transmit bacteria that cause Lyme disease. An expanding rash may appear early. Joint symptoms can develop later.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lyme disease testing",
+        "url": "https://medlineplus.gov/lab-tests/lyme-disease-tests/"
+      }
+    ],
+    "category": "Infection",
+    "doid": "DOID:11729",
+    "symptoms": [
+      "rash",
+      "fever",
+      "fatigue",
+      "muscle-pain",
+      "joint-pain",
+      "headache"
+    ],
+    "tests": [
+      "lyme-serology"
+    ]
+  },
+  {
+    "id": "malaria",
+    "name": "Malaria",
+    "aliases": [
+      "Plasmodium infection"
+    ],
+    "summary": "Mosquitoes can transmit parasites that infect red blood cells. Early illness can resemble other infections.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Malaria tests",
+        "url": "https://medlineplus.gov/lab-tests/malaria-tests/"
+      }
+    ],
+    "category": "Infection",
+    "doid": "DOID:12365",
+    "symptoms": [
+      "fever",
+      "chills",
+      "fatigue",
+      "headache",
+      "muscle-pain",
+      "nausea"
+    ],
+    "tests": [
+      "malaria-smear"
+    ]
+  },
+  {
+    "id": "mononucleosis",
+    "name": "Infectious mononucleosis",
+    "aliases": [
+      "Glandular fever"
+    ],
+    "summary": "Epstein-Barr virus commonly causes this illness, which can involve a sore throat and pronounced tiredness.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Mononucleosis tests",
+        "url": "https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/"
+      }
+    ],
+    "category": "Infection",
+    "doid": "DOID:8568",
+    "symptoms": [
+      "fever",
+      "sore-throat",
+      "swollen-glands",
+      "fatigue",
+      "headache",
+      "rash"
+    ],
+    "tests": [
+      "ebv-antibodies",
+      "cbc"
+    ]
+  },
+  {
+    "id": "pulmonary-tuberculosis",
+    "name": "Pulmonary tuberculosis",
+    "aliases": [
+      "Pulmonary TB"
+    ],
+    "summary": "Active tuberculosis in the lungs can cause a persistent cough. A blood screening test alone cannot identify active lung disease.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Tuberculosis screening",
+        "url": "https://medlineplus.gov/lab-tests/tuberculosis-screening/"
+      }
+    ],
+    "category": "Lung",
+    "doid": "DOID:2957",
+    "symptoms": [
+      "cough",
+      "chest-pain",
+      "night-sweats",
+      "weight-loss",
+      "fatigue",
+      "fever"
+    ],
+    "tests": [
+      "igra"
+    ]
+  },
+  {
+    "id": "migraine",
+    "name": "Migraine",
+    "aliases": [
+      "Migraine headache"
+    ],
+    "summary": "Episodes of head pain may involve nausea and heightened sensitivity to light or sound.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Migraine",
+        "url": "https://medlineplus.gov/migraine.html"
+      }
+    ],
+    "category": "Neurological",
+    "doid": "DOID:6364",
+    "symptoms": [
+      "headache",
+      "nausea",
+      "vomiting",
+      "light-sensitivity"
+    ],
+    "tests": []
+  },
+  {
+    "id": "chronic-kidney-disease",
+    "name": "Chronic kidney disease",
+    "aliases": [
+      "CKD"
+    ],
+    "summary": "Long-term kidney damage can reduce the ability to filter waste. Many people notice no symptoms early on.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Kidney filtration estimates",
+        "url": "https://medlineplus.gov/lab-tests/glomerular-filtration-rate-gfr-test/"
+      },
+      {
+        "title": "MedlinePlus • Creatinine",
+        "url": "https://medlineplus.gov/lab-tests/creatinine-test/"
+      },
+      {
+        "title": "MedlinePlus • Comprehensive metabolic panel",
+        "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+      }
+    ],
+    "category": "Kidney",
+    "doid": "DOID:784",
+    "symptoms": [
+      "fatigue",
+      "leg-swelling",
+      "dry-skin",
+      "nausea",
+      "muscle-cramps"
+    ],
+    "tests": [
+      "serum-creatinine",
+      "kidney-filtration",
+      "cmp"
+    ]
+  },
+  {
+    "id": "asthma",
+    "name": "Asthma",
+    "aliases": [
+      "Bronchial asthma"
+    ],
+    "summary": "This chronic airway condition can cause episodes of difficult breathing. Symptoms may vary with triggers and time of day.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NHLBI • Asthma",
+        "url": "https://www.nhlbi.nih.gov/health/asthma/symptoms"
+      }
+    ],
+    "category": "Lung",
+    "doid": "DOID:2841",
+    "symptoms": [
+      "wheezing",
+      "chest-tightness",
+      "breathlessness",
+      "cough"
+    ],
+    "tests": []
+  },
+  {
+    "id": "gout",
+    "name": "Gout",
+    "aliases": [
+      "Gouty arthritis"
+    ],
+    "summary": "Urate crystals can trigger sudden inflammation, often in the joint at the base of the big toe.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Uric acid",
+        "url": "https://medlineplus.gov/lab-tests/uric-acid-test/"
+      }
+    ],
+    "category": "Joint",
+    "doid": "DOID:13189",
+    "symptoms": [
+      "joint-pain",
+      "joint-swelling",
+      "joint-warmth"
+    ],
+    "tests": [
+      "serum-urate"
     ]
   }
 ]

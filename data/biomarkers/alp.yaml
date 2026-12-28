@@ -1,0 +1,10 @@
+id: alp
+name: Alkaline phosphatase
+aliases:
+  - ALP
+summary: An enzyme found in several tissues including liver and bone.
+sources:
+  - cmp
+review_status: draft
+tests:
+  - cmp

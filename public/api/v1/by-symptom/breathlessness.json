@@ -2,6 +2,12 @@
   "id": "breathlessness",
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
   "diseases": [
-    "iron-deficiency-anemia"
+    "iron-deficiency-anemia",
+    "heart-failure",
+    "myocardial-infarction",
+    "pulmonary-embolism",
+    "bacterial-sepsis",
+    "covid-19",
+    "asthma"
   ]
 }

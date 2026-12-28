@@ -1,0 +1,28 @@
+{
+  "id": "lyme-disease",
+  "name": "Lyme disease",
+  "aliases": [
+    "Lyme borreliosis"
+  ],
+  "summary": "Certain ticks transmit bacteria that cause Lyme disease. An expanding rash may appear early. Joint symptoms can develop later.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lyme disease testing",
+      "url": "https://medlineplus.gov/lab-tests/lyme-disease-tests/"
+    }
+  ],
+  "category": "Infection",
+  "doid": "DOID:11729",
+  "symptoms": [
+    "rash",
+    "fever",
+    "fatigue",
+    "muscle-pain",
+    "joint-pain",
+    "headache"
+  ],
+  "tests": [
+    "lyme-serology"
+  ]
+}

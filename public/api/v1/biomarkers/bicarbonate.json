@@ -1,0 +1,18 @@
+{
+  "id": "bicarbonate",
+  "name": "Bicarbonate",
+  "aliases": [
+    "Total CO2"
+  ],
+  "summary": "A component of the system that buffers acids in blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Comprehensive metabolic panel",
+      "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+    }
+  ],
+  "tests": [
+    "cmp"
+  ]
+}

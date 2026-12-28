@@ -1,0 +1,8 @@
+id: heartburn
+name: Heartburn
+aliases:
+  - Burning behind breastbone
+summary: A burning sensation behind the breastbone that can extend toward the throat.
+sources:
+  - gerd
+review_status: draft

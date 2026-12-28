@@ -1,0 +1,10 @@
+id: malaria-parasites
+name: Malaria parasites in blood
+aliases:
+  - Plasmodium detection
+summary: A microscopy finding indicating whether malaria parasites are visible in the blood sample.
+sources:
+  - malaria
+review_status: draft
+tests:
+  - malaria-smear

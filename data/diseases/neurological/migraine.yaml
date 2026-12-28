@@ -1,0 +1,17 @@
+id: migraine
+name: Migraine
+aliases:
+  - Migraine headache
+category: Neurological
+doid: DOID:6364
+summary: Episodes of head pain may involve nausea and heightened sensitivity to
+  light or sound.
+symptoms:
+  - headache
+  - nausea
+  - vomiting
+  - light-sensitivity
+tests: []
+sources:
+  - migraine
+review_status: draft

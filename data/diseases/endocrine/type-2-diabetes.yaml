@@ -4,8 +4,8 @@ aliases:
   - T2D
   - Type 2 diabetes mellitus
 category: Metabolic
-summary: Blood sugar rises when the body has trouble using insulin and cannot make enough to
-  compensate. Symptoms can be subtle or absent for years.
+summary: Blood sugar rises when the body has trouble using insulin and cannot make enough to compensate.
+  Symptoms can be subtle or absent for years.
 symptoms:
   - fatigue
   - thirst
@@ -21,3 +21,4 @@ sources:
   - glucose
 review_status: draft
 order: 40
+doid: DOID:9352

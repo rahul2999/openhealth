@@ -1,0 +1,16 @@
+id: gout
+name: Gout
+aliases:
+  - Gouty arthritis
+summary: Urate crystals can trigger sudden inflammation, often in the joint at the base of the big toe.
+sources:
+  - urate
+review_status: draft
+category: Joint
+symptoms:
+  - joint-pain
+  - joint-swelling
+  - joint-warmth
+tests:
+  - serum-urate
+doid: DOID:13189

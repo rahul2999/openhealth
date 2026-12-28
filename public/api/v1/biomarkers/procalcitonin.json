@@ -1,0 +1,18 @@
+{
+  "id": "procalcitonin",
+  "name": "Procalcitonin",
+  "aliases": [
+    "PCT"
+  ],
+  "summary": "A protein that can rise substantially during systemic bacterial infection.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Procalcitonin",
+      "url": "https://medlineplus.gov/lab-tests/procalcitonin-test/"
+    }
+  ],
+  "tests": [
+    "procalcitonin-test"
+  ]
+}

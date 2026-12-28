@@ -1,0 +1,18 @@
+{
+  "id": "sneezing",
+  "name": "Sneezing",
+  "aliases": [
+    "Sternutation"
+  ],
+  "summary": "Air is expelled suddenly through the nose and mouth.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "CDC • Common cold",
+      "url": "https://www.cdc.gov/common-cold/about/index.html"
+    }
+  ],
+  "diseases": [
+    "common-cold"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "congestion",
+  "name": "Nasal congestion",
+  "aliases": [
+    "Stuffy nose"
+  ],
+  "summary": "Nasal passages feel blocked, making it harder to breathe through the nose.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "CDC • Common cold",
+      "url": "https://www.cdc.gov/common-cold/about/index.html"
+    },
+    {
+      "title": "CDC • Influenza",
+      "url": "https://www.cdc.gov/flu/signs-symptoms/index.html"
+    },
+    {
+      "title": "CDC • COVID-19",
+      "url": "https://www.cdc.gov/covid/signs-symptoms/index.html"
+    }
+  ],
+  "diseases": [
+    "common-cold",
+    "covid-19",
+    "influenza"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "fast-heartbeat",
+  "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
+  "diseases": [
+    "pulmonary-embolism",
+    "acute-pancreatitis",
+    "bacterial-sepsis"
+  ]
+}

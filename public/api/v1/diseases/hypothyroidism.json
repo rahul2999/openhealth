@@ -21,6 +21,7 @@
     }
   ],
   "category": "Thyroid",
+  "doid": "DOID:1459",
   "symptoms": [
     "fatigue",
     "cold-intolerance",

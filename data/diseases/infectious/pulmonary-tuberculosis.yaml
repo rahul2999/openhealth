@@ -1,0 +1,20 @@
+id: pulmonary-tuberculosis
+name: Pulmonary tuberculosis
+aliases:
+  - Pulmonary TB
+summary: Active tuberculosis in the lungs can cause a persistent cough. A blood screening test alone
+  cannot identify active lung disease.
+sources:
+  - tb
+review_status: draft
+category: Lung
+symptoms:
+  - cough
+  - chest-pain
+  - night-sweats
+  - weight-loss
+  - fatigue
+  - fever
+tests:
+  - igra
+doid: DOID:2957

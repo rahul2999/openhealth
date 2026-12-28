@@ -1,0 +1,8 @@
+id: jaundice
+name: Jaundice
+aliases:
+  - Yellow eyes
+summary: The whites of the eyes or skin develop a yellow tint.
+sources:
+  - hepatitis
+review_status: draft

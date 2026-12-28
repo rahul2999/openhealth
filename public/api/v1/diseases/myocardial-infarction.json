@@ -1,0 +1,26 @@
+{
+  "id": "myocardial-infarction",
+  "name": "Heart attack",
+  "aliases": [
+    "Myocardial infarction"
+  ],
+  "summary": "A loss of blood flow injures heart muscle. Suspected heart attack is an emergency.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Troponin",
+      "url": "https://medlineplus.gov/lab-tests/troponin-test/"
+    }
+  ],
+  "category": "Heart",
+  "doid": "DOID:5844",
+  "symptoms": [
+    "chest-pain",
+    "breathlessness",
+    "nausea",
+    "vomiting"
+  ],
+  "tests": [
+    "cardiac-troponin"
+  ]
+}

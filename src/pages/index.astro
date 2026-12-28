@@ -8,7 +8,8 @@ import type { LibraryData } from '../../scripts/library'
 function collection<K extends keyof LibraryData>(group: K): LibraryData[K] {
   return JSON.parse(readFileSync('public/api/v1/' + group + '.json','utf8'))
 }
-const data = {diseases:collection('diseases'),symptoms:collection('symptoms'),tests:collection('tests')}
+const termCount = JSON.parse(readFileSync('public/api/v1/index.json','utf8')).ontology.count
+const data = {diseases:collection('diseases'),symptoms:collection('symptoms'),tests:collection('tests'),biomarkers:collection('biomarkers')}
 ---
 <!doctype html>
 <html lang="en">
@@ -19,7 +20,7 @@ const data = {diseases:collection('diseases'),symptoms:collection('symptoms'),te
 <link rel="icon" href="./mark.svg"/>
 </head>
 <body>
-<App client:load data={data}/>
+<App client:load data={data} termCount={termCount}/>
 <footer class="wrap">Educational drafts without clinical review. This library cannot diagnose or rule out a condition or tell you which tests to get.</footer>
 </body>
 </html>

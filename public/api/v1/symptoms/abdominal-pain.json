@@ -1,0 +1,28 @@
+{
+  "id": "abdominal-pain",
+  "name": "Abdominal pain",
+  "aliases": [
+    "Belly pain"
+  ],
+  "summary": "Pain in the area between the chest and pelvis.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lipase",
+      "url": "https://medlineplus.gov/lab-tests/lipase-tests/"
+    },
+    {
+      "title": "MedlinePlus • Hepatitis testing",
+      "url": "https://medlineplus.gov/lab-tests/hepatitis-panel/"
+    },
+    {
+      "title": "MedlinePlus • Celiac disease screening",
+      "url": "https://medlineplus.gov/lab-tests/celiac-disease-screening/"
+    }
+  ],
+  "diseases": [
+    "celiac-disease",
+    "acute-pancreatitis",
+    "hepatitis-b"
+  ]
+}

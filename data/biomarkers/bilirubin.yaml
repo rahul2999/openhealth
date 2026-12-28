@@ -1,0 +1,10 @@
+id: bilirubin
+name: Bilirubin
+aliases:
+  - Total bilirubin
+summary: A pigment formed during the breakdown of red blood cells.
+sources:
+  - cmp
+review_status: draft
+tests:
+  - cmp

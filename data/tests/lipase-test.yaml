@@ -1,0 +1,8 @@
+id: lipase-test
+name: Lipase blood test
+aliases:
+  - Serum lipase
+summary: Measures a digestive enzyme that can rise when the pancreas is inflamed.
+sources:
+  - lipase
+review_status: draft

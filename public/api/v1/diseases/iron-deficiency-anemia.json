@@ -11,9 +11,14 @@
     {
       "title": "NHLBI • Iron-deficiency anemia",
       "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+    },
+    {
+      "title": "MedlinePlus • Iron tests",
+      "url": "https://medlineplus.gov/lab-tests/iron-tests/"
     }
   ],
   "category": "Blood",
+  "doid": "DOID:11758",
   "symptoms": [
     "fatigue",
     "dizziness",
@@ -23,6 +28,7 @@
   ],
   "tests": [
     "cbc",
-    "ferritin"
+    "ferritin",
+    "iron-panel"
   ]
 }

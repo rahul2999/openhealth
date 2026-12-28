@@ -1,0 +1,33 @@
+{
+  "id": "cough",
+  "name": "Cough",
+  "aliases": [
+    "Coughing"
+  ],
+  "summary": "A sudden expulsion of air from the airways.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Natriuretic peptide tests",
+      "url": "https://medlineplus.gov/lab-tests/natriuretic-peptide-tests-bnp-nt-probnp/"
+    },
+    {
+      "title": "MedlinePlus • Tuberculosis screening",
+      "url": "https://medlineplus.gov/lab-tests/tuberculosis-screening/"
+    },
+    {
+      "title": "MedlinePlus • D-dimer",
+      "url": "https://medlineplus.gov/lab-tests/d-dimer-test/"
+    }
+  ],
+  "diseases": [
+    "heart-failure",
+    "pulmonary-embolism",
+    "gerd",
+    "common-cold",
+    "covid-19",
+    "influenza",
+    "pulmonary-tuberculosis",
+    "asthma"
+  ]
+}

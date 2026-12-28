@@ -1,0 +1,10 @@
+id: nt-probnp
+name: NT-proBNP
+aliases:
+  - N-terminal pro-BNP
+summary: A protein fragment released when the precursor of BNP is split.
+sources:
+  - bnp
+review_status: draft
+tests:
+  - natriuretic-peptides

@@ -1,0 +1,20 @@
+id: influenza
+name: Influenza
+aliases:
+  - Flu
+category: Infection
+doid: DOID:8469
+summary: Influenza is a respiratory infection that often starts abruptly. Some people have no fever.
+symptoms:
+  - fever
+  - chills
+  - cough
+  - sore-throat
+  - congestion
+  - muscle-pain
+  - headache
+  - fatigue
+tests: []
+sources:
+  - influenza
+review_status: draft

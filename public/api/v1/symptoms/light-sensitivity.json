@@ -1,0 +1,18 @@
+{
+  "id": "light-sensitivity",
+  "name": "Light sensitivity",
+  "aliases": [
+    "Photophobia"
+  ],
+  "summary": "Light feels unusually uncomfortable.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Migraine",
+      "url": "https://medlineplus.gov/migraine.html"
+    }
+  ],
+  "diseases": [
+    "migraine"
+  ]
+}

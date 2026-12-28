@@ -26,7 +26,7 @@ const document = z.looseObject({
 })
 
 export function loadLibrary(root = 'data') {
-  function records(group: 'diseases' | 'symptoms' | 'tests') {
+  function records(group: 'diseases' | 'symptoms' | 'tests' | 'biomarkers') {
     const folder = join(root, group)
     return files(folder)
       .map((file) =>
@@ -67,5 +67,6 @@ export function loadLibrary(root = 'data') {
     diseases: records('diseases'),
     symptoms: records('symptoms'),
     tests: records('tests'),
+    biomarkers: records('biomarkers'),
   })
 }

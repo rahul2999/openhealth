@@ -1,0 +1,10 @@
+id: ccp-antibody
+name: Anti-CCP antibodies
+aliases:
+  - ACPA
+summary: Autoantibodies directed against citrullinated proteins.
+sources:
+  - ccp
+review_status: draft
+tests:
+  - anti-ccp

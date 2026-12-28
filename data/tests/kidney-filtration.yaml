@@ -1,0 +1,9 @@
+id: kidney-filtration
+name: Estimated glomerular filtration rate
+aliases:
+  - eGFR
+summary: A calculation based on blood measurements such as creatinine. A single estimate does not
+  establish chronic disease.
+sources:
+  - egfr
+review_status: draft

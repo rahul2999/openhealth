@@ -1,0 +1,38 @@
+{
+  "id": "joint-pain",
+  "name": "Joint pain",
+  "aliases": [
+    "Arthralgia"
+  ],
+  "summary": "An ache or sharp pain felt in a joint.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Rheumatoid factor",
+      "url": "https://medlineplus.gov/lab-tests/rheumatoid-factor-rf-test/"
+    },
+    {
+      "title": "MedlinePlus • Uric acid",
+      "url": "https://medlineplus.gov/lab-tests/uric-acid-test/"
+    },
+    {
+      "title": "MedlinePlus • Hepatitis testing",
+      "url": "https://medlineplus.gov/lab-tests/hepatitis-panel/"
+    },
+    {
+      "title": "MedlinePlus • Lyme disease testing",
+      "url": "https://medlineplus.gov/lab-tests/lyme-disease-tests/"
+    },
+    {
+      "title": "MedlinePlus • Dengue fever tests",
+      "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+    }
+  ],
+  "diseases": [
+    "rheumatoid-arthritis",
+    "dengue",
+    "hepatitis-b",
+    "lyme-disease",
+    "gout"
+  ]
+}

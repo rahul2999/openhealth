@@ -1,0 +1,12 @@
+id: glucose
+name: Glucose
+aliases:
+  - Blood sugar
+summary: A sugar that circulates in blood and supplies energy to cells.
+sources:
+  - cmp
+  - glucose
+review_status: draft
+tests:
+  - cmp
+  - blood-glucose

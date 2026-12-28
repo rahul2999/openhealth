@@ -1,0 +1,23 @@
+{
+  "id": "joint-swelling",
+  "name": "Joint swelling",
+  "aliases": [
+    "Swollen joints"
+  ],
+  "summary": "A joint looks or feels fuller than usual.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Rheumatoid factor",
+      "url": "https://medlineplus.gov/lab-tests/rheumatoid-factor-rf-test/"
+    },
+    {
+      "title": "MedlinePlus • Uric acid",
+      "url": "https://medlineplus.gov/lab-tests/uric-acid-test/"
+    }
+  ],
+  "diseases": [
+    "rheumatoid-arthritis",
+    "gout"
+  ]
+}

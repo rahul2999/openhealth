@@ -1,0 +1,21 @@
+id: dengue
+name: Dengue fever
+aliases:
+  - Dengue virus infection
+summary: A mosquito-borne viral infection that may produce fever and pain behind the eyes. Some
+  infections progress to severe illness.
+sources:
+  - dengue
+review_status: draft
+category: Infection
+symptoms:
+  - fever
+  - headache
+  - eye-pain
+  - joint-pain
+  - muscle-pain
+  - rash
+  - nausea
+tests:
+  - dengue-pcr
+doid: DOID:12205

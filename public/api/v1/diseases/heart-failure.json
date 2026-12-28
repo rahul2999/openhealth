@@ -1,0 +1,26 @@
+{
+  "id": "heart-failure",
+  "name": "Heart failure",
+  "aliases": [
+    "HF"
+  ],
+  "summary": "The heart struggles to supply enough blood to the body. Fluid can build up in the lungs or limbs.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Natriuretic peptide tests",
+      "url": "https://medlineplus.gov/lab-tests/natriuretic-peptide-tests-bnp-nt-probnp/"
+    }
+  ],
+  "category": "Heart",
+  "symptoms": [
+    "breathlessness",
+    "fatigue",
+    "leg-swelling",
+    "cough",
+    "nausea"
+  ],
+  "tests": [
+    "natriuretic-peptides"
+  ]
+}

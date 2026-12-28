@@ -18,5 +18,8 @@
   ],
   "diseases": [
     "iron-deficiency-anemia"
+  ],
+  "biomarkers": [
+    "stored-iron"
   ]
 }

@@ -1,0 +1,18 @@
+{
+  "id": "joint-stiffness",
+  "name": "Joint stiffness",
+  "aliases": [
+    "Stiff joints"
+  ],
+  "summary": "Difficulty moving a joint through its usual range.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Rheumatoid factor",
+      "url": "https://medlineplus.gov/lab-tests/rheumatoid-factor-rf-test/"
+    }
+  ],
+  "diseases": [
+    "rheumatoid-arthritis"
+  ]
+}

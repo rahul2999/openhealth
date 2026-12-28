@@ -1,0 +1,9 @@
+id: chills
+name: Chills
+aliases:
+  - Shivering
+summary: A feeling of cold that may come with shaking.
+sources:
+  - malaria
+  - pct
+review_status: draft

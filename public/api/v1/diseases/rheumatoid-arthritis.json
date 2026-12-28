@@ -1,0 +1,32 @@
+{
+  "id": "rheumatoid-arthritis",
+  "name": "Rheumatoid arthritis",
+  "aliases": [
+    "RA"
+  ],
+  "summary": "An immune response inflames joint tissue. Stiffness can be especially noticeable after waking.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Rheumatoid factor",
+      "url": "https://medlineplus.gov/lab-tests/rheumatoid-factor-rf-test/"
+    },
+    {
+      "title": "MedlinePlus • CCP antibodies",
+      "url": "https://medlineplus.gov/lab-tests/ccp-antibody-test/"
+    }
+  ],
+  "category": "Autoimmune",
+  "doid": "DOID:7148",
+  "symptoms": [
+    "joint-pain",
+    "joint-swelling",
+    "joint-stiffness",
+    "fatigue",
+    "fever"
+  ],
+  "tests": [
+    "rheumatoid-factor",
+    "anti-ccp"
+  ]
+}

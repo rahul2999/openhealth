@@ -1,0 +1,18 @@
+{
+  "id": "joint-warmth",
+  "name": "Warm joint",
+  "aliases": [
+    "Joint warmth"
+  ],
+  "summary": "Skin over a joint feels unusually warm.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Uric acid",
+      "url": "https://medlineplus.gov/lab-tests/uric-acid-test/"
+    }
+  ],
+  "diseases": [
+    "gout"
+  ]
+}

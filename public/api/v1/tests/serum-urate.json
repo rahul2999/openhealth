@@ -1,0 +1,21 @@
+{
+  "id": "serum-urate",
+  "name": "Uric acid blood test",
+  "aliases": [
+    "Serum urate"
+  ],
+  "summary": "Measures uric acid in blood. A high result by itself cannot establish gout.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Uric acid",
+      "url": "https://medlineplus.gov/lab-tests/uric-acid-test/"
+    }
+  ],
+  "diseases": [
+    "gout"
+  ],
+  "biomarkers": [
+    "uric-acid"
+  ]
+}

@@ -1,0 +1,9 @@
+id: cmp
+name: Comprehensive metabolic panel
+aliases:
+  - CMP
+summary: A panel of 14 measurements covering blood sugar, electrolytes, proteins and indicators of liver
+  and kidney function.
+sources:
+  - cmp
+review_status: draft

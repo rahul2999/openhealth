@@ -1,0 +1,10 @@
+id: sodium
+name: Sodium
+aliases:
+  - Na
+summary: An electrolyte involved in the distribution of water in the body.
+sources:
+  - cmp
+review_status: draft
+tests:
+  - cmp

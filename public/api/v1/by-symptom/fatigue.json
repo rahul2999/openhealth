@@ -5,6 +5,17 @@
     "iron-deficiency-anemia",
     "hypothyroidism",
     "hyperthyroidism",
-    "type-2-diabetes"
+    "type-2-diabetes",
+    "celiac-disease",
+    "rheumatoid-arthritis",
+    "heart-failure",
+    "covid-19",
+    "hepatitis-b",
+    "influenza",
+    "lyme-disease",
+    "malaria",
+    "mononucleosis",
+    "pulmonary-tuberculosis",
+    "chronic-kidney-disease"
   ]
 }

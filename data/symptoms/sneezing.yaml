@@ -1,0 +1,8 @@
+id: sneezing
+name: Sneezing
+aliases:
+  - Sternutation
+summary: Air is expelled suddenly through the nose and mouth.
+sources:
+  - common-cold
+review_status: draft

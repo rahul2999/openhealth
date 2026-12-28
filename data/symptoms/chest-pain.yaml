@@ -1,0 +1,10 @@
+id: chest-pain
+name: Chest pain
+aliases:
+  - Chest pressure
+summary: Pain, pressure or tightness in the chest.
+sources:
+  - troponin
+  - tb
+  - clots
+review_status: draft

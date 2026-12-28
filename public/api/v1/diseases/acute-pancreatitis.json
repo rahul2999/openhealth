@@ -1,0 +1,32 @@
+{
+  "id": "acute-pancreatitis",
+  "name": "Acute pancreatitis",
+  "aliases": [
+    "Acute pancreatic inflammation"
+  ],
+  "summary": "Inflammation of the pancreas begins suddenly. Abdominal pain can extend to the back.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lipase",
+      "url": "https://medlineplus.gov/lab-tests/lipase-tests/"
+    },
+    {
+      "title": "MedlinePlus • Amylase",
+      "url": "https://medlineplus.gov/lab-tests/amylase-test/"
+    }
+  ],
+  "category": "Pancreas",
+  "doid": "DOID:2913",
+  "symptoms": [
+    "abdominal-pain",
+    "vomiting",
+    "nausea",
+    "fever",
+    "fast-heartbeat"
+  ],
+  "tests": [
+    "lipase-test",
+    "amylase-test"
+  ]
+}

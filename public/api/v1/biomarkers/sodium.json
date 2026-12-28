@@ -1,0 +1,18 @@
+{
+  "id": "sodium",
+  "name": "Sodium",
+  "aliases": [
+    "Na"
+  ],
+  "summary": "An electrolyte involved in the distribution of water in the body.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Comprehensive metabolic panel",
+      "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+    }
+  ],
+  "tests": [
+    "cmp"
+  ]
+}

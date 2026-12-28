@@ -1,0 +1,34 @@
+{
+  "id": "cmp",
+  "name": "Comprehensive metabolic panel",
+  "aliases": [
+    "CMP"
+  ],
+  "summary": "A panel of 14 measurements covering blood sugar, electrolytes, proteins and indicators of liver and kidney function.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Comprehensive metabolic panel",
+      "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+    }
+  ],
+  "diseases": [
+    "chronic-kidney-disease"
+  ],
+  "biomarkers": [
+    "albumin",
+    "alp",
+    "alt",
+    "ast",
+    "bicarbonate",
+    "bilirubin",
+    "bun",
+    "calcium",
+    "chloride",
+    "creatinine",
+    "glucose",
+    "potassium",
+    "sodium",
+    "total-protein"
+  ]
+}

@@ -1,0 +1,8 @@
+id: amylase-test
+name: Amylase blood test
+aliases:
+  - Serum amylase
+summary: Measures a starch-digesting enzyme made by the pancreas and salivary glands.
+sources:
+  - amylase
+review_status: draft

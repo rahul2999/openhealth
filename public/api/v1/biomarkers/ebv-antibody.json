@@ -1,0 +1,18 @@
+{
+  "id": "ebv-antibody",
+  "name": "Epstein-Barr antibodies",
+  "aliases": [
+    "EBV antibodies"
+  ],
+  "summary": "Immune proteins that recognize components of Epstein-Barr virus.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Mononucleosis tests",
+      "url": "https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/"
+    }
+  ],
+  "tests": [
+    "ebv-antibodies"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "jaundice",
+  "name": "Jaundice",
+  "aliases": [
+    "Yellow eyes"
+  ],
+  "summary": "The whites of the eyes or skin develop a yellow tint.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hepatitis testing",
+      "url": "https://medlineplus.gov/lab-tests/hepatitis-panel/"
+    }
+  ],
+  "diseases": [
+    "hepatitis-b"
+  ]
+}

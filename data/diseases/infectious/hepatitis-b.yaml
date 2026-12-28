@@ -1,0 +1,20 @@
+id: hepatitis-b
+name: Hepatitis B
+aliases:
+  - HBV infection
+summary: Hepatitis B virus can inflame the liver. Infection may be silent, and blood markers can help
+  distinguish different stages.
+sources:
+  - hepatitis
+review_status: draft
+category: Liver
+symptoms:
+  - jaundice
+  - fatigue
+  - fever
+  - nausea
+  - abdominal-pain
+  - joint-pain
+tests:
+  - hepatitis-b-panel
+doid: DOID:2043

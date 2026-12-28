@@ -1,0 +1,21 @@
+{
+  "id": "rheumatoid-factor",
+  "name": "Rheumatoid factor test",
+  "aliases": [
+    "RF"
+  ],
+  "summary": "Measures a group of antibodies that can occur in rheumatoid arthritis and several other conditions.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Rheumatoid factor",
+      "url": "https://medlineplus.gov/lab-tests/rheumatoid-factor-rf-test/"
+    }
+  ],
+  "diseases": [
+    "rheumatoid-arthritis"
+  ],
+  "biomarkers": [
+    "rf-antibody"
+  ]
+}

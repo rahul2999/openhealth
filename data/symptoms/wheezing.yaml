@@ -1,0 +1,8 @@
+id: wheezing
+name: Wheezing
+aliases:
+  - Whistling breath
+summary: A high-pitched sound during breathing, often when breathing out.
+sources:
+  - asthma
+review_status: draft

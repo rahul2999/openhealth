@@ -1,0 +1,14 @@
+{
+  "id": "cough",
+  "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
+  "diseases": [
+    "heart-failure",
+    "pulmonary-embolism",
+    "gerd",
+    "common-cold",
+    "covid-19",
+    "influenza",
+    "pulmonary-tuberculosis",
+    "asthma"
+  ]
+}

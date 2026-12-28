@@ -1,0 +1,21 @@
+{
+  "id": "lipase-test",
+  "name": "Lipase blood test",
+  "aliases": [
+    "Serum lipase"
+  ],
+  "summary": "Measures a digestive enzyme that can rise when the pancreas is inflamed.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lipase",
+      "url": "https://medlineplus.gov/lab-tests/lipase-tests/"
+    }
+  ],
+  "diseases": [
+    "acute-pancreatitis"
+  ],
+  "biomarkers": [
+    "lipase"
+  ]
+}

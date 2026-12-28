@@ -1,0 +1,10 @@
+id: rash
+name: Skin rash
+aliases:
+  - Rash
+summary: A visible change in the surface or color of the skin.
+sources:
+  - lyme
+  - mono
+  - dengue
+review_status: draft

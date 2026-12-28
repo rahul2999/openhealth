@@ -13,7 +13,13 @@ import { Icon } from './Icon'
 import { Button } from './ui/button'
 
 type Category = keyof typeof labels
-type Props = { library: Catalog; page: string; id?: string; exploring: boolean }
+type Props = {
+  library: Catalog
+  page: string
+  id?: string
+  exploring: boolean
+  termCount: number
+}
 
 function Details({
   item,
@@ -32,7 +38,14 @@ function Details({
           { label: 'symptoms', ids: item.symptoms },
           { label: 'blood tests', ids: item.tests },
         ]
-      : [{ label: 'conditions', ids: item.diseases }]
+      : item.group === 'biomarkers'
+        ? [{ label: 'blood tests', ids: item.tests }]
+        : [
+            { label: 'conditions', ids: item.diseases },
+            ...(item.group === 'tests'
+              ? [{ label: 'biomarkers', ids: item.biomarkers }]
+              : []),
+          ]
   async function copy() {
     const text = JSON.stringify(
       {
@@ -71,19 +84,30 @@ function Details({
         <span className="badge">Draft</span>
       </div>
       <p>{item.summary}</p>
-      {related.map(({ label, ids }) => (
-        <div key={label} className="block">
-          <h3>Related {label}</h3>
-          <div className="links">
-            {ids.map((id) => (
-              <a key={id} href={href(library.get(id))}>
-                {library.get(id).name}
-                <ChevronRight size={14} />
-              </a>
-            ))}
+      {item.group === 'diseases' && !item.tests.length && (
+        <small>No blood test links recorded.</small>
+      )}
+      <div className="links jump">
+        <a href={'#graph/' + item.id}>View in graph →</a>
+        {item.group === 'diseases' && item.doid && (
+          <a href={'#directory/' + item.doid}>{item.doid} · Directory →</a>
+        )}
+      </div>
+      {related
+        .filter((g) => g.ids.length)
+        .map(({ label, ids }) => (
+          <div key={label} className="block">
+            <h3>Related {label}</h3>
+            <div className="links">
+              {ids.map((id) => (
+                <a key={id} href={href(library.get(id))}>
+                  {library.get(id).name}
+                  <ChevronRight size={14} />
+                </a>
+              ))}
+            </div>
           </div>
-        </div>
-      ))}
+        ))}
       <details className="block">
         <summary>
           Sources ({item.sources.length}) · Awaiting clinical review
@@ -120,15 +144,18 @@ function Details({
   )
 }
 
-export function Library({ library, page, id, exploring }: Props) {
+export function Library({ library, page, id, exploring, termCount }: Props) {
   const canvas = useRef<HTMLCanvasElement>(null)
   const input = useRef<HTMLInputElement>(null)
   const [query, setQuery] = useState('')
   const [descending, setDescending] = useState(false)
-  const [category, setCategory] = useState<Category>('diseases')
+  const [category, setCategory] = useState<Category>(
+    page === 'tests' || page === 'biomarkers' ? page : 'diseases',
+  )
   const selected = id ? library.lookup.get(id) : undefined
   const detail = selected?.group === page ? selected : undefined
   const group = detail?.group ?? category
+  const lab = group === 'tests' || group === 'biomarkers'
   const matches = library.search(detail ? '' : query, group)
   if (descending) matches.reverse()
   const active = detail ?? matches[0]
@@ -177,21 +204,32 @@ export function Library({ library, page, id, exploring }: Props) {
     <section id="library">
       <div className="hero">
         <canvas ref={canvas} aria-hidden="true" />
-        <h1>Health library</h1>
+        <h1>{lab ? labels[group] : 'Health library'}</h1>
         <p>
-          Explore connections between conditions, symptoms, and blood tests.
+          {group === 'tests'
+            ? 'Explore what each blood test measures and its linked conditions.'
+            : group === 'biomarkers'
+              ? 'Find individual measurements and the blood tests that report them.'
+              : 'Explore connections between conditions, symptoms, and blood tests.'}
         </p>
         <label className="search">
           <Search size={23} />
           <input
             type="search"
-            placeholder="Search the library…"
+            placeholder={
+              lab
+                ? 'Search ' + labels[group].toLowerCase() + '…'
+                : 'Search the library…'
+            }
             aria-label="Search the library"
             autoComplete="off"
             ref={input}
             value={query}
             onChange={(e) =>
-              browse(e.target.value ? 'all' : 'diseases', e.target.value)
+              browse(
+                lab ? group : e.target.value ? 'all' : 'diseases',
+                e.target.value,
+              )
             }
           />
           <kbd>/</kbd>
@@ -203,7 +241,7 @@ export function Library({ library, page, id, exploring }: Props) {
             key={key}
             data-group={key}
             aria-pressed={key === group}
-            onClick={() => browse(key, query)}
+            onClick={() => browse(key, '')}
           >
             {labels[key]}
             <span>
@@ -212,6 +250,12 @@ export function Library({ library, page, id, exploring }: Props) {
           </button>
         ))}
       </div>
+      {!lab && !detail && (
+        <a className="directory-jump" href="#directory">
+          Browse {termCount.toLocaleString('en-US')} disease terms in the full
+          directory →
+        </a>
+      )}
       <div id="browser" className={detail ? 'open' : ''}>
         <section>
           <div id="toolbar">
@@ -236,9 +280,11 @@ export function Library({ library, page, id, exploring }: Props) {
                   <small>
                     {item.group === 'diseases'
                       ? item.category
-                      : item.group === 'tests'
-                        ? item.aliases[0]
-                        : 'Symptom'}
+                      : item.group === 'biomarkers'
+                        ? 'Biomarker'
+                        : item.group === 'tests'
+                          ? item.aliases[0]
+                          : 'Symptom'}
                   </small>
                 </div>
                 <ChevronRight size={17} />

@@ -1,0 +1,10 @@
+id: albumin
+name: Albumin
+aliases:
+  - Serum albumin
+summary: A protein produced by the liver that circulates in the bloodstream.
+sources:
+  - cmp
+review_status: draft
+tests:
+  - cmp

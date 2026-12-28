@@ -1,0 +1,10 @@
+id: potassium
+name: Potassium
+aliases:
+  - K
+summary: An electrolyte involved in nerve signaling and muscle function.
+sources:
+  - cmp
+review_status: draft
+tests:
+  - cmp

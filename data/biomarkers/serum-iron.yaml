@@ -1,0 +1,10 @@
+id: serum-iron
+name: Circulating iron
+aliases:
+  - Serum iron
+summary: Iron circulating in the blood, distinct from iron stored in tissues.
+sources:
+  - iron
+review_status: draft
+tests:
+  - iron-panel

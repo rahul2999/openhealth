@@ -1,0 +1,10 @@
+id: ast
+name: Aspartate aminotransferase
+aliases:
+  - AST
+summary: An enzyme found in the liver, muscles and other tissues.
+sources:
+  - cmp
+review_status: draft
+tests:
+  - cmp

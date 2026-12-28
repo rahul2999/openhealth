@@ -5,12 +5,13 @@ export type Condition = LibraryData['diseases'][number]
 export type Entry = {
   [K in Group]: LibraryData[K][number] & { group: K }
 }[Group]
-export const groups = ['diseases', 'symptoms', 'tests'] as const
+export const groups = ['diseases', 'symptoms', 'tests', 'biomarkers'] as const
 export const labels = {
   all: 'All',
   diseases: 'Conditions',
   symptoms: 'Symptoms',
   tests: 'Blood tests',
+  biomarkers: 'Biomarkers',
 }
 export const href = (item: Entry) => '#' + item.group + '/' + item.id
 export const path = (slug: string) => './api/v1/' + slug + '.json'
@@ -27,6 +28,10 @@ export function catalog(data: LibraryData) {
   const items: Entry[] = [
     ...data.diseases.map((item) => ({ ...item, group: 'diseases' as const })),
     ...data.symptoms.map((item) => ({ ...item, group: 'symptoms' as const })),
+    ...data.biomarkers.map((item) => ({
+      ...item,
+      group: 'biomarkers' as const,
+    })),
     ...data.tests.map((item) => ({ ...item, group: 'tests' as const })),
   ].sort(byName)
   const lookup = new Map(items.map((item) => [item.id, item]))

@@ -1,0 +1,10 @@
+id: fast-heartbeat
+name: Rapid heartbeat
+aliases:
+  - Racing heart
+summary: The heart beats faster than usual.
+sources:
+  - lipase
+  - clots
+  - pct
+review_status: draft

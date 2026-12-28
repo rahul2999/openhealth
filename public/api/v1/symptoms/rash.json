@@ -1,0 +1,28 @@
+{
+  "id": "rash",
+  "name": "Skin rash",
+  "aliases": [
+    "Rash"
+  ],
+  "summary": "A visible change in the surface or color of the skin.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lyme disease testing",
+      "url": "https://medlineplus.gov/lab-tests/lyme-disease-tests/"
+    },
+    {
+      "title": "MedlinePlus • Mononucleosis tests",
+      "url": "https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/"
+    },
+    {
+      "title": "MedlinePlus • Dengue fever tests",
+      "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+    }
+  ],
+  "diseases": [
+    "dengue",
+    "lyme-disease",
+    "mononucleosis"
+  ]
+}

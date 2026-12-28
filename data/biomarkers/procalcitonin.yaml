@@ -1,0 +1,10 @@
+id: procalcitonin
+name: Procalcitonin
+aliases:
+  - PCT
+summary: A protein that can rise substantially during systemic bacterial infection.
+sources:
+  - pct
+review_status: draft
+tests:
+  - procalcitonin-test

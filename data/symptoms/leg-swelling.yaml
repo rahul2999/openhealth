@@ -1,0 +1,10 @@
+id: leg-swelling
+name: Leg swelling
+aliases:
+  - Swollen legs
+summary: One or both legs appear puffy or enlarged.
+sources:
+  - bnp
+  - egfr
+  - clots
+review_status: draft

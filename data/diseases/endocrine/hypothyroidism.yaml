@@ -3,8 +3,8 @@ name: Hypothyroidism
 aliases:
   - Underactive thyroid
 category: Thyroid
-summary: The thyroid makes too little thyroid hormone. Many body functions slow down, and changes
-  can develop gradually over months or years.
+summary: The thyroid makes too little thyroid hormone. Many body functions slow down, and changes can
+  develop gradually over months or years.
 symptoms:
   - fatigue
   - cold-intolerance
@@ -20,3 +20,4 @@ sources:
   - t4
 review_status: draft
 order: 20
+doid: DOID:1459

@@ -1,0 +1,18 @@
+{
+  "id": "night-sweats",
+  "name": "Night sweats",
+  "aliases": [
+    "Sweating during sleep"
+  ],
+  "summary": "Unusually heavy sweating while asleep.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Tuberculosis screening",
+      "url": "https://medlineplus.gov/lab-tests/tuberculosis-screening/"
+    }
+  ],
+  "diseases": [
+    "pulmonary-tuberculosis"
+  ]
+}

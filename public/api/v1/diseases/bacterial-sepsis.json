@@ -1,0 +1,26 @@
+{
+  "id": "bacterial-sepsis",
+  "name": "Bacterial sepsis",
+  "aliases": [
+    "Sepsis from bacterial infection"
+  ],
+  "summary": "The body responds to a bacterial infection in a way that threatens organ function. Sepsis is an emergency.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Procalcitonin",
+      "url": "https://medlineplus.gov/lab-tests/procalcitonin-test/"
+    }
+  ],
+  "category": "Infection",
+  "doid": "DOID:0040085",
+  "symptoms": [
+    "fever",
+    "chills",
+    "fast-heartbeat",
+    "breathlessness"
+  ],
+  "tests": [
+    "procalcitonin-test"
+  ]
+}

@@ -1,0 +1,10 @@
+id: bicarbonate
+name: Bicarbonate
+aliases:
+  - Total CO2
+summary: A component of the system that buffers acids in blood.
+sources:
+  - cmp
+review_status: draft
+tests:
+  - cmp

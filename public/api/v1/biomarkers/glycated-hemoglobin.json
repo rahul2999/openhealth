@@ -1,0 +1,18 @@
+{
+  "id": "glycated-hemoglobin",
+  "name": "Glycated hemoglobin",
+  "aliases": [
+    "HbA1c"
+  ],
+  "summary": "The fraction of hemoglobin with glucose attached, reflecting longer-term blood sugar exposure.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hemoglobin A1C",
+      "url": "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/"
+    }
+  ],
+  "tests": [
+    "hba1c"
+  ]
+}

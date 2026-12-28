@@ -1,0 +1,8 @@
+id: rheumatoid-factor
+name: Rheumatoid factor test
+aliases:
+  - RF
+summary: Measures a group of antibodies that can occur in rheumatoid arthritis and several other conditions.
+sources:
+  - rf
+review_status: draft

@@ -1,0 +1,18 @@
+{
+  "id": "bnp",
+  "name": "B-type natriuretic peptide",
+  "aliases": [
+    "BNP"
+  ],
+  "summary": "A hormone released by the heart in response to increased strain.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Natriuretic peptide tests",
+      "url": "https://medlineplus.gov/lab-tests/natriuretic-peptide-tests-bnp-nt-probnp/"
+    }
+  ],
+  "tests": [
+    "natriuretic-peptides"
+  ]
+}

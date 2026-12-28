@@ -1,0 +1,18 @@
+{
+  "id": "leg-pain",
+  "name": "Leg pain",
+  "aliases": [
+    "Leg tenderness"
+  ],
+  "summary": "Pain or tenderness in part of a leg.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • D-dimer",
+      "url": "https://medlineplus.gov/lab-tests/d-dimer-test/"
+    }
+  ],
+  "diseases": [
+    "deep-vein-thrombosis"
+  ]
+}

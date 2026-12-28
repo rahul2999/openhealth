@@ -1,0 +1,22 @@
+{
+  "id": "hemoglobin",
+  "name": "Hemoglobin",
+  "aliases": [
+    "Hb"
+  ],
+  "summary": "The protein in red blood cells that carries oxygen.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Complete blood count",
+      "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/"
+    },
+    {
+      "title": "NHLBI • Iron-deficiency anemia",
+      "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+    }
+  ],
+  "tests": [
+    "cbc"
+  ]
+}

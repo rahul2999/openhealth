@@ -27,13 +27,20 @@ export const schema = z.strictObject({
     .array(
       record.extend({
         category: label,
+        doid: z
+          .string()
+          .regex(/^DOID:\d+$/)
+          .optional(),
         symptoms: unique(slug),
-        tests: unique(slug),
+        tests: z
+          .array(slug)
+          .refine((ids) => new Set(ids).size === ids.length, 'Duplicate value'),
       }),
     )
     .min(1),
   symptoms: z.array(record).min(1),
   tests: z.array(record).min(1),
+  biomarkers: z.array(record.extend({ tests: unique(slug) })).min(1),
 })
 
 export type RawLibrary = z.infer<typeof schema>

@@ -1,0 +1,17 @@
+id: gerd
+name: Gastroesophageal reflux disease
+aliases:
+  - GERD
+category: Digestive
+doid: DOID:8534
+summary: Repeated reflux of stomach contents can irritate the esophagus. Some
+  people have throat symptoms without heartburn.
+symptoms:
+  - heartburn
+  - regurgitation
+  - nausea
+  - cough
+tests: []
+sources:
+  - gerd
+review_status: draft

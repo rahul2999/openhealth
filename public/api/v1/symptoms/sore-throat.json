@@ -1,0 +1,21 @@
+{
+  "id": "sore-throat",
+  "name": "Sore throat",
+  "aliases": [
+    "Throat pain"
+  ],
+  "summary": "Pain or irritation in the throat, sometimes worse when swallowing.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Mononucleosis tests",
+      "url": "https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/"
+    }
+  ],
+  "diseases": [
+    "common-cold",
+    "covid-19",
+    "influenza",
+    "mononucleosis"
+  ]
+}

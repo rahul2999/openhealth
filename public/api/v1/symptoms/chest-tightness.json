@@ -1,0 +1,18 @@
+{
+  "id": "chest-tightness",
+  "name": "Chest tightness",
+  "aliases": [
+    "Tight chest"
+  ],
+  "summary": "A sensation of restriction or squeezing around the chest.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NHLBI • Asthma",
+      "url": "https://www.nhlbi.nih.gov/health/asthma/symptoms"
+    }
+  ],
+  "diseases": [
+    "asthma"
+  ]
+}

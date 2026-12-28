@@ -1,0 +1,20 @@
+id: malaria
+name: Malaria
+aliases:
+  - Plasmodium infection
+summary: Mosquitoes can transmit parasites that infect red blood cells. Early illness can resemble other
+  infections.
+sources:
+  - malaria
+review_status: draft
+category: Infection
+symptoms:
+  - fever
+  - chills
+  - fatigue
+  - headache
+  - muscle-pain
+  - nausea
+tests:
+  - malaria-smear
+doid: DOID:12365

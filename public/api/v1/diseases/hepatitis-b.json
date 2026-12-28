@@ -1,0 +1,28 @@
+{
+  "id": "hepatitis-b",
+  "name": "Hepatitis B",
+  "aliases": [
+    "HBV infection"
+  ],
+  "summary": "Hepatitis B virus can inflame the liver. Infection may be silent, and blood markers can help distinguish different stages.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hepatitis testing",
+      "url": "https://medlineplus.gov/lab-tests/hepatitis-panel/"
+    }
+  ],
+  "category": "Liver",
+  "doid": "DOID:2043",
+  "symptoms": [
+    "jaundice",
+    "fatigue",
+    "fever",
+    "nausea",
+    "abdominal-pain",
+    "joint-pain"
+  ],
+  "tests": [
+    "hepatitis-b-panel"
+  ]
+}

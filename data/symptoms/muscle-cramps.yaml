@@ -1,0 +1,8 @@
+id: muscle-cramps
+name: Muscle cramps
+aliases:
+  - Muscle spasms
+summary: Muscles tighten involuntarily and painfully.
+sources:
+  - egfr
+review_status: draft

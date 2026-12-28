@@ -1,0 +1,10 @@
+id: rf-antibody
+name: Rheumatoid factor
+aliases:
+  - RF
+summary: Antibodies that can bind to other antibodies and occur in several inflammatory conditions.
+sources:
+  - rf
+review_status: draft
+tests:
+  - rheumatoid-factor

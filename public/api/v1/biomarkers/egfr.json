@@ -1,0 +1,18 @@
+{
+  "id": "egfr",
+  "name": "Estimated kidney filtration",
+  "aliases": [
+    "eGFR"
+  ],
+  "summary": "A calculated estimate of how much blood the kidneys filter over time.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Kidney filtration estimates",
+      "url": "https://medlineplus.gov/lab-tests/glomerular-filtration-rate-gfr-test/"
+    }
+  ],
+  "tests": [
+    "kidney-filtration"
+  ]
+}

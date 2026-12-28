@@ -19,7 +19,14 @@
       }
     ],
     "diseases": [
-      "iron-deficiency-anemia"
+      "iron-deficiency-anemia",
+      "mononucleosis"
+    ],
+    "biomarkers": [
+      "erythrocytes",
+      "hemoglobin",
+      "leukocytes",
+      "platelets"
     ]
   },
   {
@@ -42,6 +49,9 @@
     ],
     "diseases": [
       "iron-deficiency-anemia"
+    ],
+    "biomarkers": [
+      "stored-iron"
     ]
   },
   {
@@ -62,6 +72,9 @@
     "diseases": [
       "hypothyroidism",
       "hyperthyroidism"
+    ],
+    "biomarkers": [
+      "thyrotropin"
     ]
   },
   {
@@ -86,6 +99,9 @@
     "diseases": [
       "hypothyroidism",
       "hyperthyroidism"
+    ],
+    "biomarkers": [
+      "thyroxine"
     ]
   },
   {
@@ -106,6 +122,9 @@
     ],
     "diseases": [
       "type-2-diabetes"
+    ],
+    "biomarkers": [
+      "glycated-hemoglobin"
     ]
   },
   {
@@ -125,6 +144,445 @@
     ],
     "diseases": [
       "type-2-diabetes"
+    ],
+    "biomarkers": [
+      "glucose"
+    ]
+  },
+  {
+    "id": "amylase-test",
+    "name": "Amylase blood test",
+    "aliases": [
+      "Serum amylase"
+    ],
+    "summary": "Measures a starch-digesting enzyme made by the pancreas and salivary glands.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Amylase",
+        "url": "https://medlineplus.gov/lab-tests/amylase-test/"
+      }
+    ],
+    "diseases": [
+      "acute-pancreatitis"
+    ],
+    "biomarkers": [
+      "amylase"
+    ]
+  },
+  {
+    "id": "anti-ccp",
+    "name": "CCP antibody test",
+    "aliases": [
+      "Anti-CCP"
+    ],
+    "summary": "Checks for antibodies associated with rheumatoid arthritis. Results are interpreted with joint findings and other evidence.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • CCP antibodies",
+        "url": "https://medlineplus.gov/lab-tests/ccp-antibody-test/"
+      }
+    ],
+    "diseases": [
+      "rheumatoid-arthritis"
+    ],
+    "biomarkers": [
+      "ccp-antibody"
+    ]
+  },
+  {
+    "id": "cardiac-troponin",
+    "name": "Cardiac troponin test",
+    "aliases": [
+      "Troponin"
+    ],
+    "summary": "Detects injury to heart muscle. Clinicians consider changes over time along with symptoms and other findings.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Troponin",
+        "url": "https://medlineplus.gov/lab-tests/troponin-test/"
+      }
+    ],
+    "diseases": [
+      "myocardial-infarction"
+    ],
+    "biomarkers": [
+      "troponin"
+    ]
+  },
+  {
+    "id": "celiac-serology",
+    "name": "Celiac antibody screening",
+    "aliases": [
+      "tTG-IgA"
+    ],
+    "summary": "Measures antibodies associated with celiac disease. Total IgA can help clinicians interpret the antibody result.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Celiac disease screening",
+        "url": "https://medlineplus.gov/lab-tests/celiac-disease-screening/"
+      }
+    ],
+    "diseases": [
+      "celiac-disease"
+    ],
+    "biomarkers": [
+      "ttg-iga"
+    ]
+  },
+  {
+    "id": "cmp",
+    "name": "Comprehensive metabolic panel",
+    "aliases": [
+      "CMP"
+    ],
+    "summary": "A panel of 14 measurements covering blood sugar, electrolytes, proteins and indicators of liver and kidney function.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Comprehensive metabolic panel",
+        "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+      }
+    ],
+    "diseases": [
+      "chronic-kidney-disease"
+    ],
+    "biomarkers": [
+      "albumin",
+      "alp",
+      "alt",
+      "ast",
+      "bicarbonate",
+      "bilirubin",
+      "bun",
+      "calcium",
+      "chloride",
+      "creatinine",
+      "glucose",
+      "potassium",
+      "sodium",
+      "total-protein"
+    ]
+  },
+  {
+    "id": "d-dimer-test",
+    "name": "D-dimer blood test",
+    "aliases": [
+      "D-dimer"
+    ],
+    "summary": "Checks for evidence of clot breakdown. Elevated results have many causes and cannot confirm or locate a clot.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • D-dimer",
+        "url": "https://medlineplus.gov/lab-tests/d-dimer-test/"
+      }
+    ],
+    "diseases": [
+      "deep-vein-thrombosis",
+      "pulmonary-embolism"
+    ],
+    "biomarkers": [
+      "d-dimer"
+    ]
+  },
+  {
+    "id": "dengue-pcr",
+    "name": "Dengue molecular test",
+    "aliases": [
+      "Dengue PCR"
+    ],
+    "summary": "Looks for viral genetic material in blood. Timing relative to the start of symptoms affects detection.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Dengue fever tests",
+        "url": "https://medlineplus.gov/lab-tests/dengue-fever-test/"
+      }
+    ],
+    "diseases": [
+      "dengue"
+    ],
+    "biomarkers": [
+      "dengue-rna"
+    ]
+  },
+  {
+    "id": "ebv-antibodies",
+    "name": "Epstein-Barr virus antibodies",
+    "aliases": [
+      "EBV serology"
+    ],
+    "summary": "Examines antibodies to viral proteins. Patterns can help distinguish a recent infection from an earlier exposure.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Mononucleosis tests",
+        "url": "https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/"
+      }
+    ],
+    "diseases": [
+      "mononucleosis"
+    ],
+    "biomarkers": [
+      "ebv-antibody"
+    ]
+  },
+  {
+    "id": "hepatitis-b-panel",
+    "name": "Hepatitis B triple panel",
+    "aliases": [
+      "HBV panel"
+    ],
+    "summary": "Combines a viral surface antigen with two antibodies to help interpret exposure, current infection and immunity.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hepatitis testing",
+        "url": "https://medlineplus.gov/lab-tests/hepatitis-panel/"
+      }
+    ],
+    "diseases": [
+      "hepatitis-b"
+    ],
+    "biomarkers": [
+      "hbsag"
+    ]
+  },
+  {
+    "id": "igra",
+    "name": "TB blood screening",
+    "aliases": [
+      "IGRA"
+    ],
+    "summary": "Measures an immune response to tuberculosis bacteria. A positive screen requires further evaluation to distinguish active disease from latent infection.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Tuberculosis screening",
+        "url": "https://medlineplus.gov/lab-tests/tuberculosis-screening/"
+      }
+    ],
+    "diseases": [
+      "pulmonary-tuberculosis"
+    ],
+    "biomarkers": [
+      "tb-response"
+    ]
+  },
+  {
+    "id": "iron-panel",
+    "name": "Iron studies",
+    "aliases": [
+      "Iron panel"
+    ],
+    "summary": "A group of measurements used to investigate iron balance, including how much iron circulates in blood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Iron tests",
+        "url": "https://medlineplus.gov/lab-tests/iron-tests/"
+      }
+    ],
+    "diseases": [
+      "iron-deficiency-anemia"
+    ],
+    "biomarkers": [
+      "serum-iron"
+    ]
+  },
+  {
+    "id": "kidney-filtration",
+    "name": "Estimated glomerular filtration rate",
+    "aliases": [
+      "eGFR"
+    ],
+    "summary": "A calculation based on blood measurements such as creatinine. A single estimate does not establish chronic disease.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Kidney filtration estimates",
+        "url": "https://medlineplus.gov/lab-tests/glomerular-filtration-rate-gfr-test/"
+      }
+    ],
+    "diseases": [
+      "chronic-kidney-disease"
+    ],
+    "biomarkers": [
+      "creatinine",
+      "egfr"
+    ]
+  },
+  {
+    "id": "lipase-test",
+    "name": "Lipase blood test",
+    "aliases": [
+      "Serum lipase"
+    ],
+    "summary": "Measures a digestive enzyme that can rise when the pancreas is inflamed.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lipase",
+        "url": "https://medlineplus.gov/lab-tests/lipase-tests/"
+      }
+    ],
+    "diseases": [
+      "acute-pancreatitis"
+    ],
+    "biomarkers": [
+      "lipase"
+    ]
+  },
+  {
+    "id": "lyme-serology",
+    "name": "Lyme antibody testing",
+    "aliases": [
+      "Borrelia serology"
+    ],
+    "summary": "Looks for an immune response to Lyme bacteria. Antibodies can take time to appear after infection.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lyme disease testing",
+        "url": "https://medlineplus.gov/lab-tests/lyme-disease-tests/"
+      }
+    ],
+    "diseases": [
+      "lyme-disease"
+    ],
+    "biomarkers": [
+      "borrelia-antibodies"
+    ]
+  },
+  {
+    "id": "malaria-smear",
+    "name": "Malaria blood smear",
+    "aliases": [
+      "Malaria microscopy"
+    ],
+    "summary": "A laboratory examines stained blood under a microscope for parasites.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Malaria tests",
+        "url": "https://medlineplus.gov/lab-tests/malaria-tests/"
+      }
+    ],
+    "diseases": [
+      "malaria"
+    ],
+    "biomarkers": [
+      "malaria-parasites"
+    ]
+  },
+  {
+    "id": "natriuretic-peptides",
+    "name": "Natriuretic peptide tests",
+    "aliases": [
+      "BNP or NT-proBNP"
+    ],
+    "summary": "Measures one of two markers released under cardiac strain. The two measurements have different scales.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Natriuretic peptide tests",
+        "url": "https://medlineplus.gov/lab-tests/natriuretic-peptide-tests-bnp-nt-probnp/"
+      }
+    ],
+    "diseases": [
+      "heart-failure"
+    ],
+    "biomarkers": [
+      "bnp",
+      "nt-probnp"
+    ]
+  },
+  {
+    "id": "procalcitonin-test",
+    "name": "Procalcitonin test",
+    "aliases": [
+      "PCT"
+    ],
+    "summary": "Measures a protein that can rise in serious bacterial infections. It cannot diagnose sepsis in isolation.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Procalcitonin",
+        "url": "https://medlineplus.gov/lab-tests/procalcitonin-test/"
+      }
+    ],
+    "diseases": [
+      "bacterial-sepsis"
+    ],
+    "biomarkers": [
+      "procalcitonin"
+    ]
+  },
+  {
+    "id": "rheumatoid-factor",
+    "name": "Rheumatoid factor test",
+    "aliases": [
+      "RF"
+    ],
+    "summary": "Measures a group of antibodies that can occur in rheumatoid arthritis and several other conditions.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Rheumatoid factor",
+        "url": "https://medlineplus.gov/lab-tests/rheumatoid-factor-rf-test/"
+      }
+    ],
+    "diseases": [
+      "rheumatoid-arthritis"
+    ],
+    "biomarkers": [
+      "rf-antibody"
+    ]
+  },
+  {
+    "id": "serum-creatinine",
+    "name": "Creatinine blood test",
+    "aliases": [
+      "Serum creatinine"
+    ],
+    "summary": "Measures a waste product used in estimating kidney filtration. Muscle mass can affect results.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Creatinine",
+        "url": "https://medlineplus.gov/lab-tests/creatinine-test/"
+      }
+    ],
+    "diseases": [
+      "chronic-kidney-disease"
+    ],
+    "biomarkers": [
+      "creatinine"
+    ]
+  },
+  {
+    "id": "serum-urate",
+    "name": "Uric acid blood test",
+    "aliases": [
+      "Serum urate"
+    ],
+    "summary": "Measures uric acid in blood. A high result by itself cannot establish gout.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Uric acid",
+        "url": "https://medlineplus.gov/lab-tests/uric-acid-test/"
+      }
+    ],
+    "diseases": [
+      "gout"
+    ],
+    "biomarkers": [
+      "uric-acid"
     ]
   }
 ]

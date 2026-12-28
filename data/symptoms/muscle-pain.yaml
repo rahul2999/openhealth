@@ -1,0 +1,10 @@
+id: muscle-pain
+name: Muscle pain
+aliases:
+  - Myalgia
+summary: Aching or soreness in muscles.
+sources:
+  - lyme
+  - malaria
+  - dengue
+review_status: draft

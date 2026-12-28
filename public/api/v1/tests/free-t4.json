@@ -20,5 +20,8 @@
   "diseases": [
     "hypothyroidism",
     "hyperthyroidism"
+  ],
+  "biomarkers": [
+    "thyroxine"
   ]
 }

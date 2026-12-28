@@ -1,0 +1,8 @@
+id: serum-urate
+name: Uric acid blood test
+aliases:
+  - Serum urate
+summary: Measures uric acid in blood. A high result by itself cannot establish gout.
+sources:
+  - urate
+review_status: draft

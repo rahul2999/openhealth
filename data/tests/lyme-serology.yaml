@@ -1,0 +1,8 @@
+id: lyme-serology
+name: Lyme antibody testing
+aliases:
+  - Borrelia serology
+summary: Looks for an immune response to Lyme bacteria. Antibodies can take time to appear after infection.
+sources:
+  - lyme
+review_status: draft

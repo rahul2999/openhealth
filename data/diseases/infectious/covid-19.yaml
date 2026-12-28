@@ -1,0 +1,22 @@
+id: covid-19
+name: COVID-19
+aliases:
+  - Coronavirus disease 2019
+category: Infection
+doid: DOID:0080600
+summary: An illness caused by SARS-CoV-2. Its symptoms can overlap with other respiratory infections.
+symptoms:
+  - fever
+  - chills
+  - cough
+  - breathlessness
+  - sore-throat
+  - congestion
+  - fatigue
+  - headache
+  - taste-smell-loss
+  - nausea
+tests: []
+sources:
+  - covid-19
+review_status: draft

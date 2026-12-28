@@ -1,0 +1,8 @@
+id: iron-panel
+name: Iron studies
+aliases:
+  - Iron panel
+summary: A group of measurements used to investigate iron balance, including how much iron circulates in blood.
+sources:
+  - iron
+review_status: draft

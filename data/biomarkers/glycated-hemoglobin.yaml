@@ -1,0 +1,10 @@
+id: glycated-hemoglobin
+name: Glycated hemoglobin
+aliases:
+  - HbA1c
+summary: The fraction of hemoglobin with glucose attached, reflecting longer-term blood sugar exposure.
+sources:
+  - a1c
+review_status: draft
+tests:
+  - hba1c

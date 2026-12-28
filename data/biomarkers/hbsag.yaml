@@ -1,0 +1,10 @@
+id: hbsag
+name: Hepatitis B surface antigen
+aliases:
+  - HBsAg
+summary: A protein on the surface of hepatitis B virus.
+sources:
+  - hepatitis
+review_status: draft
+tests:
+  - hepatitis-b-panel

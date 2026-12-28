@@ -1,0 +1,10 @@
+id: tb-response
+name: TB antigen response
+aliases:
+  - Interferon-gamma release
+summary: An immune response measured after blood cells are exposed to tuberculosis antigens in a lab.
+sources:
+  - tb
+review_status: draft
+tests:
+  - igra

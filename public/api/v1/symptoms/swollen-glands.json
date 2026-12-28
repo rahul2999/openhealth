@@ -1,0 +1,18 @@
+{
+  "id": "swollen-glands",
+  "name": "Swollen lymph nodes",
+  "aliases": [
+    "Swollen glands"
+  ],
+  "summary": "Enlarged lymph nodes may feel like lumps under the skin.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Mononucleosis tests",
+      "url": "https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/"
+    }
+  ],
+  "diseases": [
+    "mononucleosis"
+  ]
+}

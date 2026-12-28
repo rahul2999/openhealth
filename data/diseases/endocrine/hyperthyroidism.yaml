@@ -3,8 +3,8 @@ name: Hyperthyroidism
 aliases:
   - Overactive thyroid
 category: Thyroid
-summary: The thyroid releases more thyroid hormone than the body needs. This can speed up the
-  heartbeat and change how the body uses energy.
+summary: The thyroid releases more thyroid hormone than the body needs. This can speed up the heartbeat
+  and change how the body uses energy.
 symptoms:
   - fatigue
   - heat-intolerance
@@ -20,3 +20,4 @@ sources:
   - t4
 review_status: draft
 order: 30
+doid: DOID:7998

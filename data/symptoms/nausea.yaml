@@ -1,0 +1,14 @@
+id: nausea
+name: Nausea
+aliases:
+  - Queasiness
+summary: An unsettled feeling that you may vomit.
+sources:
+  - lipase
+  - bnp
+  - egfr
+  - hepatitis
+  - malaria
+  - dengue
+  - troponin
+review_status: draft

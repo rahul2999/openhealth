@@ -1,0 +1,11 @@
+id: platelets
+name: Platelet count
+aliases:
+  - PLT
+summary: The number of blood cell fragments involved in forming clots.
+sources:
+  - cbc
+  - anemia
+review_status: draft
+tests:
+  - cbc

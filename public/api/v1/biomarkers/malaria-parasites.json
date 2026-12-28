@@ -1,0 +1,18 @@
+{
+  "id": "malaria-parasites",
+  "name": "Malaria parasites in blood",
+  "aliases": [
+    "Plasmodium detection"
+  ],
+  "summary": "A microscopy finding indicating whether malaria parasites are visible in the blood sample.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Malaria tests",
+      "url": "https://medlineplus.gov/lab-tests/malaria-tests/"
+    }
+  ],
+  "tests": [
+    "malaria-smear"
+  ]
+}

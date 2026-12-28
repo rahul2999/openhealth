@@ -1,0 +1,18 @@
+{
+  "id": "bloating",
+  "name": "Bloating",
+  "aliases": [
+    "Abdominal fullness"
+  ],
+  "summary": "A feeling of pressure or fullness in the abdomen.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Celiac disease screening",
+      "url": "https://medlineplus.gov/lab-tests/celiac-disease-screening/"
+    }
+  ],
+  "diseases": [
+    "celiac-disease"
+  ]
+}

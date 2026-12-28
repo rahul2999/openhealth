@@ -1,0 +1,18 @@
+{
+  "id": "nt-probnp",
+  "name": "NT-proBNP",
+  "aliases": [
+    "N-terminal pro-BNP"
+  ],
+  "summary": "A protein fragment released when the precursor of BNP is split.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Natriuretic peptide tests",
+      "url": "https://medlineplus.gov/lab-tests/natriuretic-peptide-tests-bnp-nt-probnp/"
+    }
+  ],
+  "tests": [
+    "natriuretic-peptides"
+  ]
+}

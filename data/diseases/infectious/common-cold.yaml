@@ -1,0 +1,18 @@
+id: common-cold
+name: Common cold
+aliases:
+  - Viral upper respiratory infection
+category: Infection
+doid: DOID:10459
+summary: Several viruses can cause this upper respiratory infection. Nasal symptoms are common.
+symptoms:
+  - congestion
+  - cough
+  - sneezing
+  - sore-throat
+  - headache
+  - fever
+tests: []
+sources:
+  - common-cold
+review_status: draft

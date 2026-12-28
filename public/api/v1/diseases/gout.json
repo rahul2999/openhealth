@@ -1,0 +1,25 @@
+{
+  "id": "gout",
+  "name": "Gout",
+  "aliases": [
+    "Gouty arthritis"
+  ],
+  "summary": "Urate crystals can trigger sudden inflammation, often in the joint at the base of the big toe.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Uric acid",
+      "url": "https://medlineplus.gov/lab-tests/uric-acid-test/"
+    }
+  ],
+  "category": "Joint",
+  "doid": "DOID:13189",
+  "symptoms": [
+    "joint-pain",
+    "joint-swelling",
+    "joint-warmth"
+  ],
+  "tests": [
+    "serum-urate"
+  ]
+}
