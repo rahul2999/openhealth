@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
+  "collections": [
+    {
+      "name": "diseases",
+      "count": 4,
+      "path": "diseases.json",
+      "record": "diseases/{id}.json"
+    },
+    {
+      "name": "symptoms",
+      "count": 15,
+      "path": "symptoms.json",
+      "record": "symptoms/{id}.json"
+    },
+    {
+      "name": "tests",
+      "count": 6,
+      "path": "tests.json",
+      "record": "tests/{id}.json"
+    }
+  ],
+  "lookups": [
+    "by-symptom/{id}.json",
+    "by-test/{id}.json"
+  ]
+}

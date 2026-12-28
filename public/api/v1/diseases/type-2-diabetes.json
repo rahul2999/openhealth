@@ -1,0 +1,36 @@
+{
+  "id": "type-2-diabetes",
+  "name": "Type 2 diabetes",
+  "aliases": [
+    "T2D",
+    "Type 2 diabetes mellitus"
+  ],
+  "summary": "Blood sugar rises when the body has trouble using insulin and cannot make enough to compensate. Symptoms can be subtle or absent for years.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NIDDK • Type 2 diabetes",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+    },
+    {
+      "title": "MedlinePlus • Hemoglobin A1C",
+      "url": "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/"
+    },
+    {
+      "title": "MedlinePlus • Blood glucose",
+      "url": "https://medlineplus.gov/lab-tests/blood-glucose-test/"
+    }
+  ],
+  "category": "Metabolic",
+  "symptoms": [
+    "fatigue",
+    "thirst",
+    "frequent-urination",
+    "increased-appetite",
+    "weight-loss"
+  ],
+  "tests": [
+    "hba1c",
+    "blood-glucose"
+  ]
+}

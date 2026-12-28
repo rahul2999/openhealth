@@ -1,0 +1,24 @@
+{
+  "id": "free-t4",
+  "name": "Free thyroxine",
+  "aliases": [
+    "Free T4",
+    "FT4"
+  ],
+  "summary": "Measures circulating thyroxine that is not bound to proteins. This helps clarify what an unusual TSH result means.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Thyroxine",
+      "url": "https://medlineplus.gov/lab-tests/thyroxine-t4-test/"
+    },
+    {
+      "title": "MedlinePlus • TSH",
+      "url": "https://medlineplus.gov/lab-tests/tsh-thyroid-stimulating-hormone-test/"
+    }
+  ],
+  "diseases": [
+    "hypothyroidism",
+    "hyperthyroidism"
+  ]
+}

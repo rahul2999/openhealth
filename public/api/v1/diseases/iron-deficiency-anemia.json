@@ -1,0 +1,28 @@
+{
+  "id": "iron-deficiency-anemia",
+  "name": "Iron-deficiency anemia",
+  "aliases": [
+    "IDA",
+    "Iron deficiency anaemia"
+  ],
+  "summary": "Without enough iron, the body makes less hemoglobin, the protein that carries oxygen in red blood cells. Mild cases can go unnoticed.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NHLBI • Iron-deficiency anemia",
+      "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+    }
+  ],
+  "category": "Blood",
+  "symptoms": [
+    "fatigue",
+    "dizziness",
+    "cold-extremities",
+    "pallor",
+    "breathlessness"
+  ],
+  "tests": [
+    "cbc",
+    "ferritin"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "frequent-urination",
+  "name": "Frequent urination",
+  "aliases": [
+    "Urinary frequency"
+  ],
+  "summary": "Needing to urinate more often than usual.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NIDDK • Type 2 diabetes",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+    }
+  ],
+  "diseases": [
+    "type-2-diabetes"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "cold-extremities",
+  "name": "Cold hands and feet",
+  "aliases": [
+    "Cold extremities"
+  ],
+  "summary": "Hands or feet feel unusually cold.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NHLBI • Iron-deficiency anemia",
+      "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+    }
+  ],
+  "diseases": [
+    "iron-deficiency-anemia"
+  ]
+}

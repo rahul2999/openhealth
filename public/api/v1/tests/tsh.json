@@ -1,0 +1,20 @@
+{
+  "id": "tsh",
+  "name": "Thyroid-stimulating hormone",
+  "aliases": [
+    "TSH",
+    "Thyrotropin"
+  ],
+  "summary": "Measures the signal the pituitary sends to the thyroid. Clinicians often consider TSH alongside thyroid hormone levels to assess thyroid function.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • TSH",
+      "url": "https://medlineplus.gov/lab-tests/tsh-thyroid-stimulating-hormone-test/"
+    }
+  ],
+  "diseases": [
+    "hypothyroidism",
+    "hyperthyroidism"
+  ]
+}

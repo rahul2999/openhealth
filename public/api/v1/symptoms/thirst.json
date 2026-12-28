@@ -1,0 +1,18 @@
+{
+  "id": "thirst",
+  "name": "Increased thirst",
+  "aliases": [
+    "Polydipsia"
+  ],
+  "summary": "A stronger or more frequent urge to drink than usual.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NIDDK • Type 2 diabetes",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+    }
+  ],
+  "diseases": [
+    "type-2-diabetes"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "pallor",
+  "name": "Pale skin",
+  "aliases": [
+    "Pallor"
+  ],
+  "summary": "Skin looks lighter than its usual tone.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NHLBI • Iron-deficiency anemia",
+      "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+    }
+  ],
+  "diseases": [
+    "iron-deficiency-anemia"
+  ]
+}

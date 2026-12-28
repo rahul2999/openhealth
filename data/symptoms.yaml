@@ -1,0 +1,104 @@
+- id: fatigue
+  name: Fatigue
+  aliases: [Tiredness]
+  summary: A persistent lack of energy that can make ordinary tasks feel demanding.
+  sources: [anemia, hypo, hyper, diabetes]
+  review_status: draft
+
+- id: dizziness
+  name: Dizziness
+  aliases: [Lightheadedness]
+  summary: Feeling unsteady or as though you might faint.
+  sources: [anemia]
+  review_status: draft
+
+- id: cold-extremities
+  name: Cold hands and feet
+  aliases: [Cold extremities]
+  summary: Hands or feet feel unusually cold.
+  sources: [anemia]
+  review_status: draft
+
+- id: pallor
+  name: Pale skin
+  aliases: [Pallor]
+  summary: Skin looks lighter than its usual tone.
+  sources: [anemia]
+  review_status: draft
+
+- id: breathlessness
+  name: Shortness of breath
+  aliases: [Dyspnea, Breathlessness]
+  summary: A sensation of struggling to get enough air.
+  sources: [anemia]
+  review_status: draft
+
+- id: cold-intolerance
+  name: Cold intolerance
+  aliases: [Sensitivity to cold]
+  summary: Feeling unusually cold in temperatures others find comfortable.
+  sources: [hypo]
+  review_status: draft
+
+- id: weight-gain
+  name: Weight gain
+  aliases: [Increased weight]
+  summary: An increase in body weight over time.
+  sources: [hypo]
+  review_status: draft
+
+- id: dry-skin
+  name: Dry skin
+  aliases: [Xerosis]
+  summary: Skin feels rough or tight and may flake.
+  sources: [hypo]
+  review_status: draft
+
+- id: hair-thinning
+  name: Thinning hair
+  aliases: [Hair thinning]
+  summary: A noticeable decrease in hair density.
+  sources: [hypo]
+  review_status: draft
+
+- id: heat-intolerance
+  name: Heat intolerance
+  aliases: [Heat sensitivity]
+  summary: Feeling unusually uncomfortable in warm environments.
+  sources: [hyper]
+  review_status: draft
+
+- id: weight-loss
+  name: Unintentional weight loss
+  aliases: [Unexplained weight loss]
+  summary: Losing weight without trying to do so.
+  sources: [hyper, diabetes]
+  review_status: draft
+
+- id: increased-appetite
+  name: Increased appetite
+  aliases: [Hunger]
+  summary: Feeling hungrier than usual.
+  sources: [hyper, diabetes]
+  review_status: draft
+
+- id: tremor
+  name: Shaky hands
+  aliases: [Hand tremor]
+  summary: Involuntary trembling in one or both hands.
+  sources: [hyper]
+  review_status: draft
+
+- id: thirst
+  name: Increased thirst
+  aliases: [Polydipsia]
+  summary: A stronger or more frequent urge to drink than usual.
+  sources: [diabetes]
+  review_status: draft
+
+- id: frequent-urination
+  name: Frequent urination
+  aliases: [Urinary frequency]
+  summary: Needing to urinate more often than usual.
+  sources: [diabetes]
+  review_status: draft

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="#008372">
+<path id="p" d="M6 13h8V5a5 5 0 0 1 10 0v5a9 9 0 0 1-9 9H6a3 3 0 0 1 0-6Z"/>
+<use href="#p" transform="rotate(180 20 20)"/>
+<path d="M11 21h6v5a6 6 0 1 1-6-5ZM29 19h-6v-5a6 6 0 1 1 6 5Z" fill="#39b89b"/>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "id": "dizziness",
+  "name": "Dizziness",
+  "aliases": [
+    "Lightheadedness"
+  ],
+  "summary": "Feeling unsteady or as though you might faint.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NHLBI • Iron-deficiency anemia",
+      "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+    }
+  ],
+  "diseases": [
+    "iron-deficiency-anemia"
+  ]
+}

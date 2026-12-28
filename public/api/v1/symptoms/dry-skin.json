@@ -1,0 +1,18 @@
+{
+  "id": "dry-skin",
+  "name": "Dry skin",
+  "aliases": [
+    "Xerosis"
+  ],
+  "summary": "Skin feels rough or tight and may flake.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NIDDK • Hypothyroidism",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism"
+    }
+  ],
+  "diseases": [
+    "hypothyroidism"
+  ]
+}

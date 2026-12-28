@@ -1,0 +1,30 @@
+anemia:
+  title: NHLBI • Iron-deficiency anemia
+  url: https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia
+hypo:
+  title: NIDDK • Hypothyroidism
+  url: https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism
+diabetes:
+  title: NIDDK • Type 2 diabetes
+  url: https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes
+hyper:
+  title: NIDDK • Hyperthyroidism
+  url: https://www.niddk.nih.gov/health-information/endocrine-diseases/hyperthyroidism
+cbc:
+  title: MedlinePlus • Complete blood count
+  url: https://medlineplus.gov/lab-tests/complete-blood-count-cbc/
+ferritin:
+  title: MedlinePlus • Ferritin
+  url: https://medlineplus.gov/lab-tests/ferritin-blood-test/
+tsh:
+  title: MedlinePlus • TSH
+  url: https://medlineplus.gov/lab-tests/tsh-thyroid-stimulating-hormone-test/
+t4:
+  title: MedlinePlus • Thyroxine
+  url: https://medlineplus.gov/lab-tests/thyroxine-t4-test/
+a1c:
+  title: MedlinePlus • Hemoglobin A1C
+  url: https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/
+glucose:
+  title: MedlinePlus • Blood glucose
+  url: https://medlineplus.gov/lab-tests/blood-glucose-test/

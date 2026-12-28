@@ -1,0 +1,18 @@
+{
+  "id": "hair-thinning",
+  "name": "Thinning hair",
+  "aliases": [
+    "Hair thinning"
+  ],
+  "summary": "A noticeable decrease in hair density.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NIDDK • Hypothyroidism",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism"
+    }
+  ],
+  "diseases": [
+    "hypothyroidism"
+  ]
+}

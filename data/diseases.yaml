@@ -1,0 +1,39 @@
+- id: iron-deficiency-anemia
+  name: Iron-deficiency anemia
+  aliases: [IDA, Iron deficiency anaemia]
+  category: Blood
+  summary: Without enough iron, the body makes less hemoglobin, the protein that carries oxygen in red blood cells. Mild cases can go unnoticed.
+  symptoms: [fatigue, dizziness, cold-extremities, pallor, breathlessness]
+  tests: [cbc, ferritin]
+  sources: [anemia]
+  review_status: draft
+
+- id: hypothyroidism
+  name: Hypothyroidism
+  aliases: [Underactive thyroid]
+  category: Thyroid
+  summary: The thyroid makes too little thyroid hormone. Many body functions slow down, and changes can develop gradually over months or years.
+  symptoms: [fatigue, cold-intolerance, weight-gain, dry-skin, hair-thinning]
+  tests: [tsh, free-t4]
+  sources: [hypo, tsh, t4]
+  review_status: draft
+
+- id: hyperthyroidism
+  name: Hyperthyroidism
+  aliases: [Overactive thyroid]
+  category: Thyroid
+  summary: The thyroid releases more thyroid hormone than the body needs. This can speed up the heartbeat and change how the body uses energy.
+  symptoms: [fatigue, heat-intolerance, weight-loss, increased-appetite, tremor]
+  tests: [tsh, free-t4]
+  sources: [hyper, tsh, t4]
+  review_status: draft
+
+- id: type-2-diabetes
+  name: Type 2 diabetes
+  aliases: [T2D, Type 2 diabetes mellitus]
+  category: Metabolic
+  summary: Blood sugar rises when the body has trouble using insulin and cannot make enough to compensate. Symptoms can be subtle or absent for years.
+  symptoms: [fatigue, thirst, frequent-urination, increased-appetite, weight-loss]
+  tests: [hba1c, blood-glucose]
+  sources: [diabetes, a1c, glucose]
+  review_status: draft

@@ -1,0 +1,33 @@
+{
+  "id": "fatigue",
+  "name": "Fatigue",
+  "aliases": [
+    "Tiredness"
+  ],
+  "summary": "A persistent lack of energy that can make ordinary tasks feel demanding.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NHLBI • Iron-deficiency anemia",
+      "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+    },
+    {
+      "title": "NIDDK • Hypothyroidism",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism"
+    },
+    {
+      "title": "NIDDK • Hyperthyroidism",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hyperthyroidism"
+    },
+    {
+      "title": "NIDDK • Type 2 diabetes",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+    }
+  ],
+  "diseases": [
+    "iron-deficiency-anemia",
+    "hypothyroidism",
+    "hyperthyroidism",
+    "type-2-diabetes"
+  ]
+}

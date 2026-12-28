@@ -1,0 +1,35 @@
+{
+  "id": "hyperthyroidism",
+  "name": "Hyperthyroidism",
+  "aliases": [
+    "Overactive thyroid"
+  ],
+  "summary": "The thyroid releases more thyroid hormone than the body needs. This can speed up the heartbeat and change how the body uses energy.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NIDDK • Hyperthyroidism",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hyperthyroidism"
+    },
+    {
+      "title": "MedlinePlus • TSH",
+      "url": "https://medlineplus.gov/lab-tests/tsh-thyroid-stimulating-hormone-test/"
+    },
+    {
+      "title": "MedlinePlus • Thyroxine",
+      "url": "https://medlineplus.gov/lab-tests/thyroxine-t4-test/"
+    }
+  ],
+  "category": "Thyroid",
+  "symptoms": [
+    "fatigue",
+    "heat-intolerance",
+    "weight-loss",
+    "increased-appetite",
+    "tremor"
+  ],
+  "tests": [
+    "tsh",
+    "free-t4"
+  ]
+}

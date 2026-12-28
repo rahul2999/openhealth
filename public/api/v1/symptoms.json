@@ -1,0 +1,298 @@
+[
+  {
+    "id": "fatigue",
+    "name": "Fatigue",
+    "aliases": [
+      "Tiredness"
+    ],
+    "summary": "A persistent lack of energy that can make ordinary tasks feel demanding.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NHLBI • Iron-deficiency anemia",
+        "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+      },
+      {
+        "title": "NIDDK • Hypothyroidism",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism"
+      },
+      {
+        "title": "NIDDK • Hyperthyroidism",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hyperthyroidism"
+      },
+      {
+        "title": "NIDDK • Type 2 diabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+      }
+    ],
+    "diseases": [
+      "iron-deficiency-anemia",
+      "hypothyroidism",
+      "hyperthyroidism",
+      "type-2-diabetes"
+    ]
+  },
+  {
+    "id": "dizziness",
+    "name": "Dizziness",
+    "aliases": [
+      "Lightheadedness"
+    ],
+    "summary": "Feeling unsteady or as though you might faint.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NHLBI • Iron-deficiency anemia",
+        "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+      }
+    ],
+    "diseases": [
+      "iron-deficiency-anemia"
+    ]
+  },
+  {
+    "id": "cold-extremities",
+    "name": "Cold hands and feet",
+    "aliases": [
+      "Cold extremities"
+    ],
+    "summary": "Hands or feet feel unusually cold.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NHLBI • Iron-deficiency anemia",
+        "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+      }
+    ],
+    "diseases": [
+      "iron-deficiency-anemia"
+    ]
+  },
+  {
+    "id": "pallor",
+    "name": "Pale skin",
+    "aliases": [
+      "Pallor"
+    ],
+    "summary": "Skin looks lighter than its usual tone.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NHLBI • Iron-deficiency anemia",
+        "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+      }
+    ],
+    "diseases": [
+      "iron-deficiency-anemia"
+    ]
+  },
+  {
+    "id": "breathlessness",
+    "name": "Shortness of breath",
+    "aliases": [
+      "Dyspnea",
+      "Breathlessness"
+    ],
+    "summary": "A sensation of struggling to get enough air.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NHLBI • Iron-deficiency anemia",
+        "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+      }
+    ],
+    "diseases": [
+      "iron-deficiency-anemia"
+    ]
+  },
+  {
+    "id": "cold-intolerance",
+    "name": "Cold intolerance",
+    "aliases": [
+      "Sensitivity to cold"
+    ],
+    "summary": "Feeling unusually cold in temperatures others find comfortable.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Hypothyroidism",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism"
+      }
+    ],
+    "diseases": [
+      "hypothyroidism"
+    ]
+  },
+  {
+    "id": "weight-gain",
+    "name": "Weight gain",
+    "aliases": [
+      "Increased weight"
+    ],
+    "summary": "An increase in body weight over time.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Hypothyroidism",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism"
+      }
+    ],
+    "diseases": [
+      "hypothyroidism"
+    ]
+  },
+  {
+    "id": "dry-skin",
+    "name": "Dry skin",
+    "aliases": [
+      "Xerosis"
+    ],
+    "summary": "Skin feels rough or tight and may flake.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Hypothyroidism",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism"
+      }
+    ],
+    "diseases": [
+      "hypothyroidism"
+    ]
+  },
+  {
+    "id": "hair-thinning",
+    "name": "Thinning hair",
+    "aliases": [
+      "Hair thinning"
+    ],
+    "summary": "A noticeable decrease in hair density.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Hypothyroidism",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism"
+      }
+    ],
+    "diseases": [
+      "hypothyroidism"
+    ]
+  },
+  {
+    "id": "heat-intolerance",
+    "name": "Heat intolerance",
+    "aliases": [
+      "Heat sensitivity"
+    ],
+    "summary": "Feeling unusually uncomfortable in warm environments.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Hyperthyroidism",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hyperthyroidism"
+      }
+    ],
+    "diseases": [
+      "hyperthyroidism"
+    ]
+  },
+  {
+    "id": "weight-loss",
+    "name": "Unintentional weight loss",
+    "aliases": [
+      "Unexplained weight loss"
+    ],
+    "summary": "Losing weight without trying to do so.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Hyperthyroidism",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hyperthyroidism"
+      },
+      {
+        "title": "NIDDK • Type 2 diabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+      }
+    ],
+    "diseases": [
+      "hyperthyroidism",
+      "type-2-diabetes"
+    ]
+  },
+  {
+    "id": "increased-appetite",
+    "name": "Increased appetite",
+    "aliases": [
+      "Hunger"
+    ],
+    "summary": "Feeling hungrier than usual.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Hyperthyroidism",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hyperthyroidism"
+      },
+      {
+        "title": "NIDDK • Type 2 diabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+      }
+    ],
+    "diseases": [
+      "hyperthyroidism",
+      "type-2-diabetes"
+    ]
+  },
+  {
+    "id": "tremor",
+    "name": "Shaky hands",
+    "aliases": [
+      "Hand tremor"
+    ],
+    "summary": "Involuntary trembling in one or both hands.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Hyperthyroidism",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hyperthyroidism"
+      }
+    ],
+    "diseases": [
+      "hyperthyroidism"
+    ]
+  },
+  {
+    "id": "thirst",
+    "name": "Increased thirst",
+    "aliases": [
+      "Polydipsia"
+    ],
+    "summary": "A stronger or more frequent urge to drink than usual.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Type 2 diabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+      }
+    ],
+    "diseases": [
+      "type-2-diabetes"
+    ]
+  },
+  {
+    "id": "frequent-urination",
+    "name": "Frequent urination",
+    "aliases": [
+      "Urinary frequency"
+    ],
+    "summary": "Needing to urinate more often than usual.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Type 2 diabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+      }
+    ],
+    "diseases": [
+      "type-2-diabetes"
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "id": "hypothyroidism",
+  "name": "Hypothyroidism",
+  "aliases": [
+    "Underactive thyroid"
+  ],
+  "summary": "The thyroid makes too little thyroid hormone. Many body functions slow down, and changes can develop gradually over months or years.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NIDDK • Hypothyroidism",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism"
+    },
+    {
+      "title": "MedlinePlus • TSH",
+      "url": "https://medlineplus.gov/lab-tests/tsh-thyroid-stimulating-hormone-test/"
+    },
+    {
+      "title": "MedlinePlus • Thyroxine",
+      "url": "https://medlineplus.gov/lab-tests/thyroxine-t4-test/"
+    }
+  ],
+  "category": "Thyroid",
+  "symptoms": [
+    "fatigue",
+    "cold-intolerance",
+    "weight-gain",
+    "dry-skin",
+    "hair-thinning"
+  ],
+  "tests": [
+    "tsh",
+    "free-t4"
+  ]
+}

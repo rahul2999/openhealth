@@ -1,0 +1,10 @@
+{
+  "id": "fatigue",
+  "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
+  "diseases": [
+    "iron-deficiency-anemia",
+    "hypothyroidism",
+    "hyperthyroidism",
+    "type-2-diabetes"
+  ]
+}

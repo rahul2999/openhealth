@@ -1,0 +1,22 @@
+{
+  "id": "ferritin",
+  "name": "Ferritin",
+  "aliases": [
+    "Serum ferritin"
+  ],
+  "summary": "Measures an iron storage protein. Low ferritin can indicate depleted iron stores. Inflammation can raise ferritin and complicate interpretation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Ferritin",
+      "url": "https://medlineplus.gov/lab-tests/ferritin-blood-test/"
+    },
+    {
+      "title": "NHLBI • Iron-deficiency anemia",
+      "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+    }
+  ],
+  "diseases": [
+    "iron-deficiency-anemia"
+  ]
+}

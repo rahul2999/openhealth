@@ -1,0 +1,19 @@
+{
+  "id": "blood-glucose",
+  "name": "Blood glucose",
+  "aliases": [
+    "Blood sugar",
+    "Plasma glucose"
+  ],
+  "summary": "Measures the glucose concentration in a blood sample at one point in time. Interpretation depends in part on whether the sample was taken after fasting.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Blood glucose",
+      "url": "https://medlineplus.gov/lab-tests/blood-glucose-test/"
+    }
+  ],
+  "diseases": [
+    "type-2-diabetes"
+  ]
+}

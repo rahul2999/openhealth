@@ -1,0 +1,19 @@
+{
+  "id": "breathlessness",
+  "name": "Shortness of breath",
+  "aliases": [
+    "Dyspnea",
+    "Breathlessness"
+  ],
+  "summary": "A sensation of struggling to get enough air.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NHLBI • Iron-deficiency anemia",
+      "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+    }
+  ],
+  "diseases": [
+    "iron-deficiency-anemia"
+  ]
+}

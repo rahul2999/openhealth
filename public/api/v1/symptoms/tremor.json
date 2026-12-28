@@ -1,0 +1,18 @@
+{
+  "id": "tremor",
+  "name": "Shaky hands",
+  "aliases": [
+    "Hand tremor"
+  ],
+  "summary": "Involuntary trembling in one or both hands.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NIDDK • Hyperthyroidism",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hyperthyroidism"
+    }
+  ],
+  "diseases": [
+    "hyperthyroidism"
+  ]
+}
