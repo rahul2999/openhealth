@@ -62,7 +62,7 @@ Start with the [manifest](https://rahul2999.github.io/openhealth/api/v1/index.js
 
 ## Contribute
 
-Each [data record](data/README.md) lives in its own YAML file. Follow the [contribution guide](docs/CONTRIBUTING.md) to propose changes. Run `npm test` and commit regenerated JSON alongside edits. GitHub Actions verifies pull requests and publishes passing builds on the main branch to GitHub Pages.
+Each [data record](data/README.md) lives in its own YAML file. Follow the [contribution guide](CONTRIBUTING.md) to propose changes. Run `npm test` and commit regenerated JSON alongside edits. GitHub Actions verifies pull requests and publishes passing builds on the main branch to GitHub Pages.
 
 ## [Project guides](docs/)
 
@@ -70,4 +70,4 @@ Each [data record](data/README.md) lives in its own YAML file. Follow the [contr
 | --- | --- |
 | Design and plans | [Architecture](docs/ARCHITECTURE.md) · [Roadmap](docs/ROADMAP.md) · [Changelog](CHANGELOG.md) |
 | Using the library | [Medical limitations](docs/DISCLAIMER.md) · [Privacy](docs/PRIVACY.md) |
-| Community | [Support](docs/SUPPORT.md) · [Code of conduct](docs/CODE_OF_CONDUCT.md) · [Security](docs/SECURITY.md) |
+| Community | [Support](docs/SUPPORT.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) |

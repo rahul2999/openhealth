@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Moved project guides and policies into [docs](docs/) and added a documentation index.
+- Grouped reference guides in [docs](docs/) and kept contribution, conduct and security policies at the repository root.
 - Split conditions, symptoms, blood tests and references into individual YAML files. The v1 JSON files remain unchanged.
 - Added filename and specialty directory checks, contributor guidance and GitHub issue templates.
 

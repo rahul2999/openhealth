@@ -1,6 +1,6 @@
 # Contributing to OpenHealth
 
-Start with the [code of conduct](CODE_OF_CONDUCT.md) and [medical scope](DISCLAIMER.md). Use synthetic examples. Keep patient information, personal lab results, credentials and private correspondence out of issues, commits and screenshots.
+Start with the [code of conduct](CODE_OF_CONDUCT.md) and [medical scope](docs/DISCLAIMER.md). Use synthetic examples. Keep patient information, personal lab results, credentials and private correspondence out of issues, commits and screenshots.
 
 ## Set up
 
@@ -11,13 +11,13 @@ npm ci
 npm run dev
 ```
 
-The development server prints its local URL. Restart it after changing YAML. See [architecture](ARCHITECTURE.md) for the build sequence.
+The development server prints its local URL. Restart it after changing YAML. See [architecture](docs/ARCHITECTURE.md) for the build sequence.
 
 ## Add or correct a record
 
 1. Search names and aliases for an existing record. Keep its ID stable when correcting a label.
-2. Identify a primary guideline or authoritative health reference. Add a file to [references](../data/references/) if needed. Write an original summary and check reuse permissions for any material you include.
-3. Follow the [field guide](../data/README.md). Define links on the condition only. Cite evidence for each new link in the pull request. If a relationship is uncertain, explain the uncertainty instead of filling a field by inference.
+2. Identify a primary guideline or authoritative health reference. Add a file to [references](data/references/) if needed. Write an original summary and check reuse permissions for any material you include.
+3. Follow the [field guide](data/README.md). Define links on the condition only. Cite evidence for each new link in the pull request. If a relationship is uncertain, explain the uncertainty instead of filling a field by inference.
 4. Keep the review status set to `draft`. A successful build only verifies the data structure and relationships.
 
 ## Verify and submit

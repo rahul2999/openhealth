@@ -6,4 +6,4 @@ Opening an individual record puts its public identifier in the URL fragment. Thi
 
 **Copy AI context** places a public record, its linked records and a limitation notice on the clipboard. OpenHealth does not send this content to an AI service. Review clipboard content before sharing it elsewhere.
 
-Do not submit personal medical information to this public repository. See [security reporting](SECURITY.md) for confidential concerns.
+Do not submit personal medical information to this public repository. See [security reporting](../SECURITY.md) for confidential concerns.
