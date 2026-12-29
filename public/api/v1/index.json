@@ -1,4 +1,8 @@
 {
+  "conditions": {
+    "path": "conditions.json",
+    "count": 12481
+  },
   "clinical": {
     "path": "clinical/index.json",
     "counts": {

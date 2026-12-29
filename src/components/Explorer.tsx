@@ -239,6 +239,14 @@ export function Explorer({
                   : 'Each record lists every selected symptom.'}{' '}
                 Results are alphabetical. The tests are for reference only.
               </p>
+              {matches.length === 2 && (
+                <a
+                  className="detail-link"
+                  href={'#graph/compare/' + matches.map((d) => d.id).join('/')}
+                >
+                  Compare these conditions in the graph →
+                </a>
+              )}
               <div id="matches">
                 {matches.map((condition) => {
                   const record = library.get(condition.id)

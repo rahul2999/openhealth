@@ -7,6 +7,7 @@ Use HTTP GET under `https://rahul2999.github.io/openhealth/api/v1/`. The four pr
 | File | Contents |
 | --- | --- |
 | `index.json` | Version, notice, paths and counts |
+| `conditions.json` | The full merged Library as a `records` array, plus clinical metadata and a notice |
 | `diseases.json`, `symptoms.json`, `tests.json`, `biomarkers.json` | Arrays of complete entries |
 | `diseases/hypothyroidism.json` | Condition with symptom IDs, test IDs (possibly empty) and an optional DOID |
 | `symptoms/fatigue.json`, `tests/tsh.json` | Individual records with linked disease IDs |
@@ -28,6 +29,18 @@ console.log(notice, entries.map(entry => entry.name))
 ```
 
 YAML IDs are stable lowercase slugs. Directory IDs preserve the DOID prefix and leading zeros. The root DOID:4 is present for traversal and excluded from counts. Lookups contain no ranking. Combine lists client-side. There are no query parameters or write endpoints.
+
+## Read the full Library
+
+[conditions.json](https://rahul2999.github.io/openhealth/api/v1/conditions.json) contains 12,481 unreviewed entries, including the 42 authored profiles. The older `diseases.json` endpoint remains the authored collection. For each linked profile the slug is the stable ID and `doid` gives its Disease Ontology identifier. Other directory entries use the full DOID as the ID. Two standalone profiles omit `doid`. The root is excluded.
+
+Each entry includes names, aliases, sources and `review_status: "unreviewed"`. A summary may be absent. The `symptoms` and `tests` arrays come from authored profiles. Resolve `findings` and `measurements` through the clinical index and evidence files below. A measurement does not establish a disease-specific indication.
+
+```js
+const { records } = await read('conditions')
+const entry = records.find(row => row.doid === 'DOID:0051081')
+console.log(entry.name, entry.review_status, entry.sources, entry.findings)
+```
 
 ## Find conditions that list multiple symptoms
 

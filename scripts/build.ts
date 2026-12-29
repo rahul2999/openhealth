@@ -2,6 +2,7 @@ import { mkdirSync, rmSync, writeFileSync } from 'node:fs'
 import { loadLibrary } from './load.ts'
 import { compile, groups, notice } from './library.ts'
 
+import { conditions } from '../src/lib/conditions.ts'
 import { clinical } from './clinical.ts'
 import { ontology } from './ontology.ts'
 const data = compile(loadLibrary())
@@ -13,8 +14,26 @@ rmSync(api, { recursive: true, force: true })
 mkdirSync(api, { recursive: true })
 writeFileSync(api + 'ontology.json', JSON.stringify(directory))
 const { count, defined, release, upstream, license } = directory
+const { records: clinicalRecords, ...metadata } = await clinical(
+  directory,
+  data,
+  api,
+)
+const records = conditions(data.diseases, directory).map((d) => {
+  const reported = d.doid ? clinicalRecords[d.doid] : undefined
+  return {
+    ...d,
+    findings: reported?.findings ?? [],
+    measurements: reported?.measurements ?? [],
+  }
+})
+writeFileSync(
+  api + 'conditions.json',
+  JSON.stringify({ notice, clinical: metadata, records }),
+)
 write('index', {
-  clinical: await clinical(directory, data, api),
+  conditions: { path: 'conditions.json', count: records.length },
+  clinical: metadata,
   ontology: {
     path: 'ontology.json',
     count,

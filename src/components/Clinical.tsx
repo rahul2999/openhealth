@@ -74,7 +74,8 @@ const frequencyLabels: Record<string, string> = {
   'HP:0040283': 'Occasional',
   'HP:0040284': 'Very rare',
 }
-function Evidence({
+export function Evidence({
+  expanded = false,
   term,
   hp,
   index,
@@ -83,12 +84,14 @@ function Evidence({
   term: Term
   hp: string
   index: ClinicalIndex
+  expanded?: boolean
   file?: StudyFile
 }) {
   const studies = file?.records[term.id]?.[hp]
-  const [open, setOpen] = useState(false)
+  const [open, setOpen] = useState(expanded)
   return (
     <details
+      open={open}
       onToggle={(e) => setOpen(e.currentTarget.open)}
       className="evidence-row"
     >
@@ -145,6 +148,94 @@ function Evidence({
   )
 }
 
+export function useEvidence(id?: string) {
+  const [file, setFile] = useState<StudyFile>()
+  const [failed, fail] = useState(false)
+  useEffect(() => {
+    if (!id) return
+    let active = true
+    read<StudyFile>(evidencePath(id))
+      .then((value) => {
+        if (active) setFile(value)
+      })
+      .catch(() => {
+        if (active) fail(true)
+      })
+    return () => {
+      active = false
+    }
+  }, [id])
+  return { file, failed }
+}
+function TermExport({
+  term,
+  index,
+  file,
+  library,
+}: {
+  term: Term
+  index: ClinicalIndex
+  file?: StudyFile
+  library: Catalog
+}) {
+  const [status, report] = useState('')
+  const record = index.records[term.id]
+  const json = () =>
+    JSON.stringify(
+      {
+        notice: index.notice,
+        attribution: index.attribution,
+        sources: index.sources,
+        term,
+        review_status: 'unreviewed',
+        ...record,
+        authoredProfile: record.profile
+          ? library.get(record.profile)
+          : undefined,
+        findings: record.findings.map((h) => ({
+          id: h,
+          name: index.labels[h],
+          measurement: index.assays[h],
+          reports: file?.records[term.id]?.[h],
+        })),
+        related: [
+          ...new Set([
+            ...record.symptoms,
+            ...record.tests,
+            ...record.measurements,
+          ]),
+        ].map(library.get),
+      },
+      null,
+      2,
+    )
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(json())
+      report('Copied!')
+    } catch {
+      report('Copy unavailable. Download the JSON instead.')
+    }
+  }
+  function download() {
+    const url = URL.createObjectURL(
+      new Blob([json()], { type: 'application/json' }),
+    )
+    const el = document.createElement('a')
+    el.href = url
+    el.download = 'openhealth-' + term.id.replace(':', '-') + '.json'
+    el.click()
+    setTimeout(() => URL.revokeObjectURL(url), 1000)
+  }
+  return (
+    <div className="term-actions">
+      <button onClick={copy}>Copy AI context</button>
+      <button onClick={download}>Download JSON ↓</button>
+      <small role="status">{status}</small>
+    </div>
+  )
+}
+
 export function Clinical({
   index,
   term,
@@ -156,23 +247,10 @@ export function Clinical({
 }) {
   const record = index.records[term.id]
   const [query, search] = useState('')
-  const [file, setFile] = useState<StudyFile>()
-  const [failed, fail] = useState(false)
   const [showAll, expand] = useState(false)
-  useEffect(() => {
-    if (!record?.findings.length) return
-    let active = true
-    read<StudyFile>(evidencePath(term.id))
-      .then((value) => {
-        if (active) setFile(value)
-      })
-      .catch(() => {
-        if (active) fail(true)
-      })
-    return () => {
-      active = false
-    }
-  }, [term.id, record])
+  const { file, failed } = useEvidence(
+    record?.findings.length ? term.id : undefined,
+  )
   if (!record) return null
   const { findings, symptoms, tests, measurements, profile } = record
   const found = findings
@@ -308,6 +386,9 @@ export function Clinical({
           </a>
           <Attribution />
         </>
+      )}
+      {(!findings.length || file?.records[term.id]) && (
+        <TermExport term={term} index={index} file={file} library={library} />
       )}
     </section>
   )

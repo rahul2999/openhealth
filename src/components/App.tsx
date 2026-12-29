@@ -24,7 +24,8 @@ export default function App({
     window.addEventListener('hashchange', route)
     return () => window.removeEventListener('hashchange', route)
   }, [])
-  const [page, id] = hash.split('/')
+  const [page, ...parts] = hash.split('/')
+  const id = parts.join('/')
   const section = page === 'api' ? 'developers' : page
   useEffect(() => {
     if (!id || ['graph', 'directory'].includes(section)) window.scrollTo(0, 0)
@@ -41,7 +42,7 @@ export default function App({
           ) : section === 'developers' ? (
             <Developers library={library} termCount={termCount} />
           ) : section === 'graph' ? (
-            <Graph key={id} library={library} id={id || 'type-2-diabetes'} />
+            <Graph library={library} id={id || 'type-2-diabetes'} />
           ) : (
             <Library
               library={library}

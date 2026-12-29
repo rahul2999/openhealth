@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, useMemo } from 'react'
 import { ChevronRight, Copy, Search } from 'lucide-react'
 import {
   type Catalog,
@@ -8,6 +8,10 @@ import {
   labels,
   groups,
 } from '../lib/library'
+import { conditions } from '../lib/conditions'
+import { useDirectory, TermRecord } from './Directory'
+import { useClinical } from './Clinical'
+import { LibraryRows, type Row } from './LibraryRows'
 import { observeHelix } from '../lib/art'
 import { Icon } from './Icon'
 import { Button } from './ui/button'
@@ -81,7 +85,7 @@ function Details({
           <h2>{item.name}</h2>
           <small>{item.aliases.join(' · ')}</small>
         </div>
-        <span className="badge">Draft</span>
+        <span className="badge">Unreviewed</span>
       </div>
       <p>{item.summary}</p>
       {item.group === 'diseases' && !item.tests.length && (
@@ -154,13 +158,71 @@ export function Library({ library, page, id, exploring, termCount }: Props) {
   const [category, setCategory] = useState<Category>(
     page === 'tests' || page === 'biomarkers' ? page : 'diseases',
   )
-  const selected = id ? library.lookup.get(id) : undefined
+  const { value: directory, error } = useDirectory()
+  const { data: index, error: clinicalError } = useClinical()
+  const total = termCount + library.data.diseases.filter((d) => !d.doid).length
+  const rows = useMemo(() => {
+    const map = new Map<string, Row>()
+    const add = (row: Row) => map.set(row.id, row)
+    for (const item of library.lookup.values()) {
+      add({
+        id: item.id,
+        name: item.name,
+        group: item.group,
+        item,
+        keys: [item.name, ...item.aliases, item.id].map((s) => s.toLowerCase()),
+      })
+    }
+    if (directory)
+      for (const d of conditions(library.data.diseases, directory.data)) {
+        add({
+          id: d.id,
+          name: d.name,
+          group: 'diseases',
+          doid: d.doid,
+          item: library.lookup.get(d.id),
+          keys: [d.name, ...d.aliases, d.id, d.doid ?? ''].map((s) =>
+            s.toLowerCase(),
+          ),
+        })
+      }
+    return map
+  }, [library, directory])
+  const selected = id
+    ? rows.get(directory?.map.get(id)?.profile ?? id)
+    : undefined
   const detail = selected?.group === page ? selected : undefined
   const group = detail?.group ?? category
   const lab = group === 'tests' || group === 'biomarkers'
-  const matches = library.search(detail ? '' : query, group)
-  if (descending) matches.reverse()
+  const matches = useMemo(() => {
+    const needle = query.toLowerCase().trim()
+    const words = needle.split(/\s+/)
+    const suggestions = new Set(
+      needle ? library.search(needle, group).map((i) => i.id) : [],
+    )
+    function score(row: Row) {
+      if (!needle) return 0
+      if (row.keys.includes(needle)) return 0
+      return row.keys.some((s) => s.startsWith(needle)) ? 1 : 2
+    }
+    return [...rows.values()]
+      .filter(
+        (row) =>
+          (group === 'all' || row.group === group) &&
+          (!needle ||
+            suggestions.has(row.id) ||
+            words.every((w) => row.keys.some((k) => k.includes(w)))),
+      )
+      .sort(
+        (a, b) =>
+          score(a) - score(b) ||
+          (descending ? -1 : 1) * a.name.localeCompare(b.name, 'en'),
+      )
+  }, [rows, library, group, query, descending])
   const active = detail ?? matches[0]
+  const term = active?.doid ? directory?.map.get(active.doid) : undefined
+  const loading =
+    !directory && !error && (group === 'all' || group === 'diseases')
   useEffect(() => observeHelix(canvas.current!), [])
   useEffect(() => {
     function shortcut(event: KeyboardEvent) {
@@ -181,17 +243,12 @@ export function Library({ library, page, id, exploring, termCount }: Props) {
       setCategory('diseases')
     } else if (Object.hasOwn(labels, page)) setCategory(page as Category)
     if (detail) {
-      setQuery('')
+      if (!matches.some((m) => m.id === detail.id)) setQuery('')
       if (
         matchMedia('(max-width:840px)').matches ||
         document.querySelector('#browser')!.getBoundingClientRect().top < 0
       )
         document.querySelector('#tabs')?.scrollIntoView()
-      const row = document.querySelector<HTMLElement>('.row[aria-current=true]')
-      const list = document.querySelector<HTMLElement>('#list')
-      if (row && list)
-        list.scrollTop =
-          row.offsetTop - (list.firstElementChild as HTMLElement).offsetTop
     }
   }, [page, detail])
   function browse(next: Category, value: string) {
@@ -247,67 +304,78 @@ export function Library({ library, page, id, exploring, termCount }: Props) {
           >
             {labels[key]}
             <span>
-              {key === 'all' ? library.lookup.size : library.data[key].length}
+              {(key === 'all'
+                ? library.lookup.size - library.data.diseases.length + total
+                : key === 'diseases'
+                  ? total
+                  : library.data[key].length
+              ).toLocaleString('en-US')}
             </span>
           </button>
         ))}
       </div>
       {!lab && !detail && (
         <a className="directory-jump" href="#directory">
-          Browse {termCount.toLocaleString('en-US')} disease terms in the full
-          directory →
+          Filter by clinical coverage →
         </a>
+      )}
+      {error && (
+        <p role="alert">
+          Directory unavailable. Showing authored records only. Reload to retry.
+        </p>
+      )}
+      {clinicalError && (
+        <p role="alert">Clinical evidence unavailable. Reload to retry.</p>
       )}
       <div id="browser" className={detail ? 'open' : ''}>
         <section>
           <div id="toolbar">
             <span id="count" aria-live="polite">
-              {matches.length} {matches.length === 1 ? 'entry' : 'entries'}
+              {loading
+                ? 'Loading conditions…'
+                : matches.length.toLocaleString('en-US') +
+                  (matches.length === 1 ? ' entry' : ' entries')}
             </span>
             <button id="sort" onClick={() => setDescending(!descending)}>
               {descending ? 'Z–A ↑' : 'A–Z ↓'}
             </button>
           </div>
-          <div id="list">
-            {matches.map((item) => (
-              <a
-                className="row"
-                key={item.id}
-                href={href(item)}
-                aria-current={item === active}
-              >
-                <Icon item={item} />
-                <div>
-                  {item.name}
-                  <small>
-                    {item.group === 'diseases'
-                      ? item.category
-                      : item.group === 'biomarkers'
-                        ? 'Biomarker'
-                        : item.group === 'tests'
-                          ? item.aliases[0]
-                          : 'Symptom'}
-                  </small>
-                </div>
-                <ChevronRight size={17} />
-              </a>
-            ))}
-            {!matches.length &&
-              'No entries found. Try another name or abbreviation.'}
-          </div>
-        </section>
-        <article tabIndex={-1}>
-          {active ? (
-            <Details
-              key={active.id}
-              library={library}
-              item={active}
-              exploring={exploring}
+          {matches.length ? (
+            <LibraryRows
+              rows={matches}
+              active={active}
+              detail={!!detail}
+              index={index}
             />
           ) : (
-            'Try another name or abbreviation, or select another category.'
+            !loading && 'No entries found. Try another name or abbreviation.'
           )}
-        </article>
+        </section>
+        {term && !active?.item && directory ? (
+          <TermRecord
+            key={term.id}
+            back="#diseases"
+            library={library}
+            directory={directory}
+            term={term}
+            index={index}
+          />
+        ) : (
+          <article tabIndex={-1}>
+            {active?.item ? (
+              <Details
+                key={active.id}
+                library={library}
+                item={active.item}
+                exploring={exploring}
+              />
+            ) : loading ? (
+              'Loading conditions…'
+            ) : (
+              'Try another name or abbreviation, or select another category.'
+            )}
+          </article>
+        )}
       </div>
     </section>
   )

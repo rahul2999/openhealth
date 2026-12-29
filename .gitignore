@@ -9,3 +9,4 @@ dist/
 # Pinned upstream releases and the clinical indexes built from them
 /.clinical-cache/
 /public/api/v1/clinical/
+/public/api/v1/conditions.json

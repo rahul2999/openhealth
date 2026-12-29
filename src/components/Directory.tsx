@@ -55,7 +55,8 @@ export function useDirectory(needed = true) {
   return { value, error }
 }
 
-function Record({
+export function TermRecord({
+  back,
   term,
   library,
   directory,
@@ -63,13 +64,19 @@ function Record({
 }: {
   term: Term
   library: Catalog
+  back?: string
   directory: DirectoryData
   index?: ClinicalIndex
 }) {
   const { map, data } = directory
   return (
     <article className="term" tabIndex={-1}>
-      <span className="badge">{term.id}</span>
+      {back && (
+        <a id="back" href={back}>
+          ← Back to list
+        </a>
+      )}
+      <span className="badge">{term.id} · Unreviewed</span>
       <h2>{term.name}</h2>
       {term.aliases.length > 0 && <small>{term.aliases.join(' · ')}</small>}
       <p>
@@ -79,6 +86,9 @@ function Record({
       <div className="links jump">
         {term.profile && (
           <a href={href(library.get(term.profile))}>Open condition profile →</a>
+        )}
+        {term.id !== 'DOID:4' && (
+          <a href={'#graph/links/' + term.id}>Clinical graph →</a>
         )}
         <a href={'#graph/' + term.id}>View hierarchy in graph →</a>
       </div>
@@ -321,7 +331,7 @@ export function Directory({ library, id }: { library: Catalog; id?: string }) {
             </div>
           </section>
           {entry ? (
-            <Record
+            <TermRecord
               key={entry.id}
               library={library}
               term={entry}

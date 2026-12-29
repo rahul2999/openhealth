@@ -1,7 +1,7 @@
 import type { Catalog, Entry } from './library.ts'
 import type { Term } from './ontology.ts'
 
-export type Kind = Entry['group'] | 'parents' | 'children' | 'term'
+export type Kind = Entry['group'] | 'parents' | 'children' | 'term' | 'features'
 export type Vertex = { id: string; name: string; kind: Kind }
 export type Neighborhood = { center: Vertex; neighbors: Vertex[] }
 

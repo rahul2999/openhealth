@@ -14,8 +14,10 @@ OpenHealth produces a static website and a read-only JSON API. Both use YAML rec
 
 [MiniSearch and the explorer](../src/lib/library.ts) operate in memory. For a nonempty selection, a condition is included only if its symptom IDs contain every selected ID. The [explorer](../src/components/Explorer.tsx) lists matching conditions alphabetically and resolves their test IDs separately. Clearing the selection returns to the initial view.
 
-[Directory search](../src/components/Directory.tsx) loads the [ontology snapshot](../data/ontology/) as a separate JSON request on first use and reuses it in memory. The directory and explorer also load the clinical index on demand. Opening a term with reported findings loads one evidence file. The initial library excludes these files and Cytoscape.js.
+The [Library](../src/components/Library.tsx) and [directory](../src/components/Directory.tsx) share a cached ontology and clinical index. The [merge](../src/lib/conditions.ts) joins records only by the explicit profile mapping and keeps profiles with no DOID. Both the Library and combined API use this merge. [LibraryRows](../src/components/LibraryRows.tsx) maintains the full scroll height while drawing a window of 22 entries. Opening an imported term with findings fetches its evidence file.
 
-The [graph](../src/components/Graph.tsx) dynamically loads Cytoscape.js. It shows the local neighborhood of the selected node and at most ten links per page. [Graph relationships](../src/lib/graph.ts) come from either the profile collections or ontology parent and child IDs. A parallel list exposes the same edges without requiring a canvas interaction.
+The [graph](../src/components/Graph.tsx) loads Cytoscape.js on demand. The [clinical network](../src/lib/network.ts) indexes direct profile links, reported features and explicit symptom and assay mappings in both directions. A breadth-first search finds a shortest path in this unweighted graph. Comparisons use exact neighbor IDs. The [disease hierarchy](../src/lib/graph.ts) is separate and contributes no edges to clinical path search.
+
+The [canvas](../src/components/GraphCanvas.tsx) receives only the chosen path or a bounded neighborhood. It draws up to eight direct links per page, four for shared comparisons, and can add up to five measurement nodes. The connection list exposes link details without requiring canvas interaction. HPO evidence loads by DOID suffix when requested.
 
 See [API examples](API.md), [privacy](PRIVACY.md) and the [data guide](../data/README.md).

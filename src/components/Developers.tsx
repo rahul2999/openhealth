@@ -14,6 +14,7 @@ export function Developers({
   const [sample, setSample] = useState('diseases/type-2-diabetes')
   const examples = [
     'index',
+    'conditions',
     'clinical/index',
     'clinical/evidence/23',
     'diseases/type-2-diabetes',
@@ -50,11 +51,36 @@ console.log(data)`
         <section className="panel">
           <h2>Collections</h2>
           <div id="paths">
+            <div className="resource">
+              <a href={path('conditions')} target="_blank" rel="noopener">
+                <div>
+                  All conditions
+                  <small>
+                    {(
+                      termCount +
+                      library.data.diseases.filter((d) => !d.doid).length
+                    ).toLocaleString('en-US')}{' '}
+                    entries
+                  </small>
+                </div>
+              </a>
+              <a
+                download
+                href={path('conditions')}
+                aria-label="Download all conditions"
+              >
+                <Download size={18} />
+              </a>
+            </div>
             {[...groups, 'ontology' as const].map((key) => (
               <div className="resource" key={key}>
                 <a href={path(key)} target="_blank" rel="noopener">
                   <div>
-                    {key === 'ontology' ? 'Disease directory' : labels[key]}
+                    {key === 'ontology'
+                      ? 'Disease directory'
+                      : key === 'diseases'
+                        ? 'Authored profiles'
+                        : labels[key]}
                     <small>
                       {(key === 'ontology'
                         ? termCount

@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Merged all 12,479 non-root directory terms and two standalone profiles into a searchable, scrollable Library with a combined `conditions.json` API and individual JSON export.
+- Expanded the Cytoscape.js graph with source inspection, reported features, linked measurements, condition comparison, shortest paths, expanded canvas and PNG download.
+
 - Added coverage and gap filters for 12,479 directory terms, including 121,672 cited disease–feature associations. See [clinical evidence](docs/EVIDENCE.md).
 - Added multi-feature search, expandable references and separate links for tests that measure reported findings.
 - Expanded the YAML library to 42 profiles, 54 symptoms, 57 blood tests and 72 biomarkers.

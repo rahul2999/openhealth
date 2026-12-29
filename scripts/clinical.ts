@@ -311,6 +311,7 @@ export async function clinical(
   writeFileSync(root + 'clinical/index.json', JSON.stringify(index))
   console.log(index.counts)
   return {
+    records: index.records,
     path: 'clinical/index.json',
     counts: index.counts,
     attribution,

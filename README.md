@@ -10,6 +10,7 @@ A static web app for exploring relationships between conditions, symptoms and bl
 
 | Collection | What it contains |
 | --- | --- |
+| [Library conditions](https://rahul2999.github.io/openhealth/api/v1/conditions.json) | 12,481 searchable entries. All non-root terms plus two standalone profiles. Each linked profile appears once. |
 | [Disease directory](data/ontology/) | 12,479 terms including subtypes and broader categories. All link to their Disease Ontology record. 10,209 have a definition and citations. |
 | [Condition profiles](data/diseases/) | 42 separately authored drafts used for symptom matching. 40 have explicit directory links. |
 | [Symptoms](data/symptoms/) | 54 entries with names and aliases |
@@ -22,15 +23,24 @@ This service uses the [Human Phenotype Ontology](https://hpo.jax.org/) (2026-12-
 
 ## Try it
 
-Open the [Cytoscape.js graph](https://rahul2999.github.io/openhealth/#graph/chronic-kidney-disease), choose **Comprehensive metabolic panel**, then **Creatinine**. The connections list offers keyboard navigation and pages through larger neighborhoods. Switch to **Disease hierarchy** to view broader and narrower terms.
+In the **Health library**, scroll through the condition list, reverse the sort order, or search for a name, synonym or identifier such as `DOID:0051081`. Each imported entry displays its source and review status. Entries can lack a definition or clinical links.
+
+The Cytoscape.js knowledge graph has four views.
+
+- [Explore](https://rahul2999.github.io/openhealth/#graph/type-2-diabetes) shows symptoms and tests. **Show measurements** adds a sample of related biomarkers or assays. Follow a node to see the rest of its links. Select a line or book icon for its source.
+- [Compare](https://rahul2999.github.io/openhealth/#graph/compare/type-2-diabetes/hyperthyroidism) groups exact links into **Shared**, **A only** and **B only**. A difference may reflect incomplete documentation.
+- [Find a path](https://rahul2999.github.io/openhealth/#graph/path/type-2-diabetes/glycated-hemoglobin) traces one shortest connection and describes each step. A path is a way to browse records. It cannot establish causation or likelihood.
+- [Hierarchy](https://rahul2999.github.io/openhealth/#graph/DOID:9352) shows broader and narrower Disease Ontology terms separately.
+
+Use search to change the selected records. Drag nodes, zoom, fit the graph, expand the canvas or save the visible network as a PNG. The connections list provides keyboard access to records and link sources.
 
 Search for **tired** and open **Fatigue**. Follow **Hypothyroidism** to **Thyroid-stimulating hormone** to see which other conditions share that test. Each entry links to its sources and raw JSON.
 
-In the **Symptom explorer**, select **Fatigue** and **Increased appetite**. The current profiles include Graves disease, hyperthyroidism and both types of diabetes. Add **Increased thirst** to narrow the list. Results link to blood tests where the record documents them. Only records containing every selected symptom appear, in alphabetical order. No shared record means the combination is missing from this small dataset. It cannot rule out a condition.
+In the **Symptom explorer**, select **Fatigue** and **Increased appetite**. The current profiles include Graves disease, hyperthyroidism and both types of diabetes. Add **Increased thirst** to narrow the list. Results link to blood tests where the record documents them. Only records containing every selected symptom appear, in alphabetical order. No shared record means the combination is missing from the current dataset. It cannot rule out a condition.
 
 Try **Seizure** and **Hypotonia** from the reported features in the explorer. Open a directory match, then expand a feature to check its references. The directory also filters for missing evidence.
 
-Selections stay in memory as you open a condition or test and return. Clear them with **Clear all** or reload the page. Selections are never added to the URL or stored by the app.
+Symptom explorer selections stay in memory as you open a condition or test and return. Clear them with **Clear all** or reload the page. Selections are never added to the URL or stored by the app.
 
 The app filters data in the browser. Search text stays on the device. **Copy AI context** copies the selected public record, linked records, sources and limitations to the clipboard. It does not contact an AI service. The host receives ordinary requests for site files. Keep personal health information out of searches, issues and pull requests.
 
