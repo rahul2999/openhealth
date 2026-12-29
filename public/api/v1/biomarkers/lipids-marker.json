@@ -1,0 +1,18 @@
+{
+  "id": "lipids-marker",
+  "name": "Blood lipids",
+  "aliases": [
+    "Lipid profile"
+  ],
+  "summary": "Reported values include total cholesterol, HDL, LDL and triglycerides.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lipid panel",
+      "url": "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+    }
+  ],
+  "tests": [
+    "lipids"
+  ]
+}

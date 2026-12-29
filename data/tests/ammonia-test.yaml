@@ -1,0 +1,8 @@
+id: ammonia-test
+name: Ammonia blood test
+aliases:
+  - NH3
+summary: Measures ammonia in a blood sample. Concentrations can change when the body cannot clear nitrogen waste.
+sources:
+  - ammonia-test
+review_status: draft

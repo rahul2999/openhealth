@@ -1,0 +1,27 @@
+{
+  "id": "duchenne-muscular-dystrophy",
+  "name": "Duchenne muscular dystrophy",
+  "aliases": [
+    "DMD"
+  ],
+  "summary": "This inherited condition causes muscle weakness that worsens over time. Blood creatine kinase is one part of the evaluation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Duchenne muscular dystrophy",
+      "url": "https://medlineplus.gov/ency/article/000705.htm"
+    },
+    {
+      "title": "MedlinePlus Genetics • Duchenne and Becker muscular dystrophy",
+      "url": "https://medlineplus.gov/genetics/condition/duchenne-and-becker-muscular-dystrophy/"
+    }
+  ],
+  "category": "Neuromuscular",
+  "doid": "DOID:11723",
+  "symptoms": [
+    "muscle-weakness"
+  ],
+  "tests": [
+    "ck"
+  ]
+}

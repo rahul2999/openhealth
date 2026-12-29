@@ -1,0 +1,9 @@
+id: lactate-test
+name: Blood lactate
+aliases:
+  - Lactic acid test
+summary: Checks circulating lactate, which can accumulate when tissues cannot use oxygen normally or the
+  body clears it slowly.
+sources:
+  - lactate-test
+review_status: draft

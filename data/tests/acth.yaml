@@ -1,0 +1,9 @@
+id: acth
+name: ACTH blood test
+aliases:
+  - Plasma ACTH
+summary: Measures circulating ACTH. This is separate from a stimulation procedure that measures a
+  cortisol response.
+sources:
+  - acth
+review_status: draft

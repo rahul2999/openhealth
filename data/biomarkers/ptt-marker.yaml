@@ -1,0 +1,10 @@
+id: ptt-marker
+name: Partial thromboplastin clotting time
+aliases:
+  - PTT
+summary: An interval used to assess the activity of several clotting factors.
+sources:
+  - ptt
+review_status: draft
+tests:
+  - ptt

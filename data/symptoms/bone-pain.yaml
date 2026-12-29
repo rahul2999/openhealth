@@ -1,0 +1,8 @@
+id: bone-pain
+name: Bone pain
+aliases:
+  - Pain in bones
+summary: A deep ache felt in a bone.
+sources:
+  - primary-pth
+review_status: draft

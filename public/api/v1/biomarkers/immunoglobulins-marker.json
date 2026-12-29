@@ -1,0 +1,18 @@
+{
+  "id": "immunoglobulins-marker",
+  "name": "Immunoglobulins",
+  "aliases": [
+    "IgG, IgA and IgM"
+  ],
+  "summary": "Concentrations of immune proteins reported by antibody class.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Quantitative immunoglobulins",
+      "url": "https://medlineplus.gov/lab-tests/immunoglobulins-blood-test/"
+    }
+  ],
+  "tests": [
+    "immunoglobulins"
+  ]
+}

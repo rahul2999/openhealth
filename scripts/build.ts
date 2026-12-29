@@ -2,6 +2,7 @@ import { mkdirSync, rmSync, writeFileSync } from 'node:fs'
 import { loadLibrary } from './load.ts'
 import { compile, groups, notice } from './library.ts'
 
+import { clinical } from './clinical.ts'
 import { ontology } from './ontology.ts'
 const data = compile(loadLibrary())
 const directory = ontology(data.diseases)
@@ -13,6 +14,7 @@ mkdirSync(api, { recursive: true })
 writeFileSync(api + 'ontology.json', JSON.stringify(directory))
 const { count, defined, release, upstream, license } = directory
 write('index', {
+  clinical: await clinical(directory, data, api),
   ontology: {
     path: 'ontology.json',
     count,

@@ -8,14 +8,26 @@
     "type-2-diabetes",
     "celiac-disease",
     "rheumatoid-arthritis",
+    "systemic-lupus",
     "heart-failure",
+    "crohns-disease",
+    "ulcerative-colitis",
+    "addison-disease",
+    "graves-disease",
+    "primary-hyperparathyroidism",
+    "type-1-diabetes",
     "covid-19",
+    "hepatitis-a",
     "hepatitis-b",
+    "hepatitis-c",
     "influenza",
     "lyme-disease",
     "malaria",
     "mononucleosis",
     "pulmonary-tuberculosis",
-    "chronic-kidney-disease"
+    "hemochromatosis",
+    "chronic-kidney-disease",
+    "aat-deficiency",
+    "polymyalgia-rheumatica"
   ]
 }

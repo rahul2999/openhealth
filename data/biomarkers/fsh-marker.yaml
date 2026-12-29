@@ -1,0 +1,10 @@
+id: fsh-marker
+name: Follicle-stimulating hormone
+aliases:
+  - FSH
+summary: A blood hormone involved in ovarian follicle development and sperm production.
+sources:
+  - fsh
+review_status: draft
+tests:
+  - fsh

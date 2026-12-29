@@ -1,0 +1,8 @@
+id: crp
+name: C-reactive protein test
+aliases:
+  - CRP
+summary: Checks for inflammation. The result alone does not identify the location or cause.
+sources:
+  - crp
+review_status: draft

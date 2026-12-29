@@ -1,0 +1,20 @@
+id: systemic-lupus
+name: Systemic lupus erythematosus
+aliases:
+  - SLE
+summary: This long-term autoimmune illness may affect multiple body systems. The pattern of symptoms
+  varies between people.
+sources:
+  - lupus
+  - ana
+review_status: draft
+doid: DOID:9074
+category: Autoimmune
+symptoms:
+  - joint-pain
+  - muscle-pain
+  - fatigue
+  - headache
+  - weight-loss
+tests:
+  - ana

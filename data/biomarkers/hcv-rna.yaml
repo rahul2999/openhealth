@@ -1,0 +1,10 @@
+id: hcv-rna
+name: Hepatitis C RNA
+aliases:
+  - HCV RNA
+summary: The genetic material of hepatitis C virus.
+sources:
+  - hcv
+review_status: draft
+tests:
+  - hcv-rna-test

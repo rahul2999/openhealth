@@ -1,0 +1,9 @@
+id: ck
+name: Creatine kinase test
+aliases:
+  - CK
+summary: Measures a muscle enzyme that can rise after muscle injury. Many different conditions and
+  exercise can affect the result.
+sources:
+  - ck
+review_status: draft

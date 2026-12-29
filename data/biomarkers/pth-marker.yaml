@@ -1,0 +1,10 @@
+id: pth-marker
+name: Parathyroid hormone
+aliases:
+  - PTH
+summary: A hormone involved in controlling calcium in blood.
+sources:
+  - pth
+review_status: draft
+tests:
+  - pth

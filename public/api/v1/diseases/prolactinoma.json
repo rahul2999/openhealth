@@ -1,0 +1,28 @@
+{
+  "id": "prolactinoma",
+  "name": "Prolactinoma",
+  "aliases": [
+    "Prolactin-producing pituitary tumor"
+  ],
+  "summary": "This pituitary tumor produces excess prolactin. Larger tumors can affect nearby structures involved in vision.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NIDDK • Prolactinoma",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/prolactinoma"
+    },
+    {
+      "title": "MedlinePlus • Prolactin test",
+      "url": "https://medlineplus.gov/lab-tests/prolactin-levels/"
+    }
+  ],
+  "category": "Endocrine",
+  "doid": "DOID:5394",
+  "symptoms": [
+    "headache",
+    "vision"
+  ],
+  "tests": [
+    "prolactin-test"
+  ]
+}

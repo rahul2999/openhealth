@@ -1,0 +1,18 @@
+{
+  "id": "esr-marker",
+  "name": "Red cell sedimentation rate",
+  "aliases": [
+    "ESR"
+  ],
+  "summary": "The rate at which red cells settle in a sample over time.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Erythrocyte sedimentation rate",
+      "url": "https://medlineplus.gov/lab-tests/erythrocyte-sedimentation-rate-esr/"
+    }
+  ],
+  "tests": [
+    "esr"
+  ]
+}

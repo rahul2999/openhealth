@@ -1,0 +1,8 @@
+id: swallowing
+name: Difficulty swallowing
+aliases:
+  - Dysphagia
+summary: Difficulty moving food or drink from the mouth toward the stomach.
+sources:
+  - ceruloplasmin-test
+review_status: draft

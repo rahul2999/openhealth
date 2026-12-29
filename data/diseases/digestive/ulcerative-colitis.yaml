@@ -1,0 +1,20 @@
+id: ulcerative-colitis
+name: Ulcerative colitis
+aliases:
+  - UC
+summary: Inflammation affects the lining of the colon and rectum. Symptoms may fluctuate over time.
+sources:
+  - colitis
+  - crp
+  - esr
+review_status: draft
+doid: DOID:8577
+category: Digestive
+symptoms:
+  - loose-stools
+  - abdominal-pain
+  - fatigue
+  - constipation
+tests:
+  - crp
+  - esr

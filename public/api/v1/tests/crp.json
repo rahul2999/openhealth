@@ -1,0 +1,22 @@
+{
+  "id": "crp",
+  "name": "C-reactive protein test",
+  "aliases": [
+    "CRP"
+  ],
+  "summary": "Checks for inflammation. The result alone does not identify the location or cause.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • C-reactive protein test",
+      "url": "https://medlineplus.gov/lab-tests/c-reactive-protein-crp-test/"
+    }
+  ],
+  "diseases": [
+    "crohns-disease",
+    "ulcerative-colitis"
+  ],
+  "biomarkers": [
+    "crp-marker"
+  ]
+}

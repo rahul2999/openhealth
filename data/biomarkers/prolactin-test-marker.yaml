@@ -1,0 +1,10 @@
+id: prolactin-test-marker
+name: Prolactin
+aliases:
+  - PRL
+summary: A pituitary hormone involved in milk production.
+sources:
+  - prolactin-test
+review_status: draft
+tests:
+  - prolactin-test

@@ -1,0 +1,18 @@
+{
+  "id": "ptt-marker",
+  "name": "Partial thromboplastin clotting time",
+  "aliases": [
+    "PTT"
+  ],
+  "summary": "An interval used to assess the activity of several clotting factors.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Partial thromboplastin time",
+      "url": "https://medlineplus.gov/lab-tests/partial-thromboplastin-time-ptt-test/"
+    }
+  ],
+  "tests": [
+    "ptt"
+  ]
+}

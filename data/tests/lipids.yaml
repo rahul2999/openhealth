@@ -1,0 +1,9 @@
+id: lipids
+name: Lipid panel
+aliases:
+  - Lipid profile
+summary: Reports cholesterol fractions and triglycerides. The different fractions have distinct roles in
+  risk assessment.
+sources:
+  - lipids
+review_status: draft

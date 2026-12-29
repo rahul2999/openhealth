@@ -1,0 +1,10 @@
+id: phosphate-test-marker
+name: Phosphate
+aliases:
+  - Serum phosphorus
+summary: A mineral involved in bone structure and energy metabolism.
+sources:
+  - phosphate-test
+review_status: draft
+tests:
+  - phosphate-test

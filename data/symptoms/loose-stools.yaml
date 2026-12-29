@@ -1,0 +1,9 @@
+id: loose-stools
+name: Diarrhea
+aliases:
+  - Diarrhoea
+summary: Loose or watery stools that occur more often than usual.
+sources:
+  - crohns
+  - colitis
+review_status: draft

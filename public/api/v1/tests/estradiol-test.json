@@ -1,0 +1,19 @@
+{
+  "id": "estradiol-test",
+  "name": "Blood estradiol",
+  "aliases": [
+    "E2"
+  ],
+  "summary": "Measures the estradiol form of estrogen. Levels can vary with life stage and menstrual cycle.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Blood estradiol",
+      "url": "https://medlineplus.gov/lab-tests/estrogen-levels-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "estradiol-test-marker"
+  ]
+}

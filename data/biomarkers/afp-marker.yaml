@@ -1,0 +1,10 @@
+id: afp-marker
+name: Alpha-fetoprotein
+aliases:
+  - AFP
+summary: A protein produced in high amounts during fetal development.
+sources:
+  - afp
+review_status: draft
+tests:
+  - afp

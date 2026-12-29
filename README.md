@@ -2,7 +2,7 @@
 
 [Health library](https://rahul2999.github.io/openhealth/) · [Symptom explorer](https://rahul2999.github.io/openhealth/#explorer) · [Disease directory](https://rahul2999.github.io/openhealth/#directory) · [Graph](https://rahul2999.github.io/openhealth/#graph) · [Developers](https://rahul2999.github.io/openhealth/#developers) · [JSON manifest](https://rahul2999.github.io/openhealth/api/v1/index.json)
 
-A static web app for exploring relationships between conditions, symptoms and blood tests. YAML profiles and a pinned Disease Ontology snapshot power the website and a versioned JSON API. No database, server-side application, accounts or AI credentials are required.
+A static web app for exploring relationships between conditions, symptoms and blood tests. YAML profiles and pinned Disease Ontology, HPO and Mondo releases power the website and a versioned JSON API. No database, server-side application, accounts or AI credentials are required.
 
 **Educational drafts only.** These entries have not been clinically reviewed. The library is intentionally incomplete. Associations do not indicate likelihood, establish or exclude a diagnosis, or recommend tests. Consult a qualified professional for personal medical questions.
 
@@ -11,12 +11,14 @@ A static web app for exploring relationships between conditions, symptoms and bl
 | Collection | What it contains |
 | --- | --- |
 | [Disease directory](data/ontology/) | 12,479 terms including subtypes and broader categories. All link to their Disease Ontology record. 10,209 have a definition and citations. |
-| [Condition profiles](data/diseases/) | 26 separately authored drafts used for symptom matching. 24 have explicit directory links. |
-| [Symptoms](data/symptoms/) | 47 entries with names and aliases |
-| [Blood tests](data/tests/) | 26 tests and panels |
-| [Biomarkers](data/biomarkers/) | 41 measurements, estimates and findings |
+| [Condition profiles](data/diseases/) | 42 separately authored drafts used for symptom matching. 40 have explicit directory links. |
+| [Symptoms](data/symptoms/) | 54 entries with names and aliases |
+| [Blood tests](data/tests/) | 57 tests and panels |
+| [Biomarkers](data/biomarkers/) | 72 measurements, estimates and findings |
 
-The collections overlap. A directory term does not automatically have clinical links.
+The [clinical evidence index](docs/EVIDENCE.md) covers all 12,479 terms. **5,208** have sourced symptoms or clinical findings. **797** have both a plain-language symptom or sign and a lab connection. Only **34** have disease-specific test links. A further **1,454** have measurement links alone. Missing links remain explicit.
+
+This service uses the [Human Phenotype Ontology](https://hpo.jax.org/) (2026-12-09), including Orphanet data, and mappings from [Mondo](https://mondo.monarchinitiative.org/) (2026-12-01). See [sources and attribution](docs/EVIDENCE.md).
 
 ## Try it
 
@@ -24,7 +26,9 @@ Open the [Cytoscape.js graph](https://rahul2999.github.io/openhealth/#graph/chro
 
 Search for **tired** and open **Fatigue**. Follow **Hypothyroidism** to **Thyroid-stimulating hormone** to see which other conditions share that test. Each entry links to its sources and raw JSON.
 
-In the **Symptom explorer**, select **Fatigue** and **Increased appetite**. The current library lists both under hyperthyroidism and type 2 diabetes. Add **Increased thirst** to narrow the list. Results link to blood tests where the record documents them. Only records containing every selected symptom appear, in alphabetical order. No shared record means the combination is missing from this small dataset. It cannot rule out a condition.
+In the **Symptom explorer**, select **Fatigue** and **Increased appetite**. The current profiles include Graves disease, hyperthyroidism and both types of diabetes. Add **Increased thirst** to narrow the list. Results link to blood tests where the record documents them. Only records containing every selected symptom appear, in alphabetical order. No shared record means the combination is missing from this small dataset. It cannot rule out a condition.
+
+Try **Seizure** and **Hypotonia** from the reported features in the explorer. Open a directory match, then expand a feature to check its references. The directory also filters for missing evidence.
 
 Selections stay in memory as you open a condition or test and return. Clear them with **Clear all** or reload the page. Selections are never added to the URL or stored by the app.
 
@@ -42,7 +46,7 @@ npm test
 npm start
 ```
 
-Open http://localhost:4173/. Use `npm run dev` for live editing, restarting after YAML changes. Run `npm run build` to generate `dist/`. GitHub Actions uses the `/openhealth` base path. Adjust `astro.config.ts` for another subdirectory. The build recreates `dist/` and `public/api/v1/` from scratch.
+The first build downloads about 97 MB of pinned clinical sources into an ignored local cache. Open http://localhost:4173/. Use `npm run dev` for live editing, restarting after YAML changes. Run `npm run build` to generate `dist/`. GitHub Actions uses the `/openhealth` base path. Adjust `astro.config.ts` for another subdirectory. The build recreates `dist/` and `public/api/v1/` from scratch.
 
 ## Repository layout
 
@@ -56,13 +60,16 @@ openhealth/
 │   │   ├── endocrine/
 │   │   ├── hematology/
 │   │   ├── infectious/
+│   │   ├── metabolic/
 │   │   ├── neurological/
+│   │   ├── neuromuscular/
 │   │   ├── renal/
 │   │   ├── respiratory/
 │   │   └── rheumatology/
 │   ├── symptoms/
 │   ├── tests/
 │   ├── biomarkers/
+│   ├── clinical/         # Explicit symptom, assay and identifier mappings
 │   ├── ontology/         # Pinned CC0 release
 │   ├── risk-factors/     # Reserved
 │   └── references/

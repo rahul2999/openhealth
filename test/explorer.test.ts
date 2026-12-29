@@ -29,7 +29,9 @@ test('shared results preserve separate linked blood tests', () => {
   assert.deepEqual(
     matches.map((d) => [d.id, d.tests]),
     [
+      ['graves-disease', ['tsh', 'free-t4']],
       ['hyperthyroidism', ['tsh', 'free-t4']],
+      ['type-1-diabetes', ['blood-glucose', 'hba1c']],
       ['type-2-diabetes', ['hba1c', 'blood-glucose']],
     ],
   )
@@ -38,7 +40,7 @@ test('shared results preserve separate linked blood tests', () => {
 test('a third symptom narrows results and unrelated selections never fall back to partial matches', () => {
   assert.deepEqual(
     select('fatigue', 'increased-appetite', 'thirst').map((d) => d.id),
-    ['type-2-diabetes'],
+    ['type-1-diabetes', 'type-2-diabetes'],
   )
   assert.deepEqual(select('thirst', 'cold-intolerance'), [])
 })

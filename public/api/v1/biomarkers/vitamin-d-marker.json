@@ -1,0 +1,18 @@
+{
+  "id": "vitamin-d-marker",
+  "name": "25-hydroxyvitamin D",
+  "aliases": [
+    "25-hydroxyvitamin D"
+  ],
+  "summary": "A circulating form commonly used to assess vitamin D status.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Vitamin D blood test",
+      "url": "https://medlineplus.gov/lab-tests/vitamin-d-test/"
+    }
+  ],
+  "tests": [
+    "vitamin-d"
+  ]
+}

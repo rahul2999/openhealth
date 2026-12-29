@@ -1,0 +1,23 @@
+{
+  "id": "esr",
+  "name": "Erythrocyte sedimentation rate",
+  "aliases": [
+    "ESR"
+  ],
+  "summary": "Measures how rapidly red cells settle in a tube. Changes can accompany inflammation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Erythrocyte sedimentation rate",
+      "url": "https://medlineplus.gov/lab-tests/erythrocyte-sedimentation-rate-esr/"
+    }
+  ],
+  "diseases": [
+    "crohns-disease",
+    "ulcerative-colitis",
+    "polymyalgia-rheumatica"
+  ],
+  "biomarkers": [
+    "esr-marker"
+  ]
+}

@@ -1,0 +1,10 @@
+id: vitamin-d-marker
+name: 25-hydroxyvitamin D
+aliases:
+  - 25-hydroxyvitamin D
+summary: A circulating form commonly used to assess vitamin D status.
+sources:
+  - vitamin-d
+review_status: draft
+tests:
+  - vitamin-d

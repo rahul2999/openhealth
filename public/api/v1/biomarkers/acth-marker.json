@@ -1,0 +1,18 @@
+{
+  "id": "acth-marker",
+  "name": "Adrenocorticotropic hormone",
+  "aliases": [
+    "Plasma ACTH"
+  ],
+  "summary": "A pituitary signal that stimulates adrenal cortisol production.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • ACTH blood test",
+      "url": "https://medlineplus.gov/lab-tests/adrenocorticotropic-hormone-acth/"
+    }
+  ],
+  "tests": [
+    "acth"
+  ]
+}

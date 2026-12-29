@@ -2,7 +2,7 @@
 
 [Manifest](https://rahul2999.github.io/openhealth/api/v1/index.json) · [Interactive examples](https://rahul2999.github.io/openhealth/#api) · [Medical limitations](DISCLAIMER.md)
 
-Use HTTP GET under `https://rahul2999.github.io/openhealth/api/v1/`. The four profile collections are [committed in Git](../public/api/v1). Build with `npm run generate` to also reproduce the directory from its [pinned snapshot](../data/ontology/).
+Use HTTP GET under `https://rahul2999.github.io/openhealth/api/v1/`. The four profile collections are [committed in Git](../public/api/v1). Build with `npm run generate` to also reproduce the directory from its [pinned snapshot](../data/ontology/) and the [clinical index](EVIDENCE.md).
 
 | File | Contents |
 | --- | --- |
@@ -11,6 +11,7 @@ Use HTTP GET under `https://rahul2999.github.io/openhealth/api/v1/`. The four pr
 | `diseases/hypothyroidism.json` | Condition with symptom IDs, test IDs (possibly empty) and an optional DOID |
 | `symptoms/fatigue.json`, `tests/tsh.json` | Individual records with linked disease IDs |
 | `biomarkers/creatinine.json` | Measurement with linked tests. Test records include the reverse `biomarkers` links. |
+| `clinical/index.json`, `clinical/evidence/23.json` | Clinical coverage, reported features and source evidence by DOID |
 | `ontology.json` | Source release, attribution, counts and an array of terms with aliases, parents, children, source URL, original citations and optional definition and profile ID |
 | `by-symptom/fatigue.json`, `by-test/tsh.json` | Reverse lookups with ID, notice and disease IDs |
 
@@ -44,4 +45,31 @@ for (const condition of shared) {
 }
 ```
 
-The current example returns hyperthyroidism and type 2 diabetes. Tests remain grouped by condition. Every entry is a draft. Show the manifest's `notice` alongside results, including empty results. Record identifiers and fields are described in the [data guide](../data/README.md).
+The current example returns Graves disease, hyperthyroidism, type 1 diabetes and type 2 diabetes. Tests remain grouped by condition. Every entry is a draft. Show the manifest's `notice` alongside results, including empty results. Record identifiers and fields are described in the [data guide](../data/README.md).
+
+## Inspect clinical coverage and evidence
+
+Use `clinical/index.json` for the directory. Profile reverse lookups include only authored links. Read the [methods and limitations](EVIDENCE.md) before displaying results.
+
+- `records[doid]` always exists for a non-root term. `symptoms` and `tests` are authored IDs. When present, resolve `profile` in `diseases/{profile}.json` for the profile's sources.
+- `findings` holds HPO identifiers. Resolve them with `labels`. `symptomMap` maps some features to plain-language IDs. `assays[hp]` links a finding to a test. The deduplicated test IDs in `measurements` describe this indirect relationship only. Resolve test references in `tests/{id}.json`.
+- Evidence files use the final two digits of the DOID, padded on the left with zero. Each feature has an array of reports with a one-based line number in the pinned `sources.annotations` file. Preserve the evidence code, source disease ID, reference IDs, frequency, onset, sex and modifier. Multiple reference IDs use a semicolon delimiter.
+- Show the notice and attribution. Missing records in evidence files and empty arrays indicate data gaps. `ontology.json` may include raw `omim` cross-references, which do not by themselves establish clinical associations.
+
+Run this after defining `read` above.
+
+```js
+const index = await read('clinical/index')
+const id = 'DOID:11723'
+const record = index.records[id]
+const suffix = id.split(':')[1].slice(-2).padStart(2, '0')
+const evidence = record.findings.length
+  ? (await read('clinical/evidence/' + suffix)).records[id]
+  : {}
+console.log(index.notice, index.attribution, record.tests)
+for (const hp of record.findings) {
+  console.log(index.labels[hp], evidence[hp], index.assays[hp])
+}
+```
+
+To reproduce the explorer's directory matches, use [matchAll](../src/lib/clinical.ts). It requires every selected ID. An HPO ID matches the exact feature. A plain-language ID matches a profile symptom or an explicit feature mapping. The explorer lists authored matches separately and suppresses duplicates.

@@ -23,6 +23,13 @@
   "diseases": [
     "celiac-disease",
     "acute-pancreatitis",
-    "hepatitis-b"
+    "crohns-disease",
+    "ulcerative-colitis",
+    "addison-disease",
+    "hepatitis-a",
+    "hepatitis-b",
+    "hepatitis-c",
+    "hemochromatosis",
+    "wilson-disease"
   ]
 }

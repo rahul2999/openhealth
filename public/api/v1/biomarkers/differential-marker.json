@@ -1,0 +1,18 @@
+{
+  "id": "differential-marker",
+  "name": "White cell subsets",
+  "aliases": [
+    "Blood differential"
+  ],
+  "summary": "Counts or proportions of neutrophils, lymphocytes, eosinophils, monocytes and basophils.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • White blood cell differential",
+      "url": "https://medlineplus.gov/lab-tests/blood-differential/"
+    }
+  ],
+  "tests": [
+    "differential"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "pth-marker",
+  "name": "Parathyroid hormone",
+  "aliases": [
+    "PTH"
+  ],
+  "summary": "A hormone involved in controlling calcium in blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Parathyroid hormone test",
+      "url": "https://medlineplus.gov/lab-tests/parathyroid-hormone-pth-test/"
+    }
+  ],
+  "tests": [
+    "pth"
+  ]
+}

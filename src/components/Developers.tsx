@@ -14,6 +14,8 @@ export function Developers({
   const [sample, setSample] = useState('diseases/type-2-diabetes')
   const examples = [
     'index',
+    'clinical/index',
+    'clinical/evidence/23',
     'diseases/type-2-diabetes',
     'symptoms/fatigue',
     'tests/cmp',
@@ -69,6 +71,9 @@ console.log(data)`
             ))}
           </div>
           <div className="links">
+            <a href={path('clinical/index')} download>
+              Clinical coverage JSON ↓
+            </a>
             <a href={path('index')} target="_blank" rel="noopener">
               API manifest ↗
             </a>
@@ -114,8 +119,9 @@ console.log(data)`
           )}
           <p>
             Lookups return IDs. Resolve them in the corresponding collection.
-            Directory terms describe classifications. Only the smaller profile
-            collection includes symptom and blood test links.
+            Use clinical/index.json for directory coverage. Source reports and
+            measurement links are separate from disease-specific test
+            references.
           </p>
         </section>
       </div>

@@ -1,0 +1,10 @@
+id: hav-igm
+name: Hepatitis A IgM
+aliases:
+  - IgM anti-HAV
+summary: An early antibody response to hepatitis A virus.
+sources:
+  - hav
+review_status: draft
+tests:
+  - hav-igm-test

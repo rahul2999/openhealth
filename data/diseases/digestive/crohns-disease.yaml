@@ -1,0 +1,21 @@
+id: crohns-disease
+name: Crohn’s disease
+aliases:
+  - Crohn disease
+summary: Inflammation can affect different sections of the digestive tract. Inflammatory markers are nonspecific.
+sources:
+  - crohns
+  - crp
+  - esr
+review_status: draft
+doid: DOID:8778
+category: Digestive
+symptoms:
+  - abdominal-pain
+  - fatigue
+  - loose-stools
+  - constipation
+  - weight-loss
+tests:
+  - crp
+  - esr

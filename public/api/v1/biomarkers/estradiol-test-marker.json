@@ -1,0 +1,18 @@
+{
+  "id": "estradiol-test-marker",
+  "name": "Estradiol",
+  "aliases": [
+    "E2"
+  ],
+  "summary": "A form of estrogen measured in the circulation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Blood estradiol",
+      "url": "https://medlineplus.gov/lab-tests/estrogen-levels-test/"
+    }
+  ],
+  "tests": [
+    "estradiol-test"
+  ]
+}

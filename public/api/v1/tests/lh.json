@@ -1,0 +1,19 @@
+{
+  "id": "lh",
+  "name": "Luteinizing hormone test",
+  "aliases": [
+    "LH"
+  ],
+  "summary": "Measures a hormone involved in ovulation and testosterone production.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Luteinizing hormone test",
+      "url": "https://medlineplus.gov/lab-tests/luteinizing-hormone-lh-levels-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "lh-marker"
+  ]
+}

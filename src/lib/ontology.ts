@@ -8,6 +8,7 @@ export type Term = {
   children: string[]
   source: string
   profile?: string
+  omim?: string[]
 }
 
 export type Ontology = {

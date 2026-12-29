@@ -1,0 +1,22 @@
+id: graves-disease
+name: Graves disease
+aliases:
+  - Graves' disease
+category: Endocrine
+doid: DOID:12361
+summary: The immune system stimulates the thyroid to release too much hormone.
+  Some people also develop eye problems.
+symptoms:
+  - heat-intolerance
+  - tremor
+  - weight-loss
+  - muscle-weakness
+  - increased-appetite
+  - fast-heartbeat
+  - fatigue
+tests:
+  - tsh
+  - free-t4
+sources:
+  - graves
+review_status: draft

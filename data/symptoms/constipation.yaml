@@ -1,0 +1,10 @@
+id: constipation
+name: Constipation
+aliases:
+  - Difficulty passing stools
+summary: Bowel movements are difficult or less frequent than usual.
+sources:
+  - crohns
+  - colitis
+  - primary-pth
+review_status: draft

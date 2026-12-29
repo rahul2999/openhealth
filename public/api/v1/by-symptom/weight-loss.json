@@ -4,6 +4,12 @@
   "diseases": [
     "hyperthyroidism",
     "type-2-diabetes",
-    "pulmonary-tuberculosis"
+    "systemic-lupus",
+    "crohns-disease",
+    "addison-disease",
+    "graves-disease",
+    "type-1-diabetes",
+    "pulmonary-tuberculosis",
+    "polymyalgia-rheumatica"
   ]
 }

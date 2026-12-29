@@ -1,0 +1,10 @@
+id: acth-marker
+name: Adrenocorticotropic hormone
+aliases:
+  - Plasma ACTH
+summary: A pituitary signal that stimulates adrenal cortisol production.
+sources:
+  - acth
+review_status: draft
+tests:
+  - acth

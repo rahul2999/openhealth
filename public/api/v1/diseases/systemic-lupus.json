@@ -1,0 +1,31 @@
+{
+  "id": "systemic-lupus",
+  "name": "Systemic lupus erythematosus",
+  "aliases": [
+    "SLE"
+  ],
+  "summary": "This long-term autoimmune illness may affect multiple body systems. The pattern of symptoms varies between people.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NHS • Lupus",
+      "url": "https://www.nhs.uk/conditions/lupus/"
+    },
+    {
+      "title": "MedlinePlus • Antinuclear antibody test",
+      "url": "https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/"
+    }
+  ],
+  "category": "Autoimmune",
+  "doid": "DOID:9074",
+  "symptoms": [
+    "joint-pain",
+    "muscle-pain",
+    "fatigue",
+    "headache",
+    "weight-loss"
+  ],
+  "tests": [
+    "ana"
+  ]
+}

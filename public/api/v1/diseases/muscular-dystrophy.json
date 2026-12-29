@@ -1,0 +1,28 @@
+{
+  "id": "muscular-dystrophy",
+  "name": "Muscular dystrophy",
+  "aliases": [
+    "MD"
+  ],
+  "summary": "A group of inherited conditions causes progressive muscle weakness. The pattern varies across subtypes.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NHS • Muscular dystrophy",
+      "url": "https://www.nhs.uk/conditions/muscular-dystrophy/diagnosis/"
+    },
+    {
+      "title": "MedlinePlus • Creatine kinase test",
+      "url": "https://medlineplus.gov/lab-tests/creatine-kinase/"
+    }
+  ],
+  "category": "Neuromuscular",
+  "doid": "DOID:9884",
+  "symptoms": [
+    "muscle-weakness",
+    "muscle-pain"
+  ],
+  "tests": [
+    "ck"
+  ]
+}

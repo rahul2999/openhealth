@@ -1,0 +1,29 @@
+{
+  "id": "type-1-diabetes",
+  "name": "Type 1 diabetes",
+  "aliases": [
+    "T1D"
+  ],
+  "summary": "Loss of insulin-producing cells causes high blood glucose. Glucose and A1C tests alone cannot distinguish the type of diabetes.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NIDDK • Type 1 diabetes",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-1-diabetes"
+    }
+  ],
+  "category": "Metabolic",
+  "doid": "DOID:9744",
+  "symptoms": [
+    "fatigue",
+    "thirst",
+    "frequent-urination",
+    "increased-appetite",
+    "vision",
+    "weight-loss"
+  ],
+  "tests": [
+    "blood-glucose",
+    "hba1c"
+  ]
+}

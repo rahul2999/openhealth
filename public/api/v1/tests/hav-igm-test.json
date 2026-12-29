@@ -1,0 +1,21 @@
+{
+  "id": "hav-igm-test",
+  "name": "Hepatitis A IgM test",
+  "aliases": [
+    "IgM anti-HAV test"
+  ],
+  "summary": "Detects a class of antibodies associated with recent hepatitis A. Symptoms and timing affect interpretation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "CDC • Clinical screening and diagnosis for hepatitis A",
+      "url": "https://www.cdc.gov/hepatitis-a/hcp/diagnosis-testing/index.html"
+    }
+  ],
+  "diseases": [
+    "hepatitis-a"
+  ],
+  "biomarkers": [
+    "hav-igm"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "afp",
+  "name": "Alpha-fetoprotein test",
+  "aliases": [
+    "AFP"
+  ],
+  "summary": "Measures a protein whose interpretation depends on age, pregnancy status and the clinical setting.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Alpha-fetoprotein test",
+      "url": "https://medlineplus.gov/lab-tests/alpha-fetoprotein-afp-tumor-marker-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "afp-marker"
+  ]
+}

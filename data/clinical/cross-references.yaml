@@ -1,0 +1,180 @@
+# DO leaf term -> explicit unique MIM cross-reference. Verify the disease name in HPOA too.
+DOID:0051081: OMIM:620903  # polycystic kidney disease 8
+DOID:0051083: OMIM:620504  # developmental and epileptic encephalopathy 111
+DOID:0051084: OMIM:620537  # developmental and epileptic encephalopathy 112
+DOID:0051085: OMIM:620772  # developmental and epileptic encephalopathy 113
+DOID:0051086: OMIM:620774  # developmental and epileptic encephalopathy 114
+DOID:0051087: OMIM:620783  # developmental and epileptic encephalopathy 115
+DOID:0051088: OMIM:621304  # developmental and epileptic encephalopathy 119
+DOID:0051089: OMIM:621468  # developmental and epileptic encephalopathy 120
+DOID:0051090: OMIM:621475  # developmental and epileptic encephalopathy 121
+DOID:0051091: OMIM:621608  # developmental and epileptic encephalopathy 122
+DOID:0051092: OMIM:621591  # Damseh-Danson neurodevelopmental disorder
+DOID:0051093: OMIM:621560  # retinitis pigmentosa 102
+DOID:0051094: OMIM:621561  # retinitis pigmentosa 103
+DOID:0051095: OMIM:621562  # retinitis pigmentosa 104
+DOID:0051096: OMIM:621563  # retinitis pigmentosa 105
+DOID:0051097: OMIM:621564  # retinitis pigmentosa 106
+DOID:0051098: OMIM:621587  # retinitis pigmentosa 107
+DOID:0051101: OMIM:621637  # retinitis pigmentosa 108
+DOID:0061287: OMIM:611881  # glycogen storage disease XII
+DOID:0061288: OMIM:612932  # glycogen storage disease XIII
+DOID:0061289: OMIM:618347  # Galloway-Mowat syndrome 6
+DOID:0061290: OMIM:618348  # Galloway-Mowat syndrome 7
+DOID:0061291: OMIM:618349  # Galloway-Mowat syndrome 8
+DOID:0061292: OMIM:619603  # Galloway-Mowat syndrome 9
+DOID:0061293: OMIM:619609  # Galloway-Mowat syndrome 10
+DOID:0061296: OMIM:615397  # Meckel syndrome 11
+DOID:0061297: OMIM:616258  # Meckel syndrome 12
+DOID:0061298: OMIM:621280  # retinitis pigmentosa 100
+DOID:0061299: OMIM:621548  # retinitis pigmentosa 101
+DOID:0061316: OMIM:620276  # oocyte/zygote/embryo maturation arrest 14
+DOID:0061319: OMIM:620319  # oocyte/zygote/embryo maturation arrest 17
+DOID:0061320: OMIM:620332  # oocyte/zygote/embryo maturation arrest 18
+DOID:0061321: OMIM:620333  # oocyte/zygote/embryo maturation arrest 19
+DOID:0061322: OMIM:620383  # oocyte/zygote/embryo maturation arrest 20
+DOID:0061323: OMIM:620610  # oocyte/zygote/embryo maturation arrest 21
+DOID:0061324: OMIM:621093  # oocyte/zygote/embryo maturation arrest 22
+DOID:0061325: OMIM:621231  # oocyte/zygote/embryo maturation arrest 23
+DOID:0061326: OMIM:621232  # oocyte/zygote/embryo maturation arrest 24
+DOID:0061332: OMIM:619267  # Glanzmann thrombasthenia 2
+DOID:0061334: OMIM:621620  # oocyte/zygote/embryo maturation arrest 26
+DOID:0061335: OMIM:621713  # oocyte/zygote/embryo maturation arrest 27
+DOID:0061337: OMIM:618161  # Joubert syndrome 35
+DOID:0061338: OMIM:618763  # Joubert syndrome 36
+DOID:0061339: OMIM:621730  # oocyte/zygote/embryo maturation arrest 28
+DOID:0061340: OMIM:619185  # Joubert syndrome 37
+DOID:0061341: OMIM:619476  # Joubert syndrome 38
+DOID:0061342: OMIM:619562  # Joubert syndrome 39
+DOID:0061343: OMIM:619582  # Joubert syndrome 40
+DOID:0061344: OMIM:100300  # Adams-Oliver syndrome 1
+DOID:0061345: OMIM:614219  # Adams-Oliver syndrome 2
+DOID:0061346: OMIM:615297  # Adams-Oliver syndrome 4
+DOID:0061347: OMIM:616028  # Adams-Oliver syndrome 5
+DOID:0061348: OMIM:616589  # Adams-Oliver syndrome 6
+DOID:0061355: OMIM:225750  # Aicardi-Goutieres syndrome 1
+DOID:0061356: OMIM:610181  # Aicardi-Goutieres syndrome 2
+DOID:0061357: OMIM:610329  # Aicardi-Goutieres syndrome 3
+DOID:0061358: OMIM:610333  # Aicardi-Goutieres syndrome 4
+DOID:0061359: OMIM:612952  # Aicardi-Goutieres syndrome 5
+DOID:0061360: OMIM:615010  # Aicardi-Goutieres syndrome 6
+DOID:0061361: OMIM:615846  # Aicardi-Goutieres syndrome 7
+DOID:0061362: OMIM:619486  # Aicardi-Goutieres syndrome 8
+DOID:0061363: OMIM:619487  # Aicardi-Goutieres syndrome 9
+DOID:0061366: OMIM:619593  # cataract 49
+DOID:0061367: OMIM:620253  # cataract 50 with or without glaucoma
+DOID:0061398: OMIM:614474  # atrioventricular septal defect 5
+DOID:0061399: OMIM:620451  # combined oxidative phosphorylation deficiency 58
+DOID:0061400: OMIM:620646  # combined oxidative phosphorylation deficiency 59
+DOID:0061404: OMIM:621195  # combined oxidative phosphorylation deficiency 60
+DOID:0061409: OMIM:620072  # Diamond-Blackfan anemia 21
+DOID:0061410: OMIM:621262  # Diamond-Blackfan anemia 22
+DOID:0061420: OMIM:257980  # odontoonychodermal dysplasia
+DOID:0061421: OMIM:621224  # ectodermal dysplasia 17 with or without limb malformations
+DOID:0061435: OMIM:619209  # erythrokeratodermia variabilis et progressiva 7
+DOID:0061436: OMIM:256020  # focal segmental glomerulosclerosis 10
+DOID:0061438: OMIM:621766  # spermatogenic failure 104
+DOID:0061439: OMIM:619755  # hypogonadotropic hypogonadism 27 without anosmia
+DOID:0061440: OMIM:618841  # hypogonadotropic hypogonadism 25 with anosmia
+DOID:0061441: OMIM:619718  # hypogonadotropic hypogonadism 26 with or without anosmia
+DOID:0061442: OMIM:619141  # frontotemporal dementia and/or amyotrophic lateral sclerosis 5
+DOID:0070691: OMIM:621499  # craniosynostosis-scoliosis syndrome
+DOID:0070692: OMIM:621566  # Davis-Wells syndrome
+DOID:0070693: OMIM:621539  # Ebstein-Bezieau neurodevelopmental syndrome
+DOID:0070694: OMIM:621474  # neurodevelopmental disorder with congenital cardiac defects and variable renal and ocular abnormalities
+DOID:0070695: OMIM:621565  # Yu-Kury neurodevelopmental syndrome
+DOID:0070696: OMIM:621482  # neurodevelopmental disorder with seizures, hypotonia, and variable spasticity
+DOID:0070697: OMIM:621460  # neurodevelopmental disorder with spasticity, thin corpus callosum, and decreased brain white matter
+DOID:0070699: OMIM:621495  # STAD syndrome
+DOID:0070700: OMIM:621552  # Luo-Agrawal neurodevelopmental syndrome
+DOID:0070703: OMIM:619879  # Meckel syndrome 14
+DOID:0070709: OMIM:618428  # Popov-Chang syndrome
+DOID:0070710: OMIM:621372  # neurodevelopmental disorder with speech delay and behavioral abnormalities
+DOID:0070711: OMIM:621377  # Harel-Tora neurodevelopmental syndrome
+DOID:0070712: OMIM:621384  # developmental delay with variable cardiac and renal congenital anomalies and dysmorphic facies
+DOID:0070713: OMIM:621390  # neurodevelopmental disorder with early-onset seizures, facial dysmorphism, and behavioral abnormalities
+DOID:0070714: OMIM:621393  # neurodevelopmental disorder with structural brain abnormalities and craniofacial abnormalities
+DOID:0070715: OMIM:621421  # Ramond-Elliott neurodevelopmental syndrome
+DOID:0070717: OMIM:621402  # developmental delay with sleep apnea
+DOID:0070719: OMIM:621379  # neurocardiorenal malformation syndrome
+DOID:0070720: OMIM:621375  # immune dysregulation, neurodevelopmental defects, and colitis
+DOID:0070721: OMIM:621386  # Valence-Farazi cerebellar ataxia syndrome
+DOID:0070723: OMIM:621400  # dyschromatosis, ichthyosis, deafness, and atopic disease
+DOID:0070724: OMIM:621434  # dental radicular dysplasia
+DOID:0070725: OMIM:621001  # spermatogenic failure 96
+DOID:0070726: OMIM:621057  # spermatogenic failure 97
+DOID:0070727: OMIM:621124  # spermatogenic failure 98
+DOID:0070728: OMIM:621194  # spermatogenic failure 99
+DOID:0070729: OMIM:621209  # spermatogenic failure 100
+DOID:0070730: OMIM:621269  # spermatogenic failure 101
+DOID:0070733: OMIM:620423  # multiple mitochondrial dysfunctions syndrome 7
+DOID:0070735: OMIM:617717  # auditory neuropathy and optic atrophy
+DOID:0070736: OMIM:620887  # multiple mitochondrial dysfunctions syndrome 9B
+DOID:0070737: OMIM:620960  # multiple mitochondrial dysfunctions syndrome 10
+DOID:0070738: OMIM:617694  # Al Kaissi syndrome
+DOID:0070740: OMIM:617643  # cerebellar atrophy, developmental delay, and seizures
+DOID:0070741: OMIM:618501  # cerebellar atrophy with seizures and variable developmental delay
+DOID:0070742: OMIM:617780  # combined immunodeficiency and megaloblastic anemia with or without hyperhomocysteinemia
+DOID:0070746: OMIM:617671  # HELIX syndrome
+DOID:0070747: OMIM:617744  # immunodeficiency, developmental delay, and hypohomocysteinemia
+DOID:0070748: OMIM:617662  # joint laxity, short stature, and myopia
+DOID:0070749: OMIM:621585  # Mendez-Johnson immunoneurologic syndrome
+DOID:0070753: OMIM:617807  # neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter
+DOID:0070754: OMIM:617709  # neurodevelopmental disorder with microcephaly, ataxia, and seizures
+DOID:0070755: OMIM:617802  # neurodevelopmental disorder with microcephaly, seizures, and cortical atrophy
+DOID:0070757: OMIM:617682  # Pilarowski-Bjornsson syndrome
+DOID:0070776: OMIM:616789  # impaired intellectual development and distinctive facial features with or without cardiac defects
+DOID:0070787: OMIM:621307  # Alsahan-Harris syndrome
+DOID:0070791: OMIM:621192  # craniofaciocardiohepatic syndrome
+DOID:0070792: OMIM:621344  # Dursun-Ozgul neurodevelopmental syndrome
+DOID:0070794: OMIM:621220  # Guillouet-Gordon syndrome
+DOID:0070795: OMIM:621654  # hyposulfatemia with skeletal dysplasia
+DOID:0070797: OMIM:621233  # immunodysregulation with variable immunodeficiency and autoimmunity
+DOID:0070798: OMIM:621333  # infection-induced acute-onset axonal neuropathy
+DOID:0070799: OMIM:621644  # kyphomelic dysplasia, Itai-Ikegawa type
+DOID:0070800: OMIM:621191  # leukodystrophy and cerebellar atrophy
+DOID:0070801: OMIM:621212  # Li-Takada-Miyake syndrome
+DOID:0070802: OMIM:617557  # Gabriele-de Vries syndrome
+DOID:0070804: OMIM:621645  # lung-brain developmental disorder
+DOID:0070805: OMIM:621063  # Muggenthaler-Chowdhury-Chioza syndrome
+DOID:0070807: OMIM:621328  # neurodevelopmental disorder with achalasia, polyneuropathy, and alacrima
+DOID:0070808: OMIM:621199  # neurodevelopmental disorder with ataxia and brain abnormalities
+DOID:0070809: OMIM:621263  # neurodevelopmental disorder with behavioral, ear, and skeletal abnormalities
+DOID:0070810: OMIM:621201  # neurodevelopmental disorder with dysmorphic facies, brain anomalies, and seizures
+DOID:0070811: OMIM:621354  # neurodevelopmental disorder with growth impairment, quadriparesis, and poor or absent speech
+DOID:0070812: OMIM:621068  # neurodevelopmental disorder with hypotonia, poor growth, dysmorphic facies, and agammaglobulinemia
+DOID:0070814: OMIM:621154  # neurodevelopmental disorder with poor growth, seizures, and brain abnormalities
+DOID:0070815: OMIM:621182  # neurodevelopmental disorder with poor or absent speech, dysmorphic facies, and behavioral abnormalities
+DOID:0070816: OMIM:621102  # neurodevelopmental disorder with progressive spasticity and brain abnormalities
+DOID:0070817: OMIM:621302  # neurodevelopmental disorder with seizures and joint laxity
+DOID:0070818: OMIM:621643  # neurodevelopmental disorder with seizures, spastic tetraparesis, and vision impairment
+DOID:0070819: OMIM:621150  # neurodevelopmental disorder with thin corpus callosum, hypotonia, and absent language
+DOID:0070820: OMIM:621152  # neurodevelopmental disorder with white matter abnormalities and gait disturbance
+DOID:0070821: OMIM:621091  # ocular pterygium-digital keloid dysplasia syndrome
+DOID:0070822: OMIM:621277  # oculovertebral syndrome
+DOID:0070823: OMIM:621122  # Paul-Chao neurodevelopmental syndrome
+DOID:0070824: OMIM:621650  # spondyloepimetaphyseal dysplasia with tracheal stenosis and ectodermal dysplasia
+DOID:0070826: OMIM:621184  # Tayoun-Maawali syndrome
+DOID:0070831: OMIM:619278  # microcephaly, epilepsy, and diabetes syndrome 2
+DOID:0070832: OMIM:618730  # neurodevelopmental disorder with microcephaly, cortical malformations, and spasticity
+DOID:0070842: OMIM:621692  # developmental and epileptic encephalopathy 42B
+DOID:0070843: OMIM:620789  # aplasia cutis-enamel dysplasia syndrome
+DOID:0070845: OMIM:620908  # arterial tortuosity-bone fragility syndrome
+DOID:0070846: OMIM:620830  # auroneurodental syndrome
+DOID:0070847: OMIM:620880  # autoinflammation with arthritis and vasculitis
+DOID:0070848: OMIM:620795  # autoinflammation with episodic fever and immune dysregulation
+DOID:0070850: OMIM:620943  # brain malformation renal syndrome
+DOID:0070851: OMIM:620984  # bronchiectasis and nasal polyposis
+DOID:0070852: OMIM:621722  # camptodactyly, impaired intellectual development, and facial dysmorphism syndrome
+DOID:0070861: OMIM:615710  # Mitchell-Riley syndrome
+DOID:0070863: OMIM:620820  # El Hayek-Chahrour neurodevelopmental syndrome
+DOID:0070865: OMIM:621671  # immune dysregulation with autoimmunity, autoinflammation, and immunodeficiency
+DOID:0070866: OMIM:621021  # intellectual developmental disorder with polymicrogyria and seizures
+DOID:0070867: OMIM:620771  # Jeffries-Lakhani neurodevelopmental syndrome
+DOID:0070868: OMIM:620985  # Karayol-Borroto-Haghshenas neurodevelopmental syndrome
+DOID:0070869: OMIM:621676  # Lemire-Marshall-Drivas-Chitayat syndrome
+DOID:0070870: OMIM:620762  # macular dystrophy with or without cone dysfunction
+DOID:0081465: OMIM:621622  # neurodevelopmental disorder with spasticity, hypoplasia of the corpus callosum, and recurrent infections
+DOID:0081466: OMIM:621635  # neurodevelopmental disorder with intellectual, visual, and language impairment
+DOID:0081470: OMIM:621619  # spermatogenic failure 103
+DOID:0111504: OMIM:609265  # Li-Fraumeni syndrome 2

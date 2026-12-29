@@ -1,0 +1,10 @@
+id: muscle-weakness
+name: Muscle weakness
+aliases:
+  - Reduced muscle strength
+summary: Muscles produce less force than expected during tasks such as lifting or climbing stairs.
+sources:
+  - muscular
+  - primary-pth
+  - addison-signs
+review_status: draft

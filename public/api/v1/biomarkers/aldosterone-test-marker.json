@@ -1,0 +1,18 @@
+{
+  "id": "aldosterone-test-marker",
+  "name": "Aldosterone",
+  "aliases": [
+    "ALD"
+  ],
+  "summary": "An adrenal hormone that helps regulate sodium and potassium.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Blood aldosterone",
+      "url": "https://medlineplus.gov/lab-tests/aldosterone-test/"
+    }
+  ],
+  "tests": [
+    "aldosterone-test"
+  ]
+}

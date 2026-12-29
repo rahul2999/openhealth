@@ -1,0 +1,9 @@
+id: cortisol-test
+name: Blood cortisol
+aliases:
+  - Serum cortisol
+summary: Measures cortisol in a blood sample. Collection time matters because secretion changes
+  throughout the day.
+sources:
+  - cortisol-test
+review_status: draft

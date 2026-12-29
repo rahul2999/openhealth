@@ -1,0 +1,18 @@
+{
+  "id": "pt-inr-marker",
+  "name": "Prothrombin clotting time",
+  "aliases": [
+    "PT/INR"
+  ],
+  "summary": "The time to clot after adding a tissue factor reagent.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Prothrombin time",
+      "url": "https://medlineplus.gov/lab-tests/prothrombin-time-test-and-inr-ptinr/"
+    }
+  ],
+  "tests": [
+    "pt-inr"
+  ]
+}

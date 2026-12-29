@@ -1,0 +1,23 @@
+id: hepatitis-a
+name: Hepatitis A
+aliases:
+  - HAV infection
+category: Liver
+doid: DOID:12549
+summary: Hepatitis A virus causes an acute liver infection. Symptoms can overlap
+  with other types of hepatitis.
+symptoms:
+  - fatigue
+  - nausea
+  - jaundice
+  - loose-stools
+  - fever
+  - abdominal-pain
+  - vomiting
+  - joint-pain
+tests:
+  - hav-igm-test
+sources:
+  - hav
+  - hepatitis
+review_status: draft

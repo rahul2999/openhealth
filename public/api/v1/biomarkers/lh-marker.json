@@ -1,0 +1,18 @@
+{
+  "id": "lh-marker",
+  "name": "Luteinizing hormone",
+  "aliases": [
+    "LH"
+  ],
+  "summary": "A hormone made by the pituitary that signals the ovaries or testes.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Luteinizing hormone test",
+      "url": "https://medlineplus.gov/lab-tests/luteinizing-hormone-lh-levels-test/"
+    }
+  ],
+  "tests": [
+    "lh"
+  ]
+}

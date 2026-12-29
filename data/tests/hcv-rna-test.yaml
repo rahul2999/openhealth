@@ -1,0 +1,9 @@
+id: hcv-rna-test
+name: Hepatitis C RNA test
+aliases:
+  - HCV RNA test
+summary: Detects hepatitis C genetic material in blood to help identify a
+  current infection.
+sources:
+  - hcv
+review_status: draft

@@ -1,0 +1,18 @@
+{
+  "id": "bone-pain",
+  "name": "Bone pain",
+  "aliases": [
+    "Pain in bones"
+  ],
+  "summary": "A deep ache felt in a bone.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NIDDK • Primary hyperparathyroidism",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/primary-hyperparathyroidism"
+    }
+  ],
+  "diseases": [
+    "primary-hyperparathyroidism"
+  ]
+}

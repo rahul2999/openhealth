@@ -1,0 +1,10 @@
+id: esr-marker
+name: Red cell sedimentation rate
+aliases:
+  - ESR
+summary: The rate at which red cells settle in a sample over time.
+sources:
+  - esr
+review_status: draft
+tests:
+  - esr

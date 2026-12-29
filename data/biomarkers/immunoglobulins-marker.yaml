@@ -1,0 +1,10 @@
+id: immunoglobulins-marker
+name: Immunoglobulins
+aliases:
+  - IgG, IgA and IgM
+summary: Concentrations of immune proteins reported by antibody class.
+sources:
+  - immunoglobulins
+review_status: draft
+tests:
+  - immunoglobulins

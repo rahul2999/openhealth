@@ -1,0 +1,19 @@
+{
+  "id": "immunoglobulins",
+  "name": "Quantitative immunoglobulins",
+  "aliases": [
+    "IgG, IgA and IgM"
+  ],
+  "summary": "Measures major antibody classes separately to investigate immune function.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Quantitative immunoglobulins",
+      "url": "https://medlineplus.gov/lab-tests/immunoglobulins-blood-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "immunoglobulins-marker"
+  ]
+}

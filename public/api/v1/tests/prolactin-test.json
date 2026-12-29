@@ -1,0 +1,21 @@
+{
+  "id": "prolactin-test",
+  "name": "Prolactin test",
+  "aliases": [
+    "PRL"
+  ],
+  "summary": "Measures circulating prolactin. Pregnancy, medicines and pituitary conditions can all affect it.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Prolactin test",
+      "url": "https://medlineplus.gov/lab-tests/prolactin-levels/"
+    }
+  ],
+  "diseases": [
+    "prolactinoma"
+  ],
+  "biomarkers": [
+    "prolactin-test-marker"
+  ]
+}

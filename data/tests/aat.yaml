@@ -1,0 +1,9 @@
+id: aat
+name: Alpha-1 antitrypsin test
+aliases:
+  - AAT
+summary: Measures the amount of a protective protein. Separate genetic or protein studies may clarify the
+  cause of a low value.
+sources:
+  - aat
+review_status: draft

@@ -1,0 +1,8 @@
+id: lh
+name: Luteinizing hormone test
+aliases:
+  - LH
+summary: Measures a hormone involved in ovulation and testosterone production.
+sources:
+  - lh
+review_status: draft

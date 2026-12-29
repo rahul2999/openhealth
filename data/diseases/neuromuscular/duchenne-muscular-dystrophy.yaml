@@ -1,0 +1,15 @@
+id: duchenne-muscular-dystrophy
+name: Duchenne muscular dystrophy
+aliases:
+  - DMD
+summary: This inherited condition causes muscle weakness that worsens over time. Blood creatine kinase is one part of the evaluation.
+sources:
+  - duchenne
+  - dmd
+review_status: draft
+doid: DOID:11723
+category: Neuromuscular
+symptoms:
+  - muscle-weakness
+tests:
+  - ck

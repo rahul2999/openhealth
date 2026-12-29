@@ -1,0 +1,10 @@
+id: testosterone-test-marker
+name: Testosterone
+aliases:
+  - Serum testosterone
+summary: A sex hormone circulating in free and protein-bound forms.
+sources:
+  - testosterone-test
+review_status: draft
+tests:
+  - testosterone-test

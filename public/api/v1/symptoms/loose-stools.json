@@ -1,0 +1,25 @@
+{
+  "id": "loose-stools",
+  "name": "Diarrhea",
+  "aliases": [
+    "Diarrhoea"
+  ],
+  "summary": "Loose or watery stools that occur more often than usual.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NHS • Crohn’s disease",
+      "url": "https://www.nhs.uk/conditions/crohns-disease/"
+    },
+    {
+      "title": "NHS • Ulcerative colitis",
+      "url": "https://www.nhs.uk/conditions/ulcerative-colitis/"
+    }
+  ],
+  "diseases": [
+    "crohns-disease",
+    "ulcerative-colitis",
+    "addison-disease",
+    "hepatitis-a"
+  ]
+}

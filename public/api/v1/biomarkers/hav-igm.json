@@ -1,0 +1,18 @@
+{
+  "id": "hav-igm",
+  "name": "Hepatitis A IgM",
+  "aliases": [
+    "IgM anti-HAV"
+  ],
+  "summary": "An early antibody response to hepatitis A virus.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "CDC • Clinical screening and diagnosis for hepatitis A",
+      "url": "https://www.cdc.gov/hepatitis-a/hcp/diagnosis-testing/index.html"
+    }
+  ],
+  "tests": [
+    "hav-igm-test"
+  ]
+}

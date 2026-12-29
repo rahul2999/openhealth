@@ -1,0 +1,10 @@
+id: differential-marker
+name: White cell subsets
+aliases:
+  - Blood differential
+summary: Counts or proportions of neutrophils, lymphocytes, eosinophils, monocytes and basophils.
+sources:
+  - differential
+review_status: draft
+tests:
+  - differential

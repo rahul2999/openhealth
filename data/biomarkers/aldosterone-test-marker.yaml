@@ -1,0 +1,10 @@
+id: aldosterone-test-marker
+name: Aldosterone
+aliases:
+  - ALD
+summary: An adrenal hormone that helps regulate sodium and potassium.
+sources:
+  - aldosterone-test
+review_status: draft
+tests:
+  - aldosterone-test

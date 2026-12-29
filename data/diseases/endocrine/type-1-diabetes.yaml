@@ -1,0 +1,21 @@
+id: type-1-diabetes
+name: Type 1 diabetes
+aliases:
+  - T1D
+category: Metabolic
+doid: DOID:9744
+summary: Loss of insulin-producing cells causes high blood glucose. Glucose and
+  A1C tests alone cannot distinguish the type of diabetes.
+symptoms:
+  - fatigue
+  - thirst
+  - frequent-urination
+  - increased-appetite
+  - vision
+  - weight-loss
+tests:
+  - blood-glucose
+  - hba1c
+sources:
+  - t1d
+review_status: draft

@@ -1,0 +1,19 @@
+{
+  "id": "rbc-indices",
+  "name": "Red cell indices",
+  "aliases": [
+    "RBC indices"
+  ],
+  "summary": "Describes red cell size and hemoglobin content as part of a blood count.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Red cell indices",
+      "url": "https://medlineplus.gov/lab-tests/red-blood-cell-rbc-indices/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "rbc-indices-marker"
+  ]
+}

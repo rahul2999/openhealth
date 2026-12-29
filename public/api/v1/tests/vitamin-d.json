@@ -1,0 +1,19 @@
+{
+  "id": "vitamin-d",
+  "name": "Vitamin D blood test",
+  "aliases": [
+    "25-hydroxyvitamin D"
+  ],
+  "summary": "Most vitamin D screening assays measure the circulating 25-hydroxy form.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Vitamin D blood test",
+      "url": "https://medlineplus.gov/lab-tests/vitamin-d-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "vitamin-d-marker"
+  ]
+}

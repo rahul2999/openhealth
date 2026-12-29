@@ -1,0 +1,8 @@
+id: testosterone-test
+name: Testosterone blood test
+aliases:
+  - Serum testosterone
+summary: Measures circulating testosterone. Total and free testosterone describe different fractions.
+sources:
+  - testosterone-test
+review_status: draft

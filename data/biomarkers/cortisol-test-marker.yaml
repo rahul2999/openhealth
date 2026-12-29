@@ -1,0 +1,10 @@
+id: cortisol-test-marker
+name: Cortisol
+aliases:
+  - Serum cortisol
+summary: An adrenal hormone involved in stress responses and metabolism.
+sources:
+  - cortisol-test
+review_status: draft
+tests:
+  - cortisol-test

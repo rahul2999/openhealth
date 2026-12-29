@@ -1,0 +1,8 @@
+id: pt-inr
+name: Prothrombin time
+aliases:
+  - PT/INR
+summary: Times clot formation in plasma under defined laboratory conditions. INR standardizes certain PT results.
+sources:
+  - pt-inr
+review_status: draft

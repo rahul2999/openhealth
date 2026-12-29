@@ -48,7 +48,8 @@
       }
     ],
     "diseases": [
-      "iron-deficiency-anemia"
+      "iron-deficiency-anemia",
+      "hemochromatosis"
     ],
     "biomarkers": [
       "stored-iron"
@@ -71,7 +72,8 @@
     ],
     "diseases": [
       "hypothyroidism",
-      "hyperthyroidism"
+      "hyperthyroidism",
+      "graves-disease"
     ],
     "biomarkers": [
       "thyrotropin"
@@ -98,7 +100,8 @@
     ],
     "diseases": [
       "hypothyroidism",
-      "hyperthyroidism"
+      "hyperthyroidism",
+      "graves-disease"
     ],
     "biomarkers": [
       "thyroxine"
@@ -121,7 +124,8 @@
       }
     ],
     "diseases": [
-      "type-2-diabetes"
+      "type-2-diabetes",
+      "type-1-diabetes"
     ],
     "biomarkers": [
       "glycated-hemoglobin"
@@ -143,10 +147,108 @@
       }
     ],
     "diseases": [
-      "type-2-diabetes"
+      "type-2-diabetes",
+      "type-1-diabetes"
     ],
     "biomarkers": [
       "glucose"
+    ]
+  },
+  {
+    "id": "aat",
+    "name": "Alpha-1 antitrypsin test",
+    "aliases": [
+      "AAT"
+    ],
+    "summary": "Measures the amount of a protective protein. Separate genetic or protein studies may clarify the cause of a low value.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Alpha-1 antitrypsin test",
+        "url": "https://medlineplus.gov/lab-tests/alpha-1-antitrypsin-testing/"
+      }
+    ],
+    "diseases": [
+      "aat-deficiency"
+    ],
+    "biomarkers": [
+      "aat-marker"
+    ]
+  },
+  {
+    "id": "acth",
+    "name": "ACTH blood test",
+    "aliases": [
+      "Plasma ACTH"
+    ],
+    "summary": "Measures circulating ACTH. This is separate from a stimulation procedure that measures a cortisol response.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • ACTH blood test",
+        "url": "https://medlineplus.gov/lab-tests/adrenocorticotropic-hormone-acth/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "acth-marker"
+    ]
+  },
+  {
+    "id": "afp",
+    "name": "Alpha-fetoprotein test",
+    "aliases": [
+      "AFP"
+    ],
+    "summary": "Measures a protein whose interpretation depends on age, pregnancy status and the clinical setting.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Alpha-fetoprotein test",
+        "url": "https://medlineplus.gov/lab-tests/alpha-fetoprotein-afp-tumor-marker-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "afp-marker"
+    ]
+  },
+  {
+    "id": "aldosterone-test",
+    "name": "Blood aldosterone",
+    "aliases": [
+      "ALD"
+    ],
+    "summary": "Measures a hormone involved in salt and water balance. Position and medicines can affect the measured level.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Blood aldosterone",
+        "url": "https://medlineplus.gov/lab-tests/aldosterone-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "aldosterone-test-marker"
+    ]
+  },
+  {
+    "id": "ammonia-test",
+    "name": "Ammonia blood test",
+    "aliases": [
+      "NH3"
+    ],
+    "summary": "Measures ammonia in a blood sample. Concentrations can change when the body cannot clear nitrogen waste.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Ammonia blood test",
+        "url": "https://medlineplus.gov/lab-tests/ammonia-levels/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "ammonia-test-marker"
     ]
   },
   {
@@ -168,6 +270,27 @@
     ],
     "biomarkers": [
       "amylase"
+    ]
+  },
+  {
+    "id": "ana",
+    "name": "Antinuclear antibody test",
+    "aliases": [
+      "ANA"
+    ],
+    "summary": "Checks for antibodies directed against parts of cell nuclei. A positive result can also occur in healthy people.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Antinuclear antibody test",
+        "url": "https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/"
+      }
+    ],
+    "diseases": [
+      "systemic-lupus"
+    ],
+    "biomarkers": [
+      "ana-marker"
     ]
   },
   {
@@ -234,6 +357,49 @@
     ]
   },
   {
+    "id": "ceruloplasmin-test",
+    "name": "Ceruloplasmin test",
+    "aliases": [
+      "Serum ceruloplasmin"
+    ],
+    "summary": "Measures a copper-carrying protein. Abnormal values have multiple possible causes.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Ceruloplasmin test",
+        "url": "https://medlineplus.gov/lab-tests/ceruloplasmin-test/"
+      }
+    ],
+    "diseases": [
+      "wilson-disease"
+    ],
+    "biomarkers": [
+      "ceruloplasmin-test-marker"
+    ]
+  },
+  {
+    "id": "ck",
+    "name": "Creatine kinase test",
+    "aliases": [
+      "CK"
+    ],
+    "summary": "Measures a muscle enzyme that can rise after muscle injury. Many different conditions and exercise can affect the result.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Creatine kinase test",
+        "url": "https://medlineplus.gov/lab-tests/creatine-kinase/"
+      }
+    ],
+    "diseases": [
+      "duchenne-muscular-dystrophy",
+      "muscular-dystrophy"
+    ],
+    "biomarkers": [
+      "ck-marker"
+    ]
+  },
+  {
     "id": "cmp",
     "name": "Comprehensive metabolic panel",
     "aliases": [
@@ -265,6 +431,49 @@
       "potassium",
       "sodium",
       "total-protein"
+    ]
+  },
+  {
+    "id": "cortisol-test",
+    "name": "Blood cortisol",
+    "aliases": [
+      "Serum cortisol"
+    ],
+    "summary": "Measures cortisol in a blood sample. Collection time matters because secretion changes throughout the day.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Blood cortisol",
+        "url": "https://medlineplus.gov/lab-tests/cortisol-test/"
+      }
+    ],
+    "diseases": [
+      "addison-disease"
+    ],
+    "biomarkers": [
+      "cortisol-test-marker"
+    ]
+  },
+  {
+    "id": "crp",
+    "name": "C-reactive protein test",
+    "aliases": [
+      "CRP"
+    ],
+    "summary": "Checks for inflammation. The result alone does not identify the location or cause.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • C-reactive protein test",
+        "url": "https://medlineplus.gov/lab-tests/c-reactive-protein-crp-test/"
+      }
+    ],
+    "diseases": [
+      "crohns-disease",
+      "ulcerative-colitis"
+    ],
+    "biomarkers": [
+      "crp-marker"
     ]
   },
   {
@@ -311,6 +520,25 @@
     ]
   },
   {
+    "id": "differential",
+    "name": "White blood cell differential",
+    "aliases": [
+      "Blood differential"
+    ],
+    "summary": "Reports the distribution of white blood cell types. Absolute counts and percentages have different meanings.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • White blood cell differential",
+        "url": "https://medlineplus.gov/lab-tests/blood-differential/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "differential-marker"
+    ]
+  },
+  {
     "id": "ebv-antibodies",
     "name": "Epstein-Barr virus antibodies",
     "aliases": [
@@ -329,6 +557,130 @@
     ],
     "biomarkers": [
       "ebv-antibody"
+    ]
+  },
+  {
+    "id": "esr",
+    "name": "Erythrocyte sedimentation rate",
+    "aliases": [
+      "ESR"
+    ],
+    "summary": "Measures how rapidly red cells settle in a tube. Changes can accompany inflammation.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Erythrocyte sedimentation rate",
+        "url": "https://medlineplus.gov/lab-tests/erythrocyte-sedimentation-rate-esr/"
+      }
+    ],
+    "diseases": [
+      "crohns-disease",
+      "ulcerative-colitis",
+      "polymyalgia-rheumatica"
+    ],
+    "biomarkers": [
+      "esr-marker"
+    ]
+  },
+  {
+    "id": "estradiol-test",
+    "name": "Blood estradiol",
+    "aliases": [
+      "E2"
+    ],
+    "summary": "Measures the estradiol form of estrogen. Levels can vary with life stage and menstrual cycle.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Blood estradiol",
+        "url": "https://medlineplus.gov/lab-tests/estrogen-levels-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "estradiol-test-marker"
+    ]
+  },
+  {
+    "id": "fsh",
+    "name": "Follicle-stimulating hormone test",
+    "aliases": [
+      "FSH"
+    ],
+    "summary": "Measures a pituitary hormone involved in reproductive function. Its interpretation depends on age and reproductive context.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Follicle-stimulating hormone test",
+        "url": "https://medlineplus.gov/lab-tests/follicle-stimulating-hormone-fsh-levels-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "fsh-marker"
+    ]
+  },
+  {
+    "id": "hav-igm-test",
+    "name": "Hepatitis A IgM test",
+    "aliases": [
+      "IgM anti-HAV test"
+    ],
+    "summary": "Detects a class of antibodies associated with recent hepatitis A. Symptoms and timing affect interpretation.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "CDC • Clinical screening and diagnosis for hepatitis A",
+        "url": "https://www.cdc.gov/hepatitis-a/hcp/diagnosis-testing/index.html"
+      }
+    ],
+    "diseases": [
+      "hepatitis-a"
+    ],
+    "biomarkers": [
+      "hav-igm"
+    ]
+  },
+  {
+    "id": "hcv-antibody-test",
+    "name": "Hepatitis C antibody test",
+    "aliases": [
+      "Anti-HCV test"
+    ],
+    "summary": "Checks for antibodies after exposure to hepatitis C. A reactive result can reflect a past or current infection.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "CDC • Clinical screening and diagnosis for hepatitis C",
+        "url": "https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html"
+      }
+    ],
+    "diseases": [
+      "hepatitis-c"
+    ],
+    "biomarkers": [
+      "hcv-antibody"
+    ]
+  },
+  {
+    "id": "hcv-rna-test",
+    "name": "Hepatitis C RNA test",
+    "aliases": [
+      "HCV RNA test"
+    ],
+    "summary": "Detects hepatitis C genetic material in blood to help identify a current infection.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "CDC • Clinical screening and diagnosis for hepatitis C",
+        "url": "https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html"
+      }
+    ],
+    "diseases": [
+      "hepatitis-c"
+    ],
+    "biomarkers": [
+      "hcv-rna"
     ]
   },
   {
@@ -374,6 +726,25 @@
     ]
   },
   {
+    "id": "immunoglobulins",
+    "name": "Quantitative immunoglobulins",
+    "aliases": [
+      "IgG, IgA and IgM"
+    ],
+    "summary": "Measures major antibody classes separately to investigate immune function.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Quantitative immunoglobulins",
+        "url": "https://medlineplus.gov/lab-tests/immunoglobulins-blood-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "immunoglobulins-marker"
+    ]
+  },
+  {
     "id": "iron-panel",
     "name": "Iron studies",
     "aliases": [
@@ -388,7 +759,8 @@
       }
     ],
     "diseases": [
-      "iron-deficiency-anemia"
+      "iron-deficiency-anemia",
+      "hemochromatosis"
     ],
     "biomarkers": [
       "serum-iron"
@@ -417,6 +789,63 @@
     ]
   },
   {
+    "id": "lactate-test",
+    "name": "Blood lactate",
+    "aliases": [
+      "Lactic acid test"
+    ],
+    "summary": "Checks circulating lactate, which can accumulate when tissues cannot use oxygen normally or the body clears it slowly.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Blood lactate",
+        "url": "https://medlineplus.gov/lab-tests/lactic-acid-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "lactate-test-marker"
+    ]
+  },
+  {
+    "id": "ldh",
+    "name": "Lactate dehydrogenase test",
+    "aliases": [
+      "LDH"
+    ],
+    "summary": "Measures an enzyme found in many tissues. Several different types of tissue damage can raise it.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lactate dehydrogenase test",
+        "url": "https://medlineplus.gov/lab-tests/lactate-dehydrogenase-ldh-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "ldh-marker"
+    ]
+  },
+  {
+    "id": "lh",
+    "name": "Luteinizing hormone test",
+    "aliases": [
+      "LH"
+    ],
+    "summary": "Measures a hormone involved in ovulation and testosterone production.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Luteinizing hormone test",
+        "url": "https://medlineplus.gov/lab-tests/luteinizing-hormone-lh-levels-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "lh-marker"
+    ]
+  },
+  {
     "id": "lipase-test",
     "name": "Lipase blood test",
     "aliases": [
@@ -438,6 +867,25 @@
     ]
   },
   {
+    "id": "lipids",
+    "name": "Lipid panel",
+    "aliases": [
+      "Lipid profile"
+    ],
+    "summary": "Reports cholesterol fractions and triglycerides. The different fractions have distinct roles in risk assessment.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lipid panel",
+        "url": "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "lipids-marker"
+    ]
+  },
+  {
     "id": "lyme-serology",
     "name": "Lyme antibody testing",
     "aliases": [
@@ -456,6 +904,25 @@
     ],
     "biomarkers": [
       "borrelia-antibodies"
+    ]
+  },
+  {
+    "id": "magnesium-test",
+    "name": "Magnesium blood test",
+    "aliases": [
+      "Serum magnesium"
+    ],
+    "summary": "Checks magnesium circulating in blood. Blood levels reflect only part of the magnesium in the body.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Magnesium blood test",
+        "url": "https://medlineplus.gov/lab-tests/magnesium-blood-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "magnesium-test-marker"
     ]
   },
   {
@@ -502,6 +969,25 @@
     ]
   },
   {
+    "id": "phosphate-test",
+    "name": "Blood phosphate",
+    "aliases": [
+      "Serum phosphorus"
+    ],
+    "summary": "Checks circulating phosphate, often interpreted with calcium and kidney function.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Blood phosphate",
+        "url": "https://medlineplus.gov/lab-tests/phosphate-in-blood-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "phosphate-test-marker"
+    ]
+  },
+  {
     "id": "procalcitonin-test",
     "name": "Procalcitonin test",
     "aliases": [
@@ -520,6 +1006,105 @@
     ],
     "biomarkers": [
       "procalcitonin"
+    ]
+  },
+  {
+    "id": "prolactin-test",
+    "name": "Prolactin test",
+    "aliases": [
+      "PRL"
+    ],
+    "summary": "Measures circulating prolactin. Pregnancy, medicines and pituitary conditions can all affect it.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Prolactin test",
+        "url": "https://medlineplus.gov/lab-tests/prolactin-levels/"
+      }
+    ],
+    "diseases": [
+      "prolactinoma"
+    ],
+    "biomarkers": [
+      "prolactin-test-marker"
+    ]
+  },
+  {
+    "id": "pt-inr",
+    "name": "Prothrombin time",
+    "aliases": [
+      "PT/INR"
+    ],
+    "summary": "Times clot formation in plasma under defined laboratory conditions. INR standardizes certain PT results.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Prothrombin time",
+        "url": "https://medlineplus.gov/lab-tests/prothrombin-time-test-and-inr-ptinr/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "pt-inr-marker"
+    ]
+  },
+  {
+    "id": "pth",
+    "name": "Parathyroid hormone test",
+    "aliases": [
+      "PTH"
+    ],
+    "summary": "Measures parathyroid hormone, often considered alongside the calcium result.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Parathyroid hormone test",
+        "url": "https://medlineplus.gov/lab-tests/parathyroid-hormone-pth-test/"
+      }
+    ],
+    "diseases": [
+      "primary-hyperparathyroidism"
+    ],
+    "biomarkers": [
+      "pth-marker"
+    ]
+  },
+  {
+    "id": "ptt",
+    "name": "Partial thromboplastin time",
+    "aliases": [
+      "PTT"
+    ],
+    "summary": "Measures clotting time using a different activation pathway from prothrombin time.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Partial thromboplastin time",
+        "url": "https://medlineplus.gov/lab-tests/partial-thromboplastin-time-ptt-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "ptt-marker"
+    ]
+  },
+  {
+    "id": "rbc-indices",
+    "name": "Red cell indices",
+    "aliases": [
+      "RBC indices"
+    ],
+    "summary": "Describes red cell size and hemoglobin content as part of a blood count.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Red cell indices",
+        "url": "https://medlineplus.gov/lab-tests/red-blood-cell-rbc-indices/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "rbc-indices-marker"
     ]
   },
   {
@@ -583,6 +1168,44 @@
     ],
     "biomarkers": [
       "uric-acid"
+    ]
+  },
+  {
+    "id": "testosterone-test",
+    "name": "Testosterone blood test",
+    "aliases": [
+      "Serum testosterone"
+    ],
+    "summary": "Measures circulating testosterone. Total and free testosterone describe different fractions.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Testosterone blood test",
+        "url": "https://medlineplus.gov/lab-tests/testosterone-levels-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "testosterone-test-marker"
+    ]
+  },
+  {
+    "id": "vitamin-d",
+    "name": "Vitamin D blood test",
+    "aliases": [
+      "25-hydroxyvitamin D"
+    ],
+    "summary": "Most vitamin D screening assays measure the circulating 25-hydroxy form.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Vitamin D blood test",
+        "url": "https://medlineplus.gov/lab-tests/vitamin-d-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "vitamin-d-marker"
     ]
   }
 ]

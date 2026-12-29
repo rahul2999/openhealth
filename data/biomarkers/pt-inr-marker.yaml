@@ -1,0 +1,10 @@
+id: pt-inr-marker
+name: Prothrombin clotting time
+aliases:
+  - PT/INR
+summary: The time to clot after adding a tissue factor reagent.
+sources:
+  - pt-inr
+review_status: draft
+tests:
+  - pt-inr

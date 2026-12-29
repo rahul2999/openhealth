@@ -1,0 +1,34 @@
+{
+  "id": "hepatitis-c",
+  "name": "Hepatitis C",
+  "aliases": [
+    "HCV infection"
+  ],
+  "summary": "This viral infection can persist in the liver for years without symptoms. Antibodies alone cannot identify current infection.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "CDC • Clinical screening and diagnosis for hepatitis C",
+      "url": "https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html"
+    },
+    {
+      "title": "MedlinePlus • Hepatitis testing",
+      "url": "https://medlineplus.gov/lab-tests/hepatitis-panel/"
+    }
+  ],
+  "category": "Liver",
+  "doid": "DOID:1883",
+  "symptoms": [
+    "fatigue",
+    "nausea",
+    "jaundice",
+    "fever",
+    "abdominal-pain",
+    "vomiting",
+    "joint-pain"
+  ],
+  "tests": [
+    "hcv-antibody-test",
+    "hcv-rna-test"
+  ]
+}

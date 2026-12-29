@@ -1,0 +1,30 @@
+{
+  "id": "graves-disease",
+  "name": "Graves disease",
+  "aliases": [
+    "Graves' disease"
+  ],
+  "summary": "The immune system stimulates the thyroid to release too much hormone. Some people also develop eye problems.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Graves disease",
+      "url": "https://medlineplus.gov/ency/article/000358.htm"
+    }
+  ],
+  "category": "Endocrine",
+  "doid": "DOID:12361",
+  "symptoms": [
+    "heat-intolerance",
+    "tremor",
+    "weight-loss",
+    "muscle-weakness",
+    "increased-appetite",
+    "fast-heartbeat",
+    "fatigue"
+  ],
+  "tests": [
+    "tsh",
+    "free-t4"
+  ]
+}

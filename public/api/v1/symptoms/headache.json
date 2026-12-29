@@ -30,6 +30,8 @@
   ],
   "diseases": [
     "celiac-disease",
+    "systemic-lupus",
+    "prolactinoma",
     "common-cold",
     "covid-19",
     "dengue",

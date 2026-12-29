@@ -1,0 +1,23 @@
+id: hepatitis-c
+name: Hepatitis C
+aliases:
+  - HCV infection
+category: Liver
+doid: DOID:1883
+summary: This viral infection can persist in the liver for years without
+  symptoms. Antibodies alone cannot identify current infection.
+symptoms:
+  - fatigue
+  - nausea
+  - jaundice
+  - fever
+  - abdominal-pain
+  - vomiting
+  - joint-pain
+tests:
+  - hcv-antibody-test
+  - hcv-rna-test
+sources:
+  - hcv
+  - hepatitis
+review_status: draft

@@ -1,0 +1,19 @@
+{
+  "id": "vision",
+  "name": "Vision problems",
+  "aliases": [
+    "Visual impairment"
+  ],
+  "summary": "Reduced ability to see clearly or use part of the visual field.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NIDDK • Prolactinoma",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/prolactinoma"
+    }
+  ],
+  "diseases": [
+    "prolactinoma",
+    "type-1-diabetes"
+  ]
+}

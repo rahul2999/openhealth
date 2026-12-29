@@ -1,0 +1,8 @@
+id: estradiol-test
+name: Blood estradiol
+aliases:
+  - E2
+summary: Measures the estradiol form of estrogen. Levels can vary with life stage and menstrual cycle.
+sources:
+  - estradiol-test
+review_status: draft

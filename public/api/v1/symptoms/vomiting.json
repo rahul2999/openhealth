@@ -19,6 +19,9 @@
   "diseases": [
     "myocardial-infarction",
     "acute-pancreatitis",
+    "hepatitis-a",
+    "hepatitis-c",
+    "wilson-disease",
     "migraine"
   ]
 }

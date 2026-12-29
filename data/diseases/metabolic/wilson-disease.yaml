@@ -1,0 +1,20 @@
+id: wilson-disease
+name: Wilson disease
+aliases:
+  - Wilson’s disease
+summary: Copper accumulation can affect the liver, nervous system and other organs. Assessment involves
+  more than a single copper-related measurement.
+sources:
+  - ceruloplasmin-test
+review_status: draft
+doid: DOID:893
+category: Metabolic
+symptoms:
+  - abdominal-pain
+  - nausea
+  - vomiting
+  - jaundice
+  - muscle-stiffness
+  - swallowing
+tests:
+  - ceruloplasmin-test

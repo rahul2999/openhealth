@@ -38,7 +38,8 @@ export function compile(raw: unknown) {
       }
     }
     for (const item of entries) {
-      if (!item.diseases.length) throw Error('Unlinked record ' + item.id)
+      if (group === 'symptoms' && !item.diseases.length)
+        throw Error('Unlinked record ' + item.id)
     }
     return entries
   }

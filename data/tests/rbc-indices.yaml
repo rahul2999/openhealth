@@ -1,0 +1,8 @@
+id: rbc-indices
+name: Red cell indices
+aliases:
+  - RBC indices
+summary: Describes red cell size and hemoglobin content as part of a blood count.
+sources:
+  - rbc-indices
+review_status: draft

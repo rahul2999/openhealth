@@ -1,5 +1,59 @@
 [
   {
+    "id": "aat-marker",
+    "name": "Alpha-1 antitrypsin",
+    "aliases": [
+      "AAT"
+    ],
+    "summary": "A protein that helps protect lung tissue from enzyme damage.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Alpha-1 antitrypsin test",
+        "url": "https://medlineplus.gov/lab-tests/alpha-1-antitrypsin-testing/"
+      }
+    ],
+    "tests": [
+      "aat"
+    ]
+  },
+  {
+    "id": "acth-marker",
+    "name": "Adrenocorticotropic hormone",
+    "aliases": [
+      "Plasma ACTH"
+    ],
+    "summary": "A pituitary signal that stimulates adrenal cortisol production.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • ACTH blood test",
+        "url": "https://medlineplus.gov/lab-tests/adrenocorticotropic-hormone-acth/"
+      }
+    ],
+    "tests": [
+      "acth"
+    ]
+  },
+  {
+    "id": "afp-marker",
+    "name": "Alpha-fetoprotein",
+    "aliases": [
+      "AFP"
+    ],
+    "summary": "A protein produced in high amounts during fetal development.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Alpha-fetoprotein test",
+        "url": "https://medlineplus.gov/lab-tests/alpha-fetoprotein-afp-tumor-marker-test/"
+      }
+    ],
+    "tests": [
+      "afp"
+    ]
+  },
+  {
     "id": "albumin",
     "name": "Albumin",
     "aliases": [
@@ -15,6 +69,24 @@
     ],
     "tests": [
       "cmp"
+    ]
+  },
+  {
+    "id": "aldosterone-test-marker",
+    "name": "Aldosterone",
+    "aliases": [
+      "ALD"
+    ],
+    "summary": "An adrenal hormone that helps regulate sodium and potassium.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Blood aldosterone",
+        "url": "https://medlineplus.gov/lab-tests/aldosterone-test/"
+      }
+    ],
+    "tests": [
+      "aldosterone-test"
     ]
   },
   {
@@ -54,6 +126,24 @@
     ]
   },
   {
+    "id": "ammonia-test-marker",
+    "name": "Ammonia",
+    "aliases": [
+      "NH3"
+    ],
+    "summary": "A nitrogen-containing waste product normally processed by the liver.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Ammonia blood test",
+        "url": "https://medlineplus.gov/lab-tests/ammonia-levels/"
+      }
+    ],
+    "tests": [
+      "ammonia-test"
+    ]
+  },
+  {
     "id": "amylase",
     "name": "Amylase",
     "aliases": [
@@ -69,6 +159,24 @@
     ],
     "tests": [
       "amylase-test"
+    ]
+  },
+  {
+    "id": "ana-marker",
+    "name": "Antinuclear antibodies",
+    "aliases": [
+      "ANA"
+    ],
+    "summary": "Autoantibodies that bind components of the cell nucleus.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Antinuclear antibody test",
+        "url": "https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/"
+      }
+    ],
+    "tests": [
+      "ana"
     ]
   },
   {
@@ -216,6 +324,24 @@
     ]
   },
   {
+    "id": "ceruloplasmin-test-marker",
+    "name": "Ceruloplasmin",
+    "aliases": [
+      "Serum ceruloplasmin"
+    ],
+    "summary": "A protein made by the liver that carries copper in the blood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Ceruloplasmin test",
+        "url": "https://medlineplus.gov/lab-tests/ceruloplasmin-test/"
+      }
+    ],
+    "tests": [
+      "ceruloplasmin-test"
+    ]
+  },
+  {
     "id": "chloride",
     "name": "Chloride",
     "aliases": [
@@ -231,6 +357,42 @@
     ],
     "tests": [
       "cmp"
+    ]
+  },
+  {
+    "id": "ck-marker",
+    "name": "Creatine kinase activity",
+    "aliases": [
+      "CK"
+    ],
+    "summary": "Enzyme activity in blood associated with muscle tissue.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Creatine kinase test",
+        "url": "https://medlineplus.gov/lab-tests/creatine-kinase/"
+      }
+    ],
+    "tests": [
+      "ck"
+    ]
+  },
+  {
+    "id": "cortisol-test-marker",
+    "name": "Cortisol",
+    "aliases": [
+      "Serum cortisol"
+    ],
+    "summary": "An adrenal hormone involved in stress responses and metabolism.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Blood cortisol",
+        "url": "https://medlineplus.gov/lab-tests/cortisol-test/"
+      }
+    ],
+    "tests": [
+      "cortisol-test"
     ]
   },
   {
@@ -259,6 +421,24 @@
       "serum-creatinine",
       "kidney-filtration",
       "cmp"
+    ]
+  },
+  {
+    "id": "crp-marker",
+    "name": "C-reactive protein",
+    "aliases": [
+      "CRP"
+    ],
+    "summary": "An inflammation-sensitive protein produced by the liver.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • C-reactive protein test",
+        "url": "https://medlineplus.gov/lab-tests/c-reactive-protein-crp-test/"
+      }
+    ],
+    "tests": [
+      "crp"
     ]
   },
   {
@@ -295,6 +475,24 @@
     ],
     "tests": [
       "dengue-pcr"
+    ]
+  },
+  {
+    "id": "differential-marker",
+    "name": "White cell subsets",
+    "aliases": [
+      "Blood differential"
+    ],
+    "summary": "Counts or proportions of neutrophils, lymphocytes, eosinophils, monocytes and basophils.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • White blood cell differential",
+        "url": "https://medlineplus.gov/lab-tests/blood-differential/"
+      }
+    ],
+    "tests": [
+      "differential"
     ]
   },
   {
@@ -356,6 +554,60 @@
     ]
   },
   {
+    "id": "esr-marker",
+    "name": "Red cell sedimentation rate",
+    "aliases": [
+      "ESR"
+    ],
+    "summary": "The rate at which red cells settle in a sample over time.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Erythrocyte sedimentation rate",
+        "url": "https://medlineplus.gov/lab-tests/erythrocyte-sedimentation-rate-esr/"
+      }
+    ],
+    "tests": [
+      "esr"
+    ]
+  },
+  {
+    "id": "estradiol-test-marker",
+    "name": "Estradiol",
+    "aliases": [
+      "E2"
+    ],
+    "summary": "A form of estrogen measured in the circulation.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Blood estradiol",
+        "url": "https://medlineplus.gov/lab-tests/estrogen-levels-test/"
+      }
+    ],
+    "tests": [
+      "estradiol-test"
+    ]
+  },
+  {
+    "id": "fsh-marker",
+    "name": "Follicle-stimulating hormone",
+    "aliases": [
+      "FSH"
+    ],
+    "summary": "A blood hormone involved in ovarian follicle development and sperm production.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Follicle-stimulating hormone test",
+        "url": "https://medlineplus.gov/lab-tests/follicle-stimulating-hormone-fsh-levels-test/"
+      }
+    ],
+    "tests": [
+      "fsh"
+    ]
+  },
+  {
     "id": "glucose",
     "name": "Glucose",
     "aliases": [
@@ -397,6 +649,24 @@
     ]
   },
   {
+    "id": "hav-igm",
+    "name": "Hepatitis A IgM",
+    "aliases": [
+      "IgM anti-HAV"
+    ],
+    "summary": "An early antibody response to hepatitis A virus.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "CDC • Clinical screening and diagnosis for hepatitis A",
+        "url": "https://www.cdc.gov/hepatitis-a/hcp/diagnosis-testing/index.html"
+      }
+    ],
+    "tests": [
+      "hav-igm-test"
+    ]
+  },
+  {
     "id": "hbsag",
     "name": "Hepatitis B surface antigen",
     "aliases": [
@@ -412,6 +682,42 @@
     ],
     "tests": [
       "hepatitis-b-panel"
+    ]
+  },
+  {
+    "id": "hcv-antibody",
+    "name": "Hepatitis C antibody",
+    "aliases": [
+      "Anti-HCV"
+    ],
+    "summary": "Antibodies against hepatitis C virus can persist after the infection resolves.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "CDC • Clinical screening and diagnosis for hepatitis C",
+        "url": "https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html"
+      }
+    ],
+    "tests": [
+      "hcv-antibody-test"
+    ]
+  },
+  {
+    "id": "hcv-rna",
+    "name": "Hepatitis C RNA",
+    "aliases": [
+      "HCV RNA"
+    ],
+    "summary": "The genetic material of hepatitis C virus.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "CDC • Clinical screening and diagnosis for hepatitis C",
+        "url": "https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html"
+      }
+    ],
+    "tests": [
+      "hcv-rna-test"
     ]
   },
   {
@@ -437,6 +743,60 @@
     ]
   },
   {
+    "id": "immunoglobulins-marker",
+    "name": "Immunoglobulins",
+    "aliases": [
+      "IgG, IgA and IgM"
+    ],
+    "summary": "Concentrations of immune proteins reported by antibody class.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Quantitative immunoglobulins",
+        "url": "https://medlineplus.gov/lab-tests/immunoglobulins-blood-test/"
+      }
+    ],
+    "tests": [
+      "immunoglobulins"
+    ]
+  },
+  {
+    "id": "lactate-test-marker",
+    "name": "Lactate",
+    "aliases": [
+      "Lactic acid test"
+    ],
+    "summary": "A product of energy metabolism measured in blood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Blood lactate",
+        "url": "https://medlineplus.gov/lab-tests/lactic-acid-test/"
+      }
+    ],
+    "tests": [
+      "lactate-test"
+    ]
+  },
+  {
+    "id": "ldh-marker",
+    "name": "Lactate dehydrogenase",
+    "aliases": [
+      "LDH"
+    ],
+    "summary": "An enzyme involved in the conversion between lactate and pyruvate.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lactate dehydrogenase test",
+        "url": "https://medlineplus.gov/lab-tests/lactate-dehydrogenase-ldh-test/"
+      }
+    ],
+    "tests": [
+      "ldh"
+    ]
+  },
+  {
     "id": "leukocytes",
     "name": "White blood cell count",
     "aliases": [
@@ -459,6 +819,24 @@
     ]
   },
   {
+    "id": "lh-marker",
+    "name": "Luteinizing hormone",
+    "aliases": [
+      "LH"
+    ],
+    "summary": "A hormone made by the pituitary that signals the ovaries or testes.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Luteinizing hormone test",
+        "url": "https://medlineplus.gov/lab-tests/luteinizing-hormone-lh-levels-test/"
+      }
+    ],
+    "tests": [
+      "lh"
+    ]
+  },
+  {
     "id": "lipase",
     "name": "Lipase",
     "aliases": [
@@ -474,6 +852,42 @@
     ],
     "tests": [
       "lipase-test"
+    ]
+  },
+  {
+    "id": "lipids-marker",
+    "name": "Blood lipids",
+    "aliases": [
+      "Lipid profile"
+    ],
+    "summary": "Reported values include total cholesterol, HDL, LDL and triglycerides.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lipid panel",
+        "url": "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+      }
+    ],
+    "tests": [
+      "lipids"
+    ]
+  },
+  {
+    "id": "magnesium-test-marker",
+    "name": "Magnesium",
+    "aliases": [
+      "Serum magnesium"
+    ],
+    "summary": "A mineral important to muscles and nerves.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Magnesium blood test",
+        "url": "https://medlineplus.gov/lab-tests/magnesium-blood-test/"
+      }
+    ],
+    "tests": [
+      "magnesium-test"
     ]
   },
   {
@@ -510,6 +924,24 @@
     ],
     "tests": [
       "natriuretic-peptides"
+    ]
+  },
+  {
+    "id": "phosphate-test-marker",
+    "name": "Phosphate",
+    "aliases": [
+      "Serum phosphorus"
+    ],
+    "summary": "A mineral involved in bone structure and energy metabolism.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Blood phosphate",
+        "url": "https://medlineplus.gov/lab-tests/phosphate-in-blood-test/"
+      }
+    ],
+    "tests": [
+      "phosphate-test"
     ]
   },
   {
@@ -568,6 +1000,96 @@
     ],
     "tests": [
       "procalcitonin-test"
+    ]
+  },
+  {
+    "id": "prolactin-test-marker",
+    "name": "Prolactin",
+    "aliases": [
+      "PRL"
+    ],
+    "summary": "A pituitary hormone involved in milk production.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Prolactin test",
+        "url": "https://medlineplus.gov/lab-tests/prolactin-levels/"
+      }
+    ],
+    "tests": [
+      "prolactin-test"
+    ]
+  },
+  {
+    "id": "pt-inr-marker",
+    "name": "Prothrombin clotting time",
+    "aliases": [
+      "PT/INR"
+    ],
+    "summary": "The time to clot after adding a tissue factor reagent.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Prothrombin time",
+        "url": "https://medlineplus.gov/lab-tests/prothrombin-time-test-and-inr-ptinr/"
+      }
+    ],
+    "tests": [
+      "pt-inr"
+    ]
+  },
+  {
+    "id": "pth-marker",
+    "name": "Parathyroid hormone",
+    "aliases": [
+      "PTH"
+    ],
+    "summary": "A hormone involved in controlling calcium in blood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Parathyroid hormone test",
+        "url": "https://medlineplus.gov/lab-tests/parathyroid-hormone-pth-test/"
+      }
+    ],
+    "tests": [
+      "pth"
+    ]
+  },
+  {
+    "id": "ptt-marker",
+    "name": "Partial thromboplastin clotting time",
+    "aliases": [
+      "PTT"
+    ],
+    "summary": "An interval used to assess the activity of several clotting factors.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Partial thromboplastin time",
+        "url": "https://medlineplus.gov/lab-tests/partial-thromboplastin-time-ptt-test/"
+      }
+    ],
+    "tests": [
+      "ptt"
+    ]
+  },
+  {
+    "id": "rbc-indices-marker",
+    "name": "Red cell measurements",
+    "aliases": [
+      "RBC indices"
+    ],
+    "summary": "Includes mean cell volume and mean cell hemoglobin concentration.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Red cell indices",
+        "url": "https://medlineplus.gov/lab-tests/red-blood-cell-rbc-indices/"
+      }
+    ],
+    "tests": [
+      "rbc-indices"
     ]
   },
   {
@@ -662,6 +1184,24 @@
     ],
     "tests": [
       "igra"
+    ]
+  },
+  {
+    "id": "testosterone-test-marker",
+    "name": "Testosterone",
+    "aliases": [
+      "Serum testosterone"
+    ],
+    "summary": "A sex hormone circulating in free and protein-bound forms.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Testosterone blood test",
+        "url": "https://medlineplus.gov/lab-tests/testosterone-levels-test/"
+      }
+    ],
+    "tests": [
+      "testosterone-test"
     ]
   },
   {
@@ -774,6 +1314,24 @@
     ],
     "tests": [
       "serum-urate"
+    ]
+  },
+  {
+    "id": "vitamin-d-marker",
+    "name": "25-hydroxyvitamin D",
+    "aliases": [
+      "25-hydroxyvitamin D"
+    ],
+    "summary": "A circulating form commonly used to assess vitamin D status.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Vitamin D blood test",
+        "url": "https://medlineplus.gov/lab-tests/vitamin-d-test/"
+      }
+    ],
+    "tests": [
+      "vitamin-d"
     ]
   }
 ]

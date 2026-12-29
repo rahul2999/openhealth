@@ -1,0 +1,19 @@
+{
+  "id": "testosterone-test",
+  "name": "Testosterone blood test",
+  "aliases": [
+    "Serum testosterone"
+  ],
+  "summary": "Measures circulating testosterone. Total and free testosterone describe different fractions.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Testosterone blood test",
+      "url": "https://medlineplus.gov/lab-tests/testosterone-levels-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "testosterone-test-marker"
+  ]
+}

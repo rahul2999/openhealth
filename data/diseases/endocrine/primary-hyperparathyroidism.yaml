@@ -1,0 +1,19 @@
+id: primary-hyperparathyroidism
+name: Primary hyperparathyroidism
+aliases:
+  - Primary HPT
+summary: One or more parathyroid glands release excess hormone. Some people have no noticeable symptoms.
+sources:
+  - primary-pth
+  - pth
+review_status: draft
+doid: DOID:11202
+category: Endocrine
+symptoms:
+  - muscle-weakness
+  - fatigue
+  - bone-pain
+  - joint-pain
+  - constipation
+tests:
+  - pth

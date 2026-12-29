@@ -1,0 +1,9 @@
+id: hav-igm-test
+name: Hepatitis A IgM test
+aliases:
+  - IgM anti-HAV test
+summary: Detects a class of antibodies associated with recent hepatitis A.
+  Symptoms and timing affect interpretation.
+sources:
+  - hav
+review_status: draft

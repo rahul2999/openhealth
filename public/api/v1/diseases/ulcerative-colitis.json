@@ -1,0 +1,35 @@
+{
+  "id": "ulcerative-colitis",
+  "name": "Ulcerative colitis",
+  "aliases": [
+    "UC"
+  ],
+  "summary": "Inflammation affects the lining of the colon and rectum. Symptoms may fluctuate over time.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NHS • Ulcerative colitis",
+      "url": "https://www.nhs.uk/conditions/ulcerative-colitis/"
+    },
+    {
+      "title": "MedlinePlus • C-reactive protein test",
+      "url": "https://medlineplus.gov/lab-tests/c-reactive-protein-crp-test/"
+    },
+    {
+      "title": "MedlinePlus • Erythrocyte sedimentation rate",
+      "url": "https://medlineplus.gov/lab-tests/erythrocyte-sedimentation-rate-esr/"
+    }
+  ],
+  "category": "Digestive",
+  "doid": "DOID:8577",
+  "symptoms": [
+    "loose-stools",
+    "abdominal-pain",
+    "fatigue",
+    "constipation"
+  ],
+  "tests": [
+    "crp",
+    "esr"
+  ]
+}

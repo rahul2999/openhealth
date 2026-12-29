@@ -201,6 +201,37 @@
     ]
   },
   {
+    "id": "systemic-lupus",
+    "name": "Systemic lupus erythematosus",
+    "aliases": [
+      "SLE"
+    ],
+    "summary": "This long-term autoimmune illness may affect multiple body systems. The pattern of symptoms varies between people.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NHS • Lupus",
+        "url": "https://www.nhs.uk/conditions/lupus/"
+      },
+      {
+        "title": "MedlinePlus • Antinuclear antibody test",
+        "url": "https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/"
+      }
+    ],
+    "category": "Autoimmune",
+    "doid": "DOID:9074",
+    "symptoms": [
+      "joint-pain",
+      "muscle-pain",
+      "fatigue",
+      "headache",
+      "weight-loss"
+    ],
+    "tests": [
+      "ana"
+    ]
+  },
+  {
     "id": "deep-vein-thrombosis",
     "name": "Deep vein thrombosis",
     "aliases": [
@@ -334,6 +365,42 @@
     ]
   },
   {
+    "id": "crohns-disease",
+    "name": "Crohn’s disease",
+    "aliases": [
+      "Crohn disease"
+    ],
+    "summary": "Inflammation can affect different sections of the digestive tract. Inflammatory markers are nonspecific.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NHS • Crohn’s disease",
+        "url": "https://www.nhs.uk/conditions/crohns-disease/"
+      },
+      {
+        "title": "MedlinePlus • C-reactive protein test",
+        "url": "https://medlineplus.gov/lab-tests/c-reactive-protein-crp-test/"
+      },
+      {
+        "title": "MedlinePlus • Erythrocyte sedimentation rate",
+        "url": "https://medlineplus.gov/lab-tests/erythrocyte-sedimentation-rate-esr/"
+      }
+    ],
+    "category": "Digestive",
+    "doid": "DOID:8778",
+    "symptoms": [
+      "abdominal-pain",
+      "fatigue",
+      "loose-stools",
+      "constipation",
+      "weight-loss"
+    ],
+    "tests": [
+      "crp",
+      "esr"
+    ]
+  },
+  {
     "id": "gerd",
     "name": "Gastroesophageal reflux disease",
     "aliases": [
@@ -356,6 +423,194 @@
       "cough"
     ],
     "tests": []
+  },
+  {
+    "id": "ulcerative-colitis",
+    "name": "Ulcerative colitis",
+    "aliases": [
+      "UC"
+    ],
+    "summary": "Inflammation affects the lining of the colon and rectum. Symptoms may fluctuate over time.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NHS • Ulcerative colitis",
+        "url": "https://www.nhs.uk/conditions/ulcerative-colitis/"
+      },
+      {
+        "title": "MedlinePlus • C-reactive protein test",
+        "url": "https://medlineplus.gov/lab-tests/c-reactive-protein-crp-test/"
+      },
+      {
+        "title": "MedlinePlus • Erythrocyte sedimentation rate",
+        "url": "https://medlineplus.gov/lab-tests/erythrocyte-sedimentation-rate-esr/"
+      }
+    ],
+    "category": "Digestive",
+    "doid": "DOID:8577",
+    "symptoms": [
+      "loose-stools",
+      "abdominal-pain",
+      "fatigue",
+      "constipation"
+    ],
+    "tests": [
+      "crp",
+      "esr"
+    ]
+  },
+  {
+    "id": "addison-disease",
+    "name": "Addison disease",
+    "aliases": [
+      "Primary adrenal insufficiency"
+    ],
+    "summary": "The adrenal glands cannot produce enough of certain hormones. A clinician may measure cortisol before and after stimulation.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Adrenal insufficiency symptoms",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/symptoms-causes"
+      },
+      {
+        "title": "NIDDK • Adrenal insufficiency diagnosis",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/diagnosis"
+      },
+      {
+        "title": "MedlinePlus • Blood cortisol",
+        "url": "https://medlineplus.gov/lab-tests/cortisol-test/"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:13774",
+    "symptoms": [
+      "fatigue",
+      "muscle-weakness",
+      "weight-loss",
+      "abdominal-pain",
+      "loose-stools"
+    ],
+    "tests": [
+      "cortisol-test"
+    ]
+  },
+  {
+    "id": "graves-disease",
+    "name": "Graves disease",
+    "aliases": [
+      "Graves' disease"
+    ],
+    "summary": "The immune system stimulates the thyroid to release too much hormone. Some people also develop eye problems.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Graves disease",
+        "url": "https://medlineplus.gov/ency/article/000358.htm"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:12361",
+    "symptoms": [
+      "heat-intolerance",
+      "tremor",
+      "weight-loss",
+      "muscle-weakness",
+      "increased-appetite",
+      "fast-heartbeat",
+      "fatigue"
+    ],
+    "tests": [
+      "tsh",
+      "free-t4"
+    ]
+  },
+  {
+    "id": "primary-hyperparathyroidism",
+    "name": "Primary hyperparathyroidism",
+    "aliases": [
+      "Primary HPT"
+    ],
+    "summary": "One or more parathyroid glands release excess hormone. Some people have no noticeable symptoms.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Primary hyperparathyroidism",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/primary-hyperparathyroidism"
+      },
+      {
+        "title": "MedlinePlus • Parathyroid hormone test",
+        "url": "https://medlineplus.gov/lab-tests/parathyroid-hormone-pth-test/"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:11202",
+    "symptoms": [
+      "muscle-weakness",
+      "fatigue",
+      "bone-pain",
+      "joint-pain",
+      "constipation"
+    ],
+    "tests": [
+      "pth"
+    ]
+  },
+  {
+    "id": "prolactinoma",
+    "name": "Prolactinoma",
+    "aliases": [
+      "Prolactin-producing pituitary tumor"
+    ],
+    "summary": "This pituitary tumor produces excess prolactin. Larger tumors can affect nearby structures involved in vision.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Prolactinoma",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/prolactinoma"
+      },
+      {
+        "title": "MedlinePlus • Prolactin test",
+        "url": "https://medlineplus.gov/lab-tests/prolactin-levels/"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:5394",
+    "symptoms": [
+      "headache",
+      "vision"
+    ],
+    "tests": [
+      "prolactin-test"
+    ]
+  },
+  {
+    "id": "type-1-diabetes",
+    "name": "Type 1 diabetes",
+    "aliases": [
+      "T1D"
+    ],
+    "summary": "Loss of insulin-producing cells causes high blood glucose. Glucose and A1C tests alone cannot distinguish the type of diabetes.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Type 1 diabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-1-diabetes"
+      }
+    ],
+    "category": "Metabolic",
+    "doid": "DOID:9744",
+    "symptoms": [
+      "fatigue",
+      "thirst",
+      "frequent-urination",
+      "increased-appetite",
+      "vision",
+      "weight-loss"
+    ],
+    "tests": [
+      "blood-glucose",
+      "hba1c"
+    ]
   },
   {
     "id": "bacterial-sepsis",
@@ -469,6 +724,40 @@
     ]
   },
   {
+    "id": "hepatitis-a",
+    "name": "Hepatitis A",
+    "aliases": [
+      "HAV infection"
+    ],
+    "summary": "Hepatitis A virus causes an acute liver infection. Symptoms can overlap with other types of hepatitis.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "CDC • Clinical screening and diagnosis for hepatitis A",
+        "url": "https://www.cdc.gov/hepatitis-a/hcp/diagnosis-testing/index.html"
+      },
+      {
+        "title": "MedlinePlus • Hepatitis testing",
+        "url": "https://medlineplus.gov/lab-tests/hepatitis-panel/"
+      }
+    ],
+    "category": "Liver",
+    "doid": "DOID:12549",
+    "symptoms": [
+      "fatigue",
+      "nausea",
+      "jaundice",
+      "loose-stools",
+      "fever",
+      "abdominal-pain",
+      "vomiting",
+      "joint-pain"
+    ],
+    "tests": [
+      "hav-igm-test"
+    ]
+  },
+  {
     "id": "hepatitis-b",
     "name": "Hepatitis B",
     "aliases": [
@@ -494,6 +783,40 @@
     ],
     "tests": [
       "hepatitis-b-panel"
+    ]
+  },
+  {
+    "id": "hepatitis-c",
+    "name": "Hepatitis C",
+    "aliases": [
+      "HCV infection"
+    ],
+    "summary": "This viral infection can persist in the liver for years without symptoms. Antibodies alone cannot identify current infection.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "CDC • Clinical screening and diagnosis for hepatitis C",
+        "url": "https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html"
+      },
+      {
+        "title": "MedlinePlus • Hepatitis testing",
+        "url": "https://medlineplus.gov/lab-tests/hepatitis-panel/"
+      }
+    ],
+    "category": "Liver",
+    "doid": "DOID:1883",
+    "symptoms": [
+      "fatigue",
+      "nausea",
+      "jaundice",
+      "fever",
+      "abdominal-pain",
+      "vomiting",
+      "joint-pain"
+    ],
+    "tests": [
+      "hcv-antibody-test",
+      "hcv-rna-test"
     ]
   },
   {
@@ -638,6 +961,60 @@
     ]
   },
   {
+    "id": "hemochromatosis",
+    "name": "Hemochromatosis",
+    "aliases": [
+      "Haemochromatosis"
+    ],
+    "summary": "Excess iron builds up in organs over time. Early stages may cause no noticeable symptoms.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hemochromatosis",
+        "url": "https://medlineplus.gov/ency/article/000327.htm"
+      }
+    ],
+    "category": "Metabolic",
+    "doid": "DOID:2352",
+    "symptoms": [
+      "abdominal-pain",
+      "fatigue",
+      "joint-pain"
+    ],
+    "tests": [
+      "ferritin",
+      "iron-panel"
+    ]
+  },
+  {
+    "id": "wilson-disease",
+    "name": "Wilson disease",
+    "aliases": [
+      "Wilson’s disease"
+    ],
+    "summary": "Copper accumulation can affect the liver, nervous system and other organs. Assessment involves more than a single copper-related measurement.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Ceruloplasmin test",
+        "url": "https://medlineplus.gov/lab-tests/ceruloplasmin-test/"
+      }
+    ],
+    "category": "Metabolic",
+    "doid": "DOID:893",
+    "symptoms": [
+      "abdominal-pain",
+      "nausea",
+      "vomiting",
+      "jaundice",
+      "muscle-stiffness",
+      "swallowing"
+    ],
+    "tests": [
+      "ceruloplasmin-test"
+    ]
+  },
+  {
     "id": "migraine",
     "name": "Migraine",
     "aliases": [
@@ -660,6 +1037,61 @@
       "light-sensitivity"
     ],
     "tests": []
+  },
+  {
+    "id": "duchenne-muscular-dystrophy",
+    "name": "Duchenne muscular dystrophy",
+    "aliases": [
+      "DMD"
+    ],
+    "summary": "This inherited condition causes muscle weakness that worsens over time. Blood creatine kinase is one part of the evaluation.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Duchenne muscular dystrophy",
+        "url": "https://medlineplus.gov/ency/article/000705.htm"
+      },
+      {
+        "title": "MedlinePlus Genetics • Duchenne and Becker muscular dystrophy",
+        "url": "https://medlineplus.gov/genetics/condition/duchenne-and-becker-muscular-dystrophy/"
+      }
+    ],
+    "category": "Neuromuscular",
+    "doid": "DOID:11723",
+    "symptoms": [
+      "muscle-weakness"
+    ],
+    "tests": [
+      "ck"
+    ]
+  },
+  {
+    "id": "muscular-dystrophy",
+    "name": "Muscular dystrophy",
+    "aliases": [
+      "MD"
+    ],
+    "summary": "A group of inherited conditions causes progressive muscle weakness. The pattern varies across subtypes.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NHS • Muscular dystrophy",
+        "url": "https://www.nhs.uk/conditions/muscular-dystrophy/diagnosis/"
+      },
+      {
+        "title": "MedlinePlus • Creatine kinase test",
+        "url": "https://medlineplus.gov/lab-tests/creatine-kinase/"
+      }
+    ],
+    "category": "Neuromuscular",
+    "doid": "DOID:9884",
+    "symptoms": [
+      "muscle-weakness",
+      "muscle-pain"
+    ],
+    "tests": [
+      "ck"
+    ]
   },
   {
     "id": "chronic-kidney-disease",
@@ -696,6 +1128,32 @@
       "serum-creatinine",
       "kidney-filtration",
       "cmp"
+    ]
+  },
+  {
+    "id": "aat-deficiency",
+    "name": "Alpha-1 antitrypsin deficiency",
+    "aliases": [
+      "AAT deficiency"
+    ],
+    "summary": "Insufficient protective protein can lead to lung damage. Some variants also cause liver disease.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Alpha-1 antitrypsin test",
+        "url": "https://medlineplus.gov/lab-tests/alpha-1-antitrypsin-testing/"
+      }
+    ],
+    "category": "Inherited",
+    "doid": "DOID:13372",
+    "symptoms": [
+      "breathlessness",
+      "cough",
+      "chest-pain",
+      "fatigue"
+    ],
+    "tests": [
+      "aat"
     ]
   },
   {
@@ -745,6 +1203,36 @@
     ],
     "tests": [
       "serum-urate"
+    ]
+  },
+  {
+    "id": "polymyalgia-rheumatica",
+    "name": "Polymyalgia rheumatica",
+    "aliases": [
+      "PMR"
+    ],
+    "summary": "Pain and stiffness are often most noticeable around the shoulders and hips after waking.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NHS • Polymyalgia rheumatica",
+        "url": "https://www.nhs.uk/conditions/polymyalgia-rheumatica/"
+      },
+      {
+        "title": "MedlinePlus • Erythrocyte sedimentation rate",
+        "url": "https://medlineplus.gov/lab-tests/erythrocyte-sedimentation-rate-esr/"
+      }
+    ],
+    "category": "Inflammatory",
+    "doid": "DOID:853",
+    "symptoms": [
+      "muscle-pain",
+      "muscle-stiffness",
+      "fatigue",
+      "weight-loss"
+    ],
+    "tests": [
+      "esr"
     ]
   }
 ]

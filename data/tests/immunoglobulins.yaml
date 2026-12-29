@@ -1,0 +1,8 @@
+id: immunoglobulins
+name: Quantitative immunoglobulins
+aliases:
+  - IgG, IgA and IgM
+summary: Measures major antibody classes separately to investigate immune function.
+sources:
+  - immunoglobulins
+review_status: draft

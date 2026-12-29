@@ -1,0 +1,8 @@
+id: ldh
+name: Lactate dehydrogenase test
+aliases:
+  - LDH
+summary: Measures an enzyme found in many tissues. Several different types of tissue damage can raise it.
+sources:
+  - ldh
+review_status: draft

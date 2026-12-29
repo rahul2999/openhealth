@@ -1,0 +1,9 @@
+id: ana
+name: Antinuclear antibody test
+aliases:
+  - ANA
+summary: Checks for antibodies directed against parts of cell nuclei. A positive result can also occur in
+  healthy people.
+sources:
+  - ana
+review_status: draft

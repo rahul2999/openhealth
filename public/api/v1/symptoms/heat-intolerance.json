@@ -13,6 +13,7 @@
     }
   ],
   "diseases": [
-    "hyperthyroidism"
+    "hyperthyroidism",
+    "graves-disease"
   ]
 }

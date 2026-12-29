@@ -3,9 +3,14 @@
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
   "diseases": [
     "rheumatoid-arthritis",
+    "systemic-lupus",
+    "primary-hyperparathyroidism",
     "dengue",
+    "hepatitis-a",
     "hepatitis-b",
+    "hepatitis-c",
     "lyme-disease",
+    "hemochromatosis",
     "gout"
   ]
 }

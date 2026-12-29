@@ -1,0 +1,8 @@
+id: magnesium-test
+name: Magnesium blood test
+aliases:
+  - Serum magnesium
+summary: Checks magnesium circulating in blood. Blood levels reflect only part of the magnesium in the body.
+sources:
+  - magnesium-test
+review_status: draft

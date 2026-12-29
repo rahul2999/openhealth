@@ -1,0 +1,18 @@
+{
+  "id": "rbc-indices-marker",
+  "name": "Red cell measurements",
+  "aliases": [
+    "RBC indices"
+  ],
+  "summary": "Includes mean cell volume and mean cell hemoglobin concentration.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Red cell indices",
+      "url": "https://medlineplus.gov/lab-tests/red-blood-cell-rbc-indices/"
+    }
+  ],
+  "tests": [
+    "rbc-indices"
+  ]
+}

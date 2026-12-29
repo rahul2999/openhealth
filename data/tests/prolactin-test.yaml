@@ -1,0 +1,8 @@
+id: prolactin-test
+name: Prolactin test
+aliases:
+  - PRL
+summary: Measures circulating prolactin. Pregnancy, medicines and pituitary conditions can all affect it.
+sources:
+  - prolactin-test
+review_status: draft

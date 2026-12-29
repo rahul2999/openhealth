@@ -1,0 +1,35 @@
+{
+  "id": "addison-disease",
+  "name": "Addison disease",
+  "aliases": [
+    "Primary adrenal insufficiency"
+  ],
+  "summary": "The adrenal glands cannot produce enough of certain hormones. A clinician may measure cortisol before and after stimulation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NIDDK • Adrenal insufficiency symptoms",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/symptoms-causes"
+    },
+    {
+      "title": "NIDDK • Adrenal insufficiency diagnosis",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/diagnosis"
+    },
+    {
+      "title": "MedlinePlus • Blood cortisol",
+      "url": "https://medlineplus.gov/lab-tests/cortisol-test/"
+    }
+  ],
+  "category": "Endocrine",
+  "doid": "DOID:13774",
+  "symptoms": [
+    "fatigue",
+    "muscle-weakness",
+    "weight-loss",
+    "abdominal-pain",
+    "loose-stools"
+  ],
+  "tests": [
+    "cortisol-test"
+  ]
+}

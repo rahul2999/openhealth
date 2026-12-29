@@ -1,0 +1,8 @@
+id: ptt
+name: Partial thromboplastin time
+aliases:
+  - PTT
+summary: Measures clotting time using a different activation pathway from prothrombin time.
+sources:
+  - ptt
+review_status: draft

@@ -9,6 +9,7 @@ Each YAML file contains one mapping. Start with [hypothyroidism](diseases/endocr
 | `tests/<id>.yaml` | A blood test and what it measures |
 | `references/<key>.yaml` | A source title and HTTPS URL |
 | [biomarkers](biomarkers/) | Measurements and linked test IDs |
+| [clinical](clinical/) | Explicit ID mappings for the [clinical importer](../docs/EVIDENCE.md) |
 | [ontology](ontology/) | Pinned source for the separate disease directory |
 | [risk factors](risk-factors/) | Reserved for a future collection |
 
@@ -26,6 +27,6 @@ Each YAML file contains one mapping. Start with [hypothyroidism](diseases/endocr
 
 Conditions also require a display `category`, at least one symptom ID in `symptoms`, and a `tests` array. Use `tests: []` where no blood test association is supported. An optional `doid` must match an active Disease Ontology term. The specialty folder organizes files and can differ from the display category. Use one canonical path even if several specialties apply.
 
-References contain only `title` and `url`. Reference keys have a separate namespace, so `references/tsh.yaml` and `tests/tsh.yaml` can coexist. The compiler expands source keys to objects and adds reverse disease links to symptoms and tests. Every symptom and test must be linked to a condition.
+References contain only `title` and `url`. Reference keys have a separate namespace, so `references/tsh.yaml` and `tests/tsh.yaml` can coexist. The compiler expands source keys to objects and adds reverse disease links to symptoms and tests. Every symptom needs an authored condition. Each test needs either an authored condition or a measurement mapping with supporting findings. Cite disease-specific sources for each direct test and keep links to measured findings separate.
 
 See the [Zod schema](../schemas/library.ts), [file loader](../scripts/load.ts) and [relationship checks](../scripts/library.ts). Run `npm test` from the repository root before submitting changes.

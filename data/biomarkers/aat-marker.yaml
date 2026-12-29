@@ -1,0 +1,10 @@
+id: aat-marker
+name: Alpha-1 antitrypsin
+aliases:
+  - AAT
+summary: A protein that helps protect lung tissue from enzyme damage.
+sources:
+  - aat
+review_status: draft
+tests:
+  - aat

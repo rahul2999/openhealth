@@ -21,9 +21,12 @@
     }
   ],
   "diseases": [
+    "systemic-lupus",
     "dengue",
     "influenza",
     "lyme-disease",
-    "malaria"
+    "malaria",
+    "muscular-dystrophy",
+    "polymyalgia-rheumatica"
   ]
 }

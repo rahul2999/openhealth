@@ -1,0 +1,19 @@
+{
+  "id": "acth",
+  "name": "ACTH blood test",
+  "aliases": [
+    "Plasma ACTH"
+  ],
+  "summary": "Measures circulating ACTH. This is separate from a stimulation procedure that measures a cortisol response.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • ACTH blood test",
+      "url": "https://medlineplus.gov/lab-tests/adrenocorticotropic-hormone-acth/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "acth-marker"
+  ]
+}

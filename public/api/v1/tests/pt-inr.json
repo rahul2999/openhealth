@@ -1,0 +1,19 @@
+{
+  "id": "pt-inr",
+  "name": "Prothrombin time",
+  "aliases": [
+    "PT/INR"
+  ],
+  "summary": "Times clot formation in plasma under defined laboratory conditions. INR standardizes certain PT results.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Prothrombin time",
+      "url": "https://medlineplus.gov/lab-tests/prothrombin-time-test-and-inr-ptinr/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "pt-inr-marker"
+  ]
+}

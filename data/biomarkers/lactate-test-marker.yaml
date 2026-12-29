@@ -1,0 +1,10 @@
+id: lactate-test-marker
+name: Lactate
+aliases:
+  - Lactic acid test
+summary: A product of energy metabolism measured in blood.
+sources:
+  - lactate-test
+review_status: draft
+tests:
+  - lactate-test

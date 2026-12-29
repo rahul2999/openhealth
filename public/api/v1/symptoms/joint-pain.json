@@ -30,9 +30,14 @@
   ],
   "diseases": [
     "rheumatoid-arthritis",
+    "systemic-lupus",
+    "primary-hyperparathyroidism",
     "dengue",
+    "hepatitis-a",
     "hepatitis-b",
+    "hepatitis-c",
     "lyme-disease",
+    "hemochromatosis",
     "gout"
   ]
 }

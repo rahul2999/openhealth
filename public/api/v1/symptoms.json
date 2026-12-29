@@ -32,15 +32,27 @@
       "type-2-diabetes",
       "celiac-disease",
       "rheumatoid-arthritis",
+      "systemic-lupus",
       "heart-failure",
+      "crohns-disease",
+      "ulcerative-colitis",
+      "addison-disease",
+      "graves-disease",
+      "primary-hyperparathyroidism",
+      "type-1-diabetes",
       "covid-19",
+      "hepatitis-a",
       "hepatitis-b",
+      "hepatitis-c",
       "influenza",
       "lyme-disease",
       "malaria",
       "mononucleosis",
       "pulmonary-tuberculosis",
-      "chronic-kidney-disease"
+      "hemochromatosis",
+      "chronic-kidney-disease",
+      "aat-deficiency",
+      "polymyalgia-rheumatica"
     ]
   },
   {
@@ -119,6 +131,7 @@
       "pulmonary-embolism",
       "bacterial-sepsis",
       "covid-19",
+      "aat-deficiency",
       "asthma"
     ]
   },
@@ -210,7 +223,8 @@
       }
     ],
     "diseases": [
-      "hyperthyroidism"
+      "hyperthyroidism",
+      "graves-disease"
     ]
   },
   {
@@ -234,7 +248,13 @@
     "diseases": [
       "hyperthyroidism",
       "type-2-diabetes",
-      "pulmonary-tuberculosis"
+      "systemic-lupus",
+      "crohns-disease",
+      "addison-disease",
+      "graves-disease",
+      "type-1-diabetes",
+      "pulmonary-tuberculosis",
+      "polymyalgia-rheumatica"
     ]
   },
   {
@@ -257,7 +277,9 @@
     ],
     "diseases": [
       "hyperthyroidism",
-      "type-2-diabetes"
+      "type-2-diabetes",
+      "graves-disease",
+      "type-1-diabetes"
     ]
   },
   {
@@ -275,7 +297,8 @@
       }
     ],
     "diseases": [
-      "hyperthyroidism"
+      "hyperthyroidism",
+      "graves-disease"
     ]
   },
   {
@@ -293,7 +316,8 @@
       }
     ],
     "diseases": [
-      "type-2-diabetes"
+      "type-2-diabetes",
+      "type-1-diabetes"
     ]
   },
   {
@@ -311,7 +335,8 @@
       }
     ],
     "diseases": [
-      "type-2-diabetes"
+      "type-2-diabetes",
+      "type-1-diabetes"
     ]
   },
   {
@@ -339,7 +364,14 @@
     "diseases": [
       "celiac-disease",
       "acute-pancreatitis",
-      "hepatitis-b"
+      "crohns-disease",
+      "ulcerative-colitis",
+      "addison-disease",
+      "hepatitis-a",
+      "hepatitis-b",
+      "hepatitis-c",
+      "hemochromatosis",
+      "wilson-disease"
     ]
   },
   {
@@ -358,6 +390,24 @@
     ],
     "diseases": [
       "celiac-disease"
+    ]
+  },
+  {
+    "id": "bone-pain",
+    "name": "Bone pain",
+    "aliases": [
+      "Pain in bones"
+    ],
+    "summary": "A deep ache felt in a bone.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Primary hyperparathyroidism",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/primary-hyperparathyroidism"
+      }
+    ],
+    "diseases": [
+      "primary-hyperparathyroidism"
     ]
   },
   {
@@ -385,7 +435,8 @@
     "diseases": [
       "myocardial-infarction",
       "pulmonary-embolism",
-      "pulmonary-tuberculosis"
+      "pulmonary-tuberculosis",
+      "aat-deficiency"
     ]
   },
   {
@@ -460,6 +511,34 @@
     ]
   },
   {
+    "id": "constipation",
+    "name": "Constipation",
+    "aliases": [
+      "Difficulty passing stools"
+    ],
+    "summary": "Bowel movements are difficult or less frequent than usual.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NHS • Crohn’s disease",
+        "url": "https://www.nhs.uk/conditions/crohns-disease/"
+      },
+      {
+        "title": "NHS • Ulcerative colitis",
+        "url": "https://www.nhs.uk/conditions/ulcerative-colitis/"
+      },
+      {
+        "title": "NIDDK • Primary hyperparathyroidism",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/primary-hyperparathyroidism"
+      }
+    ],
+    "diseases": [
+      "crohns-disease",
+      "ulcerative-colitis",
+      "primary-hyperparathyroidism"
+    ]
+  },
+  {
     "id": "cough",
     "name": "Cough",
     "aliases": [
@@ -489,6 +568,7 @@
       "covid-19",
       "influenza",
       "pulmonary-tuberculosis",
+      "aat-deficiency",
       "asthma"
     ]
   },
@@ -535,6 +615,7 @@
     "diseases": [
       "pulmonary-embolism",
       "acute-pancreatitis",
+      "graves-disease",
       "bacterial-sepsis"
     ]
   },
@@ -591,7 +672,9 @@
       "common-cold",
       "covid-19",
       "dengue",
+      "hepatitis-a",
       "hepatitis-b",
+      "hepatitis-c",
       "influenza",
       "lyme-disease",
       "malaria",
@@ -631,6 +714,8 @@
     ],
     "diseases": [
       "celiac-disease",
+      "systemic-lupus",
+      "prolactinoma",
       "common-cold",
       "covid-19",
       "dengue",
@@ -674,7 +759,10 @@
       }
     ],
     "diseases": [
-      "hepatitis-b"
+      "hepatitis-a",
+      "hepatitis-b",
+      "hepatitis-c",
+      "wilson-disease"
     ]
   },
   {
@@ -709,9 +797,14 @@
     ],
     "diseases": [
       "rheumatoid-arthritis",
+      "systemic-lupus",
+      "primary-hyperparathyroidism",
       "dengue",
+      "hepatitis-a",
       "hepatitis-b",
+      "hepatitis-c",
       "lyme-disease",
+      "hemochromatosis",
       "gout"
     ]
   },
@@ -839,6 +932,31 @@
     ]
   },
   {
+    "id": "loose-stools",
+    "name": "Diarrhea",
+    "aliases": [
+      "Diarrhoea"
+    ],
+    "summary": "Loose or watery stools that occur more often than usual.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NHS • Crohn’s disease",
+        "url": "https://www.nhs.uk/conditions/crohns-disease/"
+      },
+      {
+        "title": "NHS • Ulcerative colitis",
+        "url": "https://www.nhs.uk/conditions/ulcerative-colitis/"
+      }
+    ],
+    "diseases": [
+      "crohns-disease",
+      "ulcerative-colitis",
+      "addison-disease",
+      "hepatitis-a"
+    ]
+  },
+  {
     "id": "muscle-cramps",
     "name": "Muscle cramps",
     "aliases": [
@@ -879,10 +997,66 @@
       }
     ],
     "diseases": [
+      "systemic-lupus",
       "dengue",
       "influenza",
       "lyme-disease",
-      "malaria"
+      "malaria",
+      "muscular-dystrophy",
+      "polymyalgia-rheumatica"
+    ]
+  },
+  {
+    "id": "muscle-stiffness",
+    "name": "Muscle stiffness",
+    "aliases": [
+      "Stiff muscles"
+    ],
+    "summary": "Muscles feel tight and harder to move.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NHS • Polymyalgia rheumatica",
+        "url": "https://www.nhs.uk/conditions/polymyalgia-rheumatica/"
+      },
+      {
+        "title": "MedlinePlus • Ceruloplasmin test",
+        "url": "https://medlineplus.gov/lab-tests/ceruloplasmin-test/"
+      }
+    ],
+    "diseases": [
+      "wilson-disease",
+      "polymyalgia-rheumatica"
+    ]
+  },
+  {
+    "id": "muscle-weakness",
+    "name": "Muscle weakness",
+    "aliases": [
+      "Reduced muscle strength"
+    ],
+    "summary": "Muscles produce less force than expected during tasks such as lifting or climbing stairs.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NHS • Muscular dystrophy",
+        "url": "https://www.nhs.uk/conditions/muscular-dystrophy/diagnosis/"
+      },
+      {
+        "title": "NIDDK • Primary hyperparathyroidism",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/primary-hyperparathyroidism"
+      },
+      {
+        "title": "NIDDK • Adrenal insufficiency symptoms",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/symptoms-causes"
+      }
+    ],
+    "diseases": [
+      "addison-disease",
+      "graves-disease",
+      "primary-hyperparathyroidism",
+      "duchenne-muscular-dystrophy",
+      "muscular-dystrophy"
     ]
   },
   {
@@ -930,8 +1104,11 @@
       "gerd",
       "covid-19",
       "dengue",
+      "hepatitis-a",
       "hepatitis-b",
+      "hepatitis-c",
       "malaria",
+      "wilson-disease",
       "migraine",
       "chronic-kidney-disease"
     ]
@@ -1040,6 +1217,24 @@
     ]
   },
   {
+    "id": "swallowing",
+    "name": "Difficulty swallowing",
+    "aliases": [
+      "Dysphagia"
+    ],
+    "summary": "Difficulty moving food or drink from the mouth toward the stomach.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Ceruloplasmin test",
+        "url": "https://medlineplus.gov/lab-tests/ceruloplasmin-test/"
+      }
+    ],
+    "diseases": [
+      "wilson-disease"
+    ]
+  },
+  {
     "id": "swollen-glands",
     "name": "Swollen lymph nodes",
     "aliases": [
@@ -1076,6 +1271,25 @@
     ]
   },
   {
+    "id": "vision",
+    "name": "Vision problems",
+    "aliases": [
+      "Visual impairment"
+    ],
+    "summary": "Reduced ability to see clearly or use part of the visual field.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Prolactinoma",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/prolactinoma"
+      }
+    ],
+    "diseases": [
+      "prolactinoma",
+      "type-1-diabetes"
+    ]
+  },
+  {
     "id": "vomiting",
     "name": "Vomiting",
     "aliases": [
@@ -1096,6 +1310,9 @@
     "diseases": [
       "myocardial-infarction",
       "acute-pancreatitis",
+      "hepatitis-a",
+      "hepatitis-c",
+      "wilson-disease",
       "migraine"
     ]
   },

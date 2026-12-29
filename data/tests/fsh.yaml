@@ -1,0 +1,9 @@
+id: fsh
+name: Follicle-stimulating hormone test
+aliases:
+  - FSH
+summary: Measures a pituitary hormone involved in reproductive function. Its interpretation depends on
+  age and reproductive context.
+sources:
+  - fsh
+review_status: draft

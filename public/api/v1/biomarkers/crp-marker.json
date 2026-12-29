@@ -1,0 +1,18 @@
+{
+  "id": "crp-marker",
+  "name": "C-reactive protein",
+  "aliases": [
+    "CRP"
+  ],
+  "summary": "An inflammation-sensitive protein produced by the liver.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • C-reactive protein test",
+      "url": "https://medlineplus.gov/lab-tests/c-reactive-protein-crp-test/"
+    }
+  ],
+  "tests": [
+    "crp"
+  ]
+}

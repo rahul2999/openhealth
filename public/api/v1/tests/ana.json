@@ -1,0 +1,21 @@
+{
+  "id": "ana",
+  "name": "Antinuclear antibody test",
+  "aliases": [
+    "ANA"
+  ],
+  "summary": "Checks for antibodies directed against parts of cell nuclei. A positive result can also occur in healthy people.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Antinuclear antibody test",
+      "url": "https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/"
+    }
+  ],
+  "diseases": [
+    "systemic-lupus"
+  ],
+  "biomarkers": [
+    "ana-marker"
+  ]
+}

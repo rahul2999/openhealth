@@ -1,0 +1,36 @@
+{
+  "id": "crohns-disease",
+  "name": "Crohn’s disease",
+  "aliases": [
+    "Crohn disease"
+  ],
+  "summary": "Inflammation can affect different sections of the digestive tract. Inflammatory markers are nonspecific.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NHS • Crohn’s disease",
+      "url": "https://www.nhs.uk/conditions/crohns-disease/"
+    },
+    {
+      "title": "MedlinePlus • C-reactive protein test",
+      "url": "https://medlineplus.gov/lab-tests/c-reactive-protein-crp-test/"
+    },
+    {
+      "title": "MedlinePlus • Erythrocyte sedimentation rate",
+      "url": "https://medlineplus.gov/lab-tests/erythrocyte-sedimentation-rate-esr/"
+    }
+  ],
+  "category": "Digestive",
+  "doid": "DOID:8778",
+  "symptoms": [
+    "abdominal-pain",
+    "fatigue",
+    "loose-stools",
+    "constipation",
+    "weight-loss"
+  ],
+  "tests": [
+    "crp",
+    "esr"
+  ]
+}

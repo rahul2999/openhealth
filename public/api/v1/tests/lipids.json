@@ -1,0 +1,19 @@
+{
+  "id": "lipids",
+  "name": "Lipid panel",
+  "aliases": [
+    "Lipid profile"
+  ],
+  "summary": "Reports cholesterol fractions and triglycerides. The different fractions have distinct roles in risk assessment.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lipid panel",
+      "url": "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "lipids-marker"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "differential",
+  "name": "White blood cell differential",
+  "aliases": [
+    "Blood differential"
+  ],
+  "summary": "Reports the distribution of white blood cell types. Absolute counts and percentages have different meanings.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • White blood cell differential",
+      "url": "https://medlineplus.gov/lab-tests/blood-differential/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "differential-marker"
+  ]
+}

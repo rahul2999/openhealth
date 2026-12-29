@@ -1,0 +1,21 @@
+{
+  "id": "ceruloplasmin-test",
+  "name": "Ceruloplasmin test",
+  "aliases": [
+    "Serum ceruloplasmin"
+  ],
+  "summary": "Measures a copper-carrying protein. Abnormal values have multiple possible causes.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Ceruloplasmin test",
+      "url": "https://medlineplus.gov/lab-tests/ceruloplasmin-test/"
+    }
+  ],
+  "diseases": [
+    "wilson-disease"
+  ],
+  "biomarkers": [
+    "ceruloplasmin-test-marker"
+  ]
+}

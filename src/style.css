@@ -1101,3 +1101,220 @@
     }
   }
 }
+
+@layer base {
+  .coverage {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: 20px 0;
+  }
+  .coverage div {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    background: #e3f4ee;
+    padding: 16px;
+    border-radius: 14px;
+  }
+  .coverage b {
+    font-size: 24px;
+    letter-spacing: -0.6px;
+    color: #07554e;
+  }
+  .coverage span,
+  .clinical-filters label {
+    font-size: 14px;
+    font-weight: 550;
+  }
+  .clinical-filters {
+    display: grid;
+    gap: 14px;
+    margin: 10px 0 16px;
+  }
+  .clinical-filters input,
+  .clinical-filters select,
+  .clinical .search {
+    display: block;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    width: 100%;
+    font: inherit;
+    background: white;
+    color: var(--ink);
+    margin-top: 6px;
+  }
+  .clinical-filters input:focus-visible {
+    outline: 2px solid var(--green);
+  }
+  .clinical .search {
+    display: flex;
+    height: 41px;
+    margin-bottom: 10px;
+  }
+  .clinical .search input {
+    font-size: 14px;
+  }
+  .clinical p,
+  .additional p {
+    margin: 10px 0;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .clinical h4 {
+    margin: 20px 0 6px;
+  }
+  .clinical small + .links {
+    margin-top: 12px;
+  }
+  .clinical .evidence-row {
+    border-bottom: 1px solid var(--line);
+    margin: 0;
+  }
+  .evidence-row summary,
+  .extra-hit > a,
+  .more-evidence,
+  .clinical .mapping,
+  .measurement .title > a {
+    color: var(--green);
+    font-weight: 550;
+    font-size: 14px;
+  }
+  .evidence-row summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 10px 0;
+  }
+  .evidence-row summary span:last-child {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+    flex: none;
+  }
+  .evidence-row summary::-webkit-details-marker {
+    display: none;
+  }
+  .evidence-row[open] summary svg:last-child {
+    transform: rotate(180deg);
+  }
+  .evidence-list {
+    max-height: 400px;
+    overflow: auto;
+  }
+  .proof {
+    font-size: 13px;
+    background: #f3f7f6;
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 9px;
+  }
+  .proof div {
+    margin-top: 5px;
+  }
+  .proof > div + div {
+    border-top: 1px solid var(--line);
+    padding-top: 10px;
+  }
+  .proof a,
+  .clinical .credit a,
+  .credit a {
+    display: inline;
+    margin: 0;
+    color: var(--green);
+    text-decoration: underline;
+  }
+  .measurement {
+    padding: 14px;
+    background: #fff8ec;
+    border-radius: 10px;
+    margin: 10px 0;
+  }
+  .measurement .title > a:first-child {
+    color: #8c4b12;
+  }
+  .measurement .evidence-row:last-child {
+    border-bottom: 0;
+  }
+  .measurement .title > a:last-child {
+    font-size: 12px;
+  }
+  .more-evidence,
+  .mapping {
+    margin-top: 12px;
+  }
+  .clinical .credit,
+  .additional .credit {
+    font-size: 12px;
+    margin: 10px 0 0;
+  }
+  .additional {
+    margin-top: 20px;
+    overflow-wrap: anywhere;
+  }
+  .extra-hit {
+    padding: 12px 0;
+    border-top: 1px solid var(--line);
+  }
+  @media (max-width: 840px) {
+    .coverage {
+      gap: 6px;
+    }
+    .coverage div {
+      display: block;
+      padding: 10px;
+    }
+    .coverage span {
+      font-size: 12px;
+      display: block;
+    }
+    .coverage b {
+      font-size: 19px;
+    }
+    .clinical-filters input,
+    .clinical-filters select {
+      font-size: 16px;
+    }
+  }
+}
+@layer base {
+  .feature-hint,
+  #options small {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.45;
+  }
+  #options > small {
+    display: block;
+    padding: 12px 0 6px;
+    font-weight: 600;
+  }
+  #options label {
+    overflow-wrap: anywhere;
+  }
+  #options input {
+    flex: none;
+  }
+}
+
+@layer base {
+  .picker .credit {
+    margin-top: 14px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  #chips button {
+    height: auto;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    max-width: 100%;
+    text-align: left;
+  }
+  .extra-hit small {
+    display: block;
+  }
+}

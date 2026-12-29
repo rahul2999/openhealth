@@ -1,0 +1,10 @@
+id: ammonia-test-marker
+name: Ammonia
+aliases:
+  - NH3
+summary: A nitrogen-containing waste product normally processed by the liver.
+sources:
+  - ammonia-test
+review_status: draft
+tests:
+  - ammonia-test

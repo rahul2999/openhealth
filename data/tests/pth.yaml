@@ -1,0 +1,8 @@
+id: pth
+name: Parathyroid hormone test
+aliases:
+  - PTH
+summary: Measures parathyroid hormone, often considered alongside the calcium result.
+sources:
+  - pth
+review_status: draft

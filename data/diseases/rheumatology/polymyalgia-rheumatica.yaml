@@ -1,0 +1,18 @@
+id: polymyalgia-rheumatica
+name: Polymyalgia rheumatica
+aliases:
+  - PMR
+summary: Pain and stiffness are often most noticeable around the shoulders and hips after waking.
+sources:
+  - pmr
+  - esr
+review_status: draft
+doid: DOID:853
+category: Inflammatory
+symptoms:
+  - muscle-pain
+  - muscle-stiffness
+  - fatigue
+  - weight-loss
+tests:
+  - esr

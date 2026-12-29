@@ -1,0 +1,18 @@
+id: hemochromatosis
+name: Hemochromatosis
+aliases:
+  - Haemochromatosis
+category: Metabolic
+doid: DOID:2352
+summary: Excess iron builds up in organs over time. Early stages may cause no
+  noticeable symptoms.
+symptoms:
+  - abdominal-pain
+  - fatigue
+  - joint-pain
+tests:
+  - ferritin
+  - iron-panel
+sources:
+  - hemochromatosis
+review_status: draft

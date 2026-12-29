@@ -1,0 +1,18 @@
+{
+  "id": "magnesium-test-marker",
+  "name": "Magnesium",
+  "aliases": [
+    "Serum magnesium"
+  ],
+  "summary": "A mineral important to muscles and nerves.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Magnesium blood test",
+      "url": "https://medlineplus.gov/lab-tests/magnesium-blood-test/"
+    }
+  ],
+  "tests": [
+    "magnesium-test"
+  ]
+}

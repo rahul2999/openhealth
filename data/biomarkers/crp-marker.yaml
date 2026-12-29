@@ -1,0 +1,10 @@
+id: crp-marker
+name: C-reactive protein
+aliases:
+  - CRP
+summary: An inflammation-sensitive protein produced by the liver.
+sources:
+  - crp
+review_status: draft
+tests:
+  - crp

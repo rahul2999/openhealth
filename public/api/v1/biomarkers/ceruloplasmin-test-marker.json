@@ -1,0 +1,18 @@
+{
+  "id": "ceruloplasmin-test-marker",
+  "name": "Ceruloplasmin",
+  "aliases": [
+    "Serum ceruloplasmin"
+  ],
+  "summary": "A protein made by the liver that carries copper in the blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Ceruloplasmin test",
+      "url": "https://medlineplus.gov/lab-tests/ceruloplasmin-test/"
+    }
+  ],
+  "tests": [
+    "ceruloplasmin-test"
+  ]
+}

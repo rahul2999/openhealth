@@ -1,0 +1,18 @@
+{
+  "id": "ck-marker",
+  "name": "Creatine kinase activity",
+  "aliases": [
+    "CK"
+  ],
+  "summary": "Enzyme activity in blood associated with muscle tissue.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Creatine kinase test",
+      "url": "https://medlineplus.gov/lab-tests/creatine-kinase/"
+    }
+  ],
+  "tests": [
+    "ck"
+  ]
+}

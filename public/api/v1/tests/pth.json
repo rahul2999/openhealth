@@ -1,0 +1,21 @@
+{
+  "id": "pth",
+  "name": "Parathyroid hormone test",
+  "aliases": [
+    "PTH"
+  ],
+  "summary": "Measures parathyroid hormone, often considered alongside the calcium result.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Parathyroid hormone test",
+      "url": "https://medlineplus.gov/lab-tests/parathyroid-hormone-pth-test/"
+    }
+  ],
+  "diseases": [
+    "primary-hyperparathyroidism"
+  ],
+  "biomarkers": [
+    "pth-marker"
+  ]
+}

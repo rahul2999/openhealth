@@ -1,0 +1,21 @@
+{
+  "id": "hcv-rna-test",
+  "name": "Hepatitis C RNA test",
+  "aliases": [
+    "HCV RNA test"
+  ],
+  "summary": "Detects hepatitis C genetic material in blood to help identify a current infection.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "CDC • Clinical screening and diagnosis for hepatitis C",
+      "url": "https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html"
+    }
+  ],
+  "diseases": [
+    "hepatitis-c"
+  ],
+  "biomarkers": [
+    "hcv-rna"
+  ]
+}

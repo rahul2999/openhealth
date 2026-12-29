@@ -1,0 +1,10 @@
+id: ana-marker
+name: Antinuclear antibodies
+aliases:
+  - ANA
+summary: Autoantibodies that bind components of the cell nucleus.
+sources:
+  - ana
+review_status: draft
+tests:
+  - ana

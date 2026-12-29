@@ -1,0 +1,10 @@
+id: lh-marker
+name: Luteinizing hormone
+aliases:
+  - LH
+summary: A hormone made by the pituitary that signals the ovaries or testes.
+sources:
+  - lh
+review_status: draft
+tests:
+  - lh

@@ -1,0 +1,19 @@
+{
+  "id": "phosphate-test",
+  "name": "Blood phosphate",
+  "aliases": [
+    "Serum phosphorus"
+  ],
+  "summary": "Checks circulating phosphate, often interpreted with calcium and kidney function.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Blood phosphate",
+      "url": "https://medlineplus.gov/lab-tests/phosphate-in-blood-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "phosphate-test-marker"
+  ]
+}

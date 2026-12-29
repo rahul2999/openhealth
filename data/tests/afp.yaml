@@ -1,0 +1,8 @@
+id: afp
+name: Alpha-fetoprotein test
+aliases:
+  - AFP
+summary: Measures a protein whose interpretation depends on age, pregnancy status and the clinical setting.
+sources:
+  - afp
+review_status: draft

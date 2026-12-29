@@ -1,0 +1,21 @@
+{
+  "id": "cortisol-test",
+  "name": "Blood cortisol",
+  "aliases": [
+    "Serum cortisol"
+  ],
+  "summary": "Measures cortisol in a blood sample. Collection time matters because secretion changes throughout the day.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Blood cortisol",
+      "url": "https://medlineplus.gov/lab-tests/cortisol-test/"
+    }
+  ],
+  "diseases": [
+    "addison-disease"
+  ],
+  "biomarkers": [
+    "cortisol-test-marker"
+  ]
+}

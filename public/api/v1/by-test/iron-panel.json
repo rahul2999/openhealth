@@ -2,6 +2,7 @@
   "id": "iron-panel",
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
   "diseases": [
-    "iron-deficiency-anemia"
+    "iron-deficiency-anemia",
+    "hemochromatosis"
   ]
 }

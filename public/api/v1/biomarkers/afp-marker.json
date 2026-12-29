@@ -1,0 +1,18 @@
+{
+  "id": "afp-marker",
+  "name": "Alpha-fetoprotein",
+  "aliases": [
+    "AFP"
+  ],
+  "summary": "A protein produced in high amounts during fetal development.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Alpha-fetoprotein test",
+      "url": "https://medlineplus.gov/lab-tests/alpha-fetoprotein-afp-tumor-marker-test/"
+    }
+  ],
+  "tests": [
+    "afp"
+  ]
+}

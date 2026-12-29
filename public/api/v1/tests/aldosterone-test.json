@@ -1,0 +1,19 @@
+{
+  "id": "aldosterone-test",
+  "name": "Blood aldosterone",
+  "aliases": [
+    "ALD"
+  ],
+  "summary": "Measures a hormone involved in salt and water balance. Position and medicines can affect the measured level.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Blood aldosterone",
+      "url": "https://medlineplus.gov/lab-tests/aldosterone-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "aldosterone-test-marker"
+  ]
+}

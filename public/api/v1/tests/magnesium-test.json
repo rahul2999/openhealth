@@ -1,0 +1,19 @@
+{
+  "id": "magnesium-test",
+  "name": "Magnesium blood test",
+  "aliases": [
+    "Serum magnesium"
+  ],
+  "summary": "Checks magnesium circulating in blood. Blood levels reflect only part of the magnesium in the body.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Magnesium blood test",
+      "url": "https://medlineplus.gov/lab-tests/magnesium-blood-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "magnesium-test-marker"
+  ]
+}

@@ -1,0 +1,8 @@
+id: phosphate-test
+name: Blood phosphate
+aliases:
+  - Serum phosphorus
+summary: Checks circulating phosphate, often interpreted with calcium and kidney function.
+sources:
+  - phosphate-test
+review_status: draft

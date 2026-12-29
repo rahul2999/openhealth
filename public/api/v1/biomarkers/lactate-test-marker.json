@@ -1,0 +1,18 @@
+{
+  "id": "lactate-test-marker",
+  "name": "Lactate",
+  "aliases": [
+    "Lactic acid test"
+  ],
+  "summary": "A product of energy metabolism measured in blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Blood lactate",
+      "url": "https://medlineplus.gov/lab-tests/lactic-acid-test/"
+    }
+  ],
+  "tests": [
+    "lactate-test"
+  ]
+}

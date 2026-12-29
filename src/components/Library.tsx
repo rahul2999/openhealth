@@ -90,7 +90,9 @@ function Details({
       <div className="links jump">
         <a href={'#graph/' + item.id}>View in graph →</a>
         {item.group === 'diseases' && item.doid && (
-          <a href={'#directory/' + item.doid}>{item.doid} · Directory →</a>
+          <a href={'#directory/' + item.doid}>
+            {item.doid} · Clinical evidence →
+          </a>
         )}
       </div>
       {related

@@ -38,7 +38,12 @@ export function ontology(diseases: LibraryData['diseases']): Ontology {
       stanza.matchAll(/^is_a: (DOID:\d+)/gm),
       (m) => m[1],
     )
+    const omim = Array.from(
+      stanza.matchAll(/^xref: MIM:(\d+)$/gm),
+      (m) => 'OMIM:' + m[1],
+    )
     map.set(id, {
+      omim: omim.length ? omim : undefined,
       id,
       name: decode(name),
       aliases,

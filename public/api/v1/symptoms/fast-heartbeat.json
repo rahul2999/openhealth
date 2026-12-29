@@ -23,6 +23,7 @@
   "diseases": [
     "pulmonary-embolism",
     "acute-pancreatitis",
+    "graves-disease",
     "bacterial-sepsis"
   ]
 }

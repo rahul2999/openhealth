@@ -1,0 +1,18 @@
+{
+  "id": "testosterone-test-marker",
+  "name": "Testosterone",
+  "aliases": [
+    "Serum testosterone"
+  ],
+  "summary": "A sex hormone circulating in free and protein-bound forms.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Testosterone blood test",
+      "url": "https://medlineplus.gov/lab-tests/testosterone-levels-test/"
+    }
+  ],
+  "tests": [
+    "testosterone-test"
+  ]
+}

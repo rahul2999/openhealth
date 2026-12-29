@@ -1,0 +1,8 @@
+id: vision
+name: Vision problems
+aliases:
+  - Visual impairment
+summary: Reduced ability to see clearly or use part of the visual field.
+sources:
+  - prolactinoma
+review_status: draft

@@ -1,0 +1,18 @@
+{
+  "id": "cortisol-test-marker",
+  "name": "Cortisol",
+  "aliases": [
+    "Serum cortisol"
+  ],
+  "summary": "An adrenal hormone involved in stress responses and metabolism.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Blood cortisol",
+      "url": "https://medlineplus.gov/lab-tests/cortisol-test/"
+    }
+  ],
+  "tests": [
+    "cortisol-test"
+  ]
+}

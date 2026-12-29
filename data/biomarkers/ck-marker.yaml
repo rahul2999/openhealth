@@ -1,0 +1,10 @@
+id: ck-marker
+name: Creatine kinase activity
+aliases:
+  - CK
+summary: Enzyme activity in blood associated with muscle tissue.
+sources:
+  - ck
+review_status: draft
+tests:
+  - ck

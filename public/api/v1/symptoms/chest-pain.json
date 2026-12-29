@@ -23,6 +23,7 @@
   "diseases": [
     "myocardial-infarction",
     "pulmonary-embolism",
-    "pulmonary-tuberculosis"
+    "pulmonary-tuberculosis",
+    "aat-deficiency"
   ]
 }

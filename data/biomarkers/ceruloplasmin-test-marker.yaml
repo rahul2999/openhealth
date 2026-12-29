@@ -1,0 +1,10 @@
+id: ceruloplasmin-test-marker
+name: Ceruloplasmin
+aliases:
+  - Serum ceruloplasmin
+summary: A protein made by the liver that carries copper in the blood.
+sources:
+  - ceruloplasmin-test
+review_status: draft
+tests:
+  - ceruloplasmin-test

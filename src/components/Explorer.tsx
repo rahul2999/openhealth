@@ -1,3 +1,5 @@
+import { useClinical, AdditionalMatches, Attribution } from './Clinical'
+import { useDirectory } from './Directory'
 import { useRef, useState } from 'react'
 import {
   Activity,
@@ -24,6 +26,23 @@ export function Explorer({
   const options = library.search(filter, 'symptoms')
   const matches = sharedConditions(library.data.diseases, selected)
   const count = selected.length
+  const { data: index, error: clinicalError } = useClinical()
+  const needle = filter.trim().toLowerCase()
+  const nameOf = (id: string) =>
+    id.startsWith('HP:') ? (index?.labels[id] ?? id) : library.get(id).name
+  const featureOptions =
+    index && needle.length > 1
+      ? Object.entries(index.labels)
+          .filter(
+            ([id, name]) =>
+              id.toLowerCase() === needle ||
+              name.toLowerCase().includes(needle),
+          )
+          .sort(([, a], [, b]) => a.length - b.length || a.localeCompare(b))
+          .slice(0, 30)
+      : []
+  const hasFeature = selected.some((id) => id.startsWith('HP:'))
+  const { value: directory, error: directoryError } = useDirectory(count > 0)
   const remove = (id: string) =>
     select(selected.filter((value) => value !== id))
   function resetFilter() {
@@ -53,14 +72,14 @@ export function Explorer({
         </svg>
         <h1>Symptom explorer</h1>
         <p>
-          Choose symptoms to see which conditions list them all and explore the
-          blood tests linked to each condition.
+          Choose symptoms or reported clinical features to find conditions that
+          list them all.
         </p>
       </div>
       <p className="scope-note">
-        Only {library.data.diseases.length} linked profiles are compared. This
-        tool cannot assess urgency. For a suspected medical emergency, call your
-        local emergency number.{' '}
+        Compare {library.data.diseases.length} profiles plus sourced directory
+        findings where symptom mappings exist. This tool cannot assess urgency.
+        For a suspected medical emergency, call your local emergency number.{' '}
         <a
           href="https://medlineplus.gov/ency/article/001927.htm"
           target="_blank"
@@ -83,13 +102,17 @@ export function Explorer({
               id="filter"
               type="search"
               aria-label="Filter symptoms"
-              placeholder="Find a symptom…"
+              placeholder="Search symptoms or HPO features…"
               autoComplete="off"
               ref={input}
               value={filter}
               onChange={(e) => setFilter(e.target.value)}
             />
           </label>
+          <p className="feature-hint">
+            Type to include HPO signs and laboratory findings. Select an HPO
+            term for an exact feature match.
+          </p>
           <div id="options">
             {options.map((item) => (
               <label key={item.id}>
@@ -106,19 +129,44 @@ export function Explorer({
                 {item.name}
               </label>
             ))}
+            {featureOptions.length > 0 && (
+              <>
+                <small>Reported features · HPO</small>
+                {featureOptions.map(([id, name]) => (
+                  <label key={id}>
+                    <input
+                      type="checkbox"
+                      value={id}
+                      checked={selected.includes(id)}
+                      onChange={(e) => {
+                        if (e.target.checked) select([...selected, id])
+                        else remove(id)
+                        resetFilter()
+                      }}
+                    />
+                    <span>
+                      {name} <small>{id}</small>
+                    </span>
+                  </label>
+                ))}
+              </>
+            )}
           </div>
-          {!options.length && (
-            <p id="no-options">No symptoms found. Try another term.</p>
+          {!options.length && !featureOptions.length && (
+            <p id="no-options">No matching options. Try another term.</p>
           )}
+          {featureOptions.length > 0 && <Attribution />}
         </section>
         <section className="results" aria-labelledby="results-title">
           <div className="title">
             <h2 id="results-title" aria-live="polite">
               {!count
                 ? 'Shared conditions'
-                : matches.length +
-                  (count > 1 ? ' shared' : ' linked') +
-                  (matches.length === 1 ? ' condition' : ' conditions')}
+                : hasFeature
+                  ? 'Shared findings'
+                  : matches.length +
+                    (count > 1 ? ' shared' : ' linked') +
+                    (matches.length === 1 ? ' profile' : ' profiles')}
             </h2>
             {!!count && (
               <Button
@@ -139,13 +187,13 @@ export function Explorer({
                 key={id}
                 variant="ghost"
                 size="sm"
-                aria-label={'Remove ' + library.get(id).name}
+                aria-label={'Remove ' + nameOf(id)}
                 onClick={() => {
                   remove(id)
                   resetFilter()
                 }}
               >
-                {library.get(id).name}
+                {nameOf(id)}
                 <X />
               </Button>
             ))}
@@ -173,19 +221,16 @@ export function Explorer({
                 </Button>
               </div>
             </>
+          ) : hasFeature ? (
+            <p id="scope">
+              Only directory records include HPO features. A match does not
+              establish a diagnosis or indicate a test.
+            </p>
           ) : !matches.length ? (
-            <>
-              <p id="scope">
-                None of the {library.data.diseases.length} conditions in this
-                library lists all your selections. This does not rule out any
-                condition.
-              </p>
-              <div className="panel blank">
-                <Activity size={42} />
-                <h3>No shared record</h3>
-                <p>Remove a symptom to explore a broader set of records.</p>
-              </div>
-            </>
+            <p id="scope">
+              No authored profile lists all selections. This cannot rule out any
+              condition.
+            </p>
           ) : (
             <>
               <p id="scope">
@@ -233,6 +278,22 @@ export function Explorer({
               </div>
             </>
           )}
+          {count > 0 &&
+            (clinicalError || directoryError ? (
+              <p role="alert">
+                Additional directory results unavailable. Please reload.
+              </p>
+            ) : index && directory ? (
+              <AdditionalMatches
+                key={selected.join(',')}
+                library={library}
+                terms={directory.data.terms}
+                selected={selected}
+                index={index}
+              />
+            ) : (
+              <p role="status">Checking reported features…</p>
+            ))}
         </section>
       </div>
     </section>

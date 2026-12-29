@@ -1,0 +1,10 @@
+id: ldh-marker
+name: Lactate dehydrogenase
+aliases:
+  - LDH
+summary: An enzyme involved in the conversion between lactate and pyruvate.
+sources:
+  - ldh
+review_status: draft
+tests:
+  - ldh

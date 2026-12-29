@@ -1,0 +1,18 @@
+{
+  "id": "ldh-marker",
+  "name": "Lactate dehydrogenase",
+  "aliases": [
+    "LDH"
+  ],
+  "summary": "An enzyme involved in the conversion between lactate and pyruvate.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lactate dehydrogenase test",
+      "url": "https://medlineplus.gov/lab-tests/lactate-dehydrogenase-ldh-test/"
+    }
+  ],
+  "tests": [
+    "ldh"
+  ]
+}

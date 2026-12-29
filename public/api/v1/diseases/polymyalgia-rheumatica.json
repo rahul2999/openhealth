@@ -1,0 +1,30 @@
+{
+  "id": "polymyalgia-rheumatica",
+  "name": "Polymyalgia rheumatica",
+  "aliases": [
+    "PMR"
+  ],
+  "summary": "Pain and stiffness are often most noticeable around the shoulders and hips after waking.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NHS • Polymyalgia rheumatica",
+      "url": "https://www.nhs.uk/conditions/polymyalgia-rheumatica/"
+    },
+    {
+      "title": "MedlinePlus • Erythrocyte sedimentation rate",
+      "url": "https://medlineplus.gov/lab-tests/erythrocyte-sedimentation-rate-esr/"
+    }
+  ],
+  "category": "Inflammatory",
+  "doid": "DOID:853",
+  "symptoms": [
+    "muscle-pain",
+    "muscle-stiffness",
+    "fatigue",
+    "weight-loss"
+  ],
+  "tests": [
+    "esr"
+  ]
+}

@@ -1,0 +1,10 @@
+id: lipids-marker
+name: Blood lipids
+aliases:
+  - Lipid profile
+summary: Reported values include total cholesterol, HDL, LDL and triglycerides.
+sources:
+  - lipids
+review_status: draft
+tests:
+  - lipids

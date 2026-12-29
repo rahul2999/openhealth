@@ -1,0 +1,8 @@
+id: vitamin-d
+name: Vitamin D blood test
+aliases:
+  - 25-hydroxyvitamin D
+summary: Most vitamin D screening assays measure the circulating 25-hydroxy form.
+sources:
+  - vitamin-d
+review_status: draft

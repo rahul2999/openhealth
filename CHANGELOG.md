@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Added coverage and gap filters for 12,479 directory terms, including 121,672 cited disease–feature associations. See [clinical evidence](docs/EVIDENCE.md).
+- Added multi-feature search, expandable references and separate links for tests that measure reported findings.
+- Expanded the YAML library to 42 profiles, 54 symptoms, 57 blood tests and 72 biomarkers.
+
 - Added a sourced Disease Ontology directory, a Cytoscape.js graph with two views, dedicated blood test and biomarker navigation, and developer downloads.
 - Expanded the linked library to 26 condition profiles, 47 symptoms, 26 tests and 41 biomarkers. A profile can now have an empty test list.
 

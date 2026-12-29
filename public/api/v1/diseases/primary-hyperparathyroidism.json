@@ -1,0 +1,31 @@
+{
+  "id": "primary-hyperparathyroidism",
+  "name": "Primary hyperparathyroidism",
+  "aliases": [
+    "Primary HPT"
+  ],
+  "summary": "One or more parathyroid glands release excess hormone. Some people have no noticeable symptoms.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NIDDK • Primary hyperparathyroidism",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/primary-hyperparathyroidism"
+    },
+    {
+      "title": "MedlinePlus • Parathyroid hormone test",
+      "url": "https://medlineplus.gov/lab-tests/parathyroid-hormone-pth-test/"
+    }
+  ],
+  "category": "Endocrine",
+  "doid": "DOID:11202",
+  "symptoms": [
+    "muscle-weakness",
+    "fatigue",
+    "bone-pain",
+    "joint-pain",
+    "constipation"
+  ],
+  "tests": [
+    "pth"
+  ]
+}

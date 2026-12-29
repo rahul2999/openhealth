@@ -1,0 +1,19 @@
+{
+  "id": "ldh",
+  "name": "Lactate dehydrogenase test",
+  "aliases": [
+    "LDH"
+  ],
+  "summary": "Measures an enzyme found in many tissues. Several different types of tissue damage can raise it.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lactate dehydrogenase test",
+      "url": "https://medlineplus.gov/lab-tests/lactate-dehydrogenase-ldh-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "ldh-marker"
+  ]
+}

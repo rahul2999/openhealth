@@ -1,0 +1,21 @@
+{
+  "id": "aat",
+  "name": "Alpha-1 antitrypsin test",
+  "aliases": [
+    "AAT"
+  ],
+  "summary": "Measures the amount of a protective protein. Separate genetic or protein studies may clarify the cause of a low value.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Alpha-1 antitrypsin test",
+      "url": "https://medlineplus.gov/lab-tests/alpha-1-antitrypsin-testing/"
+    }
+  ],
+  "diseases": [
+    "aat-deficiency"
+  ],
+  "biomarkers": [
+    "aat-marker"
+  ]
+}

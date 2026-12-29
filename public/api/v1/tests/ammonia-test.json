@@ -1,0 +1,19 @@
+{
+  "id": "ammonia-test",
+  "name": "Ammonia blood test",
+  "aliases": [
+    "NH3"
+  ],
+  "summary": "Measures ammonia in a blood sample. Concentrations can change when the body cannot clear nitrogen waste.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Ammonia blood test",
+      "url": "https://medlineplus.gov/lab-tests/ammonia-levels/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "ammonia-test-marker"
+  ]
+}

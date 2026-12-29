@@ -1,0 +1,17 @@
+id: aat-deficiency
+name: Alpha-1 antitrypsin deficiency
+aliases:
+  - AAT deficiency
+summary: Insufficient protective protein can lead to lung damage. Some variants also cause liver disease.
+sources:
+  - aat
+review_status: draft
+doid: DOID:13372
+category: Inherited
+symptoms:
+  - breathlessness
+  - cough
+  - chest-pain
+  - fatigue
+tests:
+  - aat

@@ -1,0 +1,9 @@
+id: muscle-stiffness
+name: Muscle stiffness
+aliases:
+  - Stiff muscles
+summary: Muscles feel tight and harder to move.
+sources:
+  - pmr
+  - ceruloplasmin-test
+review_status: draft

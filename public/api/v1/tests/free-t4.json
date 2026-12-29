@@ -19,7 +19,8 @@
   ],
   "diseases": [
     "hypothyroidism",
-    "hyperthyroidism"
+    "hyperthyroidism",
+    "graves-disease"
   ],
   "biomarkers": [
     "thyroxine"

@@ -13,7 +13,8 @@
     }
   ],
   "diseases": [
-    "iron-deficiency-anemia"
+    "iron-deficiency-anemia",
+    "hemochromatosis"
   ],
   "biomarkers": [
     "serum-iron"

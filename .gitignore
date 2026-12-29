@@ -5,3 +5,7 @@ dist/
 
 # Built from the pinned Disease Ontology snapshot
 /public/api/v1/ontology.json
+
+# Pinned upstream releases and the clinical indexes built from them
+/.clinical-cache/
+/public/api/v1/clinical/

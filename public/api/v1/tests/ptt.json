@@ -1,0 +1,19 @@
+{
+  "id": "ptt",
+  "name": "Partial thromboplastin time",
+  "aliases": [
+    "PTT"
+  ],
+  "summary": "Measures clotting time using a different activation pathway from prothrombin time.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Partial thromboplastin time",
+      "url": "https://medlineplus.gov/lab-tests/partial-thromboplastin-time-ptt-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "ptt-marker"
+  ]
+}

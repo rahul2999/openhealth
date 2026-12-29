@@ -1,0 +1,8 @@
+id: ceruloplasmin-test
+name: Ceruloplasmin test
+aliases:
+  - Serum ceruloplasmin
+summary: Measures a copper-carrying protein. Abnormal values have multiple possible causes.
+sources:
+  - ceruloplasmin-test
+review_status: draft

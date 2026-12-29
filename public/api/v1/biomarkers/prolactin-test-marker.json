@@ -1,0 +1,18 @@
+{
+  "id": "prolactin-test-marker",
+  "name": "Prolactin",
+  "aliases": [
+    "PRL"
+  ],
+  "summary": "A pituitary hormone involved in milk production.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Prolactin test",
+      "url": "https://medlineplus.gov/lab-tests/prolactin-levels/"
+    }
+  ],
+  "tests": [
+    "prolactin-test"
+  ]
+}

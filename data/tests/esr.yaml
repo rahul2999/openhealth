@@ -1,0 +1,8 @@
+id: esr
+name: Erythrocyte sedimentation rate
+aliases:
+  - ESR
+summary: Measures how rapidly red cells settle in a tube. Changes can accompany inflammation.
+sources:
+  - esr
+review_status: draft

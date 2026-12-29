@@ -13,6 +13,9 @@
     }
   ],
   "diseases": [
-    "hepatitis-b"
+    "hepatitis-a",
+    "hepatitis-b",
+    "hepatitis-c",
+    "wilson-disease"
   ]
 }

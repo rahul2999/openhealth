@@ -1,0 +1,28 @@
+{
+  "id": "constipation",
+  "name": "Constipation",
+  "aliases": [
+    "Difficulty passing stools"
+  ],
+  "summary": "Bowel movements are difficult or less frequent than usual.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NHS • Crohn’s disease",
+      "url": "https://www.nhs.uk/conditions/crohns-disease/"
+    },
+    {
+      "title": "NHS • Ulcerative colitis",
+      "url": "https://www.nhs.uk/conditions/ulcerative-colitis/"
+    },
+    {
+      "title": "NIDDK • Primary hyperparathyroidism",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/primary-hyperparathyroidism"
+    }
+  ],
+  "diseases": [
+    "crohns-disease",
+    "ulcerative-colitis",
+    "primary-hyperparathyroidism"
+  ]
+}

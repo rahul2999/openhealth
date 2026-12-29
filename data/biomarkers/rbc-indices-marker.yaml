@@ -1,0 +1,10 @@
+id: rbc-indices-marker
+name: Red cell measurements
+aliases:
+  - RBC indices
+summary: Includes mean cell volume and mean cell hemoglobin concentration.
+sources:
+  - rbc-indices
+review_status: draft
+tests:
+  - rbc-indices

@@ -1,0 +1,19 @@
+{
+  "id": "fsh",
+  "name": "Follicle-stimulating hormone test",
+  "aliases": [
+    "FSH"
+  ],
+  "summary": "Measures a pituitary hormone involved in reproductive function. Its interpretation depends on age and reproductive context.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Follicle-stimulating hormone test",
+      "url": "https://medlineplus.gov/lab-tests/follicle-stimulating-hormone-fsh-levels-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "fsh-marker"
+  ]
+}

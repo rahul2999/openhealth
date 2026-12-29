@@ -1,0 +1,18 @@
+{
+  "id": "ana-marker",
+  "name": "Antinuclear antibodies",
+  "aliases": [
+    "ANA"
+  ],
+  "summary": "Autoantibodies that bind components of the cell nucleus.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Antinuclear antibody test",
+      "url": "https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/"
+    }
+  ],
+  "tests": [
+    "ana"
+  ]
+}

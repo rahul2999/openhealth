@@ -1,0 +1,9 @@
+id: aldosterone-test
+name: Blood aldosterone
+aliases:
+  - ALD
+summary: Measures a hormone involved in salt and water balance. Position and medicines can affect the
+  measured level.
+sources:
+  - aldosterone-test
+review_status: draft

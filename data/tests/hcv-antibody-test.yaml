@@ -1,0 +1,9 @@
+id: hcv-antibody-test
+name: Hepatitis C antibody test
+aliases:
+  - Anti-HCV test
+summary: Checks for antibodies after exposure to hepatitis C. A reactive result
+  can reflect a past or current infection.
+sources:
+  - hcv
+review_status: draft
