@@ -1,0 +1,21 @@
+{
+  "id": "igf1",
+  "name": "Insulin-like growth factor 1 test",
+  "aliases": [
+    "IGF-1"
+  ],
+  "summary": "Measures a protein that reflects growth hormone activity over time.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • IGF-1 (Insulin-like Growth Factor 1) Test",
+      "url": "https://medlineplus.gov/lab-tests/igf-1-insulin-like-growth-factor-1-test/"
+    }
+  ],
+  "diseases": [
+    "acromegaly"
+  ],
+  "biomarkers": [
+    "igf1-marker"
+  ]
+}

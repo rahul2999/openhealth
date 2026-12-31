@@ -1,0 +1,18 @@
+{
+  "id": "excessive-sweating",
+  "name": "Excessive sweating",
+  "aliases": [
+    "Hyperhidrosis"
+  ],
+  "summary": "Sweating more than expected for the situation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Growth Hormone Tests",
+      "url": "https://medlineplus.gov/lab-tests/growth-hormone-tests/"
+    }
+  ],
+  "diseases": [
+    "acromegaly"
+  ]
+}

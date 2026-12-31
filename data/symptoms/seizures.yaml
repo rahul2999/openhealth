@@ -1,0 +1,8 @@
+id: seizures
+name: Seizures
+aliases:
+  - Seizure
+summary: Episodes of abnormal electrical activity in the brain that may affect movement or awareness.
+sources:
+  - med-insulin-in-blood-test
+review_status: draft

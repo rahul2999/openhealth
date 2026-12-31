@@ -1,0 +1,8 @@
+id: back-pain
+name: Back pain
+aliases:
+  - Backache
+summary: Pain in the upper, middle or lower back.
+sources:
+  - med-topic-pancreaticcancer
+review_status: draft

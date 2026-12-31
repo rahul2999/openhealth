@@ -21,8 +21,11 @@
     }
   ],
   "diseases": [
+    "food-allergy",
     "dengue",
     "lyme-disease",
-    "mononucleosis"
+    "measles",
+    "mononucleosis",
+    "syphilis"
   ]
 }

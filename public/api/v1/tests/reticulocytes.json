@@ -1,0 +1,21 @@
+{
+  "id": "reticulocytes",
+  "name": "Reticulocyte count",
+  "aliases": [
+    "Retic count"
+  ],
+  "summary": "Counts young red blood cells as a measure of red cell production.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Reticulocyte Count",
+      "url": "https://medlineplus.gov/lab-tests/reticulocyte-count/"
+    }
+  ],
+  "diseases": [
+    "anemia"
+  ],
+  "biomarkers": [
+    "reticulocytes-marker"
+  ]
+}

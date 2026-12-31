@@ -1,0 +1,8 @@
+id: t3
+name: Triiodothyronine blood test
+aliases:
+  - T3 test
+summary: Measures a thyroid hormone in total or free form depending on the assay.
+sources:
+  - med-triiodothyronine-t3-tests
+review_status: draft

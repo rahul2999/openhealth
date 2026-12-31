@@ -1,0 +1,10 @@
+id: leucine
+name: Plasma leucine
+aliases:
+  - Blood leucine
+summary: The concentration of leucine in plasma, one component of an amino acid profile.
+sources:
+  - med-003361
+review_status: draft
+tests:
+  - plasma-amino-acids

@@ -1,0 +1,8 @@
+id: unusual-bleeding
+name: Unusual bleeding
+aliases:
+  - Abnormal bleeding
+summary: Bleeding that is unexpected or difficult to stop.
+sources:
+  - med-topic-hemophilia
+review_status: draft

@@ -1,0 +1,20 @@
+id: mumps
+name: Mumps
+aliases:
+  - Epidemic parotitis
+summary: A viral illness that can cause painful salivary gland swelling. Antibody results depend on
+  timing and vaccination history.
+sources:
+  - med-topic-mumps
+  - med-measles-and-mumps-tests
+review_status: draft
+category: Infection
+doid: DOID:10264
+symptoms:
+  - fever
+  - headache
+  - muscle-pain
+  - fatigue
+  - loss-of-appetite
+tests:
+  - mumps-serology

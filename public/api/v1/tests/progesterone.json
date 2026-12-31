@@ -1,0 +1,19 @@
+{
+  "id": "progesterone",
+  "name": "Progesterone blood test",
+  "aliases": [
+    "Serum progesterone"
+  ],
+  "summary": "Measures a reproductive hormone whose levels change during the menstrual cycle and pregnancy.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Progesterone Test",
+      "url": "https://medlineplus.gov/lab-tests/progesterone-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "progesterone-marker"
+  ]
+}

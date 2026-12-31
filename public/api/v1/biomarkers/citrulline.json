@@ -1,0 +1,18 @@
+{
+  "id": "citrulline",
+  "name": "Plasma citrulline",
+  "aliases": [
+    "Blood citrulline"
+  ],
+  "summary": "The concentration of citrulline in plasma, one component of an amino acid profile.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Plasma amino acids",
+      "url": "https://medlineplus.gov/ency/article/003361.htm"
+    }
+  ],
+  "tests": [
+    "plasma-amino-acids"
+  ]
+}

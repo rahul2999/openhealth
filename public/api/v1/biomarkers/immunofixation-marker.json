@@ -1,0 +1,18 @@
+{
+  "id": "immunofixation-marker",
+  "name": "Monoclonal immunoglobulin pattern",
+  "aliases": [
+    "Serum monoclonal band"
+  ],
+  "summary": "A pattern that identifies a particular type of abnormal antibody protein.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Protein Electrophoresis by Immunofixation Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/protein-electrophoresis-by-immunofixation-blood-test/"
+    }
+  ],
+  "tests": [
+    "immunofixation"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "hiv-load-marker",
+  "name": "HIV RNA level",
+  "aliases": [
+    "Plasma HIV viral load"
+  ],
+  "summary": "The amount of HIV genetic material detected in a volume of blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • HIV Viral Load",
+      "url": "https://medlineplus.gov/lab-tests/hiv-viral-load/"
+    }
+  ],
+  "tests": [
+    "hiv-load"
+  ]
+}

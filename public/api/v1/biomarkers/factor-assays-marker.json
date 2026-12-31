@@ -1,0 +1,18 @@
+{
+  "id": "factor-assays-marker",
+  "name": "Clotting factor activity",
+  "aliases": [
+    "Coagulation factor activity"
+  ],
+  "summary": "The ability of a specific clotting factor to participate in clot formation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Coagulation Factor Tests",
+      "url": "https://medlineplus.gov/lab-tests/coagulation-factor-tests/"
+    }
+  ],
+  "tests": [
+    "factor-assays"
+  ]
+}

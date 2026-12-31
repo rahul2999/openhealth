@@ -1,0 +1,11 @@
+id: hiv-screen-marker
+name: HIV antigen and antibody screen
+aliases:
+  - HIV Ag/Ab
+summary: A combined screening result for viral antigen and antibodies to HIV. A reactive result
+  requires follow-up.
+sources:
+  - med-hiv-screening-test
+review_status: draft
+tests:
+  - hiv-screen

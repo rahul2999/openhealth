@@ -1,0 +1,8 @@
+id: electrolytes
+name: Electrolyte panel
+aliases:
+  - Serum electrolytes
+summary: Measures sodium, potassium, chloride and bicarbonate together.
+sources:
+  - med-electrolyte-panel
+review_status: draft

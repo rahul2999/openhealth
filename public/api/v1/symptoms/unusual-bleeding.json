@@ -1,0 +1,18 @@
+{
+  "id": "unusual-bleeding",
+  "name": "Unusual bleeding",
+  "aliases": [
+    "Abnormal bleeding"
+  ],
+  "summary": "Bleeding that is unexpected or difficult to stop.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hemophilia",
+      "url": "https://medlineplus.gov/hemophilia.html"
+    }
+  ],
+  "diseases": [
+    "hemophilia"
+  ]
+}

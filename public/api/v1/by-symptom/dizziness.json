@@ -2,6 +2,11 @@
   "id": "dizziness",
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
   "diseases": [
-    "iron-deficiency-anemia"
+    "iron-deficiency-anemia",
+    "hypoglycemia",
+    "anemia",
+    "hemolytic-anemia",
+    "food-allergy",
+    "vitamin-b12-deficiency"
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "id": "ast-test",
+  "name": "Aspartate aminotransferase test",
+  "aliases": [
+    "AST blood test"
+  ],
+  "summary": "Measures the activity of an enzyme present in liver, muscle and other tissues.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • AST Test",
+      "url": "https://medlineplus.gov/lab-tests/ast-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "ast"
+  ]
+}

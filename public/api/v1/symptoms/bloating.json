@@ -13,6 +13,7 @@
     }
   ],
   "diseases": [
-    "celiac-disease"
+    "celiac-disease",
+    "ovarian-cancer"
   ]
 }

@@ -1,0 +1,8 @@
+id: thyroid-antibodies
+name: Thyroid antibody tests
+aliases:
+  - Thyroid autoantibody panel
+summary: Assesses antibodies directed at thyroid structures, including thyroid peroxidase and thyroglobulin.
+sources:
+  - med-thyroid-antibody-tests
+review_status: draft

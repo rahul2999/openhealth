@@ -1,0 +1,8 @@
+id: immunofixation
+name: Serum immunofixation
+aliases:
+  - Immunofixation electrophoresis
+summary: Identifies abnormal immunoglobulin patterns in serum.
+sources:
+  - med-protein-electrophoresis-by-immunofixation-blood-test
+review_status: draft

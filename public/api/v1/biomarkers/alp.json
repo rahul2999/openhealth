@@ -10,9 +10,19 @@
     {
       "title": "MedlinePlus • Comprehensive metabolic panel",
       "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+    },
+    {
+      "title": "MedlinePlus • Alkaline Phosphatase",
+      "url": "https://medlineplus.gov/lab-tests/alkaline-phosphatase/"
+    },
+    {
+      "title": "MedlinePlus • Liver Function Tests",
+      "url": "https://medlineplus.gov/lab-tests/liver-function-tests/"
     }
   ],
   "tests": [
-    "cmp"
+    "cmp",
+    "alp-test",
+    "liver-panel"
   ]
 }

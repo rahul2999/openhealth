@@ -1,0 +1,23 @@
+{
+  "id": "triglyceride-test-marker",
+  "name": "Triglycerides",
+  "aliases": [
+    "Triglyceride level"
+  ],
+  "summary": "A form of fat carried in the blood that can change after a meal.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Triglycerides Test",
+      "url": "https://medlineplus.gov/lab-tests/triglycerides-test/"
+    },
+    {
+      "title": "MedlinePlus • Lipid panel",
+      "url": "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+    }
+  ],
+  "tests": [
+    "triglyceride-test",
+    "lipids"
+  ]
+}

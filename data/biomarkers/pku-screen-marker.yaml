@@ -1,0 +1,12 @@
+id: pku-screen-marker
+name: Phenylalanine
+aliases:
+  - Blood phenylalanine
+summary: An amino acid that can accumulate in phenylketonuria.
+sources:
+  - med-phenylketonuria-pku-screening
+  - med-003361
+review_status: draft
+tests:
+  - pku-screen
+  - plasma-amino-acids

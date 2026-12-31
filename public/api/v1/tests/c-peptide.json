@@ -1,0 +1,19 @@
+{
+  "id": "c-peptide",
+  "name": "C-peptide blood test",
+  "aliases": [
+    "Connecting peptide"
+  ],
+  "summary": "Measures a peptide released when the body produces insulin.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • C-Peptide Test",
+      "url": "https://medlineplus.gov/lab-tests/c-peptide-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "c-peptide-marker"
+  ]
+}

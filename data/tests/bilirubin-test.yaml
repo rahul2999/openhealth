@@ -1,0 +1,8 @@
+id: bilirubin-test
+name: Bilirubin blood test
+aliases:
+  - Serum bilirubin
+summary: Reports bilirubin in blood. Some assays distinguish direct and indirect fractions.
+sources:
+  - med-bilirubin-blood-test
+review_status: draft

@@ -1,0 +1,19 @@
+{
+  "id": "g6pd",
+  "name": "G6PD blood test",
+  "aliases": [
+    "Glucose-6-phosphate dehydrogenase test"
+  ],
+  "summary": "Checks the activity of an enzyme that protects red cells from oxidative damage.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • G6PD Test",
+      "url": "https://medlineplus.gov/lab-tests/g6pd-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "g6pd-marker"
+  ]
+}

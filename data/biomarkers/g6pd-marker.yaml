@@ -1,0 +1,10 @@
+id: g6pd-marker
+name: G6PD activity
+aliases:
+  - Glucose-6-phosphate dehydrogenase activity
+summary: Activity of an enzyme that helps protect red blood cells from damage.
+sources:
+  - med-g6pd-test
+review_status: draft
+tests:
+  - g6pd

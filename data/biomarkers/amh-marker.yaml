@@ -1,0 +1,10 @@
+id: amh-marker
+name: Anti-Müllerian hormone
+aliases:
+  - Müllerian inhibiting substance
+summary: A hormone measured in blood that can provide information about ovarian reserve.
+sources:
+  - med-anti-mullerian-hormone-test
+review_status: draft
+tests:
+  - amh

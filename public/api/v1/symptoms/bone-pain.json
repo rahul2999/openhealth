@@ -13,6 +13,8 @@
     }
   ],
   "diseases": [
-    "primary-hyperparathyroidism"
+    "primary-hyperparathyroidism",
+    "chronic-myeloid-leukemia",
+    "multiple-myeloma"
   ]
 }

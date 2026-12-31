@@ -4,8 +4,13 @@
   "diseases": [
     "myocardial-infarction",
     "acute-pancreatitis",
+    "congenital-adrenal-hyperplasia",
+    "diabetic-ketoacidosis",
+    "food-allergy",
     "hepatitis-a",
     "hepatitis-c",
+    "galactosemia",
+    "hypercalcemia",
     "wilson-disease",
     "migraine"
   ]

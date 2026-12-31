@@ -1,0 +1,8 @@
+id: shbg
+name: Sex hormone binding globulin test
+aliases:
+  - SHBG test
+summary: Measures a circulating protein that binds sex hormones.
+sources:
+  - med-shbg-blood-test
+review_status: draft

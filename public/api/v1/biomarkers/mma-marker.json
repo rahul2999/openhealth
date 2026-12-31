@@ -1,0 +1,18 @@
+{
+  "id": "mma-marker",
+  "name": "Methylmalonic acid",
+  "aliases": [
+    "MMA"
+  ],
+  "summary": "A substance that can accumulate when vitamin B12 is insufficient.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Methylmalonic Acid (MMA) Test",
+      "url": "https://medlineplus.gov/lab-tests/methylmalonic-acid-mma-test/"
+    }
+  ],
+  "tests": [
+    "mma"
+  ]
+}

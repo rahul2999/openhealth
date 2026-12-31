@@ -1,0 +1,19 @@
+{
+  "id": "dheas",
+  "name": "DHEA sulfate test",
+  "aliases": [
+    "DHEA-S"
+  ],
+  "summary": "Measures a sulfated androgen produced primarily by the adrenal glands.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • DHEA Sulfate Test",
+      "url": "https://medlineplus.gov/lab-tests/dhea-sulfate-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "dheas-marker"
+  ]
+}

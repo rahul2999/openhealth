@@ -1,0 +1,10 @@
+id: mma-marker
+name: Methylmalonic acid
+aliases:
+  - MMA
+summary: A substance that can accumulate when vitamin B12 is insufficient.
+sources:
+  - med-methylmalonic-acid-mma-test
+review_status: draft
+tests:
+  - mma

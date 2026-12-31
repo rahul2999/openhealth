@@ -1,0 +1,10 @@
+id: anca-marker
+name: Antineutrophil cytoplasmic antibodies
+aliases:
+  - ANCA antibodies
+summary: Antibodies against components of neutrophils, a type of white blood cell.
+sources:
+  - med-antineutrophil-cytoplasmic-antibodies-anca-test
+review_status: draft
+tests:
+  - anca

@@ -1,0 +1,29 @@
+{
+  "id": "prostate-cancer",
+  "name": "Prostate cancer",
+  "aliases": [
+    "Prostatic malignancy"
+  ],
+  "summary": "Prostate cancer may cause no early symptoms. PSA can inform screening discussions and follow-up. Benign conditions can also raise PSA.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Prostate cancer",
+      "url": "https://medlineplus.gov/prostatecancer.html"
+    },
+    {
+      "title": "MedlinePlus • Prostate-Specific Antigen (PSA) Test",
+      "url": "https://medlineplus.gov/lab-tests/prostate-specific-antigen-psa-test/"
+    }
+  ],
+  "category": "Cancer",
+  "doid": "DOID:10283",
+  "symptoms": [
+    "frequent-urination",
+    "painful-urination",
+    "back-pain"
+  ],
+  "tests": [
+    "psa"
+  ]
+}

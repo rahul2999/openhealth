@@ -1,0 +1,19 @@
+{
+  "id": "folate-test",
+  "name": "Folate blood test",
+  "aliases": [
+    "Vitamin B9 test"
+  ],
+  "summary": "Measures a B vitamin involved in making new cells.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Vitamin B Test",
+      "url": "https://medlineplus.gov/lab-tests/vitamin-b-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "folate-test-marker"
+  ]
+}

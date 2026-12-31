@@ -1,0 +1,19 @@
+{
+  "id": "thyroglobulin",
+  "name": "Thyroglobulin test",
+  "aliases": [
+    "Tg blood test"
+  ],
+  "summary": "Measures a protein made by thyroid cells, often during follow-up of selected thyroid cancers.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Thyroglobulin",
+      "url": "https://medlineplus.gov/lab-tests/thyroglobulin/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "thyroglobulin-marker"
+  ]
+}

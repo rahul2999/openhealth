@@ -1,0 +1,32 @@
+{
+  "id": "syphilis",
+  "name": "Syphilis",
+  "aliases": [
+    "Lues"
+  ],
+  "summary": "Symptoms of this bacterial infection vary by stage. A rash may appear in the secondary stage. Screening results require follow-up testing and clinical interpretation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Syphilis",
+      "url": "https://medlineplus.gov/syphilis.html"
+    },
+    {
+      "title": "MedlinePlus • Syphilis Tests",
+      "url": "https://medlineplus.gov/lab-tests/syphilis-tests/"
+    }
+  ],
+  "category": "Infection",
+  "doid": "DOID:4166",
+  "symptoms": [
+    "rash",
+    "headache",
+    "muscle-pain",
+    "sore-throat",
+    "fatigue",
+    "weight-loss"
+  ],
+  "tests": [
+    "syphilis-screen"
+  ]
+}

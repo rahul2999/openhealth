@@ -1,0 +1,23 @@
+{
+  "id": "rdw-marker",
+  "name": "Red cell distribution width",
+  "aliases": [
+    "RDW value"
+  ],
+  "summary": "The degree of variation in red blood cell volume.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • RDW (Red Cell Distribution Width)",
+      "url": "https://medlineplus.gov/lab-tests/rdw-red-cell-distribution-width/"
+    },
+    {
+      "title": "MedlinePlus • Red cell indices",
+      "url": "https://medlineplus.gov/lab-tests/red-blood-cell-rbc-indices/"
+    }
+  ],
+  "tests": [
+    "rdw",
+    "rbc-indices"
+  ]
+}

@@ -1,0 +1,8 @@
+id: ast-test
+name: Aspartate aminotransferase test
+aliases:
+  - AST blood test
+summary: Measures the activity of an enzyme present in liver, muscle and other tissues.
+sources:
+  - med-ast-test
+review_status: draft

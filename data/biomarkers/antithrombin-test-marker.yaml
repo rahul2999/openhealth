@@ -1,0 +1,10 @@
+id: antithrombin-test-marker
+name: Antithrombin activity
+aliases:
+  - AT III activity
+summary: The ability of antithrombin in a blood sample to inhibit clotting enzymes.
+sources:
+  - med-003661
+review_status: draft
+tests:
+  - antithrombin-test

@@ -1,0 +1,8 @@
+id: antithrombin-test
+name: Antithrombin activity test
+aliases:
+  - AT III test
+summary: Checks how well antithrombin inhibits clotting enzymes in blood.
+sources:
+  - med-003661
+review_status: draft

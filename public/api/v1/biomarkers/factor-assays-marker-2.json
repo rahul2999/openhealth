@@ -1,0 +1,18 @@
+{
+  "id": "factor-assays-marker-2",
+  "name": "Factor VIII activity",
+  "aliases": [
+    "Factor 8 activity"
+  ],
+  "summary": "Functional activity of the eighth clotting factor.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Coagulation Factor Tests",
+      "url": "https://medlineplus.gov/lab-tests/coagulation-factor-tests/"
+    }
+  ],
+  "tests": [
+    "factor-assays"
+  ]
+}

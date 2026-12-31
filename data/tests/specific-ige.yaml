@@ -1,0 +1,9 @@
+id: specific-ige
+name: Allergen-specific IgE test
+aliases:
+  - Specific IgE
+summary: Checks for antibodies to a selected allergen. Sensitization alone cannot confirm a clinical
+  allergy.
+sources:
+  - med-allergy-blood-test
+review_status: draft

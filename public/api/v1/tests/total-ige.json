@@ -1,0 +1,19 @@
+{
+  "id": "total-ige",
+  "name": "Total IgE test",
+  "aliases": [
+    "Total immunoglobulin E"
+  ],
+  "summary": "Measures the total amount of immunoglobulin E in blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Allergy Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/allergy-blood-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "total-ige-marker"
+  ]
+}

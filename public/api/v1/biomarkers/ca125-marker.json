@@ -1,0 +1,18 @@
+{
+  "id": "ca125-marker",
+  "name": "Cancer antigen 125",
+  "aliases": [
+    "CA 125"
+  ],
+  "summary": "A protein that can rise in ovarian cancer and in benign conditions.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • CA-125 Blood Test (Ovarian Cancer)",
+      "url": "https://medlineplus.gov/lab-tests/ca-125-blood-test-ovarian-cancer/"
+    }
+  ],
+  "tests": [
+    "ca125"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "seizures",
+  "name": "Seizures",
+  "aliases": [
+    "Seizure"
+  ],
+  "summary": "Episodes of abnormal electrical activity in the brain that may affect movement or awareness.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Insulin in Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/insulin-in-blood-test/"
+    }
+  ],
+  "diseases": [
+    "hypoglycemia"
+  ]
+}

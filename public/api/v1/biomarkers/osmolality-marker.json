@@ -1,0 +1,18 @@
+{
+  "id": "osmolality-marker",
+  "name": "Serum osmolality",
+  "aliases": [
+    "Measured osmolality"
+  ],
+  "summary": "The concentration of dissolved particles per kilogram of water in serum.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Osmolality Tests",
+      "url": "https://medlineplus.gov/lab-tests/osmolality-tests/"
+    }
+  ],
+  "tests": [
+    "osmolality"
+  ]
+}

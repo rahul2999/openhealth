@@ -1,0 +1,21 @@
+{
+  "id": "b2m",
+  "name": "Beta-2 microglobulin blood test",
+  "aliases": [
+    "B2M blood test"
+  ],
+  "summary": "Measures a protein used in assessing some blood cancers. Kidney function can influence the result.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Beta 2 Microglobulin (B2M) Tumor Marker Test",
+      "url": "https://medlineplus.gov/lab-tests/beta-2-microglobulin-b2m-tumor-marker-test/"
+    }
+  ],
+  "diseases": [
+    "multiple-myeloma"
+  ],
+  "biomarkers": [
+    "b2m-marker"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "thyroid-antibodies-marker-2",
+  "name": "Thyroglobulin antibodies",
+  "aliases": [
+    "TgAb"
+  ],
+  "summary": "Antibodies directed against thyroglobulin.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Thyroid Antibody Tests",
+      "url": "https://medlineplus.gov/lab-tests/thyroid-antibody-tests/"
+    }
+  ],
+  "tests": [
+    "thyroid-antibodies"
+  ]
+}

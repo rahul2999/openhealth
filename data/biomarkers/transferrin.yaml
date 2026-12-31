@@ -1,0 +1,10 @@
+id: transferrin
+name: Transferrin
+aliases:
+  - Serum transferrin
+summary: The amount of an iron transport protein in blood.
+sources:
+  - iron
+review_status: draft
+tests:
+  - iron-panel

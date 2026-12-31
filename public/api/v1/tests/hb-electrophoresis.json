@@ -1,0 +1,21 @@
+{
+  "id": "hb-electrophoresis",
+  "name": "Hemoglobin electrophoresis",
+  "aliases": [
+    "Hemoglobin fractionation"
+  ],
+  "summary": "Separates forms of hemoglobin to identify variant patterns.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hemoglobin Electrophoresis",
+      "url": "https://medlineplus.gov/lab-tests/hemoglobin-electrophoresis/"
+    }
+  ],
+  "diseases": [
+    "sickle-cell-disease"
+  ],
+  "biomarkers": [
+    "hb-electrophoresis-marker"
+  ]
+}

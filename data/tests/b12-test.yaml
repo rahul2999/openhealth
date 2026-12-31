@@ -1,0 +1,8 @@
+id: b12-test
+name: Vitamin B12 blood test
+aliases:
+  - Serum cobalamin
+summary: Checks circulating vitamin B12, a nutrient important for blood cells and nerves.
+sources:
+  - med-vitamin-b-test
+review_status: draft

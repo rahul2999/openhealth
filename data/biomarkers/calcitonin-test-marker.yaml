@@ -1,0 +1,10 @@
+id: calcitonin-test-marker
+name: Calcitonin
+aliases:
+  - Thyrocalcitonin
+summary: A hormone made by C cells of the thyroid gland.
+sources:
+  - med-calcitonin-test
+review_status: draft
+tests:
+  - calcitonin-test

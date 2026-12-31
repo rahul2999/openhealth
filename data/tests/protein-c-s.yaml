@@ -1,0 +1,8 @@
+id: protein-c-s
+name: Protein C and protein S tests
+aliases:
+  - Protein C and S assays
+summary: Measures the amount or activity of two proteins that regulate clotting.
+sources:
+  - med-protein-c-and-protein-s-tests
+review_status: draft

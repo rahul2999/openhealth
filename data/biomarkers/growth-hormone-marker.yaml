@@ -1,0 +1,10 @@
+id: growth-hormone-marker
+name: Growth hormone
+aliases:
+  - Somatotropin
+summary: A hormone released by the pituitary gland in pulses that helps regulate growth.
+sources:
+  - med-growth-hormone-tests
+review_status: draft
+tests:
+  - growth-hormone

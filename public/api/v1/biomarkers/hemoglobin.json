@@ -14,9 +14,14 @@
     {
       "title": "NHLBI • Iron-deficiency anemia",
       "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+    },
+    {
+      "title": "MedlinePlus • Hemoglobin Test",
+      "url": "https://medlineplus.gov/lab-tests/hemoglobin-test/"
     }
   ],
   "tests": [
-    "cbc"
+    "cbc",
+    "hemoglobin-test"
   ]
 }

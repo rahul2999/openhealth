@@ -1,0 +1,21 @@
+{
+  "id": "b12-test",
+  "name": "Vitamin B12 blood test",
+  "aliases": [
+    "Serum cobalamin"
+  ],
+  "summary": "Checks circulating vitamin B12, a nutrient important for blood cells and nerves.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Vitamin B Test",
+      "url": "https://medlineplus.gov/lab-tests/vitamin-b-test/"
+    }
+  ],
+  "diseases": [
+    "vitamin-b12-deficiency"
+  ],
+  "biomarkers": [
+    "b12-test-marker"
+  ]
+}

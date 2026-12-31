@@ -1,0 +1,8 @@
+id: hoarseness
+name: Hoarseness
+aliases:
+  - Hoarse voice
+summary: A change in voice that sounds rough or raspy.
+sources:
+  - med-calcitonin-test
+review_status: draft

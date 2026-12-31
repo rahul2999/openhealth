@@ -1,0 +1,8 @@
+id: drooping-eyelid
+name: Drooping eyelid
+aliases:
+  - Ptosis
+summary: One or both upper eyelids hang lower than usual.
+sources:
+  - med-myasthenia-gravis-tests
+review_status: draft

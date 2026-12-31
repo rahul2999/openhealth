@@ -1,0 +1,26 @@
+{
+  "id": "liver-panel",
+  "name": "Liver panel",
+  "aliases": [
+    "Liver function tests"
+  ],
+  "summary": "Groups enzymes and other blood measurements used in liver evaluation. Panel contents vary.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Liver Function Tests",
+      "url": "https://medlineplus.gov/lab-tests/liver-function-tests/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "albumin",
+    "alp",
+    "alt",
+    "ast",
+    "bilirubin",
+    "ggt-marker",
+    "ldh-marker",
+    "total-protein"
+  ]
+}

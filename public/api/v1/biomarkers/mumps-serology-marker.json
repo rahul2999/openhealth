@@ -1,0 +1,18 @@
+{
+  "id": "mumps-serology-marker",
+  "name": "Mumps antibodies",
+  "aliases": [
+    "Mumps virus antibodies"
+  ],
+  "summary": "Antibodies directed against mumps virus. Prior vaccination can affect interpretation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Measles and Mumps Tests",
+      "url": "https://medlineplus.gov/lab-tests/measles-and-mumps-tests/"
+    }
+  ],
+  "tests": [
+    "mumps-serology"
+  ]
+}

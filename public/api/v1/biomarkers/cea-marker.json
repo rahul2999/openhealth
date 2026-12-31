@@ -1,0 +1,18 @@
+{
+  "id": "cea-marker",
+  "name": "Carcinoembryonic antigen",
+  "aliases": [
+    "CEA"
+  ],
+  "summary": "A protein sometimes followed over time during cancer treatment.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • CEA Test",
+      "url": "https://medlineplus.gov/lab-tests/cea-test/"
+    }
+  ],
+  "tests": [
+    "cea"
+  ]
+}

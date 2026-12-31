@@ -1,0 +1,18 @@
+{
+  "id": "factor-assays-marker-3",
+  "name": "Factor IX activity",
+  "aliases": [
+    "Factor 9 activity"
+  ],
+  "summary": "Functional activity of the ninth clotting factor.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Coagulation Factor Tests",
+      "url": "https://medlineplus.gov/lab-tests/coagulation-factor-tests/"
+    }
+  ],
+  "tests": [
+    "factor-assays"
+  ]
+}

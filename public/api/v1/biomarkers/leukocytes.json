@@ -14,9 +14,14 @@
     {
       "title": "NHLBI • Iron-deficiency anemia",
       "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+    },
+    {
+      "title": "MedlinePlus • White Blood Count (WBC)",
+      "url": "https://medlineplus.gov/lab-tests/white-blood-count-wbc/"
     }
   ],
   "tests": [
-    "cbc"
+    "cbc",
+    "wbc-count"
   ]
 }

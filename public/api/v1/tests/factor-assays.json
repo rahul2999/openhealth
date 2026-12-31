@@ -1,0 +1,23 @@
+{
+  "id": "factor-assays",
+  "name": "Clotting factor assays",
+  "aliases": [
+    "Coagulation factor tests"
+  ],
+  "summary": "Assesses individual clotting factors in blood. The requested factor determines what the result represents.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Coagulation Factor Tests",
+      "url": "https://medlineplus.gov/lab-tests/coagulation-factor-tests/"
+    }
+  ],
+  "diseases": [
+    "hemophilia"
+  ],
+  "biomarkers": [
+    "factor-assays-marker-2",
+    "factor-assays-marker-3",
+    "factor-assays-marker"
+  ]
+}

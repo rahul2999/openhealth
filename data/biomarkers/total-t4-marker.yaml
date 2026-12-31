@@ -1,0 +1,10 @@
+id: total-t4-marker
+name: Total thyroxine
+aliases:
+  - Total T4 concentration
+summary: The combined concentration of protein-bound and free T4 in blood.
+sources:
+  - t4
+review_status: draft
+tests:
+  - total-t4

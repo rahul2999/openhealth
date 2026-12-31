@@ -1,0 +1,18 @@
+{
+  "id": "abg-marker-3",
+  "name": "Arterial pH",
+  "aliases": [
+    "Blood acidity"
+  ],
+  "summary": "A measure of the acidity or alkalinity of an arterial blood sample.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Arterial Blood Gas (ABG) Test",
+      "url": "https://medlineplus.gov/lab-tests/arterial-blood-gas-abg-test/"
+    }
+  ],
+  "tests": [
+    "abg"
+  ]
+}

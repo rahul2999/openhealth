@@ -1,0 +1,21 @@
+{
+  "id": "ca125",
+  "name": "CA-125 blood test",
+  "aliases": [
+    "Cancer antigen 125 test"
+  ],
+  "summary": "Measures a marker used in following certain ovarian cancers. Other conditions can also raise the level.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • CA-125 Blood Test (Ovarian Cancer)",
+      "url": "https://medlineplus.gov/lab-tests/ca-125-blood-test-ovarian-cancer/"
+    }
+  ],
+  "diseases": [
+    "ovarian-cancer"
+  ],
+  "biomarkers": [
+    "ca125-marker"
+  ]
+}

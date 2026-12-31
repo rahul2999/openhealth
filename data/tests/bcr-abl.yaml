@@ -1,0 +1,8 @@
+id: bcr-abl
+name: BCR::ABL1 blood test
+aliases:
+  - BCR-ABL1 fusion test
+summary: Looks for the fusion associated with certain leukemias. Some methods also track changes over time.
+sources:
+  - med-bcr-abl1-genetic-test
+review_status: draft

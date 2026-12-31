@@ -1,0 +1,18 @@
+{
+  "id": "syphilis-screen-marker",
+  "name": "Syphilis antibody findings",
+  "aliases": [
+    "Syphilis serologic markers"
+  ],
+  "summary": "Reactivity on antibody tests used in syphilis screening. The test type and earlier treatment affect interpretation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Syphilis Tests",
+      "url": "https://medlineplus.gov/lab-tests/syphilis-tests/"
+    }
+  ],
+  "tests": [
+    "syphilis-screen"
+  ]
+}

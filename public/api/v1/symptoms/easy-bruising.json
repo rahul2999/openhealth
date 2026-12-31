@@ -1,0 +1,18 @@
+{
+  "id": "easy-bruising",
+  "name": "Easy bruising",
+  "aliases": [
+    "Bruising susceptibility"
+  ],
+  "summary": "Bruises developing after little or no apparent injury.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hemophilia",
+      "url": "https://medlineplus.gov/hemophilia.html"
+    }
+  ],
+  "diseases": [
+    "hemophilia"
+  ]
+}

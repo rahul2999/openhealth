@@ -10,9 +10,24 @@
     {
       "title": "MedlinePlus • Comprehensive metabolic panel",
       "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+    },
+    {
+      "title": "MedlinePlus • Basic Metabolic Panel (BMP)",
+      "url": "https://medlineplus.gov/lab-tests/basic-metabolic-panel-bmp/"
+    },
+    {
+      "title": "MedlinePlus • Electrolyte Panel",
+      "url": "https://medlineplus.gov/lab-tests/electrolyte-panel/"
+    },
+    {
+      "title": "MedlinePlus • Sodium Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/sodium-blood-test/"
     }
   ],
   "tests": [
-    "cmp"
+    "cmp",
+    "bmp",
+    "electrolytes",
+    "sodium-test"
   ]
 }

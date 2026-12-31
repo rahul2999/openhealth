@@ -1,0 +1,8 @@
+id: triglyceride-test
+name: Triglycerides test
+aliases:
+  - Serum triglycerides
+summary: Measures a circulating form of fat that is commonly included in lipid panels.
+sources:
+  - med-triglycerides-test
+review_status: draft

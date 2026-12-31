@@ -1,0 +1,10 @@
+id: factor-assays-marker-3
+name: Factor IX activity
+aliases:
+  - Factor 9 activity
+summary: Functional activity of the ninth clotting factor.
+sources:
+  - med-coagulation-factor-tests
+review_status: draft
+tests:
+  - factor-assays

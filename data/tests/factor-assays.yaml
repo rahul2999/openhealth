@@ -1,0 +1,9 @@
+id: factor-assays
+name: Clotting factor assays
+aliases:
+  - Coagulation factor tests
+summary: Assesses individual clotting factors in blood. The requested factor determines what the
+  result represents.
+sources:
+  - med-coagulation-factor-tests
+review_status: draft

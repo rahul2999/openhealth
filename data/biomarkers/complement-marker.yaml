@@ -1,0 +1,10 @@
+id: complement-marker
+name: Complement C3
+aliases:
+  - C3 level
+summary: A protein in the complement system, part of the immune response.
+sources:
+  - med-complement-blood-test
+review_status: draft
+tests:
+  - complement

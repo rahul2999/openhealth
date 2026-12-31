@@ -1,0 +1,23 @@
+{
+  "id": "pku-screen-marker",
+  "name": "Phenylalanine",
+  "aliases": [
+    "Blood phenylalanine"
+  ],
+  "summary": "An amino acid that can accumulate in phenylketonuria.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Phenylketonuria (PKU) Screening",
+      "url": "https://medlineplus.gov/lab-tests/phenylketonuria-pku-screening/"
+    },
+    {
+      "title": "MedlinePlus • Plasma amino acids",
+      "url": "https://medlineplus.gov/ency/article/003361.htm"
+    }
+  ],
+  "tests": [
+    "pku-screen",
+    "plasma-amino-acids"
+  ]
+}

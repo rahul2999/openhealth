@@ -1,0 +1,10 @@
+id: sma-marker
+name: Smooth muscle antibodies
+aliases:
+  - ASMA
+summary: Antibodies that react with components of smooth muscle.
+sources:
+  - med-smooth-muscle-antibody-sma-test
+review_status: draft
+tests:
+  - sma

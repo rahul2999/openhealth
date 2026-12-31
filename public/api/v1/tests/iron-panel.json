@@ -17,6 +17,9 @@
     "hemochromatosis"
   ],
   "biomarkers": [
-    "serum-iron"
+    "serum-iron",
+    "tibc",
+    "transferrin",
+    "tsat"
   ]
 }

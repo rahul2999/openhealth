@@ -1,0 +1,8 @@
+id: homocysteine
+name: Homocysteine test
+aliases:
+  - Plasma homocysteine
+summary: Measures an amino acid whose concentration is influenced by several B vitamins.
+sources:
+  - med-homocysteine-test
+review_status: draft

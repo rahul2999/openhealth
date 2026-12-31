@@ -32,7 +32,7 @@ YAML IDs are stable lowercase slugs. Directory IDs preserve the DOID prefix and 
 
 ## Read the full Library
 
-[conditions.json](https://rahul2999.github.io/openhealth/api/v1/conditions.json) contains 12,481 unreviewed entries, including the 42 authored profiles. The older `diseases.json` endpoint remains the authored collection. For each linked profile the slug is the stable ID and `doid` gives its Disease Ontology identifier. Other directory entries use the full DOID as the ID. Two standalone profiles omit `doid`. The root is excluded.
+[conditions.json](https://rahul2999.github.io/openhealth/api/v1/conditions.json) contains 12,481 unreviewed entries, including the 68 authored profiles. The older `diseases.json` endpoint remains the authored collection. For each linked profile the slug is the stable ID and `doid` gives its Disease Ontology identifier. Other directory entries use the full DOID as the ID. Two standalone profiles omit `doid`. The root is excluded.
 
 Each entry includes names, aliases, sources and `review_status: "unreviewed"`. A summary may be absent. The `symptoms` and `tests` arrays come from authored profiles. Resolve `findings` and `measurements` through the clinical index and evidence files below. A measurement does not establish a disease-specific indication.
 
@@ -66,7 +66,8 @@ Use `clinical/index.json` for the directory. Profile reverse lookups include onl
 
 - `records[doid]` always exists for a non-root term. `symptoms` and `tests` are authored IDs. When present, resolve `profile` in `diseases/{profile}.json` for the profile's sources.
 - `findings` holds HPO identifiers. Resolve them with `labels`. `symptomMap` maps some features to plain-language IDs. `assays[hp]` links a finding to a test. The deduplicated test IDs in `measurements` describe this indirect relationship only. Resolve test references in `tests/{id}.json`.
-- Evidence files use the final two digits of the DOID, padded on the left with zero. Each feature has an array of reports with a one-based line number in the pinned `sources.annotations` file. Preserve the evidence code, source disease ID, reference IDs, frequency, onset, sex and modifier. Multiple reference IDs use a semicolon delimiter.
+- Evidence files use the final two digits of the DOID, padded on the left with zero. Each feature has an array of reports. For `PCS` or `TAS`, `line` indexes the pinned `sources.annotations` file starting at one. For `DISMECH`, it gives the one-based phenotype position in `file` from the pinned AI-curated release. The reference is a PMID. For `DO`, it indexes the parsed symptom phrases in the Disease Ontology definition starting at one. The report includes the normalized `phrase` and a DOID reference. Preserve the evidence code, source disease ID, reference IDs, frequency, onset, sex and modifier. Multiple reference IDs use a semicolon delimiter.
+- `counts.withHpo` counts HPO annotation records by term. `withReportedFeatures` includes supplemental imports. `withDismech` and `withDefinitionFeatures` can overlap. `withFindings` also includes authored symptoms. Count each term once when combining sources.
 - Show the notice and attribution. Missing records in evidence files and empty arrays indicate data gaps. `ontology.json` may include raw `omim` cross-references, which do not by themselves establish clinical associations.
 
 Run this after defining `read` above.

@@ -1,0 +1,32 @@
+{
+  "id": "food-allergy",
+  "name": "Food allergy",
+  "aliases": [
+    "Food hypersensitivity"
+  ],
+  "summary": "An immune reaction to a food. A positive specific IgE result must be interpreted alongside the reaction history. Severe reactions need emergency care.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Food allergy",
+      "url": "https://medlineplus.gov/foodallergy.html"
+    },
+    {
+      "title": "MedlinePlus • Allergy Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/allergy-blood-test/"
+    }
+  ],
+  "category": "Allergy",
+  "doid": "DOID:3044",
+  "symptoms": [
+    "rash",
+    "vomiting",
+    "loose-stools",
+    "cough",
+    "wheezing",
+    "dizziness"
+  ],
+  "tests": [
+    "specific-ige"
+  ]
+}

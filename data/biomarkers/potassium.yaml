@@ -5,6 +5,12 @@ aliases:
 summary: An electrolyte involved in nerve signaling and muscle function.
 sources:
   - cmp
+  - med-basic-metabolic-panel-bmp
+  - med-electrolyte-panel
+  - med-potassium-blood-test
 review_status: draft
 tests:
   - cmp
+  - bmp
+  - electrolytes
+  - potassium-test

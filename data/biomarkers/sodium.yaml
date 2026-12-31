@@ -5,6 +5,12 @@ aliases:
 summary: An electrolyte involved in the distribution of water in the body.
 sources:
   - cmp
+  - med-basic-metabolic-panel-bmp
+  - med-electrolyte-panel
+  - med-sodium-blood-test
 review_status: draft
 tests:
   - cmp
+  - bmp
+  - electrolytes
+  - sodium-test

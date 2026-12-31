@@ -1,0 +1,11 @@
+id: psa-marker
+name: Prostate-specific antigen
+aliases:
+  - PSA
+summary: A protein produced by the prostate. Cancer and several benign conditions can raise its
+  concentration.
+sources:
+  - med-prostate-specific-antigen-psa-test
+review_status: draft
+tests:
+  - psa

@@ -1,0 +1,19 @@
+{
+  "id": "prealbumin",
+  "name": "Prealbumin blood test",
+  "aliases": [
+    "Transthyretin blood test"
+  ],
+  "summary": "Measures a circulating transport protein affected by inflammation and other factors.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Prealbumin Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/prealbumin-blood-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "prealbumin-marker"
+  ]
+}

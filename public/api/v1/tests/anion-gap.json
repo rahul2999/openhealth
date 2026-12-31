@@ -1,0 +1,19 @@
+{
+  "id": "anion-gap",
+  "name": "Anion gap calculation",
+  "aliases": [
+    "Serum anion gap"
+  ],
+  "summary": "Uses measured electrolyte concentrations to calculate a difference between charged particles in blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Anion Gap Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/anion-gap-blood-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "anion-gap-marker"
+  ]
+}

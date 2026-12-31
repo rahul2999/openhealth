@@ -1,0 +1,8 @@
+id: globulin-test
+name: Globulin blood test
+aliases:
+  - Serum globulins
+summary: Assesses the globulin group of circulating proteins.
+sources:
+  - med-globulin-test
+review_status: draft

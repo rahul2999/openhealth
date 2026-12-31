@@ -1,0 +1,46 @@
+{
+  "id": "anemia",
+  "name": "Anemia",
+  "aliases": [
+    "Anaemia"
+  ],
+  "summary": "Reduced red cells or hemoglobin can limit oxygen delivery. A blood count helps identify anemia and reticulocytes give information about new red cell production.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Anemia",
+      "url": "https://medlineplus.gov/anemia.html"
+    },
+    {
+      "title": "MedlinePlus • Hemoglobin Test",
+      "url": "https://medlineplus.gov/lab-tests/hemoglobin-test/"
+    },
+    {
+      "title": "MedlinePlus • Hematocrit Test",
+      "url": "https://medlineplus.gov/lab-tests/hematocrit-test/"
+    },
+    {
+      "title": "MedlinePlus • Reticulocyte Count",
+      "url": "https://medlineplus.gov/lab-tests/reticulocyte-count/"
+    },
+    {
+      "title": "MedlinePlus • Complete blood count",
+      "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/"
+    }
+  ],
+  "category": "Blood",
+  "doid": "DOID:2355",
+  "symptoms": [
+    "fatigue",
+    "dizziness",
+    "headache",
+    "breathlessness",
+    "cold-extremities"
+  ],
+  "tests": [
+    "hemoglobin-test",
+    "hematocrit-test",
+    "reticulocytes",
+    "cbc"
+  ]
+}

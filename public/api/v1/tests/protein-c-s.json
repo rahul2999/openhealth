@@ -1,0 +1,20 @@
+{
+  "id": "protein-c-s",
+  "name": "Protein C and protein S tests",
+  "aliases": [
+    "Protein C and S assays"
+  ],
+  "summary": "Measures the amount or activity of two proteins that regulate clotting.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Protein C and Protein S Tests",
+      "url": "https://medlineplus.gov/lab-tests/protein-c-and-protein-s-tests/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "protein-c-s-marker-2",
+    "protein-c-s-marker"
+  ]
+}

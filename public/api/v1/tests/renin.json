@@ -1,0 +1,21 @@
+{
+  "id": "renin",
+  "name": "Renin blood test",
+  "aliases": [
+    "Plasma renin"
+  ],
+  "summary": "Assesses renin concentration or activity. These measurements use different methods.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Renin Test",
+      "url": "https://medlineplus.gov/lab-tests/renin-test/"
+    }
+  ],
+  "diseases": [
+    "primary-aldosteronism"
+  ],
+  "biomarkers": [
+    "renin-marker"
+  ]
+}

@@ -2,9 +2,14 @@
   "id": "jaundice",
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
   "diseases": [
+    "autoimmune-hepatitis",
+    "hemolytic-anemia",
+    "sickle-cell-disease",
     "hepatitis-a",
     "hepatitis-b",
     "hepatitis-c",
-    "wilson-disease"
+    "galactosemia",
+    "wilson-disease",
+    "pancreatic-cancer"
   ]
 }

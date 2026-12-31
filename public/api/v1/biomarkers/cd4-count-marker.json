@@ -1,0 +1,18 @@
+{
+  "id": "cd4-count-marker",
+  "name": "CD4 cell count",
+  "aliases": [
+    "CD4 T lymphocytes"
+  ],
+  "summary": "The number of CD4 T cells in a volume of blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • CD4 Lymphocyte Count",
+      "url": "https://medlineplus.gov/lab-tests/cd4-lymphocyte-count/"
+    }
+  ],
+  "tests": [
+    "cd4-count"
+  ]
+}

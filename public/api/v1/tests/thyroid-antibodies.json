@@ -1,0 +1,20 @@
+{
+  "id": "thyroid-antibodies",
+  "name": "Thyroid antibody tests",
+  "aliases": [
+    "Thyroid autoantibody panel"
+  ],
+  "summary": "Assesses antibodies directed at thyroid structures, including thyroid peroxidase and thyroglobulin.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Thyroid Antibody Tests",
+      "url": "https://medlineplus.gov/lab-tests/thyroid-antibody-tests/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "thyroid-antibodies-marker-2",
+    "thyroid-antibodies-marker"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "folate-test-marker",
+  "name": "Folate",
+  "aliases": [
+    "Vitamin B9"
+  ],
+  "summary": "A B vitamin used in the production of new cells.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Vitamin B Test",
+      "url": "https://medlineplus.gov/lab-tests/vitamin-b-test/"
+    }
+  ],
+  "tests": [
+    "folate-test"
+  ]
+}

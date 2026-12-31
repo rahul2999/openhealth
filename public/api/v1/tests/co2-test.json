@@ -1,0 +1,19 @@
+{
+  "id": "co2-test",
+  "name": "Total carbon dioxide blood test",
+  "aliases": [
+    "Total CO2"
+  ],
+  "summary": "Measures total carbon dioxide in blood, most of which is present as bicarbonate.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Carbon Dioxide (CO2) in Blood",
+      "url": "https://medlineplus.gov/lab-tests/carbon-dioxide-co2-in-blood/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "bicarbonate"
+  ]
+}

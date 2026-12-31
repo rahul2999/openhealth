@@ -1,0 +1,19 @@
+{
+  "id": "chloride-test",
+  "name": "Chloride blood test",
+  "aliases": [
+    "Serum chloride"
+  ],
+  "summary": "Measures a negatively charged electrolyte in blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Chloride Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/chloride-blood-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "chloride"
+  ]
+}

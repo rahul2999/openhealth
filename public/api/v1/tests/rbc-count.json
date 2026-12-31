@@ -1,0 +1,19 @@
+{
+  "id": "rbc-count",
+  "name": "Red blood cell count test",
+  "aliases": [
+    "RBC count"
+  ],
+  "summary": "Counts circulating red blood cells.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Red Blood Cell (RBC) Count",
+      "url": "https://medlineplus.gov/lab-tests/red-blood-cell-rbc-count/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "erythrocytes"
+  ]
+}

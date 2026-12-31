@@ -1,0 +1,10 @@
+id: t3-marker
+name: Triiodothyronine
+aliases:
+  - T3
+summary: A thyroid hormone involved in regulating energy use.
+sources:
+  - med-triiodothyronine-t3-tests
+review_status: draft
+tests:
+  - t3

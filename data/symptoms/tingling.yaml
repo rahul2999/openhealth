@@ -1,0 +1,9 @@
+id: tingling
+name: Tingling
+aliases:
+  - Pins and needles
+  - Paresthesia
+summary: A prickling sensation that may affect the hands or feet.
+sources:
+  - med-methylmalonic-acid-mma-test
+review_status: draft

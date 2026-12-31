@@ -1,0 +1,18 @@
+{
+  "id": "haptoglobin-marker",
+  "name": "Haptoglobin",
+  "aliases": [
+    "Serum Hp"
+  ],
+  "summary": "A protein that binds free hemoglobin in the bloodstream.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Haptoglobin (HP) Test",
+      "url": "https://medlineplus.gov/lab-tests/haptoglobin-hp-test/"
+    }
+  ],
+  "tests": [
+    "haptoglobin"
+  ]
+}

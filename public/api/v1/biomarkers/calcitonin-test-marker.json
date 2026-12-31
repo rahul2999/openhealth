@@ -1,0 +1,18 @@
+{
+  "id": "calcitonin-test-marker",
+  "name": "Calcitonin",
+  "aliases": [
+    "Thyrocalcitonin"
+  ],
+  "summary": "A hormone made by C cells of the thyroid gland.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Calcitonin Test",
+      "url": "https://medlineplus.gov/lab-tests/calcitonin-test/"
+    }
+  ],
+  "tests": [
+    "calcitonin-test"
+  ]
+}

@@ -1,0 +1,8 @@
+id: bun-test
+name: Blood urea nitrogen test
+aliases:
+  - BUN test
+summary: Measures the nitrogen in circulating urea.
+sources:
+  - med-bun-blood-urea-nitrogen
+review_status: draft

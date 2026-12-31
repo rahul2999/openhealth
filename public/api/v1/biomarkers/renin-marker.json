@@ -1,0 +1,18 @@
+{
+  "id": "renin-marker",
+  "name": "Renin",
+  "aliases": [
+    "Circulating renin"
+  ],
+  "summary": "An enzyme released by the kidneys that helps regulate blood pressure.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Renin Test",
+      "url": "https://medlineplus.gov/lab-tests/renin-test/"
+    }
+  ],
+  "tests": [
+    "renin"
+  ]
+}

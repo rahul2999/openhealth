@@ -1,0 +1,10 @@
+id: insulin-test-marker
+name: Insulin
+aliases:
+  - Circulating insulin
+summary: A hormone that helps glucose enter cells. The glucose level at sampling matters.
+sources:
+  - med-insulin-in-blood-test
+review_status: draft
+tests:
+  - insulin-test

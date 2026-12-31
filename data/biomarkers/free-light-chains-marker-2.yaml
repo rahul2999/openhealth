@@ -1,0 +1,10 @@
+id: free-light-chains-marker-2
+name: Free lambda light chains
+aliases:
+  - Serum free lambda
+summary: Unbound lambda light chains in blood.
+sources:
+  - med-free-light-chains
+review_status: draft
+tests:
+  - free-light-chains

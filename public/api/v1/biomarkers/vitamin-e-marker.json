@@ -1,0 +1,18 @@
+{
+  "id": "vitamin-e-marker",
+  "name": "Vitamin E",
+  "aliases": [
+    "Tocopherol"
+  ],
+  "summary": "A fat-soluble nutrient that helps protect cells from damage.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Vitamin E (Tocopherol) Test",
+      "url": "https://medlineplus.gov/lab-tests/vitamin-e-tocopherol-test/"
+    }
+  ],
+  "tests": [
+    "vitamin-e"
+  ]
+}

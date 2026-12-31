@@ -1,0 +1,11 @@
+id: specific-ige-marker
+name: Allergen-specific IgE
+aliases:
+  - Specific immunoglobulin E
+summary: IgE antibodies that bind to one particular allergen. A detectable level may reflect
+  sensitization without symptoms.
+sources:
+  - med-allergy-blood-test
+review_status: draft
+tests:
+  - specific-ige

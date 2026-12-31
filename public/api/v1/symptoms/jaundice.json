@@ -13,9 +13,14 @@
     }
   ],
   "diseases": [
+    "autoimmune-hepatitis",
+    "hemolytic-anemia",
+    "sickle-cell-disease",
     "hepatitis-a",
     "hepatitis-b",
     "hepatitis-c",
-    "wilson-disease"
+    "galactosemia",
+    "wilson-disease",
+    "pancreatic-cancer"
   ]
 }

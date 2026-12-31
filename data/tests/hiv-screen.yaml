@@ -1,0 +1,8 @@
+id: hiv-screen
+name: HIV antigen and antibody blood test
+aliases:
+  - HIV combination screening
+summary: Looks for HIV antigen and antibodies. A reactive screening result requires follow-up testing.
+sources:
+  - med-hiv-screening-test
+review_status: draft

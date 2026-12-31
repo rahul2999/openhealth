@@ -1,0 +1,10 @@
+id: abg-marker-2
+name: Arterial carbon dioxide partial pressure
+aliases:
+  - PaCO2
+summary: The partial pressure of carbon dioxide in arterial blood.
+sources:
+  - med-arterial-blood-gas-abg-test
+review_status: draft
+tests:
+  - abg

@@ -1,0 +1,8 @@
+id: abg
+name: Arterial blood gases
+aliases:
+  - ABG
+summary: Measures oxygen, carbon dioxide and acidity in an arterial blood sample.
+sources:
+  - med-arterial-blood-gas-abg-test
+review_status: draft

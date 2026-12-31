@@ -1,0 +1,19 @@
+{
+  "id": "globulin-test",
+  "name": "Globulin blood test",
+  "aliases": [
+    "Serum globulins"
+  ],
+  "summary": "Assesses the globulin group of circulating proteins.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Globulin Test",
+      "url": "https://medlineplus.gov/lab-tests/globulin-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "globulin-test-marker"
+  ]
+}

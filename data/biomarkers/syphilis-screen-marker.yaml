@@ -1,0 +1,11 @@
+id: syphilis-screen-marker
+name: Syphilis antibody findings
+aliases:
+  - Syphilis serologic markers
+summary: Reactivity on antibody tests used in syphilis screening. The test type and earlier
+  treatment affect interpretation.
+sources:
+  - med-syphilis-tests
+review_status: draft
+tests:
+  - syphilis-screen

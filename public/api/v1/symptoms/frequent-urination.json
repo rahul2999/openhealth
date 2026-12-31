@@ -14,6 +14,11 @@
   ],
   "diseases": [
     "type-2-diabetes",
-    "type-1-diabetes"
+    "diabetes-insipidus",
+    "diabetic-ketoacidosis",
+    "type-1-diabetes",
+    "multiple-myeloma",
+    "hypercalcemia",
+    "prostate-cancer"
   ]
 }

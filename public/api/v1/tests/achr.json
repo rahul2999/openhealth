@@ -1,0 +1,21 @@
+{
+  "id": "achr",
+  "name": "Acetylcholine receptor antibody test",
+  "aliases": [
+    "AChR antibodies"
+  ],
+  "summary": "Checks for antibodies against acetylcholine receptors in the evaluation of myasthenia gravis.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Myasthenia Gravis Tests",
+      "url": "https://medlineplus.gov/lab-tests/myasthenia-gravis-tests/"
+    }
+  ],
+  "diseases": [
+    "myasthenia-gravis"
+  ],
+  "biomarkers": [
+    "achr-marker"
+  ]
+}

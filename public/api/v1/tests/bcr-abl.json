@@ -1,0 +1,21 @@
+{
+  "id": "bcr-abl",
+  "name": "BCR::ABL1 blood test",
+  "aliases": [
+    "BCR-ABL1 fusion test"
+  ],
+  "summary": "Looks for the fusion associated with certain leukemias. Some methods also track changes over time.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • BCR-ABL1 Genetic Test",
+      "url": "https://medlineplus.gov/lab-tests/bcr-abl1-genetic-test/"
+    }
+  ],
+  "diseases": [
+    "chronic-myeloid-leukemia"
+  ],
+  "biomarkers": [
+    "bcr-abl-marker"
+  ]
+}

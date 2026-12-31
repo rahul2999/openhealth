@@ -1,0 +1,19 @@
+id: measles
+name: Measles
+aliases:
+  - Rubeola
+summary: A contagious viral infection often associated with a spreading rash. The timing and type of
+  antibody test matter when evaluating recent infection.
+sources:
+  - med-topic-measles
+  - med-measles-and-mumps-tests
+review_status: draft
+category: Infection
+doid: DOID:8622
+symptoms:
+  - rash
+  - fever
+  - cough
+  - sore-throat
+tests:
+  - measles-serology

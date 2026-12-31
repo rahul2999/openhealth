@@ -1,0 +1,19 @@
+{
+  "id": "cea",
+  "name": "Carcinoembryonic antigen test",
+  "aliases": [
+    "CEA test"
+  ],
+  "summary": "Measures a protein used to follow some cancers, including colorectal cancer.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • CEA Test",
+      "url": "https://medlineplus.gov/lab-tests/cea-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "cea-marker"
+  ]
+}

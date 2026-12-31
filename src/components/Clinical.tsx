@@ -56,7 +56,11 @@ export function Attribution() {
         Mondo
       </a>{' '}
       (2026-12-01). Includes <a href="https://www.orphadata.com/">Orphanet</a>{' '}
-      data via HPO.{' '}
+      data via HPO. Additional findings use Disease Ontology and{' '}
+      <a href="https://github.com/monarch-initiative/dismech/releases/tag/v0.1.51">
+        AI-curated DisMech v0.1.51
+      </a>{' '}
+      (<a href="./dismech-license.txt">license</a>).{' '}
       <a href="https://github.com/rahul2999/openhealth/blob/main/docs/EVIDENCE.md">
         Methods, attribution and limits ↗
       </a>
@@ -64,6 +68,8 @@ export function Attribution() {
   )
 }
 const evidenceTypes: Record<string, string> = {
+  DO: 'Disease Ontology symptom statement',
+  DISMECH: 'DisMech · AI-curated, unreviewed',
   PCS: 'Published clinical study',
   TAS: 'Traceable author statement',
 }
@@ -113,7 +119,7 @@ export function Evidence({
             {hp} ↗
           </a>
           {studies?.map((study) => (
-            <div key={study.line}>
+            <div key={study.evidence + study.reference + study.line}>
               <strong>{evidenceTypes[study.evidence]}</strong> · {study.disease}
               <div>
                 {study.reference.split(';').map((ref) => (
@@ -135,11 +141,27 @@ export function Evidence({
                   study.onset && 'Onset ' + study.onset,
                   study.sex,
                   study.modifier,
-                  'HPOA line ' + study.line,
+                  study.file
+                    ? 'DisMech phenotype ' + study.line
+                    : study.phrase
+                      ? 'Source wording “' + study.phrase + '”'
+                      : 'HPOA line ' + study.line,
                 ]
                   .filter(Boolean)
                   .join(' · ')}
               </small>
+              {study.file && (
+                <a
+                  href={
+                    'https://github.com/monarch-initiative/dismech/blob/v0.1.51/kb/disorders/' +
+                    encodeURIComponent(study.file)
+                  }
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  DisMech record ↗
+                </a>
+              )}
             </div>
           ))}
         </div>
@@ -293,8 +315,8 @@ export function Clinical({
       {!!findings.length && (
         <>
           <p>
-            {findings.length} reported features from HPO may include signs,
-            symptoms and lab findings. Expand a feature for its evidence.
+            {findings.length} reported features using HPO terms may include
+            signs, symptoms and lab findings. Expand a feature for its evidence.
           </p>
           {failed && (
             <p role="alert">
@@ -380,8 +402,9 @@ export function Clinical({
           >
             {record.mondo
               ? 'Mondo mapping · ' + record.mondo
-              : 'Disease Ontology cross-reference · ' +
-                record.crossReference}{' '}
+              : record.crossReference
+                ? 'Disease Ontology cross-reference · ' + record.crossReference
+                : 'Disease Ontology · ' + term.id}{' '}
             ↗
           </a>
           <Attribution />

@@ -1,0 +1,18 @@
+{
+  "id": "mpv-marker",
+  "name": "Mean platelet volume",
+  "aliases": [
+    "MPV"
+  ],
+  "summary": "The average size of the platelets in a blood sample.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • MPV Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/mpv-blood-test/"
+    }
+  ],
+  "tests": [
+    "mpv"
+  ]
+}

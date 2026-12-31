@@ -2,9 +2,11 @@
   "id": "joint-pain",
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
   "diseases": [
+    "autoimmune-hepatitis",
     "rheumatoid-arthritis",
     "systemic-lupus",
     "primary-hyperparathyroidism",
+    "hemophilia",
     "dengue",
     "hepatitis-a",
     "hepatitis-b",

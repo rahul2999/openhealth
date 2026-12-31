@@ -1,0 +1,10 @@
+id: total-ige-marker
+name: Total IgE
+aliases:
+  - Immunoglobulin E
+summary: The combined amount of immunoglobulin E in a blood sample.
+sources:
+  - med-allergy-blood-test
+review_status: draft
+tests:
+  - total-ige

@@ -1,0 +1,21 @@
+{
+  "id": "mma",
+  "name": "Methylmalonic acid blood test",
+  "aliases": [
+    "Serum MMA"
+  ],
+  "summary": "Measures a substance that can rise when vitamin B12 is insufficient.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Methylmalonic Acid (MMA) Test",
+      "url": "https://medlineplus.gov/lab-tests/methylmalonic-acid-mma-test/"
+    }
+  ],
+  "diseases": [
+    "vitamin-b12-deficiency"
+  ],
+  "biomarkers": [
+    "mma-marker"
+  ]
+}

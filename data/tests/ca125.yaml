@@ -1,0 +1,9 @@
+id: ca125
+name: CA-125 blood test
+aliases:
+  - Cancer antigen 125 test
+summary: Measures a marker used in following certain ovarian cancers. Other conditions can also
+  raise the level.
+sources:
+  - med-ca-125-blood-test-ovarian-cancer
+review_status: draft

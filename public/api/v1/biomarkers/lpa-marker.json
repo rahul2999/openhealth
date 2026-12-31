@@ -1,0 +1,18 @@
+{
+  "id": "lpa-marker",
+  "name": "Lipoprotein(a)",
+  "aliases": [
+    "Lp(a)"
+  ],
+  "summary": "A cholesterol-carrying particle whose level is strongly influenced by inherited factors.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lipoprotein (a) Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/lipoprotein-a-blood-test/"
+    }
+  ],
+  "tests": [
+    "lpa"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "painful-urination",
+  "name": "Painful urination",
+  "aliases": [
+    "Dysuria"
+  ],
+  "summary": "Pain or burning when passing urine.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Prostate cancer",
+      "url": "https://medlineplus.gov/prostatecancer.html"
+    }
+  ],
+  "diseases": [
+    "prostate-cancer"
+  ]
+}

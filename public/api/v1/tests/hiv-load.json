@@ -1,0 +1,19 @@
+{
+  "id": "hiv-load",
+  "name": "HIV viral load",
+  "aliases": [
+    "HIV RNA test"
+  ],
+  "summary": "Reports the amount of HIV RNA in a blood sample.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • HIV Viral Load",
+      "url": "https://medlineplus.gov/lab-tests/hiv-viral-load/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "hiv-load-marker"
+  ]
+}

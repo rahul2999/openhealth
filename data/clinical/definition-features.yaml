@@ -1,0 +1,140 @@
+"abdominal cramps": HP:0032155
+"abdominal pain": HP:0002027
+"alopecia": HP:0001596
+"anemia": HP:0001903
+"anorexia": HP:0002039
+"anosmia": HP:0000458
+"arthralgia": HP:0002829
+"arthritis": HP:0001369
+"asthenia": HP:0025406
+"asthma": HP:0002099
+"astigmatism": HP:0000483
+"ataxia": HP:0001251
+"back pain": HP:0003418
+"bloody diarrhea": HP:0025085
+"blurred vision": HP:0000622
+"blurry vision": HP:0000622
+"body ache": HP:0033047
+"bradycardia": HP:0001662
+"cervical lymphadenopathy": HP:0025289
+"chest pain": HP:0100749
+"chest tightness": HP:0031352
+"chills": HP:0025143
+"chronic cough": HP:0034315
+"coma": HP:0001259
+"confusion": HP:0001289
+"conjunctivitis": HP:0000509
+"constipation": HP:0002019
+"convulsions": HP:0001250
+"cough": HP:0012735
+"coughing": HP:0012735
+"cyanosis": HP:0000961
+"dark urine": HP:0040319
+"decreased vision": HP:0000505
+"dehydration": HP:0001944
+"delirium": HP:0031258
+"diarrhea": HP:0002014
+"drowsiness": HP:0002329
+"dry skin": HP:0000958
+"dysarthria": HP:0001260
+"dysphagia": HP:0002015
+"dyspnea": HP:0002094
+"dysuria": HP:0100518
+"edema": HP:0000969
+"epiphora": HP:0009926
+"epistaxis": HP:0000421
+"erythema": HP:0010783
+"eschar": HP:6000793
+"failure to thrive": HP:0001508
+"fatigue": HP:0012378
+"fever": HP:0001945
+"finger agnosia": HP:0010525
+"gingivitis": HP:0000230
+"glossitis": HP:0000206
+"headache": HP:0002315
+"headaches": HP:0002315
+"hematemesis": HP:0002248
+"hemoptysis": HP:0002105
+"hepatomegaly": HP:0002240
+"hepatosplenomegaly": HP:0001433
+"hydrocephalus": HP:0000238
+"hypoxemia": HP:0012418
+"increased corneal thickness": HP:0011487
+"insomnia": HP:0100785
+"intellectual disability": HP:0001249
+"internal hemorrhage": HP:0011029
+"intestinal bleeding": HP:0002584
+"irritability": HP:0000737
+"itching": HP:0000989
+"jaundice": HP:0000952
+"joint pain": HP:0002829
+"lethargy": HP:0001254
+"leukopenia": HP:0001882
+"limb pain": HP:0009763
+"loss of appetite": HP:0002039
+"lymphadenitis": HP:0002840
+"lymphadenopathy": HP:0002716
+"maculopapular rash": HP:0040186
+"malaise": HP:0033834
+"malnutrition": HP:0004395
+"melena": HP:0002249
+"meningitis": HP:0001287
+"menorrhagia": HP:0000132
+"muscle pain": HP:0003326
+"muscle weakness": HP:0001324
+"myalgia": HP:0003326
+"nausea": HP:0002018
+"neck stiffness": HP:0025258
+"nephrocalcinosis": HP:0000121
+"night sweats": HP:0030166
+"nonproductive cough": HP:0031246
+"oligohydramnios": HP:0001562
+"oliguria": HP:0100520
+"optic atrophy": HP:0000648
+"pain": HP:0012531
+"pallor": HP:0000980
+"papilledema": HP:0001085
+"paralysis": HP:0003470
+"paresthesia": HP:0003401
+"peripheral neuropathy": HP:0009830
+"petechiae": HP:0000967
+"photophobia": HP:0000613
+"placental abruption": HP:0011419
+"pleural thickening": HP:0031944
+"pleuritic chest pain": HP:0033771
+"pneumonia": HP:0002090
+"polyuria": HP:0000103
+"poor wound healing": HP:0001058
+"progressive decreased vision": HP:0000529
+"progressive peripheral vision loss": HP:0007994
+"proptosis": HP:0000520
+"pruritis": HP:0000989
+"psychosis": HP:0000709
+"pulmonary edema": HP:0100598
+"purpura": HP:0000979
+"rash": HP:0000988
+"rectal prolapse": HP:0002035
+"red eyes": HP:0025337
+"respiratory distress": HP:0002098
+"rigors": HP:0025145
+"runny nose": HP:0031417
+"scarring": HP:0100699
+"seizure": HP:0001250
+"seizures": HP:0001250
+"shock": HP:0031273
+"shortness of breath": HP:0002094
+"skin ulcer": HP:0200042
+"splenomegaly": HP:0001744
+"stiff neck": HP:0025258
+"swollen lymph nodes": HP:0002716
+"tachycardia": HP:0001649
+"tachypnea": HP:0002789
+"telangiectasia": HP:0001009
+"thrombocytopenia": HP:0001873
+"tinnitus": HP:0000360
+"tremors": HP:0001337
+"urticaria": HP:0001025
+"vertigo": HP:0002321
+"vomiting": HP:0002013
+"weight loss": HP:0001824
+"wheezing": HP:0030828

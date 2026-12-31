@@ -1,0 +1,8 @@
+id: sma
+name: Smooth muscle antibody test
+aliases:
+  - SMA blood test
+summary: Looks for autoantibodies directed against smooth muscle components.
+sources:
+  - med-smooth-muscle-antibody-sma-test
+review_status: draft

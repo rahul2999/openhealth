@@ -1,0 +1,10 @@
+id: hiv-load-marker
+name: HIV RNA level
+aliases:
+  - Plasma HIV viral load
+summary: The amount of HIV genetic material detected in a volume of blood.
+sources:
+  - med-hiv-viral-load
+review_status: draft
+tests:
+  - hiv-load

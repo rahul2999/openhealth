@@ -5,6 +5,10 @@ aliases:
 summary: The nitrogen component of urea, a waste product removed by the kidneys.
 sources:
   - cmp
+  - med-basic-metabolic-panel-bmp
+  - med-bun-blood-urea-nitrogen
 review_status: draft
 tests:
   - cmp
+  - bmp
+  - bun-test

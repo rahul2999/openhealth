@@ -1,0 +1,10 @@
+id: globulin-test-marker
+name: Globulins
+aliases:
+  - Serum globulin
+summary: A group of blood proteins that includes antibodies.
+sources:
+  - med-globulin-test
+review_status: draft
+tests:
+  - globulin-test

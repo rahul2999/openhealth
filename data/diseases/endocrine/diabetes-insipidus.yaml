@@ -1,0 +1,17 @@
+id: diabetes-insipidus
+name: Diabetes insipidus
+aliases:
+  - DI
+summary: A disorder of water balance that can cause large amounts of dilute urine. Blood and urine
+  osmolality can help assess water balance.
+sources:
+  - med-osmolality-tests
+review_status: draft
+category: Endocrine
+doid: DOID:9409
+symptoms:
+  - frequent-urination
+  - thirst
+  - dehydration
+tests:
+  - osmolality

@@ -1,0 +1,8 @@
+id: pku-screen
+name: Phenylketonuria screening
+aliases:
+  - PKU blood test
+summary: Checks for elevated phenylalanine in a newborn blood sample.
+sources:
+  - med-phenylketonuria-pku-screening
+review_status: draft

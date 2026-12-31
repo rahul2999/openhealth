@@ -5,6 +5,12 @@ aliases:
 summary: An electrolyte involved in fluid and acid-base balance.
 sources:
   - cmp
+  - med-basic-metabolic-panel-bmp
+  - med-chloride-blood-test
+  - med-electrolyte-panel
 review_status: draft
 tests:
   - cmp
+  - bmp
+  - chloride-test
+  - electrolytes

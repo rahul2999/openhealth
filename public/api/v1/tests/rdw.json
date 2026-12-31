@@ -1,0 +1,19 @@
+{
+  "id": "rdw",
+  "name": "Red cell distribution width test",
+  "aliases": [
+    "RDW"
+  ],
+  "summary": "Measures variation in red blood cell size.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • RDW (Red Cell Distribution Width)",
+      "url": "https://medlineplus.gov/lab-tests/rdw-red-cell-distribution-width/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "rdw-marker"
+  ]
+}

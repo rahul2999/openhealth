@@ -4,8 +4,10 @@
   "diseases": [
     "addison-disease",
     "graves-disease",
+    "primary-aldosteronism",
     "primary-hyperparathyroidism",
     "duchenne-muscular-dystrophy",
-    "muscular-dystrophy"
+    "muscular-dystrophy",
+    "myasthenia-gravis"
   ]
 }

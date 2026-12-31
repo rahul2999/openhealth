@@ -1,0 +1,18 @@
+{
+  "id": "psa-marker",
+  "name": "Prostate-specific antigen",
+  "aliases": [
+    "PSA"
+  ],
+  "summary": "A protein produced by the prostate. Cancer and several benign conditions can raise its concentration.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Prostate-Specific Antigen (PSA) Test",
+      "url": "https://medlineplus.gov/lab-tests/prostate-specific-antigen-psa-test/"
+    }
+  ],
+  "tests": [
+    "psa"
+  ]
+}

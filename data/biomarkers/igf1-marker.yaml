@@ -1,0 +1,10 @@
+id: igf1-marker
+name: Insulin-like growth factor 1
+aliases:
+  - Somatomedin C
+summary: A protein produced in response to growth hormone that helps regulate growth.
+sources:
+  - med-igf-1-insulin-like-growth-factor-1-test
+review_status: draft
+tests:
+  - igf1

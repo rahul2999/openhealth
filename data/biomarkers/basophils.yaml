@@ -1,0 +1,10 @@
+id: basophils
+name: Basophil count
+aliases:
+  - basophils
+summary: The number of basophils, one type of white blood cell, in a volume of blood.
+sources:
+  - differential
+review_status: draft
+tests:
+  - differential

@@ -1,0 +1,19 @@
+{
+  "id": "triglyceride-test",
+  "name": "Triglycerides test",
+  "aliases": [
+    "Serum triglycerides"
+  ],
+  "summary": "Measures a circulating form of fat that is commonly included in lipid panels.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Triglycerides Test",
+      "url": "https://medlineplus.gov/lab-tests/triglycerides-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "triglyceride-test-marker"
+  ]
+}

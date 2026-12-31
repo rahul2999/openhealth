@@ -1,0 +1,10 @@
+id: blood-smear-marker
+name: Blood cell morphology
+aliases:
+  - Peripheral smear findings
+summary: The appearance of individual blood cells, including their size and shape.
+sources:
+  - med-blood-smear
+review_status: draft
+tests:
+  - blood-smear

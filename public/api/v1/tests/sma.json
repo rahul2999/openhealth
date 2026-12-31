@@ -1,0 +1,21 @@
+{
+  "id": "sma",
+  "name": "Smooth muscle antibody test",
+  "aliases": [
+    "SMA blood test"
+  ],
+  "summary": "Looks for autoantibodies directed against smooth muscle components.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Smooth Muscle Antibody (SMA) Test",
+      "url": "https://medlineplus.gov/lab-tests/smooth-muscle-antibody-sma-test/"
+    }
+  ],
+  "diseases": [
+    "autoimmune-hepatitis"
+  ],
+  "biomarkers": [
+    "sma-marker"
+  ]
+}

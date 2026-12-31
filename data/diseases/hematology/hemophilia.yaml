@@ -1,0 +1,19 @@
+id: hemophilia
+name: Hemophilia
+aliases:
+  - Haemophilia
+summary: Impaired clotting can lead to prolonged bleeding or bleeding into joints. Specific factor
+  assays help identify which clotting factor is affected.
+sources:
+  - med-topic-hemophilia
+  - med-coagulation-factor-tests
+review_status: draft
+category: Blood
+doid: DOID:0061030
+symptoms:
+  - unusual-bleeding
+  - easy-bruising
+  - joint-swelling
+  - joint-pain
+tests:
+  - factor-assays

@@ -5,6 +5,10 @@ aliases:
 summary: An enzyme found in the liver, muscles and other tissues.
 sources:
   - cmp
+  - med-ast-test
+  - med-liver-function-tests
 review_status: draft
 tests:
   - cmp
+  - ast-test
+  - liver-panel

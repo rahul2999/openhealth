@@ -1,0 +1,19 @@
+{
+  "id": "pku-screen",
+  "name": "Phenylketonuria screening",
+  "aliases": [
+    "PKU blood test"
+  ],
+  "summary": "Checks for elevated phenylalanine in a newborn blood sample.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Phenylketonuria (PKU) Screening",
+      "url": "https://medlineplus.gov/lab-tests/phenylketonuria-pku-screening/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "pku-screen-marker"
+  ]
+}

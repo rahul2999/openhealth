@@ -1,0 +1,19 @@
+{
+  "id": "cd4-count",
+  "name": "CD4 lymphocyte count",
+  "aliases": [
+    "T-helper cell count"
+  ],
+  "summary": "Counts a subset of immune cells to assess immune function.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • CD4 Lymphocyte Count",
+      "url": "https://medlineplus.gov/lab-tests/cd4-lymphocyte-count/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "cd4-count-marker"
+  ]
+}

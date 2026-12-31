@@ -19,12 +19,17 @@
   "diseases": [
     "hyperthyroidism",
     "type-2-diabetes",
+    "granulomatosis-with-polyangiitis",
     "systemic-lupus",
     "crohns-disease",
     "addison-disease",
     "graves-disease",
     "type-1-diabetes",
+    "chronic-myeloid-leukemia",
+    "multiple-myeloma",
     "pulmonary-tuberculosis",
+    "syphilis",
+    "pancreatic-cancer",
     "polymyalgia-rheumatica"
   ]
 }

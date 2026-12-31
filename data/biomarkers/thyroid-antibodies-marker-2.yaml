@@ -1,0 +1,10 @@
+id: thyroid-antibodies-marker-2
+name: Thyroglobulin antibodies
+aliases:
+  - TgAb
+summary: Antibodies directed against thyroglobulin.
+sources:
+  - med-thyroid-antibody-tests
+review_status: draft
+tests:
+  - thyroid-antibodies

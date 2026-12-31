@@ -1,0 +1,18 @@
+{
+  "id": "growth-hormone-marker",
+  "name": "Growth hormone",
+  "aliases": [
+    "Somatotropin"
+  ],
+  "summary": "A hormone released by the pituitary gland in pulses that helps regulate growth.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Growth Hormone Tests",
+      "url": "https://medlineplus.gov/lab-tests/growth-hormone-tests/"
+    }
+  ],
+  "tests": [
+    "growth-hormone"
+  ]
+}

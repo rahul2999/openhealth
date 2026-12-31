@@ -1,0 +1,10 @@
+id: ag-ratio-marker
+name: Albumin to globulin ratio
+aliases:
+  - A/G
+summary: A comparison of the amounts of albumin and globulins in blood.
+sources:
+  - med-total-protein-and-albumin-globulin-a-g-ratio
+review_status: draft
+tests:
+  - ag-ratio

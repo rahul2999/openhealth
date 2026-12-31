@@ -1,0 +1,18 @@
+{
+  "id": "bilirubin-test-marker-2",
+  "name": "Direct bilirubin",
+  "aliases": [
+    "Conjugated bilirubin"
+  ],
+  "summary": "The fraction reported as direct bilirubin by the laboratory.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Bilirubin Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/bilirubin-blood-test/"
+    }
+  ],
+  "tests": [
+    "bilirubin-test"
+  ]
+}

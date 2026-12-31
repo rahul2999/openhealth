@@ -1,0 +1,24 @@
+{
+  "id": "galactosemia",
+  "name": "Galactosemia",
+  "aliases": [
+    "Galactosaemia"
+  ],
+  "summary": "An inherited problem processing galactose. Newborn blood screening can detect affected babies before symptoms develop. Abnormal screens need prompt evaluation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Galactosemia Tests",
+      "url": "https://medlineplus.gov/lab-tests/galactosemia-tests/"
+    }
+  ],
+  "category": "Metabolic",
+  "doid": "DOID:9870",
+  "symptoms": [
+    "vomiting",
+    "jaundice"
+  ],
+  "tests": [
+    "galactose-screen"
+  ]
+}

@@ -1,0 +1,8 @@
+id: total-ige
+name: Total IgE test
+aliases:
+  - Total immunoglobulin E
+summary: Measures the total amount of immunoglobulin E in blood.
+sources:
+  - med-allergy-blood-test
+review_status: draft

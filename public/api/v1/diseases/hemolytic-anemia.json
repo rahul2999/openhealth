@@ -1,0 +1,28 @@
+{
+  "id": "hemolytic-anemia",
+  "name": "Hemolytic anemia",
+  "aliases": [
+    "Haemolytic anaemia"
+  ],
+  "summary": "Red blood cells break down prematurely. A low haptoglobin level can support evidence of red cell destruction, though other conditions also affect it.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Haptoglobin (HP) Test",
+      "url": "https://medlineplus.gov/lab-tests/haptoglobin-hp-test/"
+    }
+  ],
+  "category": "Blood",
+  "doid": "DOID:583",
+  "symptoms": [
+    "fatigue",
+    "pallor",
+    "breathlessness",
+    "headache",
+    "dizziness",
+    "jaundice"
+  ],
+  "tests": [
+    "haptoglobin"
+  ]
+}

@@ -1,0 +1,8 @@
+id: psa
+name: Prostate-specific antigen test
+aliases:
+  - PSA blood test
+summary: Measures a prostate protein that may rise with cancer or benign prostate conditions.
+sources:
+  - med-prostate-specific-antigen-psa-test
+review_status: draft

@@ -1,0 +1,10 @@
+id: c-peptide-marker
+name: C-peptide
+aliases:
+  - Insulin connecting peptide
+summary: A substance released when the body makes its own insulin.
+sources:
+  - med-c-peptide-test
+review_status: draft
+tests:
+  - c-peptide

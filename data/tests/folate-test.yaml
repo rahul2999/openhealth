@@ -1,0 +1,8 @@
+id: folate-test
+name: Folate blood test
+aliases:
+  - Vitamin B9 test
+summary: Measures a B vitamin involved in making new cells.
+sources:
+  - med-vitamin-b-test
+review_status: draft

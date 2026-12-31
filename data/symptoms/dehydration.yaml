@@ -1,0 +1,8 @@
+id: dehydration
+name: Dehydration
+aliases:
+  - Fluid depletion
+summary: A shortage of fluid in the body.
+sources:
+  - med-ketones-in-blood
+review_status: draft

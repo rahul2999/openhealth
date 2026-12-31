@@ -61,7 +61,7 @@ export function GraphProof({
         {doid ? (
           <section className="clinical">
             <p>
-              Reported in the Human Phenotype Ontology (2026-12-09). A report
+              Coded using the Human Phenotype Ontology (2026-12-09). A report
               can describe an individual or a group.
             </p>
             {failed ? (

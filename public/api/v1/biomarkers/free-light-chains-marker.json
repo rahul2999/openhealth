@@ -1,0 +1,18 @@
+{
+  "id": "free-light-chains-marker",
+  "name": "Free kappa light chains",
+  "aliases": [
+    "Serum free kappa"
+  ],
+  "summary": "Kappa light chains circulating without a matching heavy chain.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Free Light Chains",
+      "url": "https://medlineplus.gov/lab-tests/free-light-chains/"
+    }
+  ],
+  "tests": [
+    "free-light-chains"
+  ]
+}

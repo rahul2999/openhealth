@@ -1,0 +1,21 @@
+{
+  "id": "abg",
+  "name": "Arterial blood gases",
+  "aliases": [
+    "ABG"
+  ],
+  "summary": "Measures oxygen, carbon dioxide and acidity in an arterial blood sample.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Arterial Blood Gas (ABG) Test",
+      "url": "https://medlineplus.gov/lab-tests/arterial-blood-gas-abg-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "abg-marker-2",
+    "abg-marker-3",
+    "abg-marker"
+  ]
+}

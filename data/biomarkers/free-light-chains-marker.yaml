@@ -1,0 +1,10 @@
+id: free-light-chains-marker
+name: Free kappa light chains
+aliases:
+  - Serum free kappa
+summary: Kappa light chains circulating without a matching heavy chain.
+sources:
+  - med-free-light-chains
+review_status: draft
+tests:
+  - free-light-chains

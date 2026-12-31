@@ -1,0 +1,18 @@
+{
+  "id": "c-peptide-marker",
+  "name": "C-peptide",
+  "aliases": [
+    "Insulin connecting peptide"
+  ],
+  "summary": "A substance released when the body makes its own insulin.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • C-Peptide Test",
+      "url": "https://medlineplus.gov/lab-tests/c-peptide-test/"
+    }
+  ],
+  "tests": [
+    "c-peptide"
+  ]
+}

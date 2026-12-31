@@ -1,0 +1,18 @@
+{
+  "id": "ldl",
+  "name": "LDL cholesterol",
+  "aliases": [
+    "LDL-C"
+  ],
+  "summary": "Cholesterol carried in low-density lipoproteins.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lipid panel",
+      "url": "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+    }
+  ],
+  "tests": [
+    "lipids"
+  ]
+}

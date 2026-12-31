@@ -1,0 +1,38 @@
+{
+  "id": "plasma-amino-acids",
+  "name": "Plasma amino acid analysis",
+  "aliases": [
+    "Quantitative plasma amino acids"
+  ],
+  "summary": "Reports concentrations of individual amino acids in plasma. The pattern across analytes matters.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Plasma amino acids",
+      "url": "https://medlineplus.gov/ency/article/003361.htm"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "alanine",
+    "arginine",
+    "asparagine",
+    "citrulline",
+    "cystine",
+    "glutamine",
+    "glycine",
+    "histidine",
+    "isoleucine",
+    "leucine",
+    "lysine",
+    "methionine",
+    "ornithine",
+    "pku-screen-marker",
+    "proline",
+    "serine",
+    "taurine",
+    "threonine",
+    "tyrosine",
+    "valine"
+  ]
+}

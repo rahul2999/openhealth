@@ -1,0 +1,18 @@
+{
+  "id": "iga",
+  "name": "Immunoglobulin A",
+  "aliases": [
+    "IgA"
+  ],
+  "summary": "The concentration of antibodies of the IgA class in blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Quantitative immunoglobulins",
+      "url": "https://medlineplus.gov/lab-tests/immunoglobulins-blood-test/"
+    }
+  ],
+  "tests": [
+    "immunoglobulins"
+  ]
+}

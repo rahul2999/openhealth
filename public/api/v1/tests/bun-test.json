@@ -1,0 +1,19 @@
+{
+  "id": "bun-test",
+  "name": "Blood urea nitrogen test",
+  "aliases": [
+    "BUN test"
+  ],
+  "summary": "Measures the nitrogen in circulating urea.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • BUN (Blood Urea Nitrogen)",
+      "url": "https://medlineplus.gov/lab-tests/bun-blood-urea-nitrogen/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "bun"
+  ]
+}

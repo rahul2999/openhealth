@@ -1,0 +1,8 @@
+id: mpv
+name: Mean platelet volume test
+aliases:
+  - MPV test
+summary: Reports the average size of platelets in blood.
+sources:
+  - med-mpv-blood-test
+review_status: draft

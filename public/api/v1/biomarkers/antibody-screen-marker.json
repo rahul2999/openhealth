@@ -1,0 +1,18 @@
+{
+  "id": "antibody-screen-marker",
+  "name": "Red cell antibodies",
+  "aliases": [
+    "Erythrocyte alloantibodies"
+  ],
+  "summary": "Antibodies that react with antigens on red blood cells.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Red Blood Cell Antibody Screen",
+      "url": "https://medlineplus.gov/lab-tests/red-blood-cell-antibody-screen/"
+    }
+  ],
+  "tests": [
+    "antibody-screen"
+  ]
+}

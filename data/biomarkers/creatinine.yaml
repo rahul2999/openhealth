@@ -7,8 +7,10 @@ sources:
   - creatinine
   - egfr
   - cmp
+  - med-basic-metabolic-panel-bmp
 review_status: draft
 tests:
   - serum-creatinine
   - kidney-filtration
   - cmp
+  - bmp

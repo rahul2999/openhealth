@@ -1,0 +1,10 @@
+id: complement-marker-2
+name: Complement C4
+aliases:
+  - C4 level
+summary: A protein in the complement system measured in blood.
+sources:
+  - med-complement-blood-test
+review_status: draft
+tests:
+  - complement

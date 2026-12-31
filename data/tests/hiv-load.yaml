@@ -1,0 +1,8 @@
+id: hiv-load
+name: HIV viral load
+aliases:
+  - HIV RNA test
+summary: Reports the amount of HIV RNA in a blood sample.
+sources:
+  - med-hiv-viral-load
+review_status: draft

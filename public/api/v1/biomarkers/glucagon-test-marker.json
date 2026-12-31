@@ -1,0 +1,18 @@
+{
+  "id": "glucagon-test-marker",
+  "name": "Glucagon",
+  "aliases": [
+    "Circulating glucagon"
+  ],
+  "summary": "A pancreatic hormone that helps raise blood glucose.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Glucagon Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/glucagon-blood-test/"
+    }
+  ],
+  "tests": [
+    "glucagon-test"
+  ]
+}

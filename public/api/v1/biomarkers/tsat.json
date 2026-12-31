@@ -1,0 +1,18 @@
+{
+  "id": "tsat",
+  "name": "Transferrin saturation",
+  "aliases": [
+    "TSAT"
+  ],
+  "summary": "The percentage of available iron-binding capacity occupied by iron.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Iron tests",
+      "url": "https://medlineplus.gov/lab-tests/iron-tests/"
+    }
+  ],
+  "tests": [
+    "iron-panel"
+  ]
+}

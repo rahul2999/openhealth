@@ -1,0 +1,21 @@
+{
+  "id": "loss-of-appetite",
+  "name": "Loss of appetite",
+  "aliases": [
+    "Poor appetite"
+  ],
+  "summary": "Reduced desire to eat.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Methylmalonic Acid (MMA) Test",
+      "url": "https://medlineplus.gov/lab-tests/methylmalonic-acid-mma-test/"
+    }
+  ],
+  "diseases": [
+    "autoimmune-hepatitis",
+    "mumps",
+    "hypercalcemia",
+    "vitamin-b12-deficiency"
+  ]
+}

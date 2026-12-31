@@ -5,6 +5,10 @@ aliases:
 summary: An enzyme found in several tissues including liver and bone.
 sources:
   - cmp
+  - med-alkaline-phosphatase
+  - med-liver-function-tests
 review_status: draft
 tests:
   - cmp
+  - alp-test
+  - liver-panel

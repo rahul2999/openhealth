@@ -1,0 +1,8 @@
+id: rbc-count
+name: Red blood cell count test
+aliases:
+  - RBC count
+summary: Counts circulating red blood cells.
+sources:
+  - med-red-blood-cell-rbc-count
+review_status: draft

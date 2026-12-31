@@ -1,0 +1,18 @@
+{
+  "id": "monocytes",
+  "name": "Monocyte count",
+  "aliases": [
+    "monocytes"
+  ],
+  "summary": "The number of monocytes, one type of white blood cell, in a volume of blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • White blood cell differential",
+      "url": "https://medlineplus.gov/lab-tests/blood-differential/"
+    }
+  ],
+  "tests": [
+    "differential"
+  ]
+}

@@ -1,0 +1,24 @@
+id: multiple-myeloma
+name: Multiple myeloma
+aliases:
+  - Plasma cell myeloma
+summary: A cancer of plasma cells. Light chain testing and immunofixation can reveal abnormal
+  proteins. Beta-2 microglobulin helps assess prognosis after diagnosis.
+sources:
+  - med-topic-multiplemyeloma
+  - med-free-light-chains
+  - med-protein-electrophoresis-by-immunofixation-blood-test
+  - med-beta-2-microglobulin-b2m-tumor-marker-test
+review_status: draft
+category: Blood
+doid: DOID:9538
+symptoms:
+  - bone-pain
+  - fatigue
+  - weight-loss
+  - fever
+  - frequent-urination
+tests:
+  - free-light-chains
+  - immunofixation
+  - b2m

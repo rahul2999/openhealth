@@ -1,0 +1,19 @@
+{
+  "id": "t3",
+  "name": "Triiodothyronine blood test",
+  "aliases": [
+    "T3 test"
+  ],
+  "summary": "Measures a thyroid hormone in total or free form depending on the assay.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Triiodothyronine (T3) Tests",
+      "url": "https://medlineplus.gov/lab-tests/triiodothyronine-t3-tests/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "t3-marker"
+  ]
+}

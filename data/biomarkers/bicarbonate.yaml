@@ -5,6 +5,12 @@ aliases:
 summary: A component of the system that buffers acids in blood.
 sources:
   - cmp
+  - med-basic-metabolic-panel-bmp
+  - med-carbon-dioxide-co2-in-blood
+  - med-electrolyte-panel
 review_status: draft
 tests:
   - cmp
+  - bmp
+  - co2-test
+  - electrolytes

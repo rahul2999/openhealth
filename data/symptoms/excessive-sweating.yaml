@@ -1,0 +1,8 @@
+id: excessive-sweating
+name: Excessive sweating
+aliases:
+  - Hyperhidrosis
+summary: Sweating more than expected for the situation.
+sources:
+  - med-growth-hormone-tests
+review_status: draft

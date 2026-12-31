@@ -1,0 +1,20 @@
+id: autoimmune-hepatitis
+name: Autoimmune hepatitis
+aliases:
+  - AIH
+summary: Immune activity injures the liver. Smooth muscle antibodies can support the evaluation of
+  type 1 autoimmune hepatitis alongside other findings.
+sources:
+  - med-smooth-muscle-antibody-sma-test
+review_status: draft
+category: Autoimmune
+doid: DOID:2048
+symptoms:
+  - fatigue
+  - jaundice
+  - abdominal-pain
+  - joint-pain
+  - nausea
+  - loss-of-appetite
+tests:
+  - sma

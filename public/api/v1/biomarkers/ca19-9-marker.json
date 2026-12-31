@@ -1,0 +1,18 @@
+{
+  "id": "ca19-9-marker",
+  "name": "Carbohydrate antigen 19-9",
+  "aliases": [
+    "CA 19-9"
+  ],
+  "summary": "A tumor marker that can also rise in conditions such as pancreatitis.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • CA 19-9 Blood Test (Pancreatic Cancer)",
+      "url": "https://medlineplus.gov/lab-tests/ca-19-9-blood-test-pancreatic-cancer/"
+    }
+  ],
+  "tests": [
+    "ca19-9"
+  ]
+}

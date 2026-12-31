@@ -5,6 +5,10 @@ aliases:
 summary: A protein produced by the liver that circulates in the bloodstream.
 sources:
   - cmp
+  - med-albumin-blood-test
+  - med-liver-function-tests
 review_status: draft
 tests:
   - cmp
+  - albumin-test
+  - liver-panel

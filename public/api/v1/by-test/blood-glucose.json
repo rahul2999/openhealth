@@ -3,6 +3,7 @@
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
   "diseases": [
     "type-2-diabetes",
+    "hypoglycemia",
     "type-1-diabetes"
   ]
 }

@@ -1,0 +1,17 @@
+id: congenital-adrenal-hyperplasia
+name: Congenital adrenal hyperplasia
+aliases:
+  - CAH
+summary: Inherited conditions affecting adrenal hormone production. Newborn 17-hydroxyprogesterone
+  screening primarily targets classic 21-hydroxylase deficiency and may miss milder forms.
+sources:
+  - med-17-hydroxyprogesterone-test
+review_status: draft
+category: Endocrine
+doid: DOID:0050811
+symptoms:
+  - vomiting
+  - loose-stools
+  - dehydration
+tests:
+  - ohp17

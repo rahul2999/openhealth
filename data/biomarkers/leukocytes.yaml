@@ -6,6 +6,8 @@ summary: The number of circulating white blood cells, which help defend against 
 sources:
   - cbc
   - anemia
+  - med-white-blood-count-wbc
 review_status: draft
 tests:
   - cbc
+  - wbc-count

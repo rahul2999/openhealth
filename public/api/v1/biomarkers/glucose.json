@@ -14,10 +14,15 @@
     {
       "title": "MedlinePlus • Blood glucose",
       "url": "https://medlineplus.gov/lab-tests/blood-glucose-test/"
+    },
+    {
+      "title": "MedlinePlus • Basic Metabolic Panel (BMP)",
+      "url": "https://medlineplus.gov/lab-tests/basic-metabolic-panel-bmp/"
     }
   ],
   "tests": [
     "cmp",
-    "blood-glucose"
+    "blood-glucose",
+    "bmp"
   ]
 }

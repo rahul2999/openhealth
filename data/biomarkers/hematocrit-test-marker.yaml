@@ -1,0 +1,13 @@
+id: hematocrit-test-marker
+name: Hematocrit
+aliases:
+  - Packed cell volume
+summary: The proportion of blood volume occupied by red blood cells.
+sources:
+  - med-hematocrit-test
+  - cbc
+  - anemia
+review_status: draft
+tests:
+  - hematocrit-test
+  - cbc

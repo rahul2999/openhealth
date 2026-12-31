@@ -1,0 +1,10 @@
+id: cd4-count-marker
+name: CD4 cell count
+aliases:
+  - CD4 T lymphocytes
+summary: The number of CD4 T cells in a volume of blood.
+sources:
+  - med-cd4-lymphocyte-count
+review_status: draft
+tests:
+  - cd4-count

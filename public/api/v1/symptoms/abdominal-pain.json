@@ -21,15 +21,20 @@
     }
   ],
   "diseases": [
+    "autoimmune-hepatitis",
     "celiac-disease",
     "acute-pancreatitis",
     "crohns-disease",
     "ulcerative-colitis",
     "addison-disease",
+    "diabetic-ketoacidosis",
     "hepatitis-a",
     "hepatitis-b",
     "hepatitis-c",
     "hemochromatosis",
-    "wilson-disease"
+    "hypercalcemia",
+    "wilson-disease",
+    "ovarian-cancer",
+    "pancreatic-cancer"
   ]
 }

@@ -1,0 +1,8 @@
+id: osmolality
+name: Serum osmolality test
+aliases:
+  - Blood osmolality
+summary: Measures the concentration of dissolved particles in serum.
+sources:
+  - med-osmolality-tests
+review_status: draft

@@ -1,0 +1,10 @@
+id: total-cholesterol
+name: Total cholesterol
+aliases:
+  - TC
+summary: An overall measure of cholesterol in blood.
+sources:
+  - lipids
+review_status: draft
+tests:
+  - lipids

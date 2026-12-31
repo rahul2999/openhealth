@@ -1,0 +1,8 @@
+id: mumps-serology
+name: Mumps antibody test
+aliases:
+  - Mumps serology
+summary: Checks for antibodies against the mumps virus in blood.
+sources:
+  - med-measles-and-mumps-tests
+review_status: draft

@@ -1,0 +1,18 @@
+{
+  "id": "prealbumin-marker",
+  "name": "Prealbumin",
+  "aliases": [
+    "Transthyretin"
+  ],
+  "summary": "A transport protein in blood. Inflammation can affect its concentration.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Prealbumin Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/prealbumin-blood-test/"
+    }
+  ],
+  "tests": [
+    "prealbumin"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "b6-test",
+  "name": "Vitamin B6 blood test",
+  "aliases": [
+    "Pyridoxine test"
+  ],
+  "summary": "Assesses circulating vitamin B6 status.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Vitamin B Test",
+      "url": "https://medlineplus.gov/lab-tests/vitamin-b-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "b6-test-marker"
+  ]
+}

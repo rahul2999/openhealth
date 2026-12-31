@@ -1,0 +1,18 @@
+{
+  "id": "ketone-test-marker",
+  "name": "Circulating ketones",
+  "aliases": [
+    "Blood ketone level"
+  ],
+  "summary": "Substances produced as the body breaks down fat for energy.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Ketones in Blood",
+      "url": "https://medlineplus.gov/lab-tests/ketones-in-blood/"
+    }
+  ],
+  "tests": [
+    "ketone-test"
+  ]
+}

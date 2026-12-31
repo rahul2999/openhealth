@@ -1,0 +1,10 @@
+id: osmolality-marker
+name: Serum osmolality
+aliases:
+  - Measured osmolality
+summary: The concentration of dissolved particles per kilogram of water in serum.
+sources:
+  - med-osmolality-tests
+review_status: draft
+tests:
+  - osmolality

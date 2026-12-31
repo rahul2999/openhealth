@@ -1,0 +1,20 @@
+id: pancreatic-cancer
+name: Pancreatic cancer
+aliases:
+  - Pancreatic malignancy
+summary: Early pancreatic cancer may have few symptoms. CA 19-9 can help monitor some cases after
+  diagnosis. Other conditions can also raise it.
+sources:
+  - med-topic-pancreaticcancer
+  - med-ca-19-9-blood-test-pancreatic-cancer
+review_status: draft
+category: Cancer
+doid: DOID:1793
+symptoms:
+  - jaundice
+  - abdominal-pain
+  - back-pain
+  - weight-loss
+  - fatigue
+tests:
+  - ca19-9

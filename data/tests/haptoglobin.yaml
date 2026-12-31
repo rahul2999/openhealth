@@ -1,0 +1,8 @@
+id: haptoglobin
+name: Haptoglobin test
+aliases:
+  - Hp test
+summary: Measures a protein that binds free hemoglobin released by red blood cells.
+sources:
+  - med-haptoglobin-hp-test
+review_status: draft

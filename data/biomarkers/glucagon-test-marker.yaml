@@ -1,0 +1,10 @@
+id: glucagon-test-marker
+name: Glucagon
+aliases:
+  - Circulating glucagon
+summary: A pancreatic hormone that helps raise blood glucose.
+sources:
+  - med-glucagon-blood-test
+review_status: draft
+tests:
+  - glucagon-test

@@ -5,6 +5,10 @@ aliases:
 summary: A pigment formed during the breakdown of red blood cells.
 sources:
   - cmp
+  - med-bilirubin-blood-test
+  - med-liver-function-tests
 review_status: draft
 tests:
   - cmp
+  - bilirubin-test
+  - liver-panel

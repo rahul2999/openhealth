@@ -1,0 +1,10 @@
+id: haptoglobin-marker
+name: Haptoglobin
+aliases:
+  - Serum Hp
+summary: A protein that binds free hemoglobin in the bloodstream.
+sources:
+  - med-haptoglobin-hp-test
+review_status: draft
+tests:
+  - haptoglobin

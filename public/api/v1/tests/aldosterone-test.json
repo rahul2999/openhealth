@@ -12,7 +12,9 @@
       "url": "https://medlineplus.gov/lab-tests/aldosterone-test/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "primary-aldosteronism"
+  ],
   "biomarkers": [
     "aldosterone-test-marker"
   ]

@@ -10,9 +10,19 @@
     {
       "title": "MedlinePlus • Comprehensive metabolic panel",
       "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+    },
+    {
+      "title": "MedlinePlus • AST Test",
+      "url": "https://medlineplus.gov/lab-tests/ast-test/"
+    },
+    {
+      "title": "MedlinePlus • Liver Function Tests",
+      "url": "https://medlineplus.gov/lab-tests/liver-function-tests/"
     }
   ],
   "tests": [
-    "cmp"
+    "cmp",
+    "ast-test",
+    "liver-panel"
   ]
 }

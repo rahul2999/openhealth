@@ -1,0 +1,28 @@
+{
+  "id": "chronic-myeloid-leukemia",
+  "name": "Chronic myeloid leukemia",
+  "aliases": [
+    "CML"
+  ],
+  "summary": "A leukemia that can first come to attention through an abnormal blood count. Testing for BCR::ABL1 helps identify the disease and can track treatment response.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • BCR-ABL1 Genetic Test",
+      "url": "https://medlineplus.gov/lab-tests/bcr-abl1-genetic-test/"
+    }
+  ],
+  "category": "Blood",
+  "doid": "DOID:8552",
+  "symptoms": [
+    "fatigue",
+    "fever",
+    "weight-loss",
+    "night-sweats",
+    "bone-pain"
+  ],
+  "tests": [
+    "cbc",
+    "bcr-abl"
+  ]
+}

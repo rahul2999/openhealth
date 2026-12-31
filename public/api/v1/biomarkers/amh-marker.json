@@ -1,0 +1,18 @@
+{
+  "id": "amh-marker",
+  "name": "Anti-Müllerian hormone",
+  "aliases": [
+    "Müllerian inhibiting substance"
+  ],
+  "summary": "A hormone measured in blood that can provide information about ovarian reserve.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Anti-Müllerian Hormone Test",
+      "url": "https://medlineplus.gov/lab-tests/anti-mullerian-hormone-test/"
+    }
+  ],
+  "tests": [
+    "amh"
+  ]
+}

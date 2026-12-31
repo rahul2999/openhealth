@@ -10,9 +10,19 @@
     {
       "title": "MedlinePlus • Comprehensive metabolic panel",
       "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+    },
+    {
+      "title": "MedlinePlus • Basic Metabolic Panel (BMP)",
+      "url": "https://medlineplus.gov/lab-tests/basic-metabolic-panel-bmp/"
+    },
+    {
+      "title": "MedlinePlus • BUN (Blood Urea Nitrogen)",
+      "url": "https://medlineplus.gov/lab-tests/bun-blood-urea-nitrogen/"
     }
   ],
   "tests": [
-    "cmp"
+    "cmp",
+    "bmp",
+    "bun-test"
   ]
 }

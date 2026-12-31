@@ -1,0 +1,8 @@
+id: cd4-count
+name: CD4 lymphocyte count
+aliases:
+  - T-helper cell count
+summary: Counts a subset of immune cells to assess immune function.
+sources:
+  - med-cd4-lymphocyte-count
+review_status: draft

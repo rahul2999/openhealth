@@ -1,0 +1,10 @@
+id: tibc
+name: Total iron-binding capacity
+aliases:
+  - TIBC
+summary: An estimate of the capacity of blood proteins to bind iron.
+sources:
+  - iron
+review_status: draft
+tests:
+  - iron-panel

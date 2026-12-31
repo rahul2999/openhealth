@@ -1,0 +1,23 @@
+{
+  "id": "free-light-chains",
+  "name": "Serum free light chains",
+  "aliases": [
+    "Free kappa and lambda test"
+  ],
+  "summary": "Measures unbound immunoglobulin light chains and compares the two types.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Free Light Chains",
+      "url": "https://medlineplus.gov/lab-tests/free-light-chains/"
+    }
+  ],
+  "diseases": [
+    "multiple-myeloma"
+  ],
+  "biomarkers": [
+    "free-light-chains-marker-2",
+    "free-light-chains-marker-3",
+    "free-light-chains-marker"
+  ]
+}

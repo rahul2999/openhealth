@@ -1,0 +1,10 @@
+id: bcr-abl-marker
+name: BCR::ABL1 fusion
+aliases:
+  - BCR-ABL1
+summary: A genetic change that joins parts of the BCR and ABL1 genes.
+sources:
+  - med-bcr-abl1-genetic-test
+review_status: draft
+tests:
+  - bcr-abl

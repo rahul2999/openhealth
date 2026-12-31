@@ -1,0 +1,17 @@
+id: sickle-cell-disease
+name: Sickle cell disease
+aliases:
+  - SCD
+summary: A group of inherited hemoglobin disorders that can cause pain episodes and anemia.
+  Hemoglobin testing helps distinguish different patterns.
+sources:
+  - med-topic-sicklecelldisease
+  - med-hemoglobin-electrophoresis
+review_status: draft
+category: Blood
+doid: DOID:0081445
+symptoms:
+  - fatigue
+  - jaundice
+tests:
+  - hb-electrophoresis

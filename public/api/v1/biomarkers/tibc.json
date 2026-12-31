@@ -1,0 +1,18 @@
+{
+  "id": "tibc",
+  "name": "Total iron-binding capacity",
+  "aliases": [
+    "TIBC"
+  ],
+  "summary": "An estimate of the capacity of blood proteins to bind iron.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Iron tests",
+      "url": "https://medlineplus.gov/lab-tests/iron-tests/"
+    }
+  ],
+  "tests": [
+    "iron-panel"
+  ]
+}

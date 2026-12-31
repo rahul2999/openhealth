@@ -1,0 +1,18 @@
+{
+  "id": "complement-marker",
+  "name": "Complement C3",
+  "aliases": [
+    "C3 level"
+  ],
+  "summary": "A protein in the complement system, part of the immune response.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Complement Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/complement-blood-test/"
+    }
+  ],
+  "tests": [
+    "complement"
+  ]
+}

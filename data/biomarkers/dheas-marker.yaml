@@ -1,0 +1,10 @@
+id: dheas-marker
+name: Dehydroepiandrosterone sulfate
+aliases:
+  - DHEAS
+summary: An androgen made mainly by the adrenal glands.
+sources:
+  - med-dhea-sulfate-test
+review_status: draft
+tests:
+  - dheas

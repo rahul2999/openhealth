@@ -1,0 +1,8 @@
+id: syphilis-screen
+name: Syphilis serology
+aliases:
+  - Syphilis blood tests
+summary: Checks for antibodies using complementary types of blood tests.
+sources:
+  - med-syphilis-tests
+review_status: draft

@@ -1,0 +1,21 @@
+{
+  "id": "hematocrit-test",
+  "name": "Hematocrit test",
+  "aliases": [
+    "HCT"
+  ],
+  "summary": "Reports the fraction of blood volume occupied by red blood cells.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hematocrit Test",
+      "url": "https://medlineplus.gov/lab-tests/hematocrit-test/"
+    }
+  ],
+  "diseases": [
+    "anemia"
+  ],
+  "biomarkers": [
+    "hematocrit-test-marker"
+  ]
+}

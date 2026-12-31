@@ -1,0 +1,10 @@
+id: igg
+name: Immunoglobulin G
+aliases:
+  - IgG
+summary: The concentration of antibodies of the IgG class in blood.
+sources:
+  - immunoglobulins
+review_status: draft
+tests:
+  - immunoglobulins

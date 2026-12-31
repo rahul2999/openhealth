@@ -1,0 +1,18 @@
+{
+  "id": "abg-marker-2",
+  "name": "Arterial carbon dioxide partial pressure",
+  "aliases": [
+    "PaCO2"
+  ],
+  "summary": "The partial pressure of carbon dioxide in arterial blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Arterial Blood Gas (ABG) Test",
+      "url": "https://medlineplus.gov/lab-tests/arterial-blood-gas-abg-test/"
+    }
+  ],
+  "tests": [
+    "abg"
+  ]
+}

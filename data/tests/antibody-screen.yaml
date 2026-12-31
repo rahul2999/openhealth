@@ -1,0 +1,8 @@
+id: antibody-screen
+name: Red blood cell antibody screen
+aliases:
+  - RBC antibody screen
+summary: Looks for unexpected antibodies against red cell antigens.
+sources:
+  - med-red-blood-cell-antibody-screen
+review_status: draft

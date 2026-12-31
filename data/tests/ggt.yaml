@@ -1,0 +1,8 @@
+id: ggt
+name: Gamma-glutamyl transferase test
+aliases:
+  - GGT
+summary: Measures enzyme activity used alongside other liver and bile duct tests.
+sources:
+  - med-gamma-glutamyl-transferase-ggt-test
+review_status: draft

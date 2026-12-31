@@ -1,0 +1,10 @@
+id: b12-test-marker
+name: Vitamin B12
+aliases:
+  - Cobalamin
+summary: A vitamin important for red blood cell formation and nerve function.
+sources:
+  - med-vitamin-b-test
+review_status: draft
+tests:
+  - b12-test

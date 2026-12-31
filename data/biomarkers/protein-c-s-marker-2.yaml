@@ -1,0 +1,10 @@
+id: protein-c-s-marker-2
+name: Protein S
+aliases:
+  - Protein S activity or antigen
+summary: A protein that helps regulate blood clotting.
+sources:
+  - med-protein-c-and-protein-s-tests
+review_status: draft
+tests:
+  - protein-c-s

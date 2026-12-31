@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Added sourced symptoms or findings to 631 previously empty terms. Of these, 21 have disease-specific test links and 98 have indirect measurement links. The remaining 6,640 gaps are explicit.
+- Added 26 draft condition profiles, 13 symptoms and signs, 86 tests and 113 biomarkers. Included references for each and distinguished monitoring from screening in profile summaries.
+- Added separate evidence labels for Disease Ontology symptom statements and AI-curated DisMech reports, with links to the source record and publication where available.
+
 - Merged all 12,479 non-root directory terms and two standalone profiles into a searchable, scrollable Library with a combined `conditions.json` API and individual JSON export.
 - Expanded the Cytoscape.js graph with source inspection, reported features, linked measurements, condition comparison, shortest paths, expanded canvas and PNG download.
 

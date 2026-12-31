@@ -1,0 +1,8 @@
+id: reticulocytes
+name: Reticulocyte count
+aliases:
+  - Retic count
+summary: Counts young red blood cells as a measure of red cell production.
+sources:
+  - med-reticulocyte-count
+review_status: draft

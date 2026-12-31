@@ -1,0 +1,8 @@
+id: hb-electrophoresis
+name: Hemoglobin electrophoresis
+aliases:
+  - Hemoglobin fractionation
+summary: Separates forms of hemoglobin to identify variant patterns.
+sources:
+  - med-hemoglobin-electrophoresis
+review_status: draft

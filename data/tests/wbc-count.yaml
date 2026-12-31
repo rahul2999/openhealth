@@ -1,0 +1,8 @@
+id: wbc-count
+name: White blood cell count test
+aliases:
+  - WBC test
+summary: Counts circulating white blood cells.
+sources:
+  - med-white-blood-count-wbc
+review_status: draft

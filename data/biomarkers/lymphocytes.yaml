@@ -1,0 +1,10 @@
+id: lymphocytes
+name: Lymphocyte count
+aliases:
+  - lymphocytes
+summary: The number of lymphocytes, one type of white blood cell, in a volume of blood.
+sources:
+  - differential
+review_status: draft
+tests:
+  - differential

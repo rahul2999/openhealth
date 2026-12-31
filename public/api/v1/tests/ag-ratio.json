@@ -1,0 +1,19 @@
+{
+  "id": "ag-ratio",
+  "name": "Albumin to globulin ratio",
+  "aliases": [
+    "A/G ratio"
+  ],
+  "summary": "Compares albumin and globulin concentrations in blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Total Protein and Albumin/Globulin (A/G) Ratio",
+      "url": "https://medlineplus.gov/lab-tests/total-protein-and-albumin-globulin-a-g-ratio/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "ag-ratio-marker"
+  ]
+}

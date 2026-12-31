@@ -2,8 +2,11 @@
   "id": "rash",
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
   "diseases": [
+    "food-allergy",
     "dengue",
     "lyme-disease",
-    "mononucleosis"
+    "measles",
+    "mononucleosis",
+    "syphilis"
   ]
 }

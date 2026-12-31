@@ -1,0 +1,18 @@
+{
+  "id": "bilirubin-test-marker-3",
+  "name": "Indirect bilirubin",
+  "aliases": [
+    "Unconjugated bilirubin"
+  ],
+  "summary": "The fraction often calculated from total and direct bilirubin.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Bilirubin Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/bilirubin-blood-test/"
+    }
+  ],
+  "tests": [
+    "bilirubin-test"
+  ]
+}

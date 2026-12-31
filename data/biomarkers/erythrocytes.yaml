@@ -6,6 +6,8 @@ summary: The number of red blood cells in a given volume of blood.
 sources:
   - cbc
   - anemia
+  - med-red-blood-cell-rbc-count
 review_status: draft
 tests:
   - cbc
+  - rbc-count

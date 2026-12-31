@@ -1,4 +1,6 @@
 export type Study = {
+  file?: string
+  phrase?: string
   line: number
   disease: string
   reference: string
@@ -37,6 +39,7 @@ export function evidencePath(id: string) {
 export function citation(ref: string) {
   const [kind, n] = ref.split(':')
   if (!/^\d+$/.test(n)) return
+  if (kind === 'DOID') return 'https://disease-ontology.org/term/' + ref + '/'
   if (kind === 'PMID') return 'https://pubmed.ncbi.nlm.nih.gov/' + n + '/'
   if (kind === 'ORPHA') return 'https://www.orpha.net/en/disease/detail/' + n
   if (kind === 'OMIM') return 'https://omim.org/entry/' + n

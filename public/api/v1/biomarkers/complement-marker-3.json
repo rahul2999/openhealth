@@ -1,0 +1,18 @@
+{
+  "id": "complement-marker-3",
+  "name": "Total complement activity",
+  "aliases": [
+    "CH50"
+  ],
+  "summary": "A functional measure of classical complement pathway activity.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Complement Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/complement-blood-test/"
+    }
+  ],
+  "tests": [
+    "complement"
+  ]
+}

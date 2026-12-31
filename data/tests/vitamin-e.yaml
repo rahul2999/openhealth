@@ -1,0 +1,8 @@
+id: vitamin-e
+name: Vitamin E blood test
+aliases:
+  - Tocopherol test
+summary: Measures circulating vitamin E.
+sources:
+  - med-vitamin-e-tocopherol-test
+review_status: draft

@@ -1,0 +1,8 @@
+id: renin
+name: Renin blood test
+aliases:
+  - Plasma renin
+summary: Assesses renin concentration or activity. These measurements use different methods.
+sources:
+  - med-renin-test
+review_status: draft

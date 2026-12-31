@@ -1,0 +1,8 @@
+id: free-light-chains
+name: Serum free light chains
+aliases:
+  - Free kappa and lambda test
+summary: Measures unbound immunoglobulin light chains and compares the two types.
+sources:
+  - med-free-light-chains
+review_status: draft

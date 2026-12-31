@@ -1,0 +1,8 @@
+id: hematocrit-test
+name: Hematocrit test
+aliases:
+  - HCT
+summary: Reports the fraction of blood volume occupied by red blood cells.
+sources:
+  - med-hematocrit-test
+review_status: draft

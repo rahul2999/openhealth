@@ -6,6 +6,8 @@ summary: The protein in red blood cells that carries oxygen.
 sources:
   - cbc
   - anemia
+  - med-hemoglobin-test
 review_status: draft
 tests:
   - cbc
+  - hemoglobin-test

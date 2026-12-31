@@ -1,0 +1,10 @@
+id: thyroid-antibodies-marker
+name: Thyroid peroxidase antibodies
+aliases:
+  - Anti-TPO
+summary: Antibodies against an enzyme used by the thyroid to make hormones.
+sources:
+  - med-thyroid-antibody-tests
+review_status: draft
+tests:
+  - thyroid-antibodies

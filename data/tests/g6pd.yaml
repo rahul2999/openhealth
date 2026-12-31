@@ -1,0 +1,8 @@
+id: g6pd
+name: G6PD blood test
+aliases:
+  - Glucose-6-phosphate dehydrogenase test
+summary: Checks the activity of an enzyme that protects red cells from oxidative damage.
+sources:
+  - med-g6pd-test
+review_status: draft

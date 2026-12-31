@@ -1,0 +1,19 @@
+{
+  "id": "wbc-count",
+  "name": "White blood cell count test",
+  "aliases": [
+    "WBC test"
+  ],
+  "summary": "Counts circulating white blood cells.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • White Blood Count (WBC)",
+      "url": "https://medlineplus.gov/lab-tests/white-blood-count-wbc/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "leukocytes"
+  ]
+}

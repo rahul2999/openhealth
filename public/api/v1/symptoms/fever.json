@@ -45,8 +45,11 @@
     }
   ],
   "diseases": [
+    "granulomatosis-with-polyangiitis",
     "rheumatoid-arthritis",
     "acute-pancreatitis",
+    "chronic-myeloid-leukemia",
+    "multiple-myeloma",
     "bacterial-sepsis",
     "common-cold",
     "covid-19",
@@ -57,7 +60,9 @@
     "influenza",
     "lyme-disease",
     "malaria",
+    "measles",
     "mononucleosis",
+    "mumps",
     "pulmonary-tuberculosis"
   ]
 }

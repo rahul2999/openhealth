@@ -1,0 +1,21 @@
+{
+  "id": "complement",
+  "name": "Complement blood tests",
+  "aliases": [
+    "Complement panel"
+  ],
+  "summary": "Checks the levels or activity of proteins involved in immune defense.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Complement Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/complement-blood-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "complement-marker-2",
+    "complement-marker-3",
+    "complement-marker"
+  ]
+}

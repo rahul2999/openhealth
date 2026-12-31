@@ -1,0 +1,18 @@
+{
+  "id": "ohp17-marker",
+  "name": "17-hydroxyprogesterone",
+  "aliases": [
+    "17-OHP concentration"
+  ],
+  "summary": "A steroid precursor involved in making cortisol.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • 17-Hydroxyprogesterone Test",
+      "url": "https://medlineplus.gov/lab-tests/17-hydroxyprogesterone-test/"
+    }
+  ],
+  "tests": [
+    "ohp17"
+  ]
+}

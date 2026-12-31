@@ -1,0 +1,10 @@
+id: ca125-marker
+name: Cancer antigen 125
+aliases:
+  - CA 125
+summary: A protein that can rise in ovarian cancer and in benign conditions.
+sources:
+  - med-ca-125-blood-test-ovarian-cancer
+review_status: draft
+tests:
+  - ca125

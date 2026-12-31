@@ -1,0 +1,19 @@
+{
+  "id": "alt-test",
+  "name": "Alanine aminotransferase test",
+  "aliases": [
+    "ALT blood test"
+  ],
+  "summary": "Measures the activity of a liver-associated enzyme in blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • ALT Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/alt-blood-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "alt"
+  ]
+}

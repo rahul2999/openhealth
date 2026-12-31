@@ -1,0 +1,19 @@
+{
+  "id": "total-t4",
+  "name": "Total thyroxine blood test",
+  "aliases": [
+    "Total T4"
+  ],
+  "summary": "Reports the sum of protein-bound and free thyroxine.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Thyroxine",
+      "url": "https://medlineplus.gov/lab-tests/thyroxine-t4-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "total-t4-marker"
+  ]
+}

@@ -9,10 +9,11 @@ import {
   type Study,
   type StudyFile,
 } from '../src/lib/clinical.ts'
+import { additional } from './additional.ts'
 import { sources, release } from './releases.ts'
 
 const attribution =
-  'This service uses the Human Phenotype Ontology (2026-12-09). Find out more at https://hpo.jax.org/. Human Phenotype Ontology Consortium. Disease mappings adapted from Mondo 2026-12-01 (https://mondo.monarchinitiative.org/). Includes Orphanet data via HPO (https://www.orphadata.com/). Mondo and Orphadata Science use https://creativecommons.org/licenses/by/4.0/.'
+  'This service uses the Human Phenotype Ontology (2026-12-09). Find out more at https://hpo.jax.org/. Human Phenotype Ontology Consortium. Disease mappings adapted from Mondo 2026-12-01 (https://mondo.monarchinitiative.org/). Includes Orphanet data via HPO (https://www.orphadata.com/). Mondo and Orphadata Science use https://creativecommons.org/licenses/by/4.0/. Additional evidence uses Disease Ontology 2026-12-22 (CC0) and AI-curated DisMech v0.1.51 (BSD-3-Clause, https://rahul2999.github.io/openhealth/dismech-license.txt).'
 const notice =
   'Reported features may include examination or laboratory findings and are not necessarily symptoms. Measurement links identify what an assay measures. They do not establish a clinical indication. These data have no clinical review and cannot diagnose or exclude a condition.'
 const stanzas = (text: string) =>
@@ -25,6 +26,7 @@ export function crosswalk(
   text: string,
   valid: Set<string>,
   supplemental: Map<string, Term> = new Map(),
+  eligible = new Map<string, string>(),
 ) {
   const disallowed = new Set<string>()
   const targets = new Map<string, string[]>()
@@ -67,6 +69,7 @@ export function crosswalk(
     }
     const id = unique('DOID')
     if (!id || !valid.has(id)) continue
+    eligible.set(mondo, id)
     for (const ns of ['OMIM', 'ORPHA']) {
       const key = unique(ns)
       if (key) links.set(key, { id, mondo })
@@ -115,6 +118,7 @@ export function annotations(
   text: string,
   links: ReturnType<typeof crosswalk>,
   labels: Map<string, string>,
+  excluded = new Set<string>(),
 ) {
   const rows = new Map<
     string,
@@ -124,7 +128,6 @@ export function annotations(
       byFeature: Record<string, Study[]>
     }
   >()
-  const excluded = new Set<string>()
   for (const [i, line] of text.split(/\r?\n/).entries()) {
     if (!line || line.startsWith('#') || line.startsWith('database_id\t'))
       continue
@@ -205,12 +208,16 @@ export async function clinical(
     terms,
     parse(readFileSync('data/clinical/cross-references.yaml', 'utf8')),
   )
+  const eligible = new Map<string, string>()
+  const excluded = new Set<string>()
   const links = crosswalk(
     await release('mappings'),
     new Set(terms.map((t) => t.id)),
     extra,
+    eligible,
   )
-  const rows = annotations(await release('annotations'), links, hp)
+  const rows = annotations(await release('annotations'), links, hp, excluded)
+  const originCounts = additional(terms, rows, eligible, hp, excluded)
   for (const term of extra.values())
     if (!Object.keys(rows.get(term.id)?.byFeature ?? {}).length)
       throw Error('Missing clinical evidence ' + term.id)
@@ -245,7 +252,14 @@ export async function clinical(
   const index: ClinicalIndex = {
     attribution,
     notice,
-    sources,
+    sources: {
+      ...sources,
+      definitions: directory.upstream,
+      dismech:
+        'https://github.com/monarch-initiative/dismech/releases/tag/v0.1.51',
+      dismechLicense:
+        'https://rahul2999.github.io/openhealth/dismech-license.txt',
+    },
     labels: {},
     symptomMap,
     assays,
@@ -281,7 +295,7 @@ export async function clinical(
     shards.get(key)!.records[term.id] = row.byFeature
   }
   for (const t of library.tests)
-    if (!t.diseases.length && !used.has(t.id))
+    if (!t.diseases.length && !used.has(t.id) && !t.biomarkers.length)
       throw Error('Unlinked test ' + t.id)
   const all = Object.values(index.records)
   const withFindings = all.filter((r) => r.findings.length || r.symptoms.length)
@@ -293,7 +307,8 @@ export async function clinical(
     terms: all.length,
     withFindings: withFindings.length,
     withCrossReference: extra.size,
-    withHpo: all.filter((r) => r.findings.length).length,
+    ...originCounts,
+    withReportedFeatures: all.filter((r) => r.findings.length).length,
     withSymptomLinks: symptomLinks.length,
     withSymptomAndLab: symptomLinks.filter(
       (r) => r.tests.length || r.measurements.length,

@@ -1,0 +1,21 @@
+{
+  "id": "specific-ige",
+  "name": "Allergen-specific IgE test",
+  "aliases": [
+    "Specific IgE"
+  ],
+  "summary": "Checks for antibodies to a selected allergen. Sensitization alone cannot confirm a clinical allergy.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Allergy Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/allergy-blood-test/"
+    }
+  ],
+  "diseases": [
+    "food-allergy"
+  ],
+  "biomarkers": [
+    "specific-ige-marker"
+  ]
+}

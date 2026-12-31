@@ -1,0 +1,18 @@
+{
+  "id": "igf1-marker",
+  "name": "Insulin-like growth factor 1",
+  "aliases": [
+    "Somatomedin C"
+  ],
+  "summary": "A protein produced in response to growth hormone that helps regulate growth.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • IGF-1 (Insulin-like Growth Factor 1) Test",
+      "url": "https://medlineplus.gov/lab-tests/igf-1-insulin-like-growth-factor-1-test/"
+    }
+  ],
+  "tests": [
+    "igf1"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "galactose-screen",
+  "name": "Galactosemia blood screening",
+  "aliases": [
+    "GALT screening"
+  ],
+  "summary": "Screens for abnormalities in galactose metabolism. The measurements vary by program.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Galactosemia Tests",
+      "url": "https://medlineplus.gov/lab-tests/galactosemia-tests/"
+    }
+  ],
+  "diseases": [
+    "galactosemia"
+  ],
+  "biomarkers": [
+    "galactose-screen-marker"
+  ]
+}

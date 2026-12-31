@@ -1,0 +1,8 @@
+id: b6-test
+name: Vitamin B6 blood test
+aliases:
+  - Pyridoxine test
+summary: Assesses circulating vitamin B6 status.
+sources:
+  - med-vitamin-b-test
+review_status: draft

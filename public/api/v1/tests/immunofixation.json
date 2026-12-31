@@ -1,0 +1,21 @@
+{
+  "id": "immunofixation",
+  "name": "Serum immunofixation",
+  "aliases": [
+    "Immunofixation electrophoresis"
+  ],
+  "summary": "Identifies abnormal immunoglobulin patterns in serum.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Protein Electrophoresis by Immunofixation Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/protein-electrophoresis-by-immunofixation-blood-test/"
+    }
+  ],
+  "diseases": [
+    "multiple-myeloma"
+  ],
+  "biomarkers": [
+    "immunofixation-marker"
+  ]
+}

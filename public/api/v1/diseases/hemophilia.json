@@ -1,0 +1,30 @@
+{
+  "id": "hemophilia",
+  "name": "Hemophilia",
+  "aliases": [
+    "Haemophilia"
+  ],
+  "summary": "Impaired clotting can lead to prolonged bleeding or bleeding into joints. Specific factor assays help identify which clotting factor is affected.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hemophilia",
+      "url": "https://medlineplus.gov/hemophilia.html"
+    },
+    {
+      "title": "MedlinePlus • Coagulation Factor Tests",
+      "url": "https://medlineplus.gov/lab-tests/coagulation-factor-tests/"
+    }
+  ],
+  "category": "Blood",
+  "doid": "DOID:0061030",
+  "symptoms": [
+    "unusual-bleeding",
+    "easy-bruising",
+    "joint-swelling",
+    "joint-pain"
+  ],
+  "tests": [
+    "factor-assays"
+  ]
+}

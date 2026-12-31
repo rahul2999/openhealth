@@ -1,0 +1,18 @@
+{
+  "id": "thyroid-antibodies-marker",
+  "name": "Thyroid peroxidase antibodies",
+  "aliases": [
+    "Anti-TPO"
+  ],
+  "summary": "Antibodies against an enzyme used by the thyroid to make hormones.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Thyroid Antibody Tests",
+      "url": "https://medlineplus.gov/lab-tests/thyroid-antibody-tests/"
+    }
+  ],
+  "tests": [
+    "thyroid-antibodies"
+  ]
+}

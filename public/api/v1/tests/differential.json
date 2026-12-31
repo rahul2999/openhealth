@@ -14,6 +14,11 @@
   ],
   "diseases": [],
   "biomarkers": [
-    "differential-marker"
+    "basophils",
+    "differential-marker",
+    "eosinophils",
+    "lymphocytes",
+    "monocytes",
+    "neutrophils"
   ]
 }

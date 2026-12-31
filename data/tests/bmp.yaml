@@ -1,0 +1,8 @@
+id: bmp
+name: Basic metabolic panel
+aliases:
+  - BMP
+summary: Combines eight measurements of glucose, electrolytes, calcium and kidney-related waste products.
+sources:
+  - med-basic-metabolic-panel-bmp
+review_status: draft

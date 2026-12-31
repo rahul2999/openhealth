@@ -1,0 +1,20 @@
+{
+  "id": "confusion",
+  "name": "Confusion",
+  "aliases": [
+    "Disorientation"
+  ],
+  "summary": "Difficulty thinking clearly or making sense of surroundings.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Ketones in Blood",
+      "url": "https://medlineplus.gov/lab-tests/ketones-in-blood/"
+    }
+  ],
+  "diseases": [
+    "diabetic-ketoacidosis",
+    "hypoglycemia",
+    "vitamin-b12-deficiency"
+  ]
+}

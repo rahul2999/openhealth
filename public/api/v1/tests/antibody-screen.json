@@ -1,0 +1,19 @@
+{
+  "id": "antibody-screen",
+  "name": "Red blood cell antibody screen",
+  "aliases": [
+    "RBC antibody screen"
+  ],
+  "summary": "Looks for unexpected antibodies against red cell antigens.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Red Blood Cell Antibody Screen",
+      "url": "https://medlineplus.gov/lab-tests/red-blood-cell-antibody-screen/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "antibody-screen-marker"
+  ]
+}

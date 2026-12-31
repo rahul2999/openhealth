@@ -1,0 +1,10 @@
+id: b6-test-marker
+name: Vitamin B6
+aliases:
+  - Pyridoxine
+summary: A vitamin involved in metabolism and nervous system function.
+sources:
+  - med-vitamin-b-test
+review_status: draft
+tests:
+  - b6-test

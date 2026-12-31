@@ -1,0 +1,18 @@
+{
+  "id": "shbg-marker",
+  "name": "Sex hormone binding globulin",
+  "aliases": [
+    "SHBG"
+  ],
+  "summary": "A protein that binds sex hormones in the bloodstream.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • SHBG Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/shbg-blood-test/"
+    }
+  ],
+  "tests": [
+    "shbg"
+  ]
+}

@@ -1,0 +1,10 @@
+id: ohp17-marker
+name: 17-hydroxyprogesterone
+aliases:
+  - 17-OHP concentration
+summary: A steroid precursor involved in making cortisol.
+sources:
+  - med-17-hydroxyprogesterone-test
+review_status: draft
+tests:
+  - ohp17

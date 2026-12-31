@@ -1,0 +1,18 @@
+id: medullary-thyroid-carcinoma
+name: Medullary thyroid carcinoma
+aliases:
+  - Medullary thyroid cancer
+  - MTC
+summary: A thyroid cancer involving calcitonin-producing cells. Calcitonin can help with evaluation
+  and follow-up.
+sources:
+  - med-calcitonin-test
+review_status: draft
+category: Cancer
+doid: DOID:3973
+symptoms:
+  - swallowing
+  - breathlessness
+  - hoarseness
+tests:
+  - calcitonin-test

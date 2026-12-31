@@ -1,0 +1,8 @@
+id: mma
+name: Methylmalonic acid blood test
+aliases:
+  - Serum MMA
+summary: Measures a substance that can rise when vitamin B12 is insufficient.
+sources:
+  - med-methylmalonic-acid-mma-test
+review_status: draft

@@ -1,0 +1,12 @@
+id: ggt-marker
+name: Gamma-glutamyl transferase
+aliases:
+  - Gamma-GT
+summary: The activity of an enzyme often measured when evaluating the liver or bile ducts.
+sources:
+  - med-gamma-glutamyl-transferase-ggt-test
+  - med-liver-function-tests
+review_status: draft
+tests:
+  - ggt
+  - liver-panel

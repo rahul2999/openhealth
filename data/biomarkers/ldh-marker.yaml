@@ -5,6 +5,8 @@ aliases:
 summary: An enzyme involved in the conversion between lactate and pyruvate.
 sources:
   - ldh
+  - med-liver-function-tests
 review_status: draft
 tests:
   - ldh
+  - liver-panel

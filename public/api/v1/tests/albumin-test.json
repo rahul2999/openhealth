@@ -1,0 +1,19 @@
+{
+  "id": "albumin-test",
+  "name": "Albumin blood test",
+  "aliases": [
+    "Serum albumin"
+  ],
+  "summary": "Measures the concentration of albumin in blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Albumin Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/albumin-blood-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "albumin"
+  ]
+}

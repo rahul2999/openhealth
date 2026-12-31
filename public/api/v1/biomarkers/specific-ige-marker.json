@@ -1,0 +1,18 @@
+{
+  "id": "specific-ige-marker",
+  "name": "Allergen-specific IgE",
+  "aliases": [
+    "Specific immunoglobulin E"
+  ],
+  "summary": "IgE antibodies that bind to one particular allergen. A detectable level may reflect sensitization without symptoms.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Allergy Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/allergy-blood-test/"
+    }
+  ],
+  "tests": [
+    "specific-ige"
+  ]
+}

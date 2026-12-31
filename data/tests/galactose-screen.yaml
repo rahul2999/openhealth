@@ -1,0 +1,8 @@
+id: galactose-screen
+name: Galactosemia blood screening
+aliases:
+  - GALT screening
+summary: Screens for abnormalities in galactose metabolism. The measurements vary by program.
+sources:
+  - med-galactosemia-tests
+review_status: draft

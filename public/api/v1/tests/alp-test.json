@@ -1,0 +1,19 @@
+{
+  "id": "alp-test",
+  "name": "Alkaline phosphatase test",
+  "aliases": [
+    "ALP blood test"
+  ],
+  "summary": "Measures the activity of an enzyme found in bone, liver and other tissues.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Alkaline Phosphatase",
+      "url": "https://medlineplus.gov/lab-tests/alkaline-phosphatase/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "alp"
+  ]
+}

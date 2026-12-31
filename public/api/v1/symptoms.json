@@ -30,6 +30,7 @@
       "hypothyroidism",
       "hyperthyroidism",
       "type-2-diabetes",
+      "autoimmune-hepatitis",
       "celiac-disease",
       "rheumatoid-arthritis",
       "systemic-lupus",
@@ -40,6 +41,11 @@
       "graves-disease",
       "primary-hyperparathyroidism",
       "type-1-diabetes",
+      "anemia",
+      "chronic-myeloid-leukemia",
+      "hemolytic-anemia",
+      "multiple-myeloma",
+      "sickle-cell-disease",
       "covid-19",
       "hepatitis-a",
       "hepatitis-b",
@@ -48,8 +54,13 @@
       "lyme-disease",
       "malaria",
       "mononucleosis",
+      "mumps",
       "pulmonary-tuberculosis",
+      "syphilis",
       "hemochromatosis",
+      "vitamin-b12-deficiency",
+      "myasthenia-gravis",
+      "pancreatic-cancer",
       "chronic-kidney-disease",
       "aat-deficiency",
       "polymyalgia-rheumatica"
@@ -70,7 +81,12 @@
       }
     ],
     "diseases": [
-      "iron-deficiency-anemia"
+      "iron-deficiency-anemia",
+      "hypoglycemia",
+      "anemia",
+      "hemolytic-anemia",
+      "food-allergy",
+      "vitamin-b12-deficiency"
     ]
   },
   {
@@ -88,7 +104,8 @@
       }
     ],
     "diseases": [
-      "iron-deficiency-anemia"
+      "iron-deficiency-anemia",
+      "anemia"
     ]
   },
   {
@@ -106,7 +123,9 @@
       }
     ],
     "diseases": [
-      "iron-deficiency-anemia"
+      "iron-deficiency-anemia",
+      "hemolytic-anemia",
+      "vitamin-b12-deficiency"
     ]
   },
   {
@@ -129,8 +148,14 @@
       "heart-failure",
       "myocardial-infarction",
       "pulmonary-embolism",
+      "diabetic-ketoacidosis",
+      "anemia",
+      "hemolytic-anemia",
       "bacterial-sepsis",
       "covid-19",
+      "vitamin-b12-deficiency",
+      "myasthenia-gravis",
+      "medullary-thyroid-carcinoma",
       "aat-deficiency",
       "asthma"
     ]
@@ -248,12 +273,17 @@
     "diseases": [
       "hyperthyroidism",
       "type-2-diabetes",
+      "granulomatosis-with-polyangiitis",
       "systemic-lupus",
       "crohns-disease",
       "addison-disease",
       "graves-disease",
       "type-1-diabetes",
+      "chronic-myeloid-leukemia",
+      "multiple-myeloma",
       "pulmonary-tuberculosis",
+      "syphilis",
+      "pancreatic-cancer",
       "polymyalgia-rheumatica"
     ]
   },
@@ -317,7 +347,11 @@
     ],
     "diseases": [
       "type-2-diabetes",
-      "type-1-diabetes"
+      "diabetes-insipidus",
+      "diabetic-ketoacidosis",
+      "primary-aldosteronism",
+      "type-1-diabetes",
+      "hypercalcemia"
     ]
   },
   {
@@ -336,7 +370,12 @@
     ],
     "diseases": [
       "type-2-diabetes",
-      "type-1-diabetes"
+      "diabetes-insipidus",
+      "diabetic-ketoacidosis",
+      "type-1-diabetes",
+      "multiple-myeloma",
+      "hypercalcemia",
+      "prostate-cancer"
     ]
   },
   {
@@ -362,16 +401,40 @@
       }
     ],
     "diseases": [
+      "autoimmune-hepatitis",
       "celiac-disease",
       "acute-pancreatitis",
       "crohns-disease",
       "ulcerative-colitis",
       "addison-disease",
+      "diabetic-ketoacidosis",
       "hepatitis-a",
       "hepatitis-b",
       "hepatitis-c",
       "hemochromatosis",
-      "wilson-disease"
+      "hypercalcemia",
+      "wilson-disease",
+      "ovarian-cancer",
+      "pancreatic-cancer"
+    ]
+  },
+  {
+    "id": "back-pain",
+    "name": "Back pain",
+    "aliases": [
+      "Backache"
+    ],
+    "summary": "Pain in the upper, middle or lower back.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Pancreatic cancer",
+        "url": "https://medlineplus.gov/pancreaticcancer.html"
+      }
+    ],
+    "diseases": [
+      "pancreatic-cancer",
+      "prostate-cancer"
     ]
   },
   {
@@ -389,7 +452,8 @@
       }
     ],
     "diseases": [
-      "celiac-disease"
+      "celiac-disease",
+      "ovarian-cancer"
     ]
   },
   {
@@ -407,7 +471,9 @@
       }
     ],
     "diseases": [
-      "primary-hyperparathyroidism"
+      "primary-hyperparathyroidism",
+      "chronic-myeloid-leukemia",
+      "multiple-myeloma"
     ]
   },
   {
@@ -483,6 +549,26 @@
     ]
   },
   {
+    "id": "confusion",
+    "name": "Confusion",
+    "aliases": [
+      "Disorientation"
+    ],
+    "summary": "Difficulty thinking clearly or making sense of surroundings.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Ketones in Blood",
+        "url": "https://medlineplus.gov/lab-tests/ketones-in-blood/"
+      }
+    ],
+    "diseases": [
+      "diabetic-ketoacidosis",
+      "hypoglycemia",
+      "vitamin-b12-deficiency"
+    ]
+  },
+  {
     "id": "congestion",
     "name": "Nasal congestion",
     "aliases": [
@@ -535,7 +621,9 @@
     "diseases": [
       "crohns-disease",
       "ulcerative-colitis",
-      "primary-hyperparathyroidism"
+      "primary-hyperparathyroidism",
+      "hypercalcemia",
+      "ovarian-cancer"
     ]
   },
   {
@@ -564,12 +652,106 @@
       "heart-failure",
       "pulmonary-embolism",
       "gerd",
+      "food-allergy",
       "common-cold",
       "covid-19",
       "influenza",
+      "measles",
       "pulmonary-tuberculosis",
       "aat-deficiency",
       "asthma"
+    ]
+  },
+  {
+    "id": "dehydration",
+    "name": "Dehydration",
+    "aliases": [
+      "Fluid depletion"
+    ],
+    "summary": "A shortage of fluid in the body.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Ketones in Blood",
+        "url": "https://medlineplus.gov/lab-tests/ketones-in-blood/"
+      }
+    ],
+    "diseases": [
+      "congenital-adrenal-hyperplasia",
+      "diabetes-insipidus",
+      "diabetic-ketoacidosis"
+    ]
+  },
+  {
+    "id": "drooping-eyelid",
+    "name": "Drooping eyelid",
+    "aliases": [
+      "Ptosis"
+    ],
+    "summary": "One or both upper eyelids hang lower than usual.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Myasthenia Gravis Tests",
+        "url": "https://medlineplus.gov/lab-tests/myasthenia-gravis-tests/"
+      }
+    ],
+    "diseases": [
+      "myasthenia-gravis"
+    ]
+  },
+  {
+    "id": "easy-bruising",
+    "name": "Easy bruising",
+    "aliases": [
+      "Bruising susceptibility"
+    ],
+    "summary": "Bruises developing after little or no apparent injury.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hemophilia",
+        "url": "https://medlineplus.gov/hemophilia.html"
+      }
+    ],
+    "diseases": [
+      "hemophilia"
+    ]
+  },
+  {
+    "id": "enlarged-extremities",
+    "name": "Enlarged hands and feet",
+    "aliases": [
+      "Acral enlargement"
+    ],
+    "summary": "An increase in the size of the hands and feet.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • IGF-1 (Insulin-like Growth Factor 1) Test",
+        "url": "https://medlineplus.gov/lab-tests/igf-1-insulin-like-growth-factor-1-test/"
+      }
+    ],
+    "diseases": [
+      "acromegaly"
+    ]
+  },
+  {
+    "id": "excessive-sweating",
+    "name": "Excessive sweating",
+    "aliases": [
+      "Hyperhidrosis"
+    ],
+    "summary": "Sweating more than expected for the situation.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Growth Hormone Tests",
+        "url": "https://medlineplus.gov/lab-tests/growth-hormone-tests/"
+      }
+    ],
+    "diseases": [
+      "acromegaly"
     ]
   },
   {
@@ -666,8 +848,11 @@
       }
     ],
     "diseases": [
+      "granulomatosis-with-polyangiitis",
       "rheumatoid-arthritis",
       "acute-pancreatitis",
+      "chronic-myeloid-leukemia",
+      "multiple-myeloma",
       "bacterial-sepsis",
       "common-cold",
       "covid-19",
@@ -678,7 +863,9 @@
       "influenza",
       "lyme-disease",
       "malaria",
+      "measles",
       "mononucleosis",
+      "mumps",
       "pulmonary-tuberculosis"
     ]
   },
@@ -715,7 +902,12 @@
     "diseases": [
       "celiac-disease",
       "systemic-lupus",
+      "diabetic-ketoacidosis",
+      "hypoglycemia",
+      "primary-aldosteronism",
       "prolactinoma",
+      "anemia",
+      "hemolytic-anemia",
       "common-cold",
       "covid-19",
       "dengue",
@@ -723,6 +915,8 @@
       "lyme-disease",
       "malaria",
       "mononucleosis",
+      "mumps",
+      "syphilis",
       "migraine"
     ]
   },
@@ -745,6 +939,24 @@
     ]
   },
   {
+    "id": "hoarseness",
+    "name": "Hoarseness",
+    "aliases": [
+      "Hoarse voice"
+    ],
+    "summary": "A change in voice that sounds rough or raspy.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Calcitonin Test",
+        "url": "https://medlineplus.gov/lab-tests/calcitonin-test/"
+      }
+    ],
+    "diseases": [
+      "medullary-thyroid-carcinoma"
+    ]
+  },
+  {
     "id": "jaundice",
     "name": "Jaundice",
     "aliases": [
@@ -759,10 +971,15 @@
       }
     ],
     "diseases": [
+      "autoimmune-hepatitis",
+      "hemolytic-anemia",
+      "sickle-cell-disease",
       "hepatitis-a",
       "hepatitis-b",
       "hepatitis-c",
-      "wilson-disease"
+      "galactosemia",
+      "wilson-disease",
+      "pancreatic-cancer"
     ]
   },
   {
@@ -796,9 +1013,11 @@
       }
     ],
     "diseases": [
+      "autoimmune-hepatitis",
       "rheumatoid-arthritis",
       "systemic-lupus",
       "primary-hyperparathyroidism",
+      "hemophilia",
       "dengue",
       "hepatitis-a",
       "hepatitis-b",
@@ -846,6 +1065,7 @@
     ],
     "diseases": [
       "rheumatoid-arthritis",
+      "hemophilia",
       "gout"
     ]
   },
@@ -953,7 +1173,30 @@
       "crohns-disease",
       "ulcerative-colitis",
       "addison-disease",
+      "congenital-adrenal-hyperplasia",
+      "food-allergy",
       "hepatitis-a"
+    ]
+  },
+  {
+    "id": "loss-of-appetite",
+    "name": "Loss of appetite",
+    "aliases": [
+      "Poor appetite"
+    ],
+    "summary": "Reduced desire to eat.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Methylmalonic Acid (MMA) Test",
+        "url": "https://medlineplus.gov/lab-tests/methylmalonic-acid-mma-test/"
+      }
+    ],
+    "diseases": [
+      "autoimmune-hepatitis",
+      "mumps",
+      "hypercalcemia",
+      "vitamin-b12-deficiency"
     ]
   },
   {
@@ -971,6 +1214,7 @@
       }
     ],
     "diseases": [
+      "primary-aldosteronism",
       "chronic-kidney-disease"
     ]
   },
@@ -1002,6 +1246,8 @@
       "influenza",
       "lyme-disease",
       "malaria",
+      "mumps",
+      "syphilis",
       "muscular-dystrophy",
       "polymyalgia-rheumatica"
     ]
@@ -1054,9 +1300,11 @@
     "diseases": [
       "addison-disease",
       "graves-disease",
+      "primary-aldosteronism",
       "primary-hyperparathyroidism",
       "duchenne-muscular-dystrophy",
-      "muscular-dystrophy"
+      "muscular-dystrophy",
+      "myasthenia-gravis"
     ]
   },
   {
@@ -1098,16 +1346,19 @@
       }
     ],
     "diseases": [
+      "autoimmune-hepatitis",
       "heart-failure",
       "myocardial-infarction",
       "acute-pancreatitis",
       "gerd",
+      "diabetic-ketoacidosis",
       "covid-19",
       "dengue",
       "hepatitis-a",
       "hepatitis-b",
       "hepatitis-c",
       "malaria",
+      "hypercalcemia",
       "wilson-disease",
       "migraine",
       "chronic-kidney-disease"
@@ -1128,7 +1379,26 @@
       }
     ],
     "diseases": [
+      "chronic-myeloid-leukemia",
       "pulmonary-tuberculosis"
+    ]
+  },
+  {
+    "id": "painful-urination",
+    "name": "Painful urination",
+    "aliases": [
+      "Dysuria"
+    ],
+    "summary": "Pain or burning when passing urine.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Prostate cancer",
+        "url": "https://medlineplus.gov/prostatecancer.html"
+      }
+    ],
+    "diseases": [
+      "prostate-cancer"
     ]
   },
   {
@@ -1154,9 +1424,12 @@
       }
     ],
     "diseases": [
+      "food-allergy",
       "dengue",
       "lyme-disease",
-      "mononucleosis"
+      "measles",
+      "mononucleosis",
+      "syphilis"
     ]
   },
   {
@@ -1175,6 +1448,24 @@
     ],
     "diseases": [
       "gerd"
+    ]
+  },
+  {
+    "id": "seizures",
+    "name": "Seizures",
+    "aliases": [
+      "Seizure"
+    ],
+    "summary": "Episodes of abnormal electrical activity in the brain that may affect movement or awareness.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Insulin in Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/insulin-in-blood-test/"
+      }
+    ],
+    "diseases": [
+      "hypoglycemia"
     ]
   },
   {
@@ -1213,7 +1504,9 @@
       "common-cold",
       "covid-19",
       "influenza",
-      "mononucleosis"
+      "measles",
+      "mononucleosis",
+      "syphilis"
     ]
   },
   {
@@ -1231,7 +1524,9 @@
       }
     ],
     "diseases": [
-      "wilson-disease"
+      "wilson-disease",
+      "myasthenia-gravis",
+      "medullary-thyroid-carcinoma"
     ]
   },
   {
@@ -1271,6 +1566,43 @@
     ]
   },
   {
+    "id": "tingling",
+    "name": "Tingling",
+    "aliases": [
+      "Pins and needles",
+      "Paresthesia"
+    ],
+    "summary": "A prickling sensation that may affect the hands or feet.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Methylmalonic Acid (MMA) Test",
+        "url": "https://medlineplus.gov/lab-tests/methylmalonic-acid-mma-test/"
+      }
+    ],
+    "diseases": [
+      "vitamin-b12-deficiency"
+    ]
+  },
+  {
+    "id": "unusual-bleeding",
+    "name": "Unusual bleeding",
+    "aliases": [
+      "Abnormal bleeding"
+    ],
+    "summary": "Bleeding that is unexpected or difficult to stop.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hemophilia",
+        "url": "https://medlineplus.gov/hemophilia.html"
+      }
+    ],
+    "diseases": [
+      "hemophilia"
+    ]
+  },
+  {
     "id": "vision",
     "name": "Vision problems",
     "aliases": [
@@ -1286,7 +1618,8 @@
     ],
     "diseases": [
       "prolactinoma",
-      "type-1-diabetes"
+      "type-1-diabetes",
+      "myasthenia-gravis"
     ]
   },
   {
@@ -1310,8 +1643,13 @@
     "diseases": [
       "myocardial-infarction",
       "acute-pancreatitis",
+      "congenital-adrenal-hyperplasia",
+      "diabetic-ketoacidosis",
+      "food-allergy",
       "hepatitis-a",
       "hepatitis-c",
+      "galactosemia",
+      "hypercalcemia",
       "wilson-disease",
       "migraine"
     ]
@@ -1331,6 +1669,7 @@
       }
     ],
     "diseases": [
+      "food-allergy",
       "asthma"
     ]
   }

@@ -1,0 +1,19 @@
+{
+  "id": "homocysteine",
+  "name": "Homocysteine test",
+  "aliases": [
+    "Plasma homocysteine"
+  ],
+  "summary": "Measures an amino acid whose concentration is influenced by several B vitamins.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Homocysteine Test",
+      "url": "https://medlineplus.gov/lab-tests/homocysteine-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "homocysteine-marker"
+  ]
+}

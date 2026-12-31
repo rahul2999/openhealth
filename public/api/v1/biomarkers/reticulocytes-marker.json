@@ -1,0 +1,18 @@
+{
+  "id": "reticulocytes-marker",
+  "name": "Reticulocytes",
+  "aliases": [
+    "Immature red cells"
+  ],
+  "summary": "Immature red blood cells recently released from the bone marrow.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Reticulocyte Count",
+      "url": "https://medlineplus.gov/lab-tests/reticulocyte-count/"
+    }
+  ],
+  "tests": [
+    "reticulocytes"
+  ]
+}

@@ -18,11 +18,16 @@
     {
       "title": "MedlinePlus • Comprehensive metabolic panel",
       "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+    },
+    {
+      "title": "MedlinePlus • Basic Metabolic Panel (BMP)",
+      "url": "https://medlineplus.gov/lab-tests/basic-metabolic-panel-bmp/"
     }
   ],
   "tests": [
     "serum-creatinine",
     "kidney-filtration",
-    "cmp"
+    "cmp",
+    "bmp"
   ]
 }

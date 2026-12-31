@@ -1,0 +1,8 @@
+id: chloride-test
+name: Chloride blood test
+aliases:
+  - Serum chloride
+summary: Measures a negatively charged electrolyte in blood.
+sources:
+  - med-chloride-blood-test
+review_status: draft

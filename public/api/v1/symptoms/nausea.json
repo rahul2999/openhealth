@@ -37,16 +37,19 @@
     }
   ],
   "diseases": [
+    "autoimmune-hepatitis",
     "heart-failure",
     "myocardial-infarction",
     "acute-pancreatitis",
     "gerd",
+    "diabetic-ketoacidosis",
     "covid-19",
     "dengue",
     "hepatitis-a",
     "hepatitis-b",
     "hepatitis-c",
     "malaria",
+    "hypercalcemia",
     "wilson-disease",
     "migraine",
     "chronic-kidney-disease"

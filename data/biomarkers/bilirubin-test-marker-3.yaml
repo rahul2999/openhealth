@@ -1,0 +1,10 @@
+id: bilirubin-test-marker-3
+name: Indirect bilirubin
+aliases:
+  - Unconjugated bilirubin
+summary: The fraction often calculated from total and direct bilirubin.
+sources:
+  - med-bilirubin-blood-test
+review_status: draft
+tests:
+  - bilirubin-test

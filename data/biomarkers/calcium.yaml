@@ -5,6 +5,10 @@ aliases:
 summary: A mineral involved in muscle and nerve function and bone structure.
 sources:
   - cmp
+  - med-basic-metabolic-panel-bmp
+  - med-calcium-blood-test
 review_status: draft
 tests:
   - cmp
+  - bmp
+  - calcium-test

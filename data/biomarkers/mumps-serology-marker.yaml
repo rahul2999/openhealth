@@ -1,0 +1,10 @@
+id: mumps-serology-marker
+name: Mumps antibodies
+aliases:
+  - Mumps virus antibodies
+summary: Antibodies directed against mumps virus. Prior vaccination can affect interpretation.
+sources:
+  - med-measles-and-mumps-tests
+review_status: draft
+tests:
+  - mumps-serology

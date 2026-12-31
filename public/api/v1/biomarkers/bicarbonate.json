@@ -10,9 +10,24 @@
     {
       "title": "MedlinePlus • Comprehensive metabolic panel",
       "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+    },
+    {
+      "title": "MedlinePlus • Basic Metabolic Panel (BMP)",
+      "url": "https://medlineplus.gov/lab-tests/basic-metabolic-panel-bmp/"
+    },
+    {
+      "title": "MedlinePlus • Carbon Dioxide (CO2) in Blood",
+      "url": "https://medlineplus.gov/lab-tests/carbon-dioxide-co2-in-blood/"
+    },
+    {
+      "title": "MedlinePlus • Electrolyte Panel",
+      "url": "https://medlineplus.gov/lab-tests/electrolyte-panel/"
     }
   ],
   "tests": [
-    "cmp"
+    "cmp",
+    "bmp",
+    "co2-test",
+    "electrolytes"
   ]
 }

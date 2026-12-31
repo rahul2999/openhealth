@@ -1,0 +1,10 @@
+id: progesterone-marker
+name: Progesterone
+aliases:
+  - Circulating progesterone
+summary: A hormone whose level varies across the menstrual cycle and during pregnancy.
+sources:
+  - med-progesterone-test
+review_status: draft
+tests:
+  - progesterone

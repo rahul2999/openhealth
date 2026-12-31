@@ -1,0 +1,26 @@
+id: anemia
+name: Anemia
+aliases:
+  - Anaemia
+summary: Reduced red cells or hemoglobin can limit oxygen delivery. A blood count helps identify
+  anemia and reticulocytes give information about new red cell production.
+sources:
+  - med-topic-anemia
+  - med-hemoglobin-test
+  - med-hematocrit-test
+  - med-reticulocyte-count
+  - cbc
+review_status: draft
+category: Blood
+doid: DOID:2355
+symptoms:
+  - fatigue
+  - dizziness
+  - headache
+  - breathlessness
+  - cold-extremities
+tests:
+  - hemoglobin-test
+  - hematocrit-test
+  - reticulocytes
+  - cbc

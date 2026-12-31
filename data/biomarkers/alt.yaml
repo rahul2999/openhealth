@@ -5,6 +5,10 @@ aliases:
 summary: An enzyme found mainly in liver cells.
 sources:
   - cmp
+  - med-alt-blood-test
+  - med-liver-function-tests
 review_status: draft
 tests:
   - cmp
+  - alt-test
+  - liver-panel

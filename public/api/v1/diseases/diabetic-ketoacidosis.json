@@ -1,0 +1,31 @@
+{
+  "id": "diabetic-ketoacidosis",
+  "name": "Diabetic ketoacidosis",
+  "aliases": [
+    "DKA"
+  ],
+  "summary": "A medical emergency in which ketones accumulate and the blood becomes acidic. Blood ketones are one part of assessment. Suspected ketoacidosis needs emergency care.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Ketones in Blood",
+      "url": "https://medlineplus.gov/lab-tests/ketones-in-blood/"
+    }
+  ],
+  "category": "Endocrine",
+  "doid": "DOID:1837",
+  "symptoms": [
+    "thirst",
+    "frequent-urination",
+    "dehydration",
+    "headache",
+    "nausea",
+    "vomiting",
+    "abdominal-pain",
+    "confusion",
+    "breathlessness"
+  ],
+  "tests": [
+    "ketone-test"
+  ]
+}

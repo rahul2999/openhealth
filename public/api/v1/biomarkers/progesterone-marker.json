@@ -1,0 +1,18 @@
+{
+  "id": "progesterone-marker",
+  "name": "Progesterone",
+  "aliases": [
+    "Circulating progesterone"
+  ],
+  "summary": "A hormone whose level varies across the menstrual cycle and during pregnancy.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Progesterone Test",
+      "url": "https://medlineplus.gov/lab-tests/progesterone-test/"
+    }
+  ],
+  "tests": [
+    "progesterone"
+  ]
+}

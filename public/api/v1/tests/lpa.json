@@ -1,0 +1,19 @@
+{
+  "id": "lpa",
+  "name": "Lipoprotein(a) blood test",
+  "aliases": [
+    "Lp(a) test"
+  ],
+  "summary": "Measures a lipoprotein whose level is strongly influenced by inherited factors.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lipoprotein (a) Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/lipoprotein-a-blood-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "lpa-marker"
+  ]
+}

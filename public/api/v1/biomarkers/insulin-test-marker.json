@@ -1,0 +1,18 @@
+{
+  "id": "insulin-test-marker",
+  "name": "Insulin",
+  "aliases": [
+    "Circulating insulin"
+  ],
+  "summary": "A hormone that helps glucose enter cells. The glucose level at sampling matters.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Insulin in Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/insulin-in-blood-test/"
+    }
+  ],
+  "tests": [
+    "insulin-test"
+  ]
+}

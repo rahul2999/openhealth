@@ -1,0 +1,10 @@
+id: hdl
+name: HDL cholesterol
+aliases:
+  - HDL-C
+summary: Cholesterol carried in high-density lipoproteins.
+sources:
+  - lipids
+review_status: draft
+tests:
+  - lipids

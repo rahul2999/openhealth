@@ -1,0 +1,8 @@
+id: fibrinogen-test
+name: Fibrinogen blood test
+aliases:
+  - Factor I test
+summary: Evaluates a protein needed to form blood clots. Methods may assess its amount or function.
+sources:
+  - med-003650
+review_status: draft

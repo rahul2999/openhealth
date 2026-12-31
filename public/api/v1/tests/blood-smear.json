@@ -1,0 +1,19 @@
+{
+  "id": "blood-smear",
+  "name": "Peripheral blood smear",
+  "aliases": [
+    "Blood film"
+  ],
+  "summary": "Examines the size, shape and appearance of circulating blood cells.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Blood Smear",
+      "url": "https://medlineplus.gov/lab-tests/blood-smear/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "blood-smear-marker"
+  ]
+}

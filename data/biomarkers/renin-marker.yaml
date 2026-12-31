@@ -1,0 +1,10 @@
+id: renin-marker
+name: Renin
+aliases:
+  - Circulating renin
+summary: An enzyme released by the kidneys that helps regulate blood pressure.
+sources:
+  - med-renin-test
+review_status: draft
+tests:
+  - renin

@@ -1,0 +1,18 @@
+{
+  "id": "free-light-chains-marker-3",
+  "name": "Free light chain ratio",
+  "aliases": [
+    "Kappa to lambda ratio"
+  ],
+  "summary": "The ratio of free kappa to free lambda concentrations.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Free Light Chains",
+      "url": "https://medlineplus.gov/lab-tests/free-light-chains/"
+    }
+  ],
+  "tests": [
+    "free-light-chains"
+  ]
+}

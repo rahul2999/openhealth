@@ -1,0 +1,10 @@
+id: abg-marker
+name: Arterial oxygen partial pressure
+aliases:
+  - PaO2
+summary: The pressure exerted by dissolved oxygen in arterial blood.
+sources:
+  - med-arterial-blood-gas-abg-test
+review_status: draft
+tests:
+  - abg

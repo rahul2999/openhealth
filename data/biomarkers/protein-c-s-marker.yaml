@@ -1,0 +1,10 @@
+id: protein-c-s-marker
+name: Protein C
+aliases:
+  - Protein C activity or antigen
+summary: A protein that helps limit blood clotting.
+sources:
+  - med-protein-c-and-protein-s-tests
+review_status: draft
+tests:
+  - protein-c-s

@@ -1,0 +1,18 @@
+{
+  "id": "drooping-eyelid",
+  "name": "Drooping eyelid",
+  "aliases": [
+    "Ptosis"
+  ],
+  "summary": "One or both upper eyelids hang lower than usual.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Myasthenia Gravis Tests",
+      "url": "https://medlineplus.gov/lab-tests/myasthenia-gravis-tests/"
+    }
+  ],
+  "diseases": [
+    "myasthenia-gravis"
+  ]
+}

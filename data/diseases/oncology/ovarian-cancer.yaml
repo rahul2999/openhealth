@@ -1,0 +1,18 @@
+id: ovarian-cancer
+name: Ovarian cancer
+aliases:
+  - Ovarian malignancy
+summary: A cancer affecting the ovary. CA-125 may help monitor treatment or recurrence. It cannot
+  diagnose ovarian cancer by itself.
+sources:
+  - med-topic-ovariancancer
+  - med-ca-125-blood-test-ovarian-cancer
+review_status: draft
+category: Cancer
+doid: DOID:2394
+symptoms:
+  - abdominal-pain
+  - bloating
+  - constipation
+tests:
+  - ca125

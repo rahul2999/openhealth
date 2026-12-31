@@ -1,0 +1,10 @@
+id: iga
+name: Immunoglobulin A
+aliases:
+  - IgA
+summary: The concentration of antibodies of the IgA class in blood.
+sources:
+  - immunoglobulins
+review_status: draft
+tests:
+  - immunoglobulins

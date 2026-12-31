@@ -1,0 +1,19 @@
+{
+  "id": "ggt",
+  "name": "Gamma-glutamyl transferase test",
+  "aliases": [
+    "GGT"
+  ],
+  "summary": "Measures enzyme activity used alongside other liver and bile duct tests.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Gamma-glutamyl Transferase (GGT) Test",
+      "url": "https://medlineplus.gov/lab-tests/gamma-glutamyl-transferase-ggt-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "ggt-marker"
+  ]
+}

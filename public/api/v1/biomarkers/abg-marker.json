@@ -1,0 +1,18 @@
+{
+  "id": "abg-marker",
+  "name": "Arterial oxygen partial pressure",
+  "aliases": [
+    "PaO2"
+  ],
+  "summary": "The pressure exerted by dissolved oxygen in arterial blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Arterial Blood Gas (ABG) Test",
+      "url": "https://medlineplus.gov/lab-tests/arterial-blood-gas-abg-test/"
+    }
+  ],
+  "tests": [
+    "abg"
+  ]
+}

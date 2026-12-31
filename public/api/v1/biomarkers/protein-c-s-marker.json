@@ -1,0 +1,18 @@
+{
+  "id": "protein-c-s-marker",
+  "name": "Protein C",
+  "aliases": [
+    "Protein C activity or antigen"
+  ],
+  "summary": "A protein that helps limit blood clotting.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Protein C and Protein S Tests",
+      "url": "https://medlineplus.gov/lab-tests/protein-c-and-protein-s-tests/"
+    }
+  ],
+  "tests": [
+    "protein-c-s"
+  ]
+}

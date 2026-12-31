@@ -1,0 +1,8 @@
+id: achr
+name: Acetylcholine receptor antibody test
+aliases:
+  - AChR antibodies
+summary: Checks for antibodies against acetylcholine receptors in the evaluation of myasthenia gravis.
+sources:
+  - med-myasthenia-gravis-tests
+review_status: draft

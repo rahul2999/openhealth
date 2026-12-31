@@ -1,0 +1,8 @@
+id: igf1
+name: Insulin-like growth factor 1 test
+aliases:
+  - IGF-1
+summary: Measures a protein that reflects growth hormone activity over time.
+sources:
+  - med-igf-1-insulin-like-growth-factor-1-test
+review_status: draft

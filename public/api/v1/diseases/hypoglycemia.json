@@ -1,0 +1,32 @@
+{
+  "id": "hypoglycemia",
+  "name": "Hypoglycemia",
+  "aliases": [
+    "Low blood sugar",
+    "Hypoglycaemia"
+  ],
+  "summary": "Low blood glucose can affect brain function. In selected cases insulin is assessed alongside glucose to investigate the cause. Severe symptoms need emergency care.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hypoglycemia",
+      "url": "https://medlineplus.gov/hypoglycemia.html"
+    },
+    {
+      "title": "MedlinePlus • Insulin in Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/insulin-in-blood-test/"
+    }
+  ],
+  "category": "Endocrine",
+  "doid": "DOID:9993",
+  "symptoms": [
+    "confusion",
+    "dizziness",
+    "headache",
+    "seizures"
+  ],
+  "tests": [
+    "blood-glucose",
+    "insulin-test"
+  ]
+}

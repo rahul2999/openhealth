@@ -1,0 +1,8 @@
+id: complement
+name: Complement blood tests
+aliases:
+  - Complement panel
+summary: Checks the levels or activity of proteins involved in immune defense.
+sources:
+  - med-complement-blood-test
+review_status: draft

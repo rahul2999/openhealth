@@ -1,0 +1,21 @@
+{
+  "id": "hemoglobin-test",
+  "name": "Hemoglobin test",
+  "aliases": [
+    "Hb blood test"
+  ],
+  "summary": "Measures the concentration of the oxygen-carrying protein in blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hemoglobin Test",
+      "url": "https://medlineplus.gov/lab-tests/hemoglobin-test/"
+    }
+  ],
+  "diseases": [
+    "anemia"
+  ],
+  "biomarkers": [
+    "hemoglobin"
+  ]
+}

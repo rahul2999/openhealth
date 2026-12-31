@@ -1,0 +1,8 @@
+id: rdw
+name: Red cell distribution width test
+aliases:
+  - RDW
+summary: Measures variation in red blood cell size.
+sources:
+  - med-rdw-red-cell-distribution-width
+review_status: draft

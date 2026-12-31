@@ -1,0 +1,10 @@
+id: igm
+name: Immunoglobulin M
+aliases:
+  - IgM
+summary: The concentration of antibodies of the IgM class in blood.
+sources:
+  - immunoglobulins
+review_status: draft
+tests:
+  - immunoglobulins

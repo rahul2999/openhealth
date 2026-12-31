@@ -1,0 +1,10 @@
+id: galactose-screen-marker
+name: GALT activity
+aliases:
+  - Galactose-1-phosphate uridylyltransferase activity
+summary: Activity of an enzyme involved in processing the sugar galactose.
+sources:
+  - med-galactosemia-tests
+review_status: draft
+tests:
+  - galactose-screen

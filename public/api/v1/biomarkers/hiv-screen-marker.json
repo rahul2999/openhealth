@@ -1,0 +1,18 @@
+{
+  "id": "hiv-screen-marker",
+  "name": "HIV antigen and antibody screen",
+  "aliases": [
+    "HIV Ag/Ab"
+  ],
+  "summary": "A combined screening result for viral antigen and antibodies to HIV. A reactive result requires follow-up.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • HIV Screening Test",
+      "url": "https://medlineplus.gov/lab-tests/hiv-screening-test/"
+    }
+  ],
+  "tests": [
+    "hiv-screen"
+  ]
+}

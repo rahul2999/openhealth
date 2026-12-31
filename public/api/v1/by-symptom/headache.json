@@ -4,7 +4,12 @@
   "diseases": [
     "celiac-disease",
     "systemic-lupus",
+    "diabetic-ketoacidosis",
+    "hypoglycemia",
+    "primary-aldosteronism",
     "prolactinoma",
+    "anemia",
+    "hemolytic-anemia",
     "common-cold",
     "covid-19",
     "dengue",
@@ -12,6 +17,8 @@
     "lyme-disease",
     "malaria",
     "mononucleosis",
+    "mumps",
+    "syphilis",
     "migraine"
   ]
 }

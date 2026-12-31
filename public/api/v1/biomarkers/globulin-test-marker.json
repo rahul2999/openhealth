@@ -1,0 +1,18 @@
+{
+  "id": "globulin-test-marker",
+  "name": "Globulins",
+  "aliases": [
+    "Serum globulin"
+  ],
+  "summary": "A group of blood proteins that includes antibodies.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Globulin Test",
+      "url": "https://medlineplus.gov/lab-tests/globulin-test/"
+    }
+  ],
+  "tests": [
+    "globulin-test"
+  ]
+}

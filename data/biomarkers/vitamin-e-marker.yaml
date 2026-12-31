@@ -1,0 +1,10 @@
+id: vitamin-e-marker
+name: Vitamin E
+aliases:
+  - Tocopherol
+summary: A fat-soluble nutrient that helps protect cells from damage.
+sources:
+  - med-vitamin-e-tocopherol-test
+review_status: draft
+tests:
+  - vitamin-e

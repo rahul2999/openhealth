@@ -13,6 +13,7 @@
     }
   ],
   "diseases": [
+    "food-allergy",
     "asthma"
   ]
 }

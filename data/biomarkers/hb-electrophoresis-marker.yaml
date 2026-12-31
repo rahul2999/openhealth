@@ -1,0 +1,10 @@
+id: hb-electrophoresis-marker
+name: Hemoglobin fractions
+aliases:
+  - Hemoglobin variant pattern
+summary: The different forms of hemoglobin present in a blood sample and their relative amounts.
+sources:
+  - med-hemoglobin-electrophoresis
+review_status: draft
+tests:
+  - hb-electrophoresis

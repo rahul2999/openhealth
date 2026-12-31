@@ -1,0 +1,9 @@
+id: measles-serology
+name: Measles antibody test
+aliases:
+  - Measles serology
+summary: Checks for antibodies against the measles virus. The antibody class and timing affect
+  interpretation.
+sources:
+  - med-measles-and-mumps-tests
+review_status: draft

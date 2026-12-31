@@ -1,0 +1,18 @@
+{
+  "id": "sma-marker",
+  "name": "Smooth muscle antibodies",
+  "aliases": [
+    "ASMA"
+  ],
+  "summary": "Antibodies that react with components of smooth muscle.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Smooth Muscle Antibody (SMA) Test",
+      "url": "https://medlineplus.gov/lab-tests/smooth-muscle-antibody-sma-test/"
+    }
+  ],
+  "tests": [
+    "sma"
+  ]
+}

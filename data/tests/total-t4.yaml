@@ -1,0 +1,8 @@
+id: total-t4
+name: Total thyroxine blood test
+aliases:
+  - Total T4
+summary: Reports the sum of protein-bound and free thyroxine.
+sources:
+  - t4
+review_status: draft

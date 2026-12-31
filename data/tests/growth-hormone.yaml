@@ -1,0 +1,9 @@
+id: growth-hormone
+name: Growth hormone blood tests
+aliases:
+  - GH testing
+summary: Measures growth hormone, sometimes at several time points during stimulation or suppression
+  testing.
+sources:
+  - med-growth-hormone-tests
+review_status: draft

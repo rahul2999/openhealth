@@ -13,6 +13,8 @@
     }
   ],
   "diseases": [
-    "wilson-disease"
+    "wilson-disease",
+    "myasthenia-gravis",
+    "medullary-thyroid-carcinoma"
   ]
 }

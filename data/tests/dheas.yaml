@@ -1,0 +1,8 @@
+id: dheas
+name: DHEA sulfate test
+aliases:
+  - DHEA-S
+summary: Measures a sulfated androgen produced primarily by the adrenal glands.
+sources:
+  - med-dhea-sulfate-test
+review_status: draft

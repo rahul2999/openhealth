@@ -1,0 +1,10 @@
+id: factor-assays-marker
+name: Clotting factor activity
+aliases:
+  - Coagulation factor activity
+summary: The ability of a specific clotting factor to participate in clot formation.
+sources:
+  - med-coagulation-factor-tests
+review_status: draft
+tests:
+  - factor-assays

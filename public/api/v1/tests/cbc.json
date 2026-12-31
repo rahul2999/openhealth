@@ -19,12 +19,16 @@
   ],
   "diseases": [
     "iron-deficiency-anemia",
+    "anemia",
+    "chronic-myeloid-leukemia",
     "mononucleosis"
   ],
   "biomarkers": [
     "erythrocytes",
+    "hematocrit-test-marker",
     "hemoglobin",
     "leukocytes",
+    "mcv-marker",
     "platelets"
   ]
 }

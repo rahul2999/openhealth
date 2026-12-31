@@ -1,0 +1,8 @@
+id: hemoglobin-test
+name: Hemoglobin test
+aliases:
+  - Hb blood test
+summary: Measures the concentration of the oxygen-carrying protein in blood.
+sources:
+  - med-hemoglobin-test
+review_status: draft

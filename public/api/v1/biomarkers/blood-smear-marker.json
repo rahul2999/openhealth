@@ -1,0 +1,18 @@
+{
+  "id": "blood-smear-marker",
+  "name": "Blood cell morphology",
+  "aliases": [
+    "Peripheral smear findings"
+  ],
+  "summary": "The appearance of individual blood cells, including their size and shape.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Blood Smear",
+      "url": "https://medlineplus.gov/lab-tests/blood-smear/"
+    }
+  ],
+  "tests": [
+    "blood-smear"
+  ]
+}

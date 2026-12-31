@@ -1,0 +1,18 @@
+{
+  "id": "lymphocytes",
+  "name": "Lymphocyte count",
+  "aliases": [
+    "lymphocytes"
+  ],
+  "summary": "The number of lymphocytes, one type of white blood cell, in a volume of blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • White blood cell differential",
+      "url": "https://medlineplus.gov/lab-tests/blood-differential/"
+    }
+  ],
+  "tests": [
+    "differential"
+  ]
+}

@@ -5,7 +5,7 @@ OpenHealth produces a static website and a read-only JSON API. Both use YAML rec
 ## Build path
 
 1. [load.ts](../scripts/load.ts) discovers YAML files, checks paths, parses the records and preserves the collection order. [Zod](../schemas/library.ts) defines the accepted fields.
-2. [library.ts](../scripts/library.ts) enforces unique IDs, resolves references and builds reverse relationships. Invalid links or unlinked symptoms stop the build. The [clinical importer](../scripts/clinical.ts) checks that every test has a condition or a supported measurement link.
+2. [library.ts](../scripts/library.ts) enforces unique IDs, resolves references and builds reverse relationships. Invalid links or unlinked symptoms stop the build. The [clinical importer](../scripts/clinical.ts) checks that every test has a condition, a supported measurement link or a sourced biomarker.
 3. [build.ts](../scripts/build.ts) regenerates [public/api/v1](../public/api/v1/), including the [clinical index and evidence files](EVIDENCE.md), a manifest, collections, individual records and reverse lookups.
 4. [Astro](../src/pages/index.astro) reads the four YAML collections at build time, renders HTML and passes a snapshot to [React](../src/components/App.tsx). Static assets and JSON are copied into `dist/`.
 5. [GitHub Actions](../.github/workflows/site.yml) builds the app, checks TypeScript, runs tests and checks for stale generated files. Passing builds on the main branch deploy to GitHub Pages.

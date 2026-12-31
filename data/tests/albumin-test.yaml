@@ -1,0 +1,8 @@
+id: albumin-test
+name: Albumin blood test
+aliases:
+  - Serum albumin
+summary: Measures the concentration of albumin in blood.
+sources:
+  - med-albumin-blood-test
+review_status: draft

@@ -143,6 +143,34 @@
     ]
   },
   {
+    "id": "autoimmune-hepatitis",
+    "name": "Autoimmune hepatitis",
+    "aliases": [
+      "AIH"
+    ],
+    "summary": "Immune activity injures the liver. Smooth muscle antibodies can support the evaluation of type 1 autoimmune hepatitis alongside other findings.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Smooth Muscle Antibody (SMA) Test",
+        "url": "https://medlineplus.gov/lab-tests/smooth-muscle-antibody-sma-test/"
+      }
+    ],
+    "category": "Autoimmune",
+    "doid": "DOID:2048",
+    "symptoms": [
+      "fatigue",
+      "jaundice",
+      "abdominal-pain",
+      "joint-pain",
+      "nausea",
+      "loss-of-appetite"
+    ],
+    "tests": [
+      "sma"
+    ]
+  },
+  {
     "id": "celiac-disease",
     "name": "Celiac disease",
     "aliases": [
@@ -166,6 +194,34 @@
     ],
     "tests": [
       "celiac-serology"
+    ]
+  },
+  {
+    "id": "granulomatosis-with-polyangiitis",
+    "name": "Granulomatosis with polyangiitis",
+    "aliases": [
+      "GPA"
+    ],
+    "summary": "A form of blood vessel inflammation that can affect airways, lungs and kidneys. ANCA results contribute to a broader assessment.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Granulomatosis with polyangiitis",
+        "url": "https://medlineplus.gov/genetics/condition/granulomatosis-with-polyangiitis/"
+      },
+      {
+        "title": "MedlinePlus • Antineutrophil Cytoplasmic Antibodies (ANCA) Test",
+        "url": "https://medlineplus.gov/lab-tests/antineutrophil-cytoplasmic-antibodies-anca-test/"
+      }
+    ],
+    "category": "Autoimmune",
+    "doid": "DOID:12132",
+    "symptoms": [
+      "fever",
+      "weight-loss"
+    ],
+    "tests": [
+      "anca"
     ]
   },
   {
@@ -460,6 +516,35 @@
     ]
   },
   {
+    "id": "acromegaly",
+    "name": "Acromegaly",
+    "aliases": [
+      "Adult growth hormone excess"
+    ],
+    "summary": "Growth hormone excess in adults can enlarge the hands, feet and facial features. Evaluation can include IGF-1 and a growth hormone suppression test.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • IGF-1 (Insulin-like Growth Factor 1) Test",
+        "url": "https://medlineplus.gov/lab-tests/igf-1-insulin-like-growth-factor-1-test/"
+      },
+      {
+        "title": "MedlinePlus • Growth Hormone Tests",
+        "url": "https://medlineplus.gov/lab-tests/growth-hormone-tests/"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:2449",
+    "symptoms": [
+      "excessive-sweating",
+      "enlarged-extremities"
+    ],
+    "tests": [
+      "igf1",
+      "growth-hormone"
+    ]
+  },
+  {
     "id": "addison-disease",
     "name": "Addison disease",
     "aliases": [
@@ -495,6 +580,87 @@
     ]
   },
   {
+    "id": "congenital-adrenal-hyperplasia",
+    "name": "Congenital adrenal hyperplasia",
+    "aliases": [
+      "CAH"
+    ],
+    "summary": "Inherited conditions affecting adrenal hormone production. Newborn 17-hydroxyprogesterone screening primarily targets classic 21-hydroxylase deficiency and may miss milder forms.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • 17-Hydroxyprogesterone Test",
+        "url": "https://medlineplus.gov/lab-tests/17-hydroxyprogesterone-test/"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:0050811",
+    "symptoms": [
+      "vomiting",
+      "loose-stools",
+      "dehydration"
+    ],
+    "tests": [
+      "ohp17"
+    ]
+  },
+  {
+    "id": "diabetes-insipidus",
+    "name": "Diabetes insipidus",
+    "aliases": [
+      "DI"
+    ],
+    "summary": "A disorder of water balance that can cause large amounts of dilute urine. Blood and urine osmolality can help assess water balance.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Osmolality Tests",
+        "url": "https://medlineplus.gov/lab-tests/osmolality-tests/"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:9409",
+    "symptoms": [
+      "frequent-urination",
+      "thirst",
+      "dehydration"
+    ],
+    "tests": [
+      "osmolality"
+    ]
+  },
+  {
+    "id": "diabetic-ketoacidosis",
+    "name": "Diabetic ketoacidosis",
+    "aliases": [
+      "DKA"
+    ],
+    "summary": "A medical emergency in which ketones accumulate and the blood becomes acidic. Blood ketones are one part of assessment. Suspected ketoacidosis needs emergency care.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Ketones in Blood",
+        "url": "https://medlineplus.gov/lab-tests/ketones-in-blood/"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:1837",
+    "symptoms": [
+      "thirst",
+      "frequent-urination",
+      "dehydration",
+      "headache",
+      "nausea",
+      "vomiting",
+      "abdominal-pain",
+      "confusion",
+      "breathlessness"
+    ],
+    "tests": [
+      "ketone-test"
+    ]
+  },
+  {
     "id": "graves-disease",
     "name": "Graves disease",
     "aliases": [
@@ -522,6 +688,70 @@
     "tests": [
       "tsh",
       "free-t4"
+    ]
+  },
+  {
+    "id": "hypoglycemia",
+    "name": "Hypoglycemia",
+    "aliases": [
+      "Low blood sugar",
+      "Hypoglycaemia"
+    ],
+    "summary": "Low blood glucose can affect brain function. In selected cases insulin is assessed alongside glucose to investigate the cause. Severe symptoms need emergency care.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hypoglycemia",
+        "url": "https://medlineplus.gov/hypoglycemia.html"
+      },
+      {
+        "title": "MedlinePlus • Insulin in Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/insulin-in-blood-test/"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:9993",
+    "symptoms": [
+      "confusion",
+      "dizziness",
+      "headache",
+      "seizures"
+    ],
+    "tests": [
+      "blood-glucose",
+      "insulin-test"
+    ]
+  },
+  {
+    "id": "primary-aldosteronism",
+    "name": "Primary aldosteronism",
+    "aliases": [
+      "Primary hyperaldosteronism",
+      "Conn syndrome"
+    ],
+    "summary": "Excess aldosterone can cause high blood pressure. The listed symptoms can occur when potassium falls. Renin and aldosterone are often interpreted together.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Renin Test",
+        "url": "https://medlineplus.gov/lab-tests/renin-test/"
+      },
+      {
+        "title": "MedlinePlus • Blood aldosterone",
+        "url": "https://medlineplus.gov/lab-tests/aldosterone-test/"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:446",
+    "symptoms": [
+      "muscle-cramps",
+      "muscle-weakness",
+      "thirst",
+      "headache"
+    ],
+    "tests": [
+      "renin",
+      "aldosterone-test"
     ]
   },
   {
@@ -610,6 +840,239 @@
     "tests": [
       "blood-glucose",
       "hba1c"
+    ]
+  },
+  {
+    "id": "anemia",
+    "name": "Anemia",
+    "aliases": [
+      "Anaemia"
+    ],
+    "summary": "Reduced red cells or hemoglobin can limit oxygen delivery. A blood count helps identify anemia and reticulocytes give information about new red cell production.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Anemia",
+        "url": "https://medlineplus.gov/anemia.html"
+      },
+      {
+        "title": "MedlinePlus • Hemoglobin Test",
+        "url": "https://medlineplus.gov/lab-tests/hemoglobin-test/"
+      },
+      {
+        "title": "MedlinePlus • Hematocrit Test",
+        "url": "https://medlineplus.gov/lab-tests/hematocrit-test/"
+      },
+      {
+        "title": "MedlinePlus • Reticulocyte Count",
+        "url": "https://medlineplus.gov/lab-tests/reticulocyte-count/"
+      },
+      {
+        "title": "MedlinePlus • Complete blood count",
+        "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:2355",
+    "symptoms": [
+      "fatigue",
+      "dizziness",
+      "headache",
+      "breathlessness",
+      "cold-extremities"
+    ],
+    "tests": [
+      "hemoglobin-test",
+      "hematocrit-test",
+      "reticulocytes",
+      "cbc"
+    ]
+  },
+  {
+    "id": "chronic-myeloid-leukemia",
+    "name": "Chronic myeloid leukemia",
+    "aliases": [
+      "CML"
+    ],
+    "summary": "A leukemia that can first come to attention through an abnormal blood count. Testing for BCR::ABL1 helps identify the disease and can track treatment response.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • BCR-ABL1 Genetic Test",
+        "url": "https://medlineplus.gov/lab-tests/bcr-abl1-genetic-test/"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:8552",
+    "symptoms": [
+      "fatigue",
+      "fever",
+      "weight-loss",
+      "night-sweats",
+      "bone-pain"
+    ],
+    "tests": [
+      "cbc",
+      "bcr-abl"
+    ]
+  },
+  {
+    "id": "hemolytic-anemia",
+    "name": "Hemolytic anemia",
+    "aliases": [
+      "Haemolytic anaemia"
+    ],
+    "summary": "Red blood cells break down prematurely. A low haptoglobin level can support evidence of red cell destruction, though other conditions also affect it.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Haptoglobin (HP) Test",
+        "url": "https://medlineplus.gov/lab-tests/haptoglobin-hp-test/"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:583",
+    "symptoms": [
+      "fatigue",
+      "pallor",
+      "breathlessness",
+      "headache",
+      "dizziness",
+      "jaundice"
+    ],
+    "tests": [
+      "haptoglobin"
+    ]
+  },
+  {
+    "id": "hemophilia",
+    "name": "Hemophilia",
+    "aliases": [
+      "Haemophilia"
+    ],
+    "summary": "Impaired clotting can lead to prolonged bleeding or bleeding into joints. Specific factor assays help identify which clotting factor is affected.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hemophilia",
+        "url": "https://medlineplus.gov/hemophilia.html"
+      },
+      {
+        "title": "MedlinePlus • Coagulation Factor Tests",
+        "url": "https://medlineplus.gov/lab-tests/coagulation-factor-tests/"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:0061030",
+    "symptoms": [
+      "unusual-bleeding",
+      "easy-bruising",
+      "joint-swelling",
+      "joint-pain"
+    ],
+    "tests": [
+      "factor-assays"
+    ]
+  },
+  {
+    "id": "multiple-myeloma",
+    "name": "Multiple myeloma",
+    "aliases": [
+      "Plasma cell myeloma"
+    ],
+    "summary": "A cancer of plasma cells. Light chain testing and immunofixation can reveal abnormal proteins. Beta-2 microglobulin helps assess prognosis after diagnosis.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Multiple myeloma",
+        "url": "https://medlineplus.gov/multiplemyeloma.html"
+      },
+      {
+        "title": "MedlinePlus • Free Light Chains",
+        "url": "https://medlineplus.gov/lab-tests/free-light-chains/"
+      },
+      {
+        "title": "MedlinePlus • Protein Electrophoresis by Immunofixation Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/protein-electrophoresis-by-immunofixation-blood-test/"
+      },
+      {
+        "title": "MedlinePlus • Beta 2 Microglobulin (B2M) Tumor Marker Test",
+        "url": "https://medlineplus.gov/lab-tests/beta-2-microglobulin-b2m-tumor-marker-test/"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:9538",
+    "symptoms": [
+      "bone-pain",
+      "fatigue",
+      "weight-loss",
+      "fever",
+      "frequent-urination"
+    ],
+    "tests": [
+      "free-light-chains",
+      "immunofixation",
+      "b2m"
+    ]
+  },
+  {
+    "id": "sickle-cell-disease",
+    "name": "Sickle cell disease",
+    "aliases": [
+      "SCD"
+    ],
+    "summary": "A group of inherited hemoglobin disorders that can cause pain episodes and anemia. Hemoglobin testing helps distinguish different patterns.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Sickle cell disease",
+        "url": "https://medlineplus.gov/sicklecelldisease.html"
+      },
+      {
+        "title": "MedlinePlus • Hemoglobin Electrophoresis",
+        "url": "https://medlineplus.gov/lab-tests/hemoglobin-electrophoresis/"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:0081445",
+    "symptoms": [
+      "fatigue",
+      "jaundice"
+    ],
+    "tests": [
+      "hb-electrophoresis"
+    ]
+  },
+  {
+    "id": "food-allergy",
+    "name": "Food allergy",
+    "aliases": [
+      "Food hypersensitivity"
+    ],
+    "summary": "An immune reaction to a food. A positive specific IgE result must be interpreted alongside the reaction history. Severe reactions need emergency care.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Food allergy",
+        "url": "https://medlineplus.gov/foodallergy.html"
+      },
+      {
+        "title": "MedlinePlus • Allergy Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/allergy-blood-test/"
+      }
+    ],
+    "category": "Allergy",
+    "doid": "DOID:3044",
+    "symptoms": [
+      "rash",
+      "vomiting",
+      "loose-stools",
+      "cough",
+      "wheezing",
+      "dizziness"
+    ],
+    "tests": [
+      "specific-ige"
     ]
   },
   {
@@ -904,6 +1367,36 @@
     ]
   },
   {
+    "id": "measles",
+    "name": "Measles",
+    "aliases": [
+      "Rubeola"
+    ],
+    "summary": "A contagious viral infection often associated with a spreading rash. The timing and type of antibody test matter when evaluating recent infection.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Measles",
+        "url": "https://medlineplus.gov/measles.html"
+      },
+      {
+        "title": "MedlinePlus • Measles and Mumps Tests",
+        "url": "https://medlineplus.gov/lab-tests/measles-and-mumps-tests/"
+      }
+    ],
+    "category": "Infection",
+    "doid": "DOID:8622",
+    "symptoms": [
+      "rash",
+      "fever",
+      "cough",
+      "sore-throat"
+    ],
+    "tests": [
+      "measles-serology"
+    ]
+  },
+  {
     "id": "mononucleosis",
     "name": "Infectious mononucleosis",
     "aliases": [
@@ -930,6 +1423,37 @@
     "tests": [
       "ebv-antibodies",
       "cbc"
+    ]
+  },
+  {
+    "id": "mumps",
+    "name": "Mumps",
+    "aliases": [
+      "Epidemic parotitis"
+    ],
+    "summary": "A viral illness that can cause painful salivary gland swelling. Antibody results depend on timing and vaccination history.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Mumps",
+        "url": "https://medlineplus.gov/mumps.html"
+      },
+      {
+        "title": "MedlinePlus • Measles and Mumps Tests",
+        "url": "https://medlineplus.gov/lab-tests/measles-and-mumps-tests/"
+      }
+    ],
+    "category": "Infection",
+    "doid": "DOID:10264",
+    "symptoms": [
+      "fever",
+      "headache",
+      "muscle-pain",
+      "fatigue",
+      "loss-of-appetite"
+    ],
+    "tests": [
+      "mumps-serology"
     ]
   },
   {
@@ -961,6 +1485,62 @@
     ]
   },
   {
+    "id": "syphilis",
+    "name": "Syphilis",
+    "aliases": [
+      "Lues"
+    ],
+    "summary": "Symptoms of this bacterial infection vary by stage. A rash may appear in the secondary stage. Screening results require follow-up testing and clinical interpretation.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Syphilis",
+        "url": "https://medlineplus.gov/syphilis.html"
+      },
+      {
+        "title": "MedlinePlus • Syphilis Tests",
+        "url": "https://medlineplus.gov/lab-tests/syphilis-tests/"
+      }
+    ],
+    "category": "Infection",
+    "doid": "DOID:4166",
+    "symptoms": [
+      "rash",
+      "headache",
+      "muscle-pain",
+      "sore-throat",
+      "fatigue",
+      "weight-loss"
+    ],
+    "tests": [
+      "syphilis-screen"
+    ]
+  },
+  {
+    "id": "galactosemia",
+    "name": "Galactosemia",
+    "aliases": [
+      "Galactosaemia"
+    ],
+    "summary": "An inherited problem processing galactose. Newborn blood screening can detect affected babies before symptoms develop. Abnormal screens need prompt evaluation.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Galactosemia Tests",
+        "url": "https://medlineplus.gov/lab-tests/galactosemia-tests/"
+      }
+    ],
+    "category": "Metabolic",
+    "doid": "DOID:9870",
+    "symptoms": [
+      "vomiting",
+      "jaundice"
+    ],
+    "tests": [
+      "galactose-screen"
+    ]
+  },
+  {
     "id": "hemochromatosis",
     "name": "Hemochromatosis",
     "aliases": [
@@ -984,6 +1564,69 @@
     "tests": [
       "ferritin",
       "iron-panel"
+    ]
+  },
+  {
+    "id": "hypercalcemia",
+    "name": "Hypercalcemia",
+    "aliases": [
+      "Hypercalcaemia"
+    ],
+    "summary": "A high calcium concentration in blood. Total and ionized calcium are distinct measurements, and further evaluation may be needed to identify the cause.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Calcium Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/calcium-blood-test/"
+      }
+    ],
+    "category": "Metabolic",
+    "doid": "DOID:12678",
+    "symptoms": [
+      "constipation",
+      "nausea",
+      "vomiting",
+      "abdominal-pain",
+      "loss-of-appetite",
+      "thirst",
+      "frequent-urination"
+    ],
+    "tests": [
+      "calcium-test"
+    ]
+  },
+  {
+    "id": "vitamin-b12-deficiency",
+    "name": "Vitamin B12 deficiency",
+    "aliases": [
+      "Cobalamin deficiency"
+    ],
+    "summary": "Low vitamin B12 can affect blood cells and nerves. Methylmalonic acid may help clarify an uncertain B12 result.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Methylmalonic Acid (MMA) Test",
+        "url": "https://medlineplus.gov/lab-tests/methylmalonic-acid-mma-test/"
+      },
+      {
+        "title": "MedlinePlus • Vitamin B Test",
+        "url": "https://medlineplus.gov/lab-tests/vitamin-b-test/"
+      }
+    ],
+    "category": "Metabolic",
+    "doid": "DOID:0050731",
+    "symptoms": [
+      "fatigue",
+      "dizziness",
+      "breathlessness",
+      "loss-of-appetite",
+      "tingling",
+      "confusion",
+      "pallor"
+    ],
+    "tests": [
+      "b12-test",
+      "mma"
     ]
   },
   {
@@ -1091,6 +1734,149 @@
     ],
     "tests": [
       "ck"
+    ]
+  },
+  {
+    "id": "myasthenia-gravis",
+    "name": "Myasthenia gravis",
+    "aliases": [
+      "MG"
+    ],
+    "summary": "Disrupted communication between nerves and muscles causes weakness. A blood test can detect acetylcholine receptor antibodies in some people with this condition.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Myasthenia Gravis Tests",
+        "url": "https://medlineplus.gov/lab-tests/myasthenia-gravis-tests/"
+      }
+    ],
+    "category": "Neuromuscular",
+    "doid": "DOID:437",
+    "symptoms": [
+      "drooping-eyelid",
+      "vision",
+      "muscle-weakness",
+      "swallowing",
+      "fatigue",
+      "breathlessness"
+    ],
+    "tests": [
+      "achr"
+    ]
+  },
+  {
+    "id": "medullary-thyroid-carcinoma",
+    "name": "Medullary thyroid carcinoma",
+    "aliases": [
+      "Medullary thyroid cancer",
+      "MTC"
+    ],
+    "summary": "A thyroid cancer involving calcitonin-producing cells. Calcitonin can help with evaluation and follow-up.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Calcitonin Test",
+        "url": "https://medlineplus.gov/lab-tests/calcitonin-test/"
+      }
+    ],
+    "category": "Cancer",
+    "doid": "DOID:3973",
+    "symptoms": [
+      "swallowing",
+      "breathlessness",
+      "hoarseness"
+    ],
+    "tests": [
+      "calcitonin-test"
+    ]
+  },
+  {
+    "id": "ovarian-cancer",
+    "name": "Ovarian cancer",
+    "aliases": [
+      "Ovarian malignancy"
+    ],
+    "summary": "A cancer affecting the ovary. CA-125 may help monitor treatment or recurrence. It cannot diagnose ovarian cancer by itself.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Ovarian cancer",
+        "url": "https://medlineplus.gov/ovariancancer.html"
+      },
+      {
+        "title": "MedlinePlus • CA-125 Blood Test (Ovarian Cancer)",
+        "url": "https://medlineplus.gov/lab-tests/ca-125-blood-test-ovarian-cancer/"
+      }
+    ],
+    "category": "Cancer",
+    "doid": "DOID:2394",
+    "symptoms": [
+      "abdominal-pain",
+      "bloating",
+      "constipation"
+    ],
+    "tests": [
+      "ca125"
+    ]
+  },
+  {
+    "id": "pancreatic-cancer",
+    "name": "Pancreatic cancer",
+    "aliases": [
+      "Pancreatic malignancy"
+    ],
+    "summary": "Early pancreatic cancer may have few symptoms. CA 19-9 can help monitor some cases after diagnosis. Other conditions can also raise it.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Pancreatic cancer",
+        "url": "https://medlineplus.gov/pancreaticcancer.html"
+      },
+      {
+        "title": "MedlinePlus • CA 19-9 Blood Test (Pancreatic Cancer)",
+        "url": "https://medlineplus.gov/lab-tests/ca-19-9-blood-test-pancreatic-cancer/"
+      }
+    ],
+    "category": "Cancer",
+    "doid": "DOID:1793",
+    "symptoms": [
+      "jaundice",
+      "abdominal-pain",
+      "back-pain",
+      "weight-loss",
+      "fatigue"
+    ],
+    "tests": [
+      "ca19-9"
+    ]
+  },
+  {
+    "id": "prostate-cancer",
+    "name": "Prostate cancer",
+    "aliases": [
+      "Prostatic malignancy"
+    ],
+    "summary": "Prostate cancer may cause no early symptoms. PSA can inform screening discussions and follow-up. Benign conditions can also raise PSA.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Prostate cancer",
+        "url": "https://medlineplus.gov/prostatecancer.html"
+      },
+      {
+        "title": "MedlinePlus • Prostate-Specific Antigen (PSA) Test",
+        "url": "https://medlineplus.gov/lab-tests/prostate-specific-antigen-psa-test/"
+      }
+    ],
+    "category": "Cancer",
+    "doid": "DOID:10283",
+    "symptoms": [
+      "frequent-urination",
+      "painful-urination",
+      "back-pain"
+    ],
+    "tests": [
+      "psa"
     ]
   },
   {

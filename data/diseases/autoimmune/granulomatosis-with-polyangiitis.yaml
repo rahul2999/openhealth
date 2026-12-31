@@ -1,0 +1,17 @@
+id: granulomatosis-with-polyangiitis
+name: Granulomatosis with polyangiitis
+aliases:
+  - GPA
+summary: A form of blood vessel inflammation that can affect airways, lungs and kidneys. ANCA
+  results contribute to a broader assessment.
+sources:
+  - med-topic-gpa
+  - med-antineutrophil-cytoplasmic-antibodies-anca-test
+review_status: draft
+category: Autoimmune
+doid: DOID:12132
+symptoms:
+  - fever
+  - weight-loss
+tests:
+  - anca

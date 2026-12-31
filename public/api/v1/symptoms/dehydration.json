@@ -1,0 +1,20 @@
+{
+  "id": "dehydration",
+  "name": "Dehydration",
+  "aliases": [
+    "Fluid depletion"
+  ],
+  "summary": "A shortage of fluid in the body.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Ketones in Blood",
+      "url": "https://medlineplus.gov/lab-tests/ketones-in-blood/"
+    }
+  ],
+  "diseases": [
+    "congenital-adrenal-hyperplasia",
+    "diabetes-insipidus",
+    "diabetic-ketoacidosis"
+  ]
+}

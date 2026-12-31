@@ -1,0 +1,21 @@
+{
+  "id": "ketone-test",
+  "name": "Blood ketone test",
+  "aliases": [
+    "Blood ketones"
+  ],
+  "summary": "Measures ketones made as the body breaks down fat for energy.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Ketones in Blood",
+      "url": "https://medlineplus.gov/lab-tests/ketones-in-blood/"
+    }
+  ],
+  "diseases": [
+    "diabetic-ketoacidosis"
+  ],
+  "biomarkers": [
+    "ketone-test-marker"
+  ]
+}

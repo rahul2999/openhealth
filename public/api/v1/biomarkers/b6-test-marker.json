@@ -1,0 +1,18 @@
+{
+  "id": "b6-test-marker",
+  "name": "Vitamin B6",
+  "aliases": [
+    "Pyridoxine"
+  ],
+  "summary": "A vitamin involved in metabolism and nervous system function.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Vitamin B Test",
+      "url": "https://medlineplus.gov/lab-tests/vitamin-b-test/"
+    }
+  ],
+  "tests": [
+    "b6-test"
+  ]
+}

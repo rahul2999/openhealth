@@ -1,0 +1,10 @@
+id: folate-test-marker
+name: Folate
+aliases:
+  - Vitamin B9
+summary: A B vitamin used in the production of new cells.
+sources:
+  - med-vitamin-b-test
+review_status: draft
+tests:
+  - folate-test

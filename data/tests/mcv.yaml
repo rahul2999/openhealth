@@ -1,0 +1,8 @@
+id: mcv
+name: Mean corpuscular volume test
+aliases:
+  - MCV test
+summary: Reports average red blood cell volume.
+sources:
+  - med-mcv-mean-corpuscular-volume
+review_status: draft

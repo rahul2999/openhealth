@@ -1,0 +1,20 @@
+id: myasthenia-gravis
+name: Myasthenia gravis
+aliases:
+  - MG
+summary: Disrupted communication between nerves and muscles causes weakness. A blood test can detect
+  acetylcholine receptor antibodies in some people with this condition.
+sources:
+  - med-myasthenia-gravis-tests
+review_status: draft
+category: Neuromuscular
+doid: DOID:437
+symptoms:
+  - drooping-eyelid
+  - vision
+  - muscle-weakness
+  - swallowing
+  - fatigue
+  - breathlessness
+tests:
+  - achr

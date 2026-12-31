@@ -1,0 +1,8 @@
+id: calcium-test
+name: Calcium blood test
+aliases:
+  - Serum calcium
+summary: Measures calcium in blood. Total and ionized calcium are distinct measurements.
+sources:
+  - med-calcium-blood-test
+review_status: draft

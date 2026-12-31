@@ -1,0 +1,8 @@
+id: loss-of-appetite
+name: Loss of appetite
+aliases:
+  - Poor appetite
+summary: Reduced desire to eat.
+sources:
+  - med-methylmalonic-acid-mma-test
+review_status: draft

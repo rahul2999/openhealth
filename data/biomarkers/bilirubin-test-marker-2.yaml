@@ -1,0 +1,10 @@
+id: bilirubin-test-marker-2
+name: Direct bilirubin
+aliases:
+  - Conjugated bilirubin
+summary: The fraction reported as direct bilirubin by the laboratory.
+sources:
+  - med-bilirubin-blood-test
+review_status: draft
+tests:
+  - bilirubin-test

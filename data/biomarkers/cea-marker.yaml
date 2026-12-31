@@ -1,0 +1,10 @@
+id: cea-marker
+name: Carcinoembryonic antigen
+aliases:
+  - CEA
+summary: A protein sometimes followed over time during cancer treatment.
+sources:
+  - med-cea-test
+review_status: draft
+tests:
+  - cea

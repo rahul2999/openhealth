@@ -14,6 +14,9 @@
   ],
   "diseases": [],
   "biomarkers": [
+    "iga",
+    "igg",
+    "igm",
     "immunoglobulins-marker"
   ]
 }

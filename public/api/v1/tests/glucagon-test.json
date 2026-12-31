@@ -1,0 +1,19 @@
+{
+  "id": "glucagon-test",
+  "name": "Glucagon blood test",
+  "aliases": [
+    "Plasma glucagon"
+  ],
+  "summary": "Measures a pancreatic hormone involved in raising blood glucose.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Glucagon Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/glucagon-blood-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "glucagon-test-marker"
+  ]
+}

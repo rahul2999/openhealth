@@ -1,0 +1,18 @@
+{
+  "id": "anca-marker",
+  "name": "Antineutrophil cytoplasmic antibodies",
+  "aliases": [
+    "ANCA antibodies"
+  ],
+  "summary": "Antibodies against components of neutrophils, a type of white blood cell.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Antineutrophil Cytoplasmic Antibodies (ANCA) Test",
+      "url": "https://medlineplus.gov/lab-tests/antineutrophil-cytoplasmic-antibodies-anca-test/"
+    }
+  ],
+  "tests": [
+    "anca"
+  ]
+}

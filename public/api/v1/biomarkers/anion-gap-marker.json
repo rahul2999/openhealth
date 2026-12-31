@@ -1,0 +1,18 @@
+{
+  "id": "anion-gap-marker",
+  "name": "Anion gap",
+  "aliases": [
+    "Calculated anion gap"
+  ],
+  "summary": "A calculated difference between selected positively and negatively charged electrolytes.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Anion Gap Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/anion-gap-blood-test/"
+    }
+  ],
+  "tests": [
+    "anion-gap"
+  ]
+}

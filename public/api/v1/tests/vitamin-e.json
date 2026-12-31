@@ -1,0 +1,19 @@
+{
+  "id": "vitamin-e",
+  "name": "Vitamin E blood test",
+  "aliases": [
+    "Tocopherol test"
+  ],
+  "summary": "Measures circulating vitamin E.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Vitamin E (Tocopherol) Test",
+      "url": "https://medlineplus.gov/lab-tests/vitamin-e-tocopherol-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "vitamin-e-marker"
+  ]
+}

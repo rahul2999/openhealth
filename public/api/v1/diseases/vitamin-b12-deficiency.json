@@ -1,0 +1,34 @@
+{
+  "id": "vitamin-b12-deficiency",
+  "name": "Vitamin B12 deficiency",
+  "aliases": [
+    "Cobalamin deficiency"
+  ],
+  "summary": "Low vitamin B12 can affect blood cells and nerves. Methylmalonic acid may help clarify an uncertain B12 result.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Methylmalonic Acid (MMA) Test",
+      "url": "https://medlineplus.gov/lab-tests/methylmalonic-acid-mma-test/"
+    },
+    {
+      "title": "MedlinePlus • Vitamin B Test",
+      "url": "https://medlineplus.gov/lab-tests/vitamin-b-test/"
+    }
+  ],
+  "category": "Metabolic",
+  "doid": "DOID:0050731",
+  "symptoms": [
+    "fatigue",
+    "dizziness",
+    "breathlessness",
+    "loss-of-appetite",
+    "tingling",
+    "confusion",
+    "pallor"
+  ],
+  "tests": [
+    "b12-test",
+    "mma"
+  ]
+}

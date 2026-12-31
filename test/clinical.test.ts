@@ -1,3 +1,5 @@
+import { definitionPhrases } from '../scripts/additional.ts'
+import { parse } from 'yaml'
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync, readdirSync } from 'node:fs'
@@ -65,6 +67,13 @@ test('every imported feature has traceable evidence from the pinned source row',
   const lines = readFileSync('.clinical-cache/phenotype.hpoa', 'utf8').split(
     /\r?\n/,
   )
+  const terms = new Map(read<Ontology>('ontology').terms.map((t) => [t.id, t]))
+  const mappings = parse(
+    readFileSync('data/clinical/definition-features.yaml', 'utf8'),
+  )
+  const extra = new Set(
+    readFileSync('data/clinical/dismech.tsv', 'utf8').trim().split('\n'),
+  )
   const seen = new Set<string>()
   let total = 0
   const dir = 'clinical/evidence/'
@@ -74,13 +83,35 @@ test('every imported feature has traceable evidence from the pinned source row',
     for (const [id, features] of Object.entries(shard.records)) {
       assert.equal(evidencePath(id), key)
       const record = index.records[id]
-      assert.ok(!!record.mondo !== !!record.crossReference)
+      assert.ok(!(record.mondo && record.crossReference))
       assert.deepEqual(Object.keys(features).sort(), record.findings)
       seen.add(id)
       for (const [hp, studies] of Object.entries(features)) {
         total++
         assert.ok(index.labels[hp] && studies.length)
         for (const s of studies) {
+          if (s.evidence === 'DO') {
+            assert.equal(s.disease, id)
+            assert.equal(s.reference, id)
+            assert.equal(
+              s.phrase,
+              definitionPhrases(terms.get(id)!.definition ?? '')[s.line - 1],
+            )
+            assert.equal(mappings[s.phrase!], hp)
+            assert.ok(citation(id))
+            continue
+          }
+          if (s.evidence === 'DISMECH') {
+            assert.equal(record.mondo, s.disease)
+            assert.ok(
+              extra.has(
+                [id, hp, s.disease, s.file, s.line, s.reference].join('\t'),
+              ),
+            )
+            assert.match(s.reference, /^PMID:[1-9]\d*$/)
+            continue
+          }
+          assert.ok(record.mondo || record.crossReference)
           if (record.crossReference)
             assert.equal(s.disease, record.crossReference)
           const [
@@ -136,7 +167,7 @@ test('every imported feature has traceable evidence from the pinned source row',
     assert.equal(seen.has(id), !!r.findings.length)
   assert.equal(total, index.counts.associations)
   assert.ok(total > 120000)
-  assert.equal(seen.size, index.counts.withHpo)
+  assert.equal(seen.size, index.counts.withReportedFeatures)
 })
 
 test('ignore ambiguous, obsolete and non-exact disease mappings', () => {
@@ -240,4 +271,60 @@ test('supplemental links require an explicit unique identifier and an exact dise
   const links = crosswalk('', valid, extra)
   const line = 'OMIM:1\tOther\t\tHP:1\tPMID:123\tPCS\t\t\t\t\tP'
   assert.throws(() => annotations(line, links, new Map([['HP:1', 'Example']])))
+})
+
+test('supplemental statements stop at clauses and skip negative wording', () => {
+  assert.deepEqual(definitionPhrases('Fever without a predicate.'), [])
+  assert.deepEqual(
+    definitionPhrases(
+      'A disorder that has_symptom fever and headache located_in lung. Other features.',
+    ),
+    ['fever', 'headache'],
+  )
+  assert.deepEqual(
+    definitionPhrases('A disorder that has_symptom no fever or chills.'),
+    [],
+  )
+})
+
+test('supplemental findings retain their own evidence and never create direct tests', () => {
+  const r = index.records['DOID:0050025']
+  assert.ok(r.measurements.includes('cbc'))
+  assert.deepEqual(r.tests, [])
+  assert.ok(
+    read<StudyFile>(evidencePath('DOID:0050025')).records['DOID:0050025'][
+      'HP:0001873'
+    ].some((s) => s.reference === 'PMID:39102427' && s.evidence === 'DISMECH'),
+  )
+  assert.ok(
+    matchAll(index.records['DOID:4885'], ['headache', 'fatigue'], index),
+  )
+  assert.ok(index.counts.withReportedFeatures > index.counts.withHpo)
+  assert.ok(index.counts.withoutFindings < 7271)
+})
+
+test('the lab catalog keeps sourced standalone assays and direct profile links separate', () => {
+  const tests = read<LibraryData['tests']>('tests')
+  const markers = read<LibraryData['biomarkers']>('biomarkers')
+  for (const test of tests)
+    assert.ok(
+      test.biomarkers.length &&
+        test.sources.length &&
+        test.review_status === 'draft',
+    )
+  for (const m of markers)
+    assert.ok(m.sources.length && m.tests.length && m.review_status === 'draft')
+  const cml = read<LibraryData['diseases'][number]>(
+    'diseases/chronic-myeloid-leukemia',
+  )
+  assert.ok(
+    cml.symptoms.includes('night-sweats') && cml.tests.includes('bcr-abl'),
+  )
+  assert.ok(cml.sources.some((s) => s.url.endsWith('/bcr-abl1-genetic-test/')))
+  assert.ok(
+    read<LibraryData['tests'][number]>(
+      'tests/plasma-amino-acids',
+    ).biomarkers.includes('leucine'),
+  )
+  assert.equal(index.assays['HP:0010911'], 'plasma-amino-acids')
 })

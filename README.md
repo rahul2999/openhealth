@@ -2,7 +2,7 @@
 
 [Health library](https://rahul2999.github.io/openhealth/) · [Symptom explorer](https://rahul2999.github.io/openhealth/#explorer) · [Disease directory](https://rahul2999.github.io/openhealth/#directory) · [Graph](https://rahul2999.github.io/openhealth/#graph) · [Developers](https://rahul2999.github.io/openhealth/#developers) · [JSON manifest](https://rahul2999.github.io/openhealth/api/v1/index.json)
 
-A static web app for exploring relationships between conditions, symptoms and blood tests. YAML profiles and pinned Disease Ontology, HPO and Mondo releases power the website and a versioned JSON API. No database, server-side application, accounts or AI credentials are required.
+A static web app for exploring relationships between conditions, symptoms and blood tests. YAML profiles and pinned Disease Ontology, HPO, Mondo and DisMech releases power the website and a versioned JSON API. No database, server-side application, accounts or AI credentials are required.
 
 **Educational drafts only.** These entries have not been clinically reviewed. The library is intentionally incomplete. Associations do not indicate likelihood, establish or exclude a diagnosis, or recommend tests. Consult a qualified professional for personal medical questions.
 
@@ -12,12 +12,12 @@ A static web app for exploring relationships between conditions, symptoms and bl
 | --- | --- |
 | [Library conditions](https://rahul2999.github.io/openhealth/api/v1/conditions.json) | 12,481 searchable entries. All non-root terms plus two standalone profiles. Each linked profile appears once. |
 | [Disease directory](data/ontology/) | 12,479 terms including subtypes and broader categories. All link to their Disease Ontology record. 10,209 have a definition and citations. |
-| [Condition profiles](data/diseases/) | 42 separately authored drafts used for symptom matching. 40 have explicit directory links. |
-| [Symptoms](data/symptoms/) | 54 entries with names and aliases |
-| [Blood tests](data/tests/) | 57 tests and panels |
-| [Biomarkers](data/biomarkers/) | 72 measurements, estimates and findings |
+| [Condition profiles](data/diseases/) | 68 separately authored drafts used for symptom matching. 66 have explicit directory links. |
+| [Symptoms](data/symptoms/) | 67 entries with names and aliases |
+| [Blood tests](data/tests/) | 143 tests and panels |
+| [Biomarkers](data/biomarkers/) | 185 measurements, estimates and findings |
 
-The [clinical evidence index](docs/EVIDENCE.md) covers all 12,479 terms. **5,208** have sourced symptoms or clinical findings. **797** have both a plain-language symptom or sign and a lab connection. Only **34** have disease-specific test links. A further **1,454** have measurement links alone. Missing links remain explicit.
+The [clinical evidence index](docs/EVIDENCE.md) covers all 12,479 terms. **5,839** have sourced symptoms or clinical findings. **1,149** have both a plain-language symptom or sign and a lab connection. **60** have disease-specific test links. A further **1,663** have measurement links alone. Missing links remain explicit. Supplemental sources include AI-curated [DisMech](https://github.com/monarch-initiative/dismech/releases/tag/v0.1.51) records. Check the cited paper before relying on an association.
 
 This service uses the [Human Phenotype Ontology](https://hpo.jax.org/) (2026-12-09), including Orphanet data, and mappings from [Mondo](https://mondo.monarchinitiative.org/) (2026-12-01). See [sources and attribution](docs/EVIDENCE.md).
 

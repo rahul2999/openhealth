@@ -1,0 +1,29 @@
+{
+  "id": "hypercalcemia",
+  "name": "Hypercalcemia",
+  "aliases": [
+    "Hypercalcaemia"
+  ],
+  "summary": "A high calcium concentration in blood. Total and ionized calcium are distinct measurements, and further evaluation may be needed to identify the cause.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Calcium Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/calcium-blood-test/"
+    }
+  ],
+  "category": "Metabolic",
+  "doid": "DOID:12678",
+  "symptoms": [
+    "constipation",
+    "nausea",
+    "vomiting",
+    "abdominal-pain",
+    "loss-of-appetite",
+    "thirst",
+    "frequent-urination"
+  ],
+  "tests": [
+    "calcium-test"
+  ]
+}

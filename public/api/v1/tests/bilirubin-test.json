@@ -1,0 +1,21 @@
+{
+  "id": "bilirubin-test",
+  "name": "Bilirubin blood test",
+  "aliases": [
+    "Serum bilirubin"
+  ],
+  "summary": "Reports bilirubin in blood. Some assays distinguish direct and indirect fractions.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Bilirubin Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/bilirubin-blood-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "bilirubin-test-marker-2",
+    "bilirubin-test-marker-3",
+    "bilirubin"
+  ]
+}

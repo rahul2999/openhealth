@@ -1,0 +1,18 @@
+{
+  "id": "free-light-chains-marker-2",
+  "name": "Free lambda light chains",
+  "aliases": [
+    "Serum free lambda"
+  ],
+  "summary": "Unbound lambda light chains in blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Free Light Chains",
+      "url": "https://medlineplus.gov/lab-tests/free-light-chains/"
+    }
+  ],
+  "tests": [
+    "free-light-chains"
+  ]
+}

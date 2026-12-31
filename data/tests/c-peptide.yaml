@@ -1,0 +1,8 @@
+id: c-peptide
+name: C-peptide blood test
+aliases:
+  - Connecting peptide
+summary: Measures a peptide released when the body produces insulin.
+sources:
+  - med-c-peptide-test
+review_status: draft

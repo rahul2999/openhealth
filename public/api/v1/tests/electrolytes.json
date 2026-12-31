@@ -1,0 +1,22 @@
+{
+  "id": "electrolytes",
+  "name": "Electrolyte panel",
+  "aliases": [
+    "Serum electrolytes"
+  ],
+  "summary": "Measures sodium, potassium, chloride and bicarbonate together.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Electrolyte Panel",
+      "url": "https://medlineplus.gov/lab-tests/electrolyte-panel/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "bicarbonate",
+    "chloride",
+    "potassium",
+    "sodium"
+  ]
+}

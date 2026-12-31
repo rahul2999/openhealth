@@ -1,0 +1,32 @@
+{
+  "id": "primary-aldosteronism",
+  "name": "Primary aldosteronism",
+  "aliases": [
+    "Primary hyperaldosteronism",
+    "Conn syndrome"
+  ],
+  "summary": "Excess aldosterone can cause high blood pressure. The listed symptoms can occur when potassium falls. Renin and aldosterone are often interpreted together.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Renin Test",
+      "url": "https://medlineplus.gov/lab-tests/renin-test/"
+    },
+    {
+      "title": "MedlinePlus • Blood aldosterone",
+      "url": "https://medlineplus.gov/lab-tests/aldosterone-test/"
+    }
+  ],
+  "category": "Endocrine",
+  "doid": "DOID:446",
+  "symptoms": [
+    "muscle-cramps",
+    "muscle-weakness",
+    "thirst",
+    "headache"
+  ],
+  "tests": [
+    "renin",
+    "aldosterone-test"
+  ]
+}

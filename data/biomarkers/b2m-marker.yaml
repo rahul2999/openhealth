@@ -1,0 +1,10 @@
+id: b2m-marker
+name: Beta-2 microglobulin
+aliases:
+  - B2M
+summary: A protein that can rise in some cancers and in impaired kidney function.
+sources:
+  - med-beta-2-microglobulin-b2m-tumor-marker-test
+review_status: draft
+tests:
+  - b2m

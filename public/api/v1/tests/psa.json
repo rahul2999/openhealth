@@ -1,0 +1,21 @@
+{
+  "id": "psa",
+  "name": "Prostate-specific antigen test",
+  "aliases": [
+    "PSA blood test"
+  ],
+  "summary": "Measures a prostate protein that may rise with cancer or benign prostate conditions.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Prostate-Specific Antigen (PSA) Test",
+      "url": "https://medlineplus.gov/lab-tests/prostate-specific-antigen-psa-test/"
+    }
+  ],
+  "diseases": [
+    "prostate-cancer"
+  ],
+  "biomarkers": [
+    "psa-marker"
+  ]
+}

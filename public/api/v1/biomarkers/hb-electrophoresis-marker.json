@@ -1,0 +1,18 @@
+{
+  "id": "hb-electrophoresis-marker",
+  "name": "Hemoglobin fractions",
+  "aliases": [
+    "Hemoglobin variant pattern"
+  ],
+  "summary": "The different forms of hemoglobin present in a blood sample and their relative amounts.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hemoglobin Electrophoresis",
+      "url": "https://medlineplus.gov/lab-tests/hemoglobin-electrophoresis/"
+    }
+  ],
+  "tests": [
+    "hb-electrophoresis"
+  ]
+}

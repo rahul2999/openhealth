@@ -1,0 +1,8 @@
+id: glucagon-test
+name: Glucagon blood test
+aliases:
+  - Plasma glucagon
+summary: Measures a pancreatic hormone involved in raising blood glucose.
+sources:
+  - med-glucagon-blood-test
+review_status: draft

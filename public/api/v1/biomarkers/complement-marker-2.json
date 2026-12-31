@@ -1,0 +1,18 @@
+{
+  "id": "complement-marker-2",
+  "name": "Complement C4",
+  "aliases": [
+    "C4 level"
+  ],
+  "summary": "A protein in the complement system measured in blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Complement Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/complement-blood-test/"
+    }
+  ],
+  "tests": [
+    "complement"
+  ]
+}

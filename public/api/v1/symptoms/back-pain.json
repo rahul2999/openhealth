@@ -1,0 +1,19 @@
+{
+  "id": "back-pain",
+  "name": "Back pain",
+  "aliases": [
+    "Backache"
+  ],
+  "summary": "Pain in the upper, middle or lower back.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Pancreatic cancer",
+      "url": "https://medlineplus.gov/pancreaticcancer.html"
+    }
+  ],
+  "diseases": [
+    "pancreatic-cancer",
+    "prostate-cancer"
+  ]
+}

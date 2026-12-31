@@ -1,0 +1,18 @@
+{
+  "id": "b12-test-marker",
+  "name": "Vitamin B12",
+  "aliases": [
+    "Cobalamin"
+  ],
+  "summary": "A vitamin important for red blood cell formation and nerve function.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Vitamin B Test",
+      "url": "https://medlineplus.gov/lab-tests/vitamin-b-test/"
+    }
+  ],
+  "tests": [
+    "b12-test"
+  ]
+}

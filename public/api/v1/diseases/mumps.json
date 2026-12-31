@@ -1,0 +1,31 @@
+{
+  "id": "mumps",
+  "name": "Mumps",
+  "aliases": [
+    "Epidemic parotitis"
+  ],
+  "summary": "A viral illness that can cause painful salivary gland swelling. Antibody results depend on timing and vaccination history.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Mumps",
+      "url": "https://medlineplus.gov/mumps.html"
+    },
+    {
+      "title": "MedlinePlus • Measles and Mumps Tests",
+      "url": "https://medlineplus.gov/lab-tests/measles-and-mumps-tests/"
+    }
+  ],
+  "category": "Infection",
+  "doid": "DOID:10264",
+  "symptoms": [
+    "fever",
+    "headache",
+    "muscle-pain",
+    "fatigue",
+    "loss-of-appetite"
+  ],
+  "tests": [
+    "mumps-serology"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "medullary-thyroid-carcinoma",
+  "name": "Medullary thyroid carcinoma",
+  "aliases": [
+    "Medullary thyroid cancer",
+    "MTC"
+  ],
+  "summary": "A thyroid cancer involving calcitonin-producing cells. Calcitonin can help with evaluation and follow-up.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Calcitonin Test",
+      "url": "https://medlineplus.gov/lab-tests/calcitonin-test/"
+    }
+  ],
+  "category": "Cancer",
+  "doid": "DOID:3973",
+  "symptoms": [
+    "swallowing",
+    "breathlessness",
+    "hoarseness"
+  ],
+  "tests": [
+    "calcitonin-test"
+  ]
+}

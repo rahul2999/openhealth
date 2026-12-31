@@ -1,0 +1,19 @@
+{
+  "id": "potassium-test",
+  "name": "Potassium blood test",
+  "aliases": [
+    "Serum potassium"
+  ],
+  "summary": "Measures potassium in a blood sample.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Potassium Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/potassium-blood-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "potassium"
+  ]
+}

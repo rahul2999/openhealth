@@ -1,0 +1,18 @@
+{
+  "id": "achr-marker",
+  "name": "Acetylcholine receptor antibodies",
+  "aliases": [
+    "Anti-AChR"
+  ],
+  "summary": "Antibodies that target acetylcholine receptors at the junction between nerve and muscle.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Myasthenia Gravis Tests",
+      "url": "https://medlineplus.gov/lab-tests/myasthenia-gravis-tests/"
+    }
+  ],
+  "tests": [
+    "achr"
+  ]
+}

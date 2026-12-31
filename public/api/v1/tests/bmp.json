@@ -1,0 +1,26 @@
+{
+  "id": "bmp",
+  "name": "Basic metabolic panel",
+  "aliases": [
+    "BMP"
+  ],
+  "summary": "Combines eight measurements of glucose, electrolytes, calcium and kidney-related waste products.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Basic Metabolic Panel (BMP)",
+      "url": "https://medlineplus.gov/lab-tests/basic-metabolic-panel-bmp/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "bicarbonate",
+    "bun",
+    "calcium",
+    "chloride",
+    "creatinine",
+    "glucose",
+    "potassium",
+    "sodium"
+  ]
+}

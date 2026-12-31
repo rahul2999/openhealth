@@ -1,0 +1,18 @@
+{
+  "id": "antithrombin-test-marker",
+  "name": "Antithrombin activity",
+  "aliases": [
+    "AT III activity"
+  ],
+  "summary": "The ability of antithrombin in a blood sample to inhibit clotting enzymes.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Antithrombin III blood test",
+      "url": "https://medlineplus.gov/ency/article/003661.htm"
+    }
+  ],
+  "tests": [
+    "antithrombin-test"
+  ]
+}

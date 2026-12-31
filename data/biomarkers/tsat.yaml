@@ -1,0 +1,10 @@
+id: tsat
+name: Transferrin saturation
+aliases:
+  - TSAT
+summary: The percentage of available iron-binding capacity occupied by iron.
+sources:
+  - iron
+review_status: draft
+tests:
+  - iron-panel

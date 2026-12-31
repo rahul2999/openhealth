@@ -20,12 +20,16 @@
     ],
     "diseases": [
       "iron-deficiency-anemia",
+      "anemia",
+      "chronic-myeloid-leukemia",
       "mononucleosis"
     ],
     "biomarkers": [
       "erythrocytes",
+      "hematocrit-test-marker",
       "hemoglobin",
       "leukocytes",
+      "mcv-marker",
       "platelets"
     ]
   },
@@ -148,6 +152,7 @@
     ],
     "diseases": [
       "type-2-diabetes",
+      "hypoglycemia",
       "type-1-diabetes"
     ],
     "biomarkers": [
@@ -173,6 +178,48 @@
     ],
     "biomarkers": [
       "aat-marker"
+    ]
+  },
+  {
+    "id": "abg",
+    "name": "Arterial blood gases",
+    "aliases": [
+      "ABG"
+    ],
+    "summary": "Measures oxygen, carbon dioxide and acidity in an arterial blood sample.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Arterial Blood Gas (ABG) Test",
+        "url": "https://medlineplus.gov/lab-tests/arterial-blood-gas-abg-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "abg-marker-2",
+      "abg-marker-3",
+      "abg-marker"
+    ]
+  },
+  {
+    "id": "achr",
+    "name": "Acetylcholine receptor antibody test",
+    "aliases": [
+      "AChR antibodies"
+    ],
+    "summary": "Checks for antibodies against acetylcholine receptors in the evaluation of myasthenia gravis.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Myasthenia Gravis Tests",
+        "url": "https://medlineplus.gov/lab-tests/myasthenia-gravis-tests/"
+      }
+    ],
+    "diseases": [
+      "myasthenia-gravis"
+    ],
+    "biomarkers": [
+      "achr-marker"
     ]
   },
   {
@@ -214,6 +261,44 @@
     ]
   },
   {
+    "id": "ag-ratio",
+    "name": "Albumin to globulin ratio",
+    "aliases": [
+      "A/G ratio"
+    ],
+    "summary": "Compares albumin and globulin concentrations in blood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Total Protein and Albumin/Globulin (A/G) Ratio",
+        "url": "https://medlineplus.gov/lab-tests/total-protein-and-albumin-globulin-a-g-ratio/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "ag-ratio-marker"
+    ]
+  },
+  {
+    "id": "albumin-test",
+    "name": "Albumin blood test",
+    "aliases": [
+      "Serum albumin"
+    ],
+    "summary": "Measures the concentration of albumin in blood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Albumin Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/albumin-blood-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "albumin"
+    ]
+  },
+  {
     "id": "aldosterone-test",
     "name": "Blood aldosterone",
     "aliases": [
@@ -227,9 +312,68 @@
         "url": "https://medlineplus.gov/lab-tests/aldosterone-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "primary-aldosteronism"
+    ],
     "biomarkers": [
       "aldosterone-test-marker"
+    ]
+  },
+  {
+    "id": "alp-test",
+    "name": "Alkaline phosphatase test",
+    "aliases": [
+      "ALP blood test"
+    ],
+    "summary": "Measures the activity of an enzyme found in bone, liver and other tissues.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Alkaline Phosphatase",
+        "url": "https://medlineplus.gov/lab-tests/alkaline-phosphatase/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "alp"
+    ]
+  },
+  {
+    "id": "alt-test",
+    "name": "Alanine aminotransferase test",
+    "aliases": [
+      "ALT blood test"
+    ],
+    "summary": "Measures the activity of a liver-associated enzyme in blood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • ALT Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/alt-blood-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "alt"
+    ]
+  },
+  {
+    "id": "amh",
+    "name": "Anti-Müllerian hormone test",
+    "aliases": [
+      "AMH"
+    ],
+    "summary": "Measures a hormone used in assessments of ovarian reserve and some developmental conditions.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Anti-Müllerian Hormone Test",
+        "url": "https://medlineplus.gov/lab-tests/anti-mullerian-hormone-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "amh-marker"
     ]
   },
   {
@@ -294,6 +438,46 @@
     ]
   },
   {
+    "id": "anca",
+    "name": "ANCA blood test",
+    "aliases": [
+      "Antineutrophil cytoplasmic antibody test"
+    ],
+    "summary": "Checks for autoantibodies directed against components of neutrophils.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Antineutrophil Cytoplasmic Antibodies (ANCA) Test",
+        "url": "https://medlineplus.gov/lab-tests/antineutrophil-cytoplasmic-antibodies-anca-test/"
+      }
+    ],
+    "diseases": [
+      "granulomatosis-with-polyangiitis"
+    ],
+    "biomarkers": [
+      "anca-marker"
+    ]
+  },
+  {
+    "id": "anion-gap",
+    "name": "Anion gap calculation",
+    "aliases": [
+      "Serum anion gap"
+    ],
+    "summary": "Uses measured electrolyte concentrations to calculate a difference between charged particles in blood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Anion Gap Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/anion-gap-blood-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "anion-gap-marker"
+    ]
+  },
+  {
     "id": "anti-ccp",
     "name": "CCP antibody test",
     "aliases": [
@@ -315,6 +499,333 @@
     ]
   },
   {
+    "id": "antibody-screen",
+    "name": "Red blood cell antibody screen",
+    "aliases": [
+      "RBC antibody screen"
+    ],
+    "summary": "Looks for unexpected antibodies against red cell antigens.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Red Blood Cell Antibody Screen",
+        "url": "https://medlineplus.gov/lab-tests/red-blood-cell-antibody-screen/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "antibody-screen-marker"
+    ]
+  },
+  {
+    "id": "antithrombin-test",
+    "name": "Antithrombin activity test",
+    "aliases": [
+      "AT III test"
+    ],
+    "summary": "Checks how well antithrombin inhibits clotting enzymes in blood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Antithrombin III blood test",
+        "url": "https://medlineplus.gov/ency/article/003661.htm"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "antithrombin-test-marker"
+    ]
+  },
+  {
+    "id": "ast-test",
+    "name": "Aspartate aminotransferase test",
+    "aliases": [
+      "AST blood test"
+    ],
+    "summary": "Measures the activity of an enzyme present in liver, muscle and other tissues.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • AST Test",
+        "url": "https://medlineplus.gov/lab-tests/ast-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "ast"
+    ]
+  },
+  {
+    "id": "b12-test",
+    "name": "Vitamin B12 blood test",
+    "aliases": [
+      "Serum cobalamin"
+    ],
+    "summary": "Checks circulating vitamin B12, a nutrient important for blood cells and nerves.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Vitamin B Test",
+        "url": "https://medlineplus.gov/lab-tests/vitamin-b-test/"
+      }
+    ],
+    "diseases": [
+      "vitamin-b12-deficiency"
+    ],
+    "biomarkers": [
+      "b12-test-marker"
+    ]
+  },
+  {
+    "id": "b2m",
+    "name": "Beta-2 microglobulin blood test",
+    "aliases": [
+      "B2M blood test"
+    ],
+    "summary": "Measures a protein used in assessing some blood cancers. Kidney function can influence the result.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Beta 2 Microglobulin (B2M) Tumor Marker Test",
+        "url": "https://medlineplus.gov/lab-tests/beta-2-microglobulin-b2m-tumor-marker-test/"
+      }
+    ],
+    "diseases": [
+      "multiple-myeloma"
+    ],
+    "biomarkers": [
+      "b2m-marker"
+    ]
+  },
+  {
+    "id": "b6-test",
+    "name": "Vitamin B6 blood test",
+    "aliases": [
+      "Pyridoxine test"
+    ],
+    "summary": "Assesses circulating vitamin B6 status.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Vitamin B Test",
+        "url": "https://medlineplus.gov/lab-tests/vitamin-b-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "b6-test-marker"
+    ]
+  },
+  {
+    "id": "bcr-abl",
+    "name": "BCR::ABL1 blood test",
+    "aliases": [
+      "BCR-ABL1 fusion test"
+    ],
+    "summary": "Looks for the fusion associated with certain leukemias. Some methods also track changes over time.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • BCR-ABL1 Genetic Test",
+        "url": "https://medlineplus.gov/lab-tests/bcr-abl1-genetic-test/"
+      }
+    ],
+    "diseases": [
+      "chronic-myeloid-leukemia"
+    ],
+    "biomarkers": [
+      "bcr-abl-marker"
+    ]
+  },
+  {
+    "id": "bilirubin-test",
+    "name": "Bilirubin blood test",
+    "aliases": [
+      "Serum bilirubin"
+    ],
+    "summary": "Reports bilirubin in blood. Some assays distinguish direct and indirect fractions.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Bilirubin Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/bilirubin-blood-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "bilirubin-test-marker-2",
+      "bilirubin-test-marker-3",
+      "bilirubin"
+    ]
+  },
+  {
+    "id": "blood-smear",
+    "name": "Peripheral blood smear",
+    "aliases": [
+      "Blood film"
+    ],
+    "summary": "Examines the size, shape and appearance of circulating blood cells.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Blood Smear",
+        "url": "https://medlineplus.gov/lab-tests/blood-smear/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "blood-smear-marker"
+    ]
+  },
+  {
+    "id": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [
+      "BMP"
+    ],
+    "summary": "Combines eight measurements of glucose, electrolytes, calcium and kidney-related waste products.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Basic Metabolic Panel (BMP)",
+        "url": "https://medlineplus.gov/lab-tests/basic-metabolic-panel-bmp/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "bicarbonate",
+      "bun",
+      "calcium",
+      "chloride",
+      "creatinine",
+      "glucose",
+      "potassium",
+      "sodium"
+    ]
+  },
+  {
+    "id": "bun-test",
+    "name": "Blood urea nitrogen test",
+    "aliases": [
+      "BUN test"
+    ],
+    "summary": "Measures the nitrogen in circulating urea.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • BUN (Blood Urea Nitrogen)",
+        "url": "https://medlineplus.gov/lab-tests/bun-blood-urea-nitrogen/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "bun"
+    ]
+  },
+  {
+    "id": "c-peptide",
+    "name": "C-peptide blood test",
+    "aliases": [
+      "Connecting peptide"
+    ],
+    "summary": "Measures a peptide released when the body produces insulin.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • C-Peptide Test",
+        "url": "https://medlineplus.gov/lab-tests/c-peptide-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "c-peptide-marker"
+    ]
+  },
+  {
+    "id": "ca125",
+    "name": "CA-125 blood test",
+    "aliases": [
+      "Cancer antigen 125 test"
+    ],
+    "summary": "Measures a marker used in following certain ovarian cancers. Other conditions can also raise the level.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • CA-125 Blood Test (Ovarian Cancer)",
+        "url": "https://medlineplus.gov/lab-tests/ca-125-blood-test-ovarian-cancer/"
+      }
+    ],
+    "diseases": [
+      "ovarian-cancer"
+    ],
+    "biomarkers": [
+      "ca125-marker"
+    ]
+  },
+  {
+    "id": "ca19-9",
+    "name": "CA 19-9 blood test",
+    "aliases": [
+      "Carbohydrate antigen 19-9 test"
+    ],
+    "summary": "Tracks a tumor marker that may also rise in noncancerous conditions. It cannot diagnose pancreatic cancer by itself.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • CA 19-9 Blood Test (Pancreatic Cancer)",
+        "url": "https://medlineplus.gov/lab-tests/ca-19-9-blood-test-pancreatic-cancer/"
+      }
+    ],
+    "diseases": [
+      "pancreatic-cancer"
+    ],
+    "biomarkers": [
+      "ca19-9-marker"
+    ]
+  },
+  {
+    "id": "calcitonin-test",
+    "name": "Calcitonin blood test",
+    "aliases": [
+      "Serum calcitonin"
+    ],
+    "summary": "Measures a hormone released by C cells in the thyroid.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Calcitonin Test",
+        "url": "https://medlineplus.gov/lab-tests/calcitonin-test/"
+      }
+    ],
+    "diseases": [
+      "medullary-thyroid-carcinoma"
+    ],
+    "biomarkers": [
+      "calcitonin-test-marker"
+    ]
+  },
+  {
+    "id": "calcium-test",
+    "name": "Calcium blood test",
+    "aliases": [
+      "Serum calcium"
+    ],
+    "summary": "Measures calcium in blood. Total and ionized calcium are distinct measurements.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Calcium Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/calcium-blood-test/"
+      }
+    ],
+    "diseases": [
+      "hypercalcemia"
+    ],
+    "biomarkers": [
+      "calcium"
+    ]
+  },
+  {
     "id": "cardiac-troponin",
     "name": "Cardiac troponin test",
     "aliases": [
@@ -333,6 +844,44 @@
     ],
     "biomarkers": [
       "troponin"
+    ]
+  },
+  {
+    "id": "cd4-count",
+    "name": "CD4 lymphocyte count",
+    "aliases": [
+      "T-helper cell count"
+    ],
+    "summary": "Counts a subset of immune cells to assess immune function.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • CD4 Lymphocyte Count",
+        "url": "https://medlineplus.gov/lab-tests/cd4-lymphocyte-count/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "cd4-count-marker"
+    ]
+  },
+  {
+    "id": "cea",
+    "name": "Carcinoembryonic antigen test",
+    "aliases": [
+      "CEA test"
+    ],
+    "summary": "Measures a protein used to follow some cancers, including colorectal cancer.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • CEA Test",
+        "url": "https://medlineplus.gov/lab-tests/cea-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "cea-marker"
     ]
   },
   {
@@ -375,6 +924,25 @@
     ],
     "biomarkers": [
       "ceruloplasmin-test-marker"
+    ]
+  },
+  {
+    "id": "chloride-test",
+    "name": "Chloride blood test",
+    "aliases": [
+      "Serum chloride"
+    ],
+    "summary": "Measures a negatively charged electrolyte in blood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Chloride Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/chloride-blood-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "chloride"
     ]
   },
   {
@@ -431,6 +999,46 @@
       "potassium",
       "sodium",
       "total-protein"
+    ]
+  },
+  {
+    "id": "co2-test",
+    "name": "Total carbon dioxide blood test",
+    "aliases": [
+      "Total CO2"
+    ],
+    "summary": "Measures total carbon dioxide in blood, most of which is present as bicarbonate.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Carbon Dioxide (CO2) in Blood",
+        "url": "https://medlineplus.gov/lab-tests/carbon-dioxide-co2-in-blood/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "bicarbonate"
+    ]
+  },
+  {
+    "id": "complement",
+    "name": "Complement blood tests",
+    "aliases": [
+      "Complement panel"
+    ],
+    "summary": "Checks the levels or activity of proteins involved in immune defense.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Complement Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/complement-blood-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "complement-marker-2",
+      "complement-marker-3",
+      "complement-marker"
     ]
   },
   {
@@ -520,6 +1128,25 @@
     ]
   },
   {
+    "id": "dheas",
+    "name": "DHEA sulfate test",
+    "aliases": [
+      "DHEA-S"
+    ],
+    "summary": "Measures a sulfated androgen produced primarily by the adrenal glands.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • DHEA Sulfate Test",
+        "url": "https://medlineplus.gov/lab-tests/dhea-sulfate-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "dheas-marker"
+    ]
+  },
+  {
     "id": "differential",
     "name": "White blood cell differential",
     "aliases": [
@@ -535,7 +1162,12 @@
     ],
     "diseases": [],
     "biomarkers": [
-      "differential-marker"
+      "basophils",
+      "differential-marker",
+      "eosinophils",
+      "lymphocytes",
+      "monocytes",
+      "neutrophils"
     ]
   },
   {
@@ -557,6 +1189,28 @@
     ],
     "biomarkers": [
       "ebv-antibody"
+    ]
+  },
+  {
+    "id": "electrolytes",
+    "name": "Electrolyte panel",
+    "aliases": [
+      "Serum electrolytes"
+    ],
+    "summary": "Measures sodium, potassium, chloride and bicarbonate together.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Electrolyte Panel",
+        "url": "https://medlineplus.gov/lab-tests/electrolyte-panel/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "bicarbonate",
+      "chloride",
+      "potassium",
+      "sodium"
     ]
   },
   {
@@ -602,6 +1256,90 @@
     ]
   },
   {
+    "id": "factor-assays",
+    "name": "Clotting factor assays",
+    "aliases": [
+      "Coagulation factor tests"
+    ],
+    "summary": "Assesses individual clotting factors in blood. The requested factor determines what the result represents.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Coagulation Factor Tests",
+        "url": "https://medlineplus.gov/lab-tests/coagulation-factor-tests/"
+      }
+    ],
+    "diseases": [
+      "hemophilia"
+    ],
+    "biomarkers": [
+      "factor-assays-marker-2",
+      "factor-assays-marker-3",
+      "factor-assays-marker"
+    ]
+  },
+  {
+    "id": "fibrinogen-test",
+    "name": "Fibrinogen blood test",
+    "aliases": [
+      "Factor I test"
+    ],
+    "summary": "Evaluates a protein needed to form blood clots. Methods may assess its amount or function.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Fibrinogen blood test",
+        "url": "https://medlineplus.gov/ency/article/003650.htm"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "fibrinogen-test-marker"
+    ]
+  },
+  {
+    "id": "folate-test",
+    "name": "Folate blood test",
+    "aliases": [
+      "Vitamin B9 test"
+    ],
+    "summary": "Measures a B vitamin involved in making new cells.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Vitamin B Test",
+        "url": "https://medlineplus.gov/lab-tests/vitamin-b-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "folate-test-marker"
+    ]
+  },
+  {
+    "id": "free-light-chains",
+    "name": "Serum free light chains",
+    "aliases": [
+      "Free kappa and lambda test"
+    ],
+    "summary": "Measures unbound immunoglobulin light chains and compares the two types.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Free Light Chains",
+        "url": "https://medlineplus.gov/lab-tests/free-light-chains/"
+      }
+    ],
+    "diseases": [
+      "multiple-myeloma"
+    ],
+    "biomarkers": [
+      "free-light-chains-marker-2",
+      "free-light-chains-marker-3",
+      "free-light-chains-marker"
+    ]
+  },
+  {
     "id": "fsh",
     "name": "Follicle-stimulating hormone test",
     "aliases": [
@@ -618,6 +1356,145 @@
     "diseases": [],
     "biomarkers": [
       "fsh-marker"
+    ]
+  },
+  {
+    "id": "g6pd",
+    "name": "G6PD blood test",
+    "aliases": [
+      "Glucose-6-phosphate dehydrogenase test"
+    ],
+    "summary": "Checks the activity of an enzyme that protects red cells from oxidative damage.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • G6PD Test",
+        "url": "https://medlineplus.gov/lab-tests/g6pd-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "g6pd-marker"
+    ]
+  },
+  {
+    "id": "galactose-screen",
+    "name": "Galactosemia blood screening",
+    "aliases": [
+      "GALT screening"
+    ],
+    "summary": "Screens for abnormalities in galactose metabolism. The measurements vary by program.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Galactosemia Tests",
+        "url": "https://medlineplus.gov/lab-tests/galactosemia-tests/"
+      }
+    ],
+    "diseases": [
+      "galactosemia"
+    ],
+    "biomarkers": [
+      "galactose-screen-marker"
+    ]
+  },
+  {
+    "id": "ggt",
+    "name": "Gamma-glutamyl transferase test",
+    "aliases": [
+      "GGT"
+    ],
+    "summary": "Measures enzyme activity used alongside other liver and bile duct tests.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Gamma-glutamyl Transferase (GGT) Test",
+        "url": "https://medlineplus.gov/lab-tests/gamma-glutamyl-transferase-ggt-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "ggt-marker"
+    ]
+  },
+  {
+    "id": "globulin-test",
+    "name": "Globulin blood test",
+    "aliases": [
+      "Serum globulins"
+    ],
+    "summary": "Assesses the globulin group of circulating proteins.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Globulin Test",
+        "url": "https://medlineplus.gov/lab-tests/globulin-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "globulin-test-marker"
+    ]
+  },
+  {
+    "id": "glucagon-test",
+    "name": "Glucagon blood test",
+    "aliases": [
+      "Plasma glucagon"
+    ],
+    "summary": "Measures a pancreatic hormone involved in raising blood glucose.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Glucagon Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/glucagon-blood-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "glucagon-test-marker"
+    ]
+  },
+  {
+    "id": "growth-hormone",
+    "name": "Growth hormone blood tests",
+    "aliases": [
+      "GH testing"
+    ],
+    "summary": "Measures growth hormone, sometimes at several time points during stimulation or suppression testing.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Growth Hormone Tests",
+        "url": "https://medlineplus.gov/lab-tests/growth-hormone-tests/"
+      }
+    ],
+    "diseases": [
+      "acromegaly"
+    ],
+    "biomarkers": [
+      "growth-hormone-marker"
+    ]
+  },
+  {
+    "id": "haptoglobin",
+    "name": "Haptoglobin test",
+    "aliases": [
+      "Hp test"
+    ],
+    "summary": "Measures a protein that binds free hemoglobin released by red blood cells.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Haptoglobin (HP) Test",
+        "url": "https://medlineplus.gov/lab-tests/haptoglobin-hp-test/"
+      }
+    ],
+    "diseases": [
+      "hemolytic-anemia"
+    ],
+    "biomarkers": [
+      "haptoglobin-marker"
     ]
   },
   {
@@ -639,6 +1516,27 @@
     ],
     "biomarkers": [
       "hav-igm"
+    ]
+  },
+  {
+    "id": "hb-electrophoresis",
+    "name": "Hemoglobin electrophoresis",
+    "aliases": [
+      "Hemoglobin fractionation"
+    ],
+    "summary": "Separates forms of hemoglobin to identify variant patterns.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hemoglobin Electrophoresis",
+        "url": "https://medlineplus.gov/lab-tests/hemoglobin-electrophoresis/"
+      }
+    ],
+    "diseases": [
+      "sickle-cell-disease"
+    ],
+    "biomarkers": [
+      "hb-electrophoresis-marker"
     ]
   },
   {
@@ -684,6 +1582,48 @@
     ]
   },
   {
+    "id": "hematocrit-test",
+    "name": "Hematocrit test",
+    "aliases": [
+      "HCT"
+    ],
+    "summary": "Reports the fraction of blood volume occupied by red blood cells.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hematocrit Test",
+        "url": "https://medlineplus.gov/lab-tests/hematocrit-test/"
+      }
+    ],
+    "diseases": [
+      "anemia"
+    ],
+    "biomarkers": [
+      "hematocrit-test-marker"
+    ]
+  },
+  {
+    "id": "hemoglobin-test",
+    "name": "Hemoglobin test",
+    "aliases": [
+      "Hb blood test"
+    ],
+    "summary": "Measures the concentration of the oxygen-carrying protein in blood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hemoglobin Test",
+        "url": "https://medlineplus.gov/lab-tests/hemoglobin-test/"
+      }
+    ],
+    "diseases": [
+      "anemia"
+    ],
+    "biomarkers": [
+      "hemoglobin"
+    ]
+  },
+  {
     "id": "hepatitis-b-panel",
     "name": "Hepatitis B triple panel",
     "aliases": [
@@ -702,6 +1642,84 @@
     ],
     "biomarkers": [
       "hbsag"
+    ]
+  },
+  {
+    "id": "hiv-load",
+    "name": "HIV viral load",
+    "aliases": [
+      "HIV RNA test"
+    ],
+    "summary": "Reports the amount of HIV RNA in a blood sample.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • HIV Viral Load",
+        "url": "https://medlineplus.gov/lab-tests/hiv-viral-load/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "hiv-load-marker"
+    ]
+  },
+  {
+    "id": "hiv-screen",
+    "name": "HIV antigen and antibody blood test",
+    "aliases": [
+      "HIV combination screening"
+    ],
+    "summary": "Looks for HIV antigen and antibodies. A reactive screening result requires follow-up testing.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • HIV Screening Test",
+        "url": "https://medlineplus.gov/lab-tests/hiv-screening-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "hiv-screen-marker"
+    ]
+  },
+  {
+    "id": "homocysteine",
+    "name": "Homocysteine test",
+    "aliases": [
+      "Plasma homocysteine"
+    ],
+    "summary": "Measures an amino acid whose concentration is influenced by several B vitamins.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Homocysteine Test",
+        "url": "https://medlineplus.gov/lab-tests/homocysteine-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "homocysteine-marker"
+    ]
+  },
+  {
+    "id": "igf1",
+    "name": "Insulin-like growth factor 1 test",
+    "aliases": [
+      "IGF-1"
+    ],
+    "summary": "Measures a protein that reflects growth hormone activity over time.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • IGF-1 (Insulin-like Growth Factor 1) Test",
+        "url": "https://medlineplus.gov/lab-tests/igf-1-insulin-like-growth-factor-1-test/"
+      }
+    ],
+    "diseases": [
+      "acromegaly"
+    ],
+    "biomarkers": [
+      "igf1-marker"
     ]
   },
   {
@@ -726,6 +1744,27 @@
     ]
   },
   {
+    "id": "immunofixation",
+    "name": "Serum immunofixation",
+    "aliases": [
+      "Immunofixation electrophoresis"
+    ],
+    "summary": "Identifies abnormal immunoglobulin patterns in serum.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Protein Electrophoresis by Immunofixation Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/protein-electrophoresis-by-immunofixation-blood-test/"
+      }
+    ],
+    "diseases": [
+      "multiple-myeloma"
+    ],
+    "biomarkers": [
+      "immunofixation-marker"
+    ]
+  },
+  {
     "id": "immunoglobulins",
     "name": "Quantitative immunoglobulins",
     "aliases": [
@@ -741,7 +1780,31 @@
     ],
     "diseases": [],
     "biomarkers": [
+      "iga",
+      "igg",
+      "igm",
       "immunoglobulins-marker"
+    ]
+  },
+  {
+    "id": "insulin-test",
+    "name": "Insulin blood test",
+    "aliases": [
+      "Serum insulin"
+    ],
+    "summary": "Measures circulating insulin. Interpretation depends on blood glucose and the sampling context.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Insulin in Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/insulin-in-blood-test/"
+      }
+    ],
+    "diseases": [
+      "hypoglycemia"
+    ],
+    "biomarkers": [
+      "insulin-test-marker"
     ]
   },
   {
@@ -763,7 +1826,31 @@
       "hemochromatosis"
     ],
     "biomarkers": [
-      "serum-iron"
+      "serum-iron",
+      "tibc",
+      "transferrin",
+      "tsat"
+    ]
+  },
+  {
+    "id": "ketone-test",
+    "name": "Blood ketone test",
+    "aliases": [
+      "Blood ketones"
+    ],
+    "summary": "Measures ketones made as the body breaks down fat for energy.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Ketones in Blood",
+        "url": "https://medlineplus.gov/lab-tests/ketones-in-blood/"
+      }
+    ],
+    "diseases": [
+      "diabetic-ketoacidosis"
+    ],
+    "biomarkers": [
+      "ketone-test-marker"
     ]
   },
   {
@@ -882,7 +1969,56 @@
     ],
     "diseases": [],
     "biomarkers": [
-      "lipids-marker"
+      "hdl",
+      "ldl",
+      "lipids-marker",
+      "total-cholesterol",
+      "triglyceride-test-marker"
+    ]
+  },
+  {
+    "id": "liver-panel",
+    "name": "Liver panel",
+    "aliases": [
+      "Liver function tests"
+    ],
+    "summary": "Groups enzymes and other blood measurements used in liver evaluation. Panel contents vary.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Liver Function Tests",
+        "url": "https://medlineplus.gov/lab-tests/liver-function-tests/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "albumin",
+      "alp",
+      "alt",
+      "ast",
+      "bilirubin",
+      "ggt-marker",
+      "ldh-marker",
+      "total-protein"
+    ]
+  },
+  {
+    "id": "lpa",
+    "name": "Lipoprotein(a) blood test",
+    "aliases": [
+      "Lp(a) test"
+    ],
+    "summary": "Measures a lipoprotein whose level is strongly influenced by inherited factors.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lipoprotein (a) Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/lipoprotein-a-blood-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "lpa-marker"
     ]
   },
   {
@@ -947,6 +2083,107 @@
     ]
   },
   {
+    "id": "mcv",
+    "name": "Mean corpuscular volume test",
+    "aliases": [
+      "MCV test"
+    ],
+    "summary": "Reports average red blood cell volume.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • MCV (Mean Corpuscular Volume)",
+        "url": "https://medlineplus.gov/lab-tests/mcv-mean-corpuscular-volume/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "mcv-marker"
+    ]
+  },
+  {
+    "id": "measles-serology",
+    "name": "Measles antibody test",
+    "aliases": [
+      "Measles serology"
+    ],
+    "summary": "Checks for antibodies against the measles virus. The antibody class and timing affect interpretation.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Measles and Mumps Tests",
+        "url": "https://medlineplus.gov/lab-tests/measles-and-mumps-tests/"
+      }
+    ],
+    "diseases": [
+      "measles"
+    ],
+    "biomarkers": [
+      "measles-serology-marker"
+    ]
+  },
+  {
+    "id": "mma",
+    "name": "Methylmalonic acid blood test",
+    "aliases": [
+      "Serum MMA"
+    ],
+    "summary": "Measures a substance that can rise when vitamin B12 is insufficient.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Methylmalonic Acid (MMA) Test",
+        "url": "https://medlineplus.gov/lab-tests/methylmalonic-acid-mma-test/"
+      }
+    ],
+    "diseases": [
+      "vitamin-b12-deficiency"
+    ],
+    "biomarkers": [
+      "mma-marker"
+    ]
+  },
+  {
+    "id": "mpv",
+    "name": "Mean platelet volume test",
+    "aliases": [
+      "MPV test"
+    ],
+    "summary": "Reports the average size of platelets in blood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • MPV Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/mpv-blood-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "mpv-marker"
+    ]
+  },
+  {
+    "id": "mumps-serology",
+    "name": "Mumps antibody test",
+    "aliases": [
+      "Mumps serology"
+    ],
+    "summary": "Checks for antibodies against the mumps virus in blood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Measles and Mumps Tests",
+        "url": "https://medlineplus.gov/lab-tests/measles-and-mumps-tests/"
+      }
+    ],
+    "diseases": [
+      "mumps"
+    ],
+    "biomarkers": [
+      "mumps-serology-marker"
+    ]
+  },
+  {
     "id": "natriuretic-peptides",
     "name": "Natriuretic peptide tests",
     "aliases": [
@@ -969,6 +2206,48 @@
     ]
   },
   {
+    "id": "ohp17",
+    "name": "17-hydroxyprogesterone blood test",
+    "aliases": [
+      "17-OHP"
+    ],
+    "summary": "Measures a steroid precursor used in the evaluation of congenital adrenal hyperplasia.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • 17-Hydroxyprogesterone Test",
+        "url": "https://medlineplus.gov/lab-tests/17-hydroxyprogesterone-test/"
+      }
+    ],
+    "diseases": [
+      "congenital-adrenal-hyperplasia"
+    ],
+    "biomarkers": [
+      "ohp17-marker"
+    ]
+  },
+  {
+    "id": "osmolality",
+    "name": "Serum osmolality test",
+    "aliases": [
+      "Blood osmolality"
+    ],
+    "summary": "Measures the concentration of dissolved particles in serum.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Osmolality Tests",
+        "url": "https://medlineplus.gov/lab-tests/osmolality-tests/"
+      }
+    ],
+    "diseases": [
+      "diabetes-insipidus"
+    ],
+    "biomarkers": [
+      "osmolality-marker"
+    ]
+  },
+  {
     "id": "phosphate-test",
     "name": "Blood phosphate",
     "aliases": [
@@ -985,6 +2264,101 @@
     "diseases": [],
     "biomarkers": [
       "phosphate-test-marker"
+    ]
+  },
+  {
+    "id": "pku-screen",
+    "name": "Phenylketonuria screening",
+    "aliases": [
+      "PKU blood test"
+    ],
+    "summary": "Checks for elevated phenylalanine in a newborn blood sample.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Phenylketonuria (PKU) Screening",
+        "url": "https://medlineplus.gov/lab-tests/phenylketonuria-pku-screening/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "pku-screen-marker"
+    ]
+  },
+  {
+    "id": "plasma-amino-acids",
+    "name": "Plasma amino acid analysis",
+    "aliases": [
+      "Quantitative plasma amino acids"
+    ],
+    "summary": "Reports concentrations of individual amino acids in plasma. The pattern across analytes matters.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Plasma amino acids",
+        "url": "https://medlineplus.gov/ency/article/003361.htm"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "alanine",
+      "arginine",
+      "asparagine",
+      "citrulline",
+      "cystine",
+      "glutamine",
+      "glycine",
+      "histidine",
+      "isoleucine",
+      "leucine",
+      "lysine",
+      "methionine",
+      "ornithine",
+      "pku-screen-marker",
+      "proline",
+      "serine",
+      "taurine",
+      "threonine",
+      "tyrosine",
+      "valine"
+    ]
+  },
+  {
+    "id": "potassium-test",
+    "name": "Potassium blood test",
+    "aliases": [
+      "Serum potassium"
+    ],
+    "summary": "Measures potassium in a blood sample.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Potassium Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/potassium-blood-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "potassium"
+    ]
+  },
+  {
+    "id": "prealbumin",
+    "name": "Prealbumin blood test",
+    "aliases": [
+      "Transthyretin blood test"
+    ],
+    "summary": "Measures a circulating transport protein affected by inflammation and other factors.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Prealbumin Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/prealbumin-blood-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "prealbumin-marker"
     ]
   },
   {
@@ -1009,6 +2383,25 @@
     ]
   },
   {
+    "id": "progesterone",
+    "name": "Progesterone blood test",
+    "aliases": [
+      "Serum progesterone"
+    ],
+    "summary": "Measures a reproductive hormone whose levels change during the menstrual cycle and pregnancy.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Progesterone Test",
+        "url": "https://medlineplus.gov/lab-tests/progesterone-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "progesterone-marker"
+    ]
+  },
+  {
     "id": "prolactin-test",
     "name": "Prolactin test",
     "aliases": [
@@ -1027,6 +2420,47 @@
     ],
     "biomarkers": [
       "prolactin-test-marker"
+    ]
+  },
+  {
+    "id": "protein-c-s",
+    "name": "Protein C and protein S tests",
+    "aliases": [
+      "Protein C and S assays"
+    ],
+    "summary": "Measures the amount or activity of two proteins that regulate clotting.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Protein C and Protein S Tests",
+        "url": "https://medlineplus.gov/lab-tests/protein-c-and-protein-s-tests/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "protein-c-s-marker-2",
+      "protein-c-s-marker"
+    ]
+  },
+  {
+    "id": "psa",
+    "name": "Prostate-specific antigen test",
+    "aliases": [
+      "PSA blood test"
+    ],
+    "summary": "Measures a prostate protein that may rise with cancer or benign prostate conditions.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Prostate-Specific Antigen (PSA) Test",
+        "url": "https://medlineplus.gov/lab-tests/prostate-specific-antigen-psa-test/"
+      }
+    ],
+    "diseases": [
+      "prostate-cancer"
+    ],
+    "biomarkers": [
+      "psa-marker"
     ]
   },
   {
@@ -1089,6 +2523,25 @@
     ]
   },
   {
+    "id": "rbc-count",
+    "name": "Red blood cell count test",
+    "aliases": [
+      "RBC count"
+    ],
+    "summary": "Counts circulating red blood cells.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Red Blood Cell (RBC) Count",
+        "url": "https://medlineplus.gov/lab-tests/red-blood-cell-rbc-count/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "erythrocytes"
+    ]
+  },
+  {
     "id": "rbc-indices",
     "name": "Red cell indices",
     "aliases": [
@@ -1104,7 +2557,70 @@
     ],
     "diseases": [],
     "biomarkers": [
-      "rbc-indices-marker"
+      "mcv-marker",
+      "rbc-indices-marker",
+      "rdw-marker"
+    ]
+  },
+  {
+    "id": "rdw",
+    "name": "Red cell distribution width test",
+    "aliases": [
+      "RDW"
+    ],
+    "summary": "Measures variation in red blood cell size.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • RDW (Red Cell Distribution Width)",
+        "url": "https://medlineplus.gov/lab-tests/rdw-red-cell-distribution-width/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "rdw-marker"
+    ]
+  },
+  {
+    "id": "renin",
+    "name": "Renin blood test",
+    "aliases": [
+      "Plasma renin"
+    ],
+    "summary": "Assesses renin concentration or activity. These measurements use different methods.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Renin Test",
+        "url": "https://medlineplus.gov/lab-tests/renin-test/"
+      }
+    ],
+    "diseases": [
+      "primary-aldosteronism"
+    ],
+    "biomarkers": [
+      "renin-marker"
+    ]
+  },
+  {
+    "id": "reticulocytes",
+    "name": "Reticulocyte count",
+    "aliases": [
+      "Retic count"
+    ],
+    "summary": "Counts young red blood cells as a measure of red cell production.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Reticulocyte Count",
+        "url": "https://medlineplus.gov/lab-tests/reticulocyte-count/"
+      }
+    ],
+    "diseases": [
+      "anemia"
+    ],
+    "biomarkers": [
+      "reticulocytes-marker"
     ]
   },
   {
@@ -1171,6 +2687,126 @@
     ]
   },
   {
+    "id": "shbg",
+    "name": "Sex hormone binding globulin test",
+    "aliases": [
+      "SHBG test"
+    ],
+    "summary": "Measures a circulating protein that binds sex hormones.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • SHBG Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/shbg-blood-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "shbg-marker"
+    ]
+  },
+  {
+    "id": "sma",
+    "name": "Smooth muscle antibody test",
+    "aliases": [
+      "SMA blood test"
+    ],
+    "summary": "Looks for autoantibodies directed against smooth muscle components.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Smooth Muscle Antibody (SMA) Test",
+        "url": "https://medlineplus.gov/lab-tests/smooth-muscle-antibody-sma-test/"
+      }
+    ],
+    "diseases": [
+      "autoimmune-hepatitis"
+    ],
+    "biomarkers": [
+      "sma-marker"
+    ]
+  },
+  {
+    "id": "sodium-test",
+    "name": "Sodium blood test",
+    "aliases": [
+      "Serum sodium"
+    ],
+    "summary": "Measures sodium concentration in blood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Sodium Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/sodium-blood-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "sodium"
+    ]
+  },
+  {
+    "id": "specific-ige",
+    "name": "Allergen-specific IgE test",
+    "aliases": [
+      "Specific IgE"
+    ],
+    "summary": "Checks for antibodies to a selected allergen. Sensitization alone cannot confirm a clinical allergy.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Allergy Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/allergy-blood-test/"
+      }
+    ],
+    "diseases": [
+      "food-allergy"
+    ],
+    "biomarkers": [
+      "specific-ige-marker"
+    ]
+  },
+  {
+    "id": "syphilis-screen",
+    "name": "Syphilis serology",
+    "aliases": [
+      "Syphilis blood tests"
+    ],
+    "summary": "Checks for antibodies using complementary types of blood tests.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Syphilis Tests",
+        "url": "https://medlineplus.gov/lab-tests/syphilis-tests/"
+      }
+    ],
+    "diseases": [
+      "syphilis"
+    ],
+    "biomarkers": [
+      "syphilis-screen-marker"
+    ]
+  },
+  {
+    "id": "t3",
+    "name": "Triiodothyronine blood test",
+    "aliases": [
+      "T3 test"
+    ],
+    "summary": "Measures a thyroid hormone in total or free form depending on the assay.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Triiodothyronine (T3) Tests",
+        "url": "https://medlineplus.gov/lab-tests/triiodothyronine-t3-tests/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "t3-marker"
+    ]
+  },
+  {
     "id": "testosterone-test",
     "name": "Testosterone blood test",
     "aliases": [
@@ -1190,6 +2826,102 @@
     ]
   },
   {
+    "id": "thyroglobulin",
+    "name": "Thyroglobulin test",
+    "aliases": [
+      "Tg blood test"
+    ],
+    "summary": "Measures a protein made by thyroid cells, often during follow-up of selected thyroid cancers.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Thyroglobulin",
+        "url": "https://medlineplus.gov/lab-tests/thyroglobulin/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "thyroglobulin-marker"
+    ]
+  },
+  {
+    "id": "thyroid-antibodies",
+    "name": "Thyroid antibody tests",
+    "aliases": [
+      "Thyroid autoantibody panel"
+    ],
+    "summary": "Assesses antibodies directed at thyroid structures, including thyroid peroxidase and thyroglobulin.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Thyroid Antibody Tests",
+        "url": "https://medlineplus.gov/lab-tests/thyroid-antibody-tests/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "thyroid-antibodies-marker-2",
+      "thyroid-antibodies-marker"
+    ]
+  },
+  {
+    "id": "total-ige",
+    "name": "Total IgE test",
+    "aliases": [
+      "Total immunoglobulin E"
+    ],
+    "summary": "Measures the total amount of immunoglobulin E in blood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Allergy Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/allergy-blood-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "total-ige-marker"
+    ]
+  },
+  {
+    "id": "total-t4",
+    "name": "Total thyroxine blood test",
+    "aliases": [
+      "Total T4"
+    ],
+    "summary": "Reports the sum of protein-bound and free thyroxine.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Thyroxine",
+        "url": "https://medlineplus.gov/lab-tests/thyroxine-t4-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "total-t4-marker"
+    ]
+  },
+  {
+    "id": "triglyceride-test",
+    "name": "Triglycerides test",
+    "aliases": [
+      "Serum triglycerides"
+    ],
+    "summary": "Measures a circulating form of fat that is commonly included in lipid panels.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Triglycerides Test",
+        "url": "https://medlineplus.gov/lab-tests/triglycerides-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "triglyceride-test-marker"
+    ]
+  },
+  {
     "id": "vitamin-d",
     "name": "Vitamin D blood test",
     "aliases": [
@@ -1206,6 +2938,44 @@
     "diseases": [],
     "biomarkers": [
       "vitamin-d-marker"
+    ]
+  },
+  {
+    "id": "vitamin-e",
+    "name": "Vitamin E blood test",
+    "aliases": [
+      "Tocopherol test"
+    ],
+    "summary": "Measures circulating vitamin E.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Vitamin E (Tocopherol) Test",
+        "url": "https://medlineplus.gov/lab-tests/vitamin-e-tocopherol-test/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "vitamin-e-marker"
+    ]
+  },
+  {
+    "id": "wbc-count",
+    "name": "White blood cell count test",
+    "aliases": [
+      "WBC test"
+    ],
+    "summary": "Counts circulating white blood cells.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • White Blood Count (WBC)",
+        "url": "https://medlineplus.gov/lab-tests/white-blood-count-wbc/"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "leukocytes"
     ]
   }
 ]

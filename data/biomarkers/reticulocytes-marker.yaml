@@ -1,0 +1,10 @@
+id: reticulocytes-marker
+name: Reticulocytes
+aliases:
+  - Immature red cells
+summary: Immature red blood cells recently released from the bone marrow.
+sources:
+  - med-reticulocyte-count
+review_status: draft
+tests:
+  - reticulocytes

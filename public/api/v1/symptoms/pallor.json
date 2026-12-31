@@ -13,6 +13,8 @@
     }
   ],
   "diseases": [
-    "iron-deficiency-anemia"
+    "iron-deficiency-anemia",
+    "hemolytic-anemia",
+    "vitamin-b12-deficiency"
   ]
 }

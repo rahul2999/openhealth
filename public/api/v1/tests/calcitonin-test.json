@@ -1,0 +1,21 @@
+{
+  "id": "calcitonin-test",
+  "name": "Calcitonin blood test",
+  "aliases": [
+    "Serum calcitonin"
+  ],
+  "summary": "Measures a hormone released by C cells in the thyroid.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Calcitonin Test",
+      "url": "https://medlineplus.gov/lab-tests/calcitonin-test/"
+    }
+  ],
+  "diseases": [
+    "medullary-thyroid-carcinoma"
+  ],
+  "biomarkers": [
+    "calcitonin-test-marker"
+  ]
+}

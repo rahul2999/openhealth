@@ -1,0 +1,19 @@
+{
+  "id": "antithrombin-test",
+  "name": "Antithrombin activity test",
+  "aliases": [
+    "AT III test"
+  ],
+  "summary": "Checks how well antithrombin inhibits clotting enzymes in blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Antithrombin III blood test",
+      "url": "https://medlineplus.gov/ency/article/003661.htm"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "antithrombin-test-marker"
+  ]
+}

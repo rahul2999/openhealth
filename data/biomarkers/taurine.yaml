@@ -1,0 +1,10 @@
+id: taurine
+name: Plasma taurine
+aliases:
+  - Blood taurine
+summary: The concentration of taurine in plasma, one component of an amino acid profile.
+sources:
+  - med-003361
+review_status: draft
+tests:
+  - plasma-amino-acids

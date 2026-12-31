@@ -6,8 +6,14 @@
     "heart-failure",
     "myocardial-infarction",
     "pulmonary-embolism",
+    "diabetic-ketoacidosis",
+    "anemia",
+    "hemolytic-anemia",
     "bacterial-sepsis",
     "covid-19",
+    "vitamin-b12-deficiency",
+    "myasthenia-gravis",
+    "medullary-thyroid-carcinoma",
     "aat-deficiency",
     "asthma"
   ]

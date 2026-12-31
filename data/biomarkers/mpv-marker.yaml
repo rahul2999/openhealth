@@ -1,0 +1,10 @@
+id: mpv-marker
+name: Mean platelet volume
+aliases:
+  - MPV
+summary: The average size of the platelets in a blood sample.
+sources:
+  - med-mpv-blood-test
+review_status: draft
+tests:
+  - mpv

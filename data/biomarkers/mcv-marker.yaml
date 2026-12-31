@@ -1,0 +1,15 @@
+id: mcv-marker
+name: Mean corpuscular volume
+aliases:
+  - MCV
+summary: The average volume of a red blood cell.
+sources:
+  - med-mcv-mean-corpuscular-volume
+  - cbc
+  - anemia
+  - rbc-indices
+review_status: draft
+tests:
+  - mcv
+  - cbc
+  - rbc-indices

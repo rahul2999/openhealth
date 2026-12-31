@@ -1,0 +1,29 @@
+{
+  "id": "acromegaly",
+  "name": "Acromegaly",
+  "aliases": [
+    "Adult growth hormone excess"
+  ],
+  "summary": "Growth hormone excess in adults can enlarge the hands, feet and facial features. Evaluation can include IGF-1 and a growth hormone suppression test.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • IGF-1 (Insulin-like Growth Factor 1) Test",
+      "url": "https://medlineplus.gov/lab-tests/igf-1-insulin-like-growth-factor-1-test/"
+    },
+    {
+      "title": "MedlinePlus • Growth Hormone Tests",
+      "url": "https://medlineplus.gov/lab-tests/growth-hormone-tests/"
+    }
+  ],
+  "category": "Endocrine",
+  "doid": "DOID:2449",
+  "symptoms": [
+    "excessive-sweating",
+    "enlarged-extremities"
+  ],
+  "tests": [
+    "igf1",
+    "growth-hormone"
+  ]
+}

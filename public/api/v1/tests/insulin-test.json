@@ -1,0 +1,21 @@
+{
+  "id": "insulin-test",
+  "name": "Insulin blood test",
+  "aliases": [
+    "Serum insulin"
+  ],
+  "summary": "Measures circulating insulin. Interpretation depends on blood glucose and the sampling context.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Insulin in Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/insulin-in-blood-test/"
+    }
+  ],
+  "diseases": [
+    "hypoglycemia"
+  ],
+  "biomarkers": [
+    "insulin-test-marker"
+  ]
+}

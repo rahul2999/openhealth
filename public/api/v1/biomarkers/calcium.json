@@ -10,9 +10,19 @@
     {
       "title": "MedlinePlus • Comprehensive metabolic panel",
       "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/"
+    },
+    {
+      "title": "MedlinePlus • Basic Metabolic Panel (BMP)",
+      "url": "https://medlineplus.gov/lab-tests/basic-metabolic-panel-bmp/"
+    },
+    {
+      "title": "MedlinePlus • Calcium Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/calcium-blood-test/"
     }
   ],
   "tests": [
-    "cmp"
+    "cmp",
+    "bmp",
+    "calcium-test"
   ]
 }

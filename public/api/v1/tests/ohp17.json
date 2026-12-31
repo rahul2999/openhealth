@@ -1,0 +1,21 @@
+{
+  "id": "ohp17",
+  "name": "17-hydroxyprogesterone blood test",
+  "aliases": [
+    "17-OHP"
+  ],
+  "summary": "Measures a steroid precursor used in the evaluation of congenital adrenal hyperplasia.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • 17-Hydroxyprogesterone Test",
+      "url": "https://medlineplus.gov/lab-tests/17-hydroxyprogesterone-test/"
+    }
+  ],
+  "diseases": [
+    "congenital-adrenal-hyperplasia"
+  ],
+  "biomarkers": [
+    "ohp17-marker"
+  ]
+}

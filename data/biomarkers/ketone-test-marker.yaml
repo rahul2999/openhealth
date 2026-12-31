@@ -1,0 +1,10 @@
+id: ketone-test-marker
+name: Circulating ketones
+aliases:
+  - Blood ketone level
+summary: Substances produced as the body breaks down fat for energy.
+sources:
+  - med-ketones-in-blood
+review_status: draft
+tests:
+  - ketone-test

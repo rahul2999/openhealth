@@ -1,0 +1,10 @@
+id: achr-marker
+name: Acetylcholine receptor antibodies
+aliases:
+  - Anti-AChR
+summary: Antibodies that target acetylcholine receptors at the junction between nerve and muscle.
+sources:
+  - med-myasthenia-gravis-tests
+review_status: draft
+tests:
+  - achr

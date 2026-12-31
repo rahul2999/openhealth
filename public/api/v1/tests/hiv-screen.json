@@ -1,0 +1,19 @@
+{
+  "id": "hiv-screen",
+  "name": "HIV antigen and antibody blood test",
+  "aliases": [
+    "HIV combination screening"
+  ],
+  "summary": "Looks for HIV antigen and antibodies. A reactive screening result requires follow-up testing.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • HIV Screening Test",
+      "url": "https://medlineplus.gov/lab-tests/hiv-screening-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "hiv-screen-marker"
+  ]
+}

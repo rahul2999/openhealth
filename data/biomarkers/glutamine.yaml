@@ -1,0 +1,10 @@
+id: glutamine
+name: Plasma glutamine
+aliases:
+  - Blood glutamine
+summary: The concentration of glutamine in plasma, one component of an amino acid profile.
+sources:
+  - med-003361
+review_status: draft
+tests:
+  - plasma-amino-acids

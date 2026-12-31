@@ -1,0 +1,10 @@
+id: shbg-marker
+name: Sex hormone binding globulin
+aliases:
+  - SHBG
+summary: A protein that binds sex hormones in the bloodstream.
+sources:
+  - med-shbg-blood-test
+review_status: draft
+tests:
+  - shbg

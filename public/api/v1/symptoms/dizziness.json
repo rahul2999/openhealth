@@ -13,6 +13,11 @@
     }
   ],
   "diseases": [
-    "iron-deficiency-anemia"
+    "iron-deficiency-anemia",
+    "hypoglycemia",
+    "anemia",
+    "hemolytic-anemia",
+    "food-allergy",
+    "vitamin-b12-deficiency"
   ]
 }

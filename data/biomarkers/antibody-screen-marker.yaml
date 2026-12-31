@@ -1,0 +1,10 @@
+id: antibody-screen-marker
+name: Red cell antibodies
+aliases:
+  - Erythrocyte alloantibodies
+summary: Antibodies that react with antigens on red blood cells.
+sources:
+  - med-red-blood-cell-antibody-screen
+review_status: draft
+tests:
+  - antibody-screen

@@ -1,0 +1,18 @@
+{
+  "id": "dheas-marker",
+  "name": "Dehydroepiandrosterone sulfate",
+  "aliases": [
+    "DHEAS"
+  ],
+  "summary": "An androgen made mainly by the adrenal glands.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • DHEA Sulfate Test",
+      "url": "https://medlineplus.gov/lab-tests/dhea-sulfate-test/"
+    }
+  ],
+  "tests": [
+    "dheas"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "asparagine",
+  "name": "Plasma asparagine",
+  "aliases": [
+    "Blood asparagine"
+  ],
+  "summary": "The concentration of asparagine in plasma, one component of an amino acid profile.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Plasma amino acids",
+      "url": "https://medlineplus.gov/ency/article/003361.htm"
+    }
+  ],
+  "tests": [
+    "plasma-amino-acids"
+  ]
+}

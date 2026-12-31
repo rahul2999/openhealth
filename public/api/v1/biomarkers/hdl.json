@@ -1,0 +1,18 @@
+{
+  "id": "hdl",
+  "name": "HDL cholesterol",
+  "aliases": [
+    "HDL-C"
+  ],
+  "summary": "Cholesterol carried in high-density lipoproteins.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lipid panel",
+      "url": "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+    }
+  ],
+  "tests": [
+    "lipids"
+  ]
+}

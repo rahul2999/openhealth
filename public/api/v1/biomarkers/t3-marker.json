@@ -1,0 +1,18 @@
+{
+  "id": "t3-marker",
+  "name": "Triiodothyronine",
+  "aliases": [
+    "T3"
+  ],
+  "summary": "A thyroid hormone involved in regulating energy use.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Triiodothyronine (T3) Tests",
+      "url": "https://medlineplus.gov/lab-tests/triiodothyronine-t3-tests/"
+    }
+  ],
+  "tests": [
+    "t3"
+  ]
+}

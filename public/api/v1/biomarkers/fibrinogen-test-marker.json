@@ -1,0 +1,18 @@
+{
+  "id": "fibrinogen-test-marker",
+  "name": "Fibrinogen",
+  "aliases": [
+    "Factor I"
+  ],
+  "summary": "A protein converted to fibrin during clot formation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Fibrinogen blood test",
+      "url": "https://medlineplus.gov/ency/article/003650.htm"
+    }
+  ],
+  "tests": [
+    "fibrinogen-test"
+  ]
+}

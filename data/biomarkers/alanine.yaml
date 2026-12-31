@@ -1,0 +1,10 @@
+id: alanine
+name: Plasma alanine
+aliases:
+  - Blood alanine
+summary: The concentration of alanine in plasma, one component of an amino acid profile.
+sources:
+  - med-003361
+review_status: draft
+tests:
+  - plasma-amino-acids

@@ -1,0 +1,18 @@
+{
+  "id": "g6pd-marker",
+  "name": "G6PD activity",
+  "aliases": [
+    "Glucose-6-phosphate dehydrogenase activity"
+  ],
+  "summary": "Activity of an enzyme that helps protect red blood cells from damage.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • G6PD Test",
+      "url": "https://medlineplus.gov/lab-tests/g6pd-test/"
+    }
+  ],
+  "tests": [
+    "g6pd"
+  ]
+}

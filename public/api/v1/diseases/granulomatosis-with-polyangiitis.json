@@ -1,0 +1,28 @@
+{
+  "id": "granulomatosis-with-polyangiitis",
+  "name": "Granulomatosis with polyangiitis",
+  "aliases": [
+    "GPA"
+  ],
+  "summary": "A form of blood vessel inflammation that can affect airways, lungs and kidneys. ANCA results contribute to a broader assessment.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Granulomatosis with polyangiitis",
+      "url": "https://medlineplus.gov/genetics/condition/granulomatosis-with-polyangiitis/"
+    },
+    {
+      "title": "MedlinePlus • Antineutrophil Cytoplasmic Antibodies (ANCA) Test",
+      "url": "https://medlineplus.gov/lab-tests/antineutrophil-cytoplasmic-antibodies-anca-test/"
+    }
+  ],
+  "category": "Autoimmune",
+  "doid": "DOID:12132",
+  "symptoms": [
+    "fever",
+    "weight-loss"
+  ],
+  "tests": [
+    "anca"
+  ]
+}

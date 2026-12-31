@@ -1,0 +1,18 @@
+{
+  "id": "igg",
+  "name": "Immunoglobulin G",
+  "aliases": [
+    "IgG"
+  ],
+  "summary": "The concentration of antibodies of the IgG class in blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Quantitative immunoglobulins",
+      "url": "https://medlineplus.gov/lab-tests/immunoglobulins-blood-test/"
+    }
+  ],
+  "tests": [
+    "immunoglobulins"
+  ]
+}

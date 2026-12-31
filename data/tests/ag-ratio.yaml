@@ -1,0 +1,8 @@
+id: ag-ratio
+name: Albumin to globulin ratio
+aliases:
+  - A/G ratio
+summary: Compares albumin and globulin concentrations in blood.
+sources:
+  - med-total-protein-and-albumin-globulin-a-g-ratio
+review_status: draft

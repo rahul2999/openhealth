@@ -1,0 +1,10 @@
+id: fibrinogen-test-marker
+name: Fibrinogen
+aliases:
+  - Factor I
+summary: A protein converted to fibrin during clot formation.
+sources:
+  - med-003650
+review_status: draft
+tests:
+  - fibrinogen-test

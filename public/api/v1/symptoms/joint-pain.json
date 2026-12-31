@@ -29,9 +29,11 @@
     }
   ],
   "diseases": [
+    "autoimmune-hepatitis",
     "rheumatoid-arthritis",
     "systemic-lupus",
     "primary-hyperparathyroidism",
+    "hemophilia",
     "dengue",
     "hepatitis-a",
     "hepatitis-b",

@@ -1,0 +1,18 @@
+{
+  "id": "thyroglobulin-marker",
+  "name": "Thyroglobulin",
+  "aliases": [
+    "Tg"
+  ],
+  "summary": "A protein made by thyroid cells that may be tracked after treatment for some thyroid cancers.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Thyroglobulin",
+      "url": "https://medlineplus.gov/lab-tests/thyroglobulin/"
+    }
+  ],
+  "tests": [
+    "thyroglobulin"
+  ]
+}

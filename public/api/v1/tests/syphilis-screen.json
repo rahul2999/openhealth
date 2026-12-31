@@ -1,0 +1,21 @@
+{
+  "id": "syphilis-screen",
+  "name": "Syphilis serology",
+  "aliases": [
+    "Syphilis blood tests"
+  ],
+  "summary": "Checks for antibodies using complementary types of blood tests.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Syphilis Tests",
+      "url": "https://medlineplus.gov/lab-tests/syphilis-tests/"
+    }
+  ],
+  "diseases": [
+    "syphilis"
+  ],
+  "biomarkers": [
+    "syphilis-screen-marker"
+  ]
+}

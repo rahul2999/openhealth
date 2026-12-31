@@ -1,0 +1,9 @@
+id: ca19-9
+name: CA 19-9 blood test
+aliases:
+  - Carbohydrate antigen 19-9 test
+summary: Tracks a tumor marker that may also rise in noncancerous conditions. It cannot diagnose
+  pancreatic cancer by itself.
+sources:
+  - med-ca-19-9-blood-test-pancreatic-cancer
+review_status: draft

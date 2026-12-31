@@ -1,0 +1,21 @@
+{
+  "id": "growth-hormone",
+  "name": "Growth hormone blood tests",
+  "aliases": [
+    "GH testing"
+  ],
+  "summary": "Measures growth hormone, sometimes at several time points during stimulation or suppression testing.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Growth Hormone Tests",
+      "url": "https://medlineplus.gov/lab-tests/growth-hormone-tests/"
+    }
+  ],
+  "diseases": [
+    "acromegaly"
+  ],
+  "biomarkers": [
+    "growth-hormone-marker"
+  ]
+}

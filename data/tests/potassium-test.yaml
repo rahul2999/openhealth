@@ -1,0 +1,8 @@
+id: potassium-test
+name: Potassium blood test
+aliases:
+  - Serum potassium
+summary: Measures potassium in a blood sample.
+sources:
+  - med-potassium-blood-test
+review_status: draft

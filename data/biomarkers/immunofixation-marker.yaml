@@ -1,0 +1,10 @@
+id: immunofixation-marker
+name: Monoclonal immunoglobulin pattern
+aliases:
+  - Serum monoclonal band
+summary: A pattern that identifies a particular type of abnormal antibody protein.
+sources:
+  - med-protein-electrophoresis-by-immunofixation-blood-test
+review_status: draft
+tests:
+  - immunofixation

@@ -1,0 +1,28 @@
+{
+  "id": "sickle-cell-disease",
+  "name": "Sickle cell disease",
+  "aliases": [
+    "SCD"
+  ],
+  "summary": "A group of inherited hemoglobin disorders that can cause pain episodes and anemia. Hemoglobin testing helps distinguish different patterns.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Sickle cell disease",
+      "url": "https://medlineplus.gov/sicklecelldisease.html"
+    },
+    {
+      "title": "MedlinePlus • Hemoglobin Electrophoresis",
+      "url": "https://medlineplus.gov/lab-tests/hemoglobin-electrophoresis/"
+    }
+  ],
+  "category": "Blood",
+  "doid": "DOID:0081445",
+  "symptoms": [
+    "fatigue",
+    "jaundice"
+  ],
+  "tests": [
+    "hb-electrophoresis"
+  ]
+}

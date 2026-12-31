@@ -1,0 +1,18 @@
+{
+  "id": "total-t4-marker",
+  "name": "Total thyroxine",
+  "aliases": [
+    "Total T4 concentration"
+  ],
+  "summary": "The combined concentration of protein-bound and free T4 in blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Thyroxine",
+      "url": "https://medlineplus.gov/lab-tests/thyroxine-t4-test/"
+    }
+  ],
+  "tests": [
+    "total-t4"
+  ]
+}

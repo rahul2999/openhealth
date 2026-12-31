@@ -1,0 +1,18 @@
+{
+  "id": "total-ige-marker",
+  "name": "Total IgE",
+  "aliases": [
+    "Immunoglobulin E"
+  ],
+  "summary": "The combined amount of immunoglobulin E in a blood sample.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Allergy Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/allergy-blood-test/"
+    }
+  ],
+  "tests": [
+    "total-ige"
+  ]
+}

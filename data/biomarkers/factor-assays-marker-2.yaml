@@ -1,0 +1,10 @@
+id: factor-assays-marker-2
+name: Factor VIII activity
+aliases:
+  - Factor 8 activity
+summary: Functional activity of the eighth clotting factor.
+sources:
+  - med-coagulation-factor-tests
+review_status: draft
+tests:
+  - factor-assays

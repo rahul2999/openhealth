@@ -1,0 +1,10 @@
+id: prealbumin-marker
+name: Prealbumin
+aliases:
+  - Transthyretin
+summary: A transport protein in blood. Inflammation can affect its concentration.
+sources:
+  - med-prealbumin-blood-test
+review_status: draft
+tests:
+  - prealbumin

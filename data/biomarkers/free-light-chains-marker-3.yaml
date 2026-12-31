@@ -1,0 +1,10 @@
+id: free-light-chains-marker-3
+name: Free light chain ratio
+aliases:
+  - Kappa to lambda ratio
+summary: The ratio of free kappa to free lambda concentrations.
+sources:
+  - med-free-light-chains
+review_status: draft
+tests:
+  - free-light-chains

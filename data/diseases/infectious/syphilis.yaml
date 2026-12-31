@@ -1,0 +1,21 @@
+id: syphilis
+name: Syphilis
+aliases:
+  - Lues
+summary: Symptoms of this bacterial infection vary by stage. A rash may appear in the secondary
+  stage. Screening results require follow-up testing and clinical interpretation.
+sources:
+  - med-topic-syphilis
+  - med-syphilis-tests
+review_status: draft
+category: Infection
+doid: DOID:4166
+symptoms:
+  - rash
+  - headache
+  - muscle-pain
+  - sore-throat
+  - fatigue
+  - weight-loss
+tests:
+  - syphilis-screen

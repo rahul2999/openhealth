@@ -1,0 +1,8 @@
+id: cea
+name: Carcinoembryonic antigen test
+aliases:
+  - CEA test
+summary: Measures a protein used to follow some cancers, including colorectal cancer.
+sources:
+  - med-cea-test
+review_status: draft

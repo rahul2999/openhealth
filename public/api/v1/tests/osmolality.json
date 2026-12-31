@@ -1,0 +1,21 @@
+{
+  "id": "osmolality",
+  "name": "Serum osmolality test",
+  "aliases": [
+    "Blood osmolality"
+  ],
+  "summary": "Measures the concentration of dissolved particles in serum.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Osmolality Tests",
+      "url": "https://medlineplus.gov/lab-tests/osmolality-tests/"
+    }
+  ],
+  "diseases": [
+    "diabetes-insipidus"
+  ],
+  "biomarkers": [
+    "osmolality-marker"
+  ]
+}

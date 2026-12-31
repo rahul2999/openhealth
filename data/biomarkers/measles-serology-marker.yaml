@@ -1,0 +1,10 @@
+id: measles-serology-marker
+name: Measles antibodies
+aliases:
+  - Rubeola antibodies
+summary: Antibodies directed against measles virus. Their significance depends on antibody class and timing.
+sources:
+  - med-measles-and-mumps-tests
+review_status: draft
+tests:
+  - measles-serology

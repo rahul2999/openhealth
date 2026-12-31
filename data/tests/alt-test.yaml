@@ -1,0 +1,8 @@
+id: alt-test
+name: Alanine aminotransferase test
+aliases:
+  - ALT blood test
+summary: Measures the activity of a liver-associated enzyme in blood.
+sources:
+  - med-alt-blood-test
+review_status: draft

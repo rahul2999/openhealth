@@ -1,0 +1,10 @@
+id: complement-marker-3
+name: Total complement activity
+aliases:
+  - CH50
+summary: A functional measure of classical complement pathway activity.
+sources:
+  - med-complement-blood-test
+review_status: draft
+tests:
+  - complement

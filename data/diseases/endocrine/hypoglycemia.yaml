@@ -1,0 +1,21 @@
+id: hypoglycemia
+name: Hypoglycemia
+aliases:
+  - Low blood sugar
+  - Hypoglycaemia
+summary: Low blood glucose can affect brain function. In selected cases insulin is assessed
+  alongside glucose to investigate the cause. Severe symptoms need emergency care.
+sources:
+  - med-topic-hypoglycemia
+  - med-insulin-in-blood-test
+review_status: draft
+category: Endocrine
+doid: DOID:9993
+symptoms:
+  - confusion
+  - dizziness
+  - headache
+  - seizures
+tests:
+  - blood-glucose
+  - insulin-test

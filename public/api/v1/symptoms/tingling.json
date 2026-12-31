@@ -1,0 +1,19 @@
+{
+  "id": "tingling",
+  "name": "Tingling",
+  "aliases": [
+    "Pins and needles",
+    "Paresthesia"
+  ],
+  "summary": "A prickling sensation that may affect the hands or feet.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Methylmalonic Acid (MMA) Test",
+      "url": "https://medlineplus.gov/lab-tests/methylmalonic-acid-mma-test/"
+    }
+  ],
+  "diseases": [
+    "vitamin-b12-deficiency"
+  ]
+}

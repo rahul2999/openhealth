@@ -1,0 +1,12 @@
+id: triglyceride-test-marker
+name: Triglycerides
+aliases:
+  - Triglyceride level
+summary: A form of fat carried in the blood that can change after a meal.
+sources:
+  - med-triglycerides-test
+  - lipids
+review_status: draft
+tests:
+  - triglyceride-test
+  - lipids

@@ -1,0 +1,8 @@
+id: alp-test
+name: Alkaline phosphatase test
+aliases:
+  - ALP blood test
+summary: Measures the activity of an enzyme found in bone, liver and other tissues.
+sources:
+  - med-alkaline-phosphatase
+review_status: draft

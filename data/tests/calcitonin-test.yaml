@@ -1,0 +1,8 @@
+id: calcitonin-test
+name: Calcitonin blood test
+aliases:
+  - Serum calcitonin
+summary: Measures a hormone released by C cells in the thyroid.
+sources:
+  - med-calcitonin-test
+review_status: draft

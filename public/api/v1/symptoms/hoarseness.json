@@ -1,0 +1,18 @@
+{
+  "id": "hoarseness",
+  "name": "Hoarseness",
+  "aliases": [
+    "Hoarse voice"
+  ],
+  "summary": "A change in voice that sounds rough or raspy.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Calcitonin Test",
+      "url": "https://medlineplus.gov/lab-tests/calcitonin-test/"
+    }
+  ],
+  "diseases": [
+    "medullary-thyroid-carcinoma"
+  ]
+}

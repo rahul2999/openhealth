@@ -1,0 +1,18 @@
+{
+  "id": "bcr-abl-marker",
+  "name": "BCR::ABL1 fusion",
+  "aliases": [
+    "BCR-ABL1"
+  ],
+  "summary": "A genetic change that joins parts of the BCR and ABL1 genes.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • BCR-ABL1 Genetic Test",
+      "url": "https://medlineplus.gov/lab-tests/bcr-abl1-genetic-test/"
+    }
+  ],
+  "tests": [
+    "bcr-abl"
+  ]
+}

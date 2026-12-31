@@ -1,0 +1,18 @@
+{
+  "id": "homocysteine-marker",
+  "name": "Homocysteine",
+  "aliases": [
+    "Total homocysteine"
+  ],
+  "summary": "An amino acid whose concentration can be influenced by B vitamin status.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Homocysteine Test",
+      "url": "https://medlineplus.gov/lab-tests/homocysteine-test/"
+    }
+  ],
+  "tests": [
+    "homocysteine"
+  ]
+}

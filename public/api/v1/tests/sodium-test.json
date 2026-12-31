@@ -1,0 +1,19 @@
+{
+  "id": "sodium-test",
+  "name": "Sodium blood test",
+  "aliases": [
+    "Serum sodium"
+  ],
+  "summary": "Measures sodium concentration in blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Sodium Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/sodium-blood-test/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "sodium"
+  ]
+}

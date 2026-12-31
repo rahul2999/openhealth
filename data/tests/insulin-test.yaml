@@ -1,0 +1,8 @@
+id: insulin-test
+name: Insulin blood test
+aliases:
+  - Serum insulin
+summary: Measures circulating insulin. Interpretation depends on blood glucose and the sampling context.
+sources:
+  - med-insulin-in-blood-test
+review_status: draft

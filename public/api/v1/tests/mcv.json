@@ -1,0 +1,19 @@
+{
+  "id": "mcv",
+  "name": "Mean corpuscular volume test",
+  "aliases": [
+    "MCV test"
+  ],
+  "summary": "Reports average red blood cell volume.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • MCV (Mean Corpuscular Volume)",
+      "url": "https://medlineplus.gov/lab-tests/mcv-mean-corpuscular-volume/"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "mcv-marker"
+  ]
+}

@@ -1,0 +1,10 @@
+id: ldl
+name: LDL cholesterol
+aliases:
+  - LDL-C
+summary: Cholesterol carried in low-density lipoproteins.
+sources:
+  - lipids
+review_status: draft
+tests:
+  - lipids
