@@ -3,7 +3,9 @@
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
   "diseases": [
     "rheumatoid-arthritis",
+    "scleroderma",
     "hemophilia",
+    "poststreptococcal-glomerulonephritis",
     "gout"
   ]
 }

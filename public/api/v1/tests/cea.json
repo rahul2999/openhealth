@@ -12,7 +12,10 @@
       "url": "https://medlineplus.gov/lab-tests/cea-test/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "colon-cancer",
+    "colorectal-cancer"
+  ],
   "biomarkers": [
     "cea-marker"
   ]

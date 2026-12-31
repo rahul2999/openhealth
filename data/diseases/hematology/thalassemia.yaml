@@ -1,0 +1,21 @@
+id: thalassemia
+name: Thalassemia
+aliases:
+  - Thalassaemia
+summary: Inherited conditions that reduce hemoglobin production. Blood counts and hemoglobin
+  patterns can help distinguish forms of thalassemia.
+sources:
+  - ref-diagnosis
+  - ref-symptoms
+  - ref-000587
+review_status: draft
+category: Blood
+doid: DOID:10241
+symptoms:
+  - fatigue
+  - pallor
+  - breathlessness
+  - jaundice
+tests:
+  - cbc
+  - hb-electrophoresis

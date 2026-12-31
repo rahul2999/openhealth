@@ -12,7 +12,11 @@
       "url": "https://medlineplus.gov/lab-tests/blood-differential/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "acute-lymphoblastic-leukemia",
+    "chronic-lymphocytic-leukemia",
+    "non-hodgkin-lymphoma"
+  ],
   "biomarkers": [
     "basophils",
     "differential-marker",

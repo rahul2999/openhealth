@@ -12,7 +12,9 @@
       "url": "https://medlineplus.gov/ency/article/003650.htm"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "disseminated-intravascular-coagulation"
+  ],
   "biomarkers": [
     "fibrinogen-test-marker"
   ]

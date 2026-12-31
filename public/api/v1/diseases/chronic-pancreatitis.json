@@ -1,0 +1,32 @@
+{
+  "id": "chronic-pancreatitis",
+  "name": "Chronic pancreatitis",
+  "aliases": [
+    "Chronic inflammation of the pancreas"
+  ],
+  "summary": "Long-term pancreatic damage can affect digestion and weight. Enzyme tests can be part of the assessment but results alone cannot rule out chronic disease.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Chronic pancreatitis",
+      "url": "https://medlineplus.gov/ency/article/000221.htm"
+    },
+    {
+      "title": "NIDDK • Diagnosis of Pancreatitis",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis/diagnosis"
+    }
+  ],
+  "category": "Digestive",
+  "doid": "DOID:0051065",
+  "symptoms": [
+    "abdominal-pain",
+    "weight-loss",
+    "loose-stools",
+    "nausea",
+    "vomiting"
+  ],
+  "tests": [
+    "amylase-test",
+    "lipase-test"
+  ]
+}

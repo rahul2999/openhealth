@@ -1,0 +1,8 @@
+id: rapid-breathing
+name: Rapid breathing
+aliases:
+  - Tachypnea
+summary: Breathing faster than expected for the situation.
+sources:
+  - ref-000335
+review_status: draft

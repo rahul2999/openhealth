@@ -14,13 +14,21 @@
   ],
   "diseases": [
     "autoimmune-hepatitis",
+    "cholestasis",
+    "congenital-hypothyroidism",
+    "alpha-thalassemia",
+    "beta-thalassemia",
     "hemolytic-anemia",
+    "sickle-cell-anemia",
     "sickle-cell-disease",
+    "thalassemia",
     "hepatitis-a",
     "hepatitis-b",
     "hepatitis-c",
+    "viral-hepatitis",
     "galactosemia",
     "wilson-disease",
+    "hepatocellular-carcinoma",
     "pancreatic-cancer"
   ]
 }

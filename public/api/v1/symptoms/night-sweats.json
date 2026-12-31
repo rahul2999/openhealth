@@ -13,7 +13,13 @@
     }
   ],
   "diseases": [
+    "primary-ovarian-insufficiency",
+    "acute-lymphoblastic-leukemia",
     "chronic-myeloid-leukemia",
-    "pulmonary-tuberculosis"
+    "hodgkin-lymphoma",
+    "leukemia",
+    "non-hodgkin-lymphoma",
+    "pulmonary-tuberculosis",
+    "tuberculosis"
   ]
 }

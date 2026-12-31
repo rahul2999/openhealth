@@ -1,0 +1,9 @@
+id: speech-delay
+name: Delayed speech and language
+aliases:
+  - Speech delay
+  - Language delay
+summary: Speech or language skills emerge later than expected.
+sources:
+  - ref-speechandlanguageproblemsinchildren
+review_status: draft

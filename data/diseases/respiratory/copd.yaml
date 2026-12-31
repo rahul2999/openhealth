@@ -1,0 +1,18 @@
+id: copd
+name: Chronic obstructive pulmonary disease
+aliases:
+  - COPD
+summary: A lung disease that restricts airflow. Spirometry is central to diagnosis. Arterial blood
+  gases can help evaluate oxygen and carbon dioxide levels in some cases.
+sources:
+  - ref-copd
+review_status: draft
+category: Respiratory
+doid: DOID:3083
+symptoms:
+  - cough
+  - wheezing
+  - breathlessness
+  - fatigue
+tests:
+  - abg

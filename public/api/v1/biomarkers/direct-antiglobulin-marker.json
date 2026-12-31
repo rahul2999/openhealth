@@ -1,0 +1,18 @@
+{
+  "id": "direct-antiglobulin-marker",
+  "name": "Red cell-bound antibodies",
+  "aliases": [
+    "RBC-bound antibodies"
+  ],
+  "summary": "Antibodies attached to red blood cells, which may contribute to their destruction.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Coombs test",
+      "url": "https://medlineplus.gov/ency/article/003344.htm"
+    }
+  ],
+  "tests": [
+    "direct-antiglobulin"
+  ]
+}

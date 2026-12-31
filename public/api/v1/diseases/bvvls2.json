@@ -1,0 +1,22 @@
+{
+  "id": "bvvls2",
+  "name": "Brown-Vialetto-Van Laere syndrome 2",
+  "aliases": [
+    "SCABD2"
+  ],
+  "summary": "A neurological condition in which hearing loss and weakness can start in childhood. The muscles used to breathe can also be affected.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "Disease Ontology • Brown-Vialetto-Van Laere syndrome 2",
+      "url": "https://disease-ontology.org/term/DOID:0080786/"
+    }
+  ],
+  "category": "Neuromuscular",
+  "doid": "DOID:0080786",
+  "symptoms": [
+    "hearing-loss",
+    "muscle-weakness"
+  ],
+  "tests": []
+}

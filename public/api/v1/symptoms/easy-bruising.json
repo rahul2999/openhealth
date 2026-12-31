@@ -13,6 +13,12 @@
     }
   ],
   "diseases": [
-    "hemophilia"
+    "acute-lymphoblastic-leukemia",
+    "acute-myeloid-leukemia",
+    "aplastic-anemia",
+    "chronic-lymphocytic-leukemia",
+    "hemophilia",
+    "leukemia",
+    "hepatocellular-carcinoma"
   ]
 }

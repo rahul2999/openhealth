@@ -12,7 +12,10 @@
       "url": "https://medlineplus.gov/lab-tests/lactate-dehydrogenase-ldh-test/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "autoimmune-hemolytic-anemia",
+    "hodgkin-lymphoma"
+  ],
   "biomarkers": [
     "ldh-marker"
   ]

@@ -1,0 +1,9 @@
+id: direct-antiglobulin
+name: Direct antiglobulin test
+aliases:
+  - Direct Coombs test
+  - DAT
+summary: Detects antibodies attached to red blood cells in a blood sample.
+sources:
+  - ref-003344
+review_status: draft

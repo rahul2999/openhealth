@@ -35,17 +35,32 @@
       "rheumatoid-arthritis",
       "systemic-lupus",
       "heart-failure",
+      "restrictive-cardiomyopathy",
       "crohns-disease",
       "ulcerative-colitis",
       "addison-disease",
       "graves-disease",
+      "hyperparathyroidism",
+      "hypopituitarism",
       "primary-hyperparathyroidism",
       "type-1-diabetes",
+      "acute-lymphoblastic-leukemia",
+      "acute-myeloid-leukemia",
+      "alpha-thalassemia",
       "anemia",
+      "aplastic-anemia",
+      "autoimmune-hemolytic-anemia",
+      "beta-thalassemia",
+      "chronic-lymphocytic-leukemia",
       "chronic-myeloid-leukemia",
       "hemolytic-anemia",
+      "hodgkin-lymphoma",
+      "leukemia",
       "multiple-myeloma",
+      "non-hodgkin-lymphoma",
+      "sickle-cell-anemia",
       "sickle-cell-disease",
+      "thalassemia",
       "covid-19",
       "hepatitis-a",
       "hepatitis-b",
@@ -57,12 +72,18 @@
       "mumps",
       "pulmonary-tuberculosis",
       "syphilis",
+      "tuberculosis",
+      "viral-hepatitis",
+      "alcoholic-ketoacidosis",
       "hemochromatosis",
+      "hyperglycemia",
       "vitamin-b12-deficiency",
       "myasthenia-gravis",
       "pancreatic-cancer",
       "chronic-kidney-disease",
       "aat-deficiency",
+      "copd",
+      "viral-pneumonia",
       "polymyalgia-rheumatica"
     ]
   },
@@ -83,6 +104,7 @@
     "diseases": [
       "iron-deficiency-anemia",
       "hypoglycemia",
+      "hypopituitarism",
       "anemia",
       "hemolytic-anemia",
       "food-allergy",
@@ -124,8 +146,15 @@
     ],
     "diseases": [
       "iron-deficiency-anemia",
+      "alpha-thalassemia",
+      "aplastic-anemia",
+      "autoimmune-hemolytic-anemia",
+      "beta-thalassemia",
       "hemolytic-anemia",
-      "vitamin-b12-deficiency"
+      "sickle-cell-anemia",
+      "thalassemia",
+      "vitamin-b12-deficiency",
+      "renal-cell-carcinoma"
     ]
   },
   {
@@ -148,16 +177,27 @@
       "heart-failure",
       "myocardial-infarction",
       "pulmonary-embolism",
+      "restrictive-cardiomyopathy",
       "diabetic-ketoacidosis",
+      "acute-lymphoblastic-leukemia",
+      "acute-myeloid-leukemia",
       "anemia",
+      "aplastic-anemia",
+      "autoimmune-hemolytic-anemia",
+      "disseminated-intravascular-coagulation",
       "hemolytic-anemia",
+      "sickle-cell-anemia",
+      "thalassemia",
       "bacterial-sepsis",
       "covid-19",
       "vitamin-b12-deficiency",
       "myasthenia-gravis",
       "medullary-thyroid-carcinoma",
       "aat-deficiency",
-      "asthma"
+      "asthma",
+      "copd",
+      "pneumonia",
+      "viral-pneumonia"
     ]
   },
   {
@@ -193,7 +233,10 @@
       }
     ],
     "diseases": [
-      "hypothyroidism"
+      "hypothyroidism",
+      "polycystic-ovary-syndrome",
+      "interstitial-nephritis",
+      "nephrotic-syndrome"
     ]
   },
   {
@@ -212,6 +255,7 @@
     ],
     "diseases": [
       "hypothyroidism",
+      "hypoparathyroidism",
       "chronic-kidney-disease"
     ]
   },
@@ -230,7 +274,8 @@
       }
     ],
     "diseases": [
-      "hypothyroidism"
+      "hypothyroidism",
+      "polycystic-ovary-syndrome"
     ]
   },
   {
@@ -275,15 +320,25 @@
       "type-2-diabetes",
       "granulomatosis-with-polyangiitis",
       "systemic-lupus",
+      "chronic-pancreatitis",
       "crohns-disease",
       "addison-disease",
       "graves-disease",
       "type-1-diabetes",
+      "acute-myeloid-leukemia",
+      "chronic-lymphocytic-leukemia",
       "chronic-myeloid-leukemia",
+      "hodgkin-lymphoma",
       "multiple-myeloma",
+      "non-hodgkin-lymphoma",
       "pulmonary-tuberculosis",
       "syphilis",
+      "colon-cancer",
+      "colorectal-cancer",
+      "hepatocellular-carcinoma",
       "pancreatic-cancer",
+      "renal-cell-carcinoma",
+      "cystic-fibrosis",
       "polymyalgia-rheumatica"
     ]
   },
@@ -351,7 +406,8 @@
       "diabetic-ketoacidosis",
       "primary-aldosteronism",
       "type-1-diabetes",
-      "hypercalcemia"
+      "hypercalcemia",
+      "hyperglycemia"
     ]
   },
   {
@@ -372,6 +428,7 @@
       "type-2-diabetes",
       "diabetes-insipidus",
       "diabetic-ketoacidosis",
+      "hyperparathyroidism",
       "type-1-diabetes",
       "multiple-myeloma",
       "hypercalcemia",
@@ -404,18 +461,73 @@
       "autoimmune-hepatitis",
       "celiac-disease",
       "acute-pancreatitis",
+      "cholestasis",
+      "chronic-pancreatitis",
       "crohns-disease",
+      "lactose-intolerance",
+      "pancreatitis",
       "ulcerative-colitis",
       "addison-disease",
       "diabetic-ketoacidosis",
+      "hypoparathyroidism",
+      "hypopituitarism",
+      "autoimmune-hemolytic-anemia",
       "hepatitis-a",
       "hepatitis-b",
       "hepatitis-c",
+      "viral-hepatitis",
+      "alcoholic-ketoacidosis",
       "hemochromatosis",
       "hypercalcemia",
       "wilson-disease",
+      "colon-cancer",
+      "colorectal-cancer",
+      "hepatocellular-carcinoma",
       "ovarian-cancer",
-      "pancreatic-cancer"
+      "pancreatic-cancer",
+      "renal-cell-carcinoma",
+      "polycystic-kidney-disease"
+    ]
+  },
+  {
+    "id": "altered-gait",
+    "name": "Changes in walking",
+    "aliases": [
+      "Gait disturbance",
+      "Abnormal gait"
+    ],
+    "summary": "A change or difficulty in the way a person walks.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Movement - uncoordinated",
+        "url": "https://medlineplus.gov/ency/article/003198.htm"
+      },
+      {
+        "title": "Disease Ontology • progressive ataxia absent speech neurodevelopmental disorder with poor growth and dysmorphic facies",
+        "url": "https://disease-ontology.org/term/DOID:0070813/"
+      }
+    ],
+    "diseases": [
+      "nedgsaf"
+    ]
+  },
+  {
+    "id": "ataxia",
+    "name": "Difficulty coordinating movements",
+    "aliases": [
+      "Ataxia"
+    ],
+    "summary": "Impaired control of movement that can affect balance or precision.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Movement - uncoordinated",
+        "url": "https://medlineplus.gov/ency/article/003198.htm"
+      }
+    ],
+    "diseases": [
+      "sca7"
     ]
   },
   {
@@ -434,7 +546,26 @@
     ],
     "diseases": [
       "pancreatic-cancer",
-      "prostate-cancer"
+      "prostate-cancer",
+      "renal-cell-carcinoma"
+    ]
+  },
+  {
+    "id": "bleeding-gums",
+    "name": "Bleeding gums",
+    "aliases": [
+      "Gingival bleeding"
+    ],
+    "summary": "Bleeding along the edge of the gums.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Aplastic anemia",
+        "url": "https://medlineplus.gov/ency/article/000554.htm"
+      }
+    ],
+    "diseases": [
+      "aplastic-anemia"
     ]
   },
   {
@@ -453,7 +584,31 @@
     ],
     "diseases": [
       "celiac-disease",
+      "lactose-intolerance",
       "ovarian-cancer"
+    ]
+  },
+  {
+    "id": "bloody-urine",
+    "name": "Blood in urine",
+    "aliases": [
+      "Hematuria",
+      "Haematuria"
+    ],
+    "summary": "Red blood cells in urine, sometimes detected only on testing.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Urine - bloody",
+        "url": "https://medlineplus.gov/ency/article/003138.htm"
+      }
+    ],
+    "diseases": [
+      "renal-cell-carcinoma",
+      "hemorrhagic-cystitis",
+      "interstitial-nephritis",
+      "polycystic-kidney-disease",
+      "poststreptococcal-glomerulonephritis"
     ]
   },
   {
@@ -471,9 +626,12 @@
       }
     ],
     "diseases": [
+      "hyperparathyroidism",
       "primary-hyperparathyroidism",
       "chronic-myeloid-leukemia",
-      "multiple-myeloma"
+      "multiple-myeloma",
+      "hypophosphatemia",
+      "rickets"
     ]
   },
   {
@@ -501,8 +659,13 @@
     "diseases": [
       "myocardial-infarction",
       "pulmonary-embolism",
+      "restrictive-cardiomyopathy",
+      "sickle-cell-anemia",
       "pulmonary-tuberculosis",
-      "aat-deficiency"
+      "tuberculosis",
+      "aat-deficiency",
+      "pneumonia",
+      "viral-pneumonia"
     ]
   },
   {
@@ -542,10 +705,14 @@
       }
     ],
     "diseases": [
+      "non-hodgkin-lymphoma",
       "bacterial-sepsis",
       "covid-19",
       "influenza",
-      "malaria"
+      "malaria",
+      "tuberculosis",
+      "pneumonia",
+      "viral-pneumonia"
     ]
   },
   {
@@ -563,8 +730,13 @@
       }
     ],
     "diseases": [
+      "hepatic-encephalopathy",
       "diabetic-ketoacidosis",
+      "hyperparathyroidism",
       "hypoglycemia",
+      "disseminated-intravascular-coagulation",
+      "hypophosphatemia",
+      "metabolic-acidosis",
       "vitamin-b12-deficiency"
     ]
   },
@@ -621,8 +793,11 @@
     "diseases": [
       "crohns-disease",
       "ulcerative-colitis",
+      "congenital-hypothyroidism",
       "primary-hyperparathyroidism",
       "hypercalcemia",
+      "colon-cancer",
+      "colorectal-cancer",
       "ovarian-cancer"
     ]
   },
@@ -649,8 +824,10 @@
       }
     ],
     "diseases": [
+      "scleroderma",
       "heart-failure",
       "pulmonary-embolism",
+      "restrictive-cardiomyopathy",
       "gerd",
       "food-allergy",
       "common-cold",
@@ -658,8 +835,14 @@
       "influenza",
       "measles",
       "pulmonary-tuberculosis",
+      "swine-influenza",
+      "tuberculosis",
       "aat-deficiency",
-      "asthma"
+      "asthma",
+      "copd",
+      "cystic-fibrosis",
+      "pneumonia",
+      "viral-pneumonia"
     ]
   },
   {
@@ -697,6 +880,7 @@
       }
     ],
     "diseases": [
+      "ohdo-syndrome",
       "myasthenia-gravis"
     ]
   },
@@ -715,7 +899,35 @@
       }
     ],
     "diseases": [
-      "hemophilia"
+      "acute-lymphoblastic-leukemia",
+      "acute-myeloid-leukemia",
+      "aplastic-anemia",
+      "chronic-lymphocytic-leukemia",
+      "hemophilia",
+      "leukemia",
+      "hepatocellular-carcinoma"
+    ]
+  },
+  {
+    "id": "edema",
+    "name": "Swelling from fluid buildup",
+    "aliases": [
+      "Edema",
+      "Oedema"
+    ],
+    "summary": "Extra fluid collecting in body tissues can cause swelling.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Edema",
+        "url": "https://medlineplus.gov/edema.html"
+      }
+    ],
+    "diseases": [
+      "restrictive-cardiomyopathy",
+      "interstitial-nephritis",
+      "nephrotic-syndrome",
+      "poststreptococcal-glomerulonephritis"
     ]
   },
   {
@@ -734,6 +946,24 @@
     ],
     "diseases": [
       "acromegaly"
+    ]
+  },
+  {
+    "id": "excess-hair",
+    "name": "Excess facial or body hair",
+    "aliases": [
+      "Hirsutism"
+    ],
+    "summary": "Coarse hair growth in areas such as the face, chest or abdomen in women.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Polyendocrine metabolic ovarian syndrome",
+        "url": "https://medlineplus.gov/ency/article/000369.htm"
+      }
+    ],
+    "diseases": [
+      "polycystic-ovary-syndrome"
     ]
   },
   {
@@ -770,6 +1000,24 @@
     ],
     "diseases": [
       "dengue"
+    ]
+  },
+  {
+    "id": "fainting",
+    "name": "Fainting",
+    "aliases": [
+      "Syncope"
+    ],
+    "summary": "A temporary loss of consciousness followed by recovery.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Syncope",
+        "url": "https://medlineplus.gov/fainting.html"
+      }
+    ],
+    "diseases": [
+      "hypopituitarism"
     ]
   },
   {
@@ -851,8 +1099,14 @@
       "granulomatosis-with-polyangiitis",
       "rheumatoid-arthritis",
       "acute-pancreatitis",
+      "acute-lymphoblastic-leukemia",
+      "acute-myeloid-leukemia",
+      "chronic-lymphocytic-leukemia",
       "chronic-myeloid-leukemia",
+      "hodgkin-lymphoma",
+      "leukemia",
       "multiple-myeloma",
+      "non-hodgkin-lymphoma",
       "bacterial-sepsis",
       "common-cold",
       "covid-19",
@@ -866,7 +1120,55 @@
       "measles",
       "mononucleosis",
       "mumps",
-      "pulmonary-tuberculosis"
+      "pulmonary-tuberculosis",
+      "swine-influenza",
+      "tuberculosis",
+      "viral-hepatitis",
+      "renal-cell-carcinoma",
+      "interstitial-nephritis",
+      "pneumonia",
+      "viral-pneumonia"
+    ]
+  },
+  {
+    "id": "global-delay",
+    "name": "Global developmental delay",
+    "aliases": [
+      "Delayed development in several areas"
+    ],
+    "summary": "Slower development across multiple areas such as language, learning and movement.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "Disease Ontology • autosomal recessive intellectual developmental disorder 86",
+        "url": "https://disease-ontology.org/term/DOID:0061389/"
+      },
+      {
+        "title": "MedlinePlus • Developmental milestones record",
+        "url": "https://medlineplus.gov/ency/article/002002.htm"
+      }
+    ],
+    "diseases": [
+      "hackmann-di-donato",
+      "id-86"
+    ]
+  },
+  {
+    "id": "growth-delay",
+    "name": "Delayed growth",
+    "aliases": [
+      "Growth delay"
+    ],
+    "summary": "Physical growth that progresses more slowly than expected for age.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Cystic fibrosis",
+        "url": "https://medlineplus.gov/ency/article/000107.htm"
+      }
+    ],
+    "diseases": [
+      "cystic-fibrosis"
     ]
   },
   {
@@ -904,9 +1206,12 @@
       "systemic-lupus",
       "diabetic-ketoacidosis",
       "hypoglycemia",
+      "hypogonadism",
+      "hypopituitarism",
       "primary-aldosteronism",
       "prolactinoma",
       "anemia",
+      "autoimmune-hemolytic-anemia",
       "hemolytic-anemia",
       "common-cold",
       "covid-19",
@@ -917,7 +1222,29 @@
       "mononucleosis",
       "mumps",
       "syphilis",
-      "migraine"
+      "hyperglycemia",
+      "migraine",
+      "viral-pneumonia"
+    ]
+  },
+  {
+    "id": "hearing-loss",
+    "name": "Hearing loss",
+    "aliases": [
+      "Hearing impairment",
+      "Reduced hearing"
+    ],
+    "summary": "Reduced ability to hear sounds in one or both ears.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hearing Problems in Children",
+        "url": "https://medlineplus.gov/hearingproblemsinchildren.html"
+      }
+    ],
+    "diseases": [
+      "ohdo-syndrome",
+      "bvvls2"
     ]
   },
   {
@@ -957,6 +1284,64 @@
     ]
   },
   {
+    "id": "intellectual-disability",
+    "name": "Intellectual disability",
+    "aliases": [
+      "Impaired intellectual development"
+    ],
+    "summary": "Limitations in intellectual functioning and everyday adaptive skills that begin during development.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Intellectual disability",
+        "url": "https://medlineplus.gov/ency/article/001523.htm"
+      }
+    ],
+    "diseases": [
+      "id-86",
+      "ohdo-syndrome"
+    ]
+  },
+  {
+    "id": "irregular-periods",
+    "name": "Irregular periods",
+    "aliases": [
+      "Irregular menstruation"
+    ],
+    "summary": "Menstrual bleeding that occurs at irregular intervals.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Polyendocrine metabolic ovarian syndrome",
+        "url": "https://medlineplus.gov/ency/article/000369.htm"
+      }
+    ],
+    "diseases": [
+      "hypopituitarism",
+      "polycystic-ovary-syndrome",
+      "primary-ovarian-insufficiency"
+    ]
+  },
+  {
+    "id": "itching",
+    "name": "Itching",
+    "aliases": [
+      "Pruritus"
+    ],
+    "summary": "A skin sensation that creates the urge to scratch.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Itching",
+        "url": "https://medlineplus.gov/itching.html"
+      }
+    ],
+    "diseases": [
+      "cholestasis",
+      "hypercholanemia-1"
+    ]
+  },
+  {
     "id": "jaundice",
     "name": "Jaundice",
     "aliases": [
@@ -972,13 +1357,21 @@
     ],
     "diseases": [
       "autoimmune-hepatitis",
+      "cholestasis",
+      "congenital-hypothyroidism",
+      "alpha-thalassemia",
+      "beta-thalassemia",
       "hemolytic-anemia",
+      "sickle-cell-anemia",
       "sickle-cell-disease",
+      "thalassemia",
       "hepatitis-a",
       "hepatitis-b",
       "hepatitis-c",
+      "viral-hepatitis",
       "galactosemia",
       "wilson-disease",
+      "hepatocellular-carcinoma",
       "pancreatic-cancer"
     ]
   },
@@ -1015,15 +1408,20 @@
     "diseases": [
       "autoimmune-hepatitis",
       "rheumatoid-arthritis",
+      "scleroderma",
       "systemic-lupus",
       "primary-hyperparathyroidism",
       "hemophilia",
+      "sickle-cell-anemia",
       "dengue",
       "hepatitis-a",
       "hepatitis-b",
       "hepatitis-c",
       "lyme-disease",
+      "viral-hepatitis",
       "hemochromatosis",
+      "polycystic-kidney-disease",
+      "poststreptococcal-glomerulonephritis",
       "gout"
     ]
   },
@@ -1042,7 +1440,9 @@
       }
     ],
     "diseases": [
-      "rheumatoid-arthritis"
+      "rheumatoid-arthritis",
+      "scleroderma",
+      "poststreptococcal-glomerulonephritis"
     ]
   },
   {
@@ -1065,7 +1465,9 @@
     ],
     "diseases": [
       "rheumatoid-arthritis",
+      "scleroderma",
       "hemophilia",
+      "poststreptococcal-glomerulonephritis",
       "gout"
     ]
   },
@@ -1170,12 +1572,18 @@
       }
     ],
     "diseases": [
+      "chronic-pancreatitis",
       "crohns-disease",
+      "lactose-intolerance",
       "ulcerative-colitis",
       "addison-disease",
       "congenital-adrenal-hyperplasia",
       "food-allergy",
-      "hepatitis-a"
+      "hepatitis-a",
+      "swine-influenza",
+      "colon-cancer",
+      "colorectal-cancer",
+      "pneumonia"
     ]
   },
   {
@@ -1194,9 +1602,73 @@
     ],
     "diseases": [
       "autoimmune-hepatitis",
+      "hyperparathyroidism",
+      "hypopituitarism",
+      "acute-myeloid-leukemia",
       "mumps",
+      "swine-influenza",
+      "viral-hepatitis",
       "hypercalcemia",
-      "vitamin-b12-deficiency"
+      "vitamin-b12-deficiency",
+      "cystic-fibrosis",
+      "viral-pneumonia"
+    ]
+  },
+  {
+    "id": "low-tone",
+    "name": "Low muscle tone",
+    "aliases": [
+      "Hypotonia"
+    ],
+    "summary": "Reduced resistance when a relaxed muscle is moved or stretched. Strength and tone are separate findings.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hypotonia",
+        "url": "https://medlineplus.gov/ency/article/003298.htm"
+      }
+    ],
+    "diseases": [
+      "congenital-hypothyroidism",
+      "hackmann-di-donato",
+      "id-86"
+    ]
+  },
+  {
+    "id": "microcephaly",
+    "name": "Small head circumference",
+    "aliases": [
+      "Microcephaly"
+    ],
+    "summary": "Head size substantially smaller than expected for age and sex.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Microcephaly",
+        "url": "https://medlineplus.gov/ency/article/003272.htm"
+      }
+    ],
+    "diseases": [
+      "nedgsaf"
+    ]
+  },
+  {
+    "id": "motor-delay",
+    "name": "Delayed motor milestones",
+    "aliases": [
+      "Motor delay"
+    ],
+    "summary": "Movement skills such as sitting or walking develop later than expected.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Developmental milestones record",
+        "url": "https://medlineplus.gov/ency/article/002002.htm"
+      }
+    ],
+    "diseases": [
+      "hackmann-di-donato",
+      "nedgsaf"
     ]
   },
   {
@@ -1214,7 +1686,9 @@
       }
     ],
     "diseases": [
+      "hypoparathyroidism",
       "primary-aldosteronism",
+      "rickets",
       "chronic-kidney-disease"
     ]
   },
@@ -1302,6 +1776,9 @@
       "graves-disease",
       "primary-aldosteronism",
       "primary-hyperparathyroidism",
+      "hypophosphatemia",
+      "rickets",
+      "bvvls2",
       "duchenne-muscular-dystrophy",
       "muscular-dystrophy",
       "myasthenia-gravis"
@@ -1350,18 +1827,29 @@
       "heart-failure",
       "myocardial-infarction",
       "acute-pancreatitis",
+      "cholestasis",
+      "chronic-pancreatitis",
       "gerd",
+      "lactose-intolerance",
+      "pancreatitis",
       "diabetic-ketoacidosis",
+      "hyperparathyroidism",
       "covid-19",
       "dengue",
       "hepatitis-a",
       "hepatitis-b",
       "hepatitis-c",
       "malaria",
+      "swine-influenza",
+      "viral-hepatitis",
+      "alcoholic-ketoacidosis",
       "hypercalcemia",
       "wilson-disease",
       "migraine",
-      "chronic-kidney-disease"
+      "chronic-kidney-disease",
+      "interstitial-nephritis",
+      "cystic-fibrosis",
+      "pneumonia"
     ]
   },
   {
@@ -1379,8 +1867,50 @@
       }
     ],
     "diseases": [
+      "primary-ovarian-insufficiency",
+      "acute-lymphoblastic-leukemia",
       "chronic-myeloid-leukemia",
-      "pulmonary-tuberculosis"
+      "hodgkin-lymphoma",
+      "leukemia",
+      "non-hodgkin-lymphoma",
+      "pulmonary-tuberculosis",
+      "tuberculosis"
+    ]
+  },
+  {
+    "id": "nocturia",
+    "name": "Urinating at night",
+    "aliases": [
+      "Nocturia"
+    ],
+    "summary": "Waking from sleep to pass urine.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Polycystic kidney disease",
+        "url": "https://medlineplus.gov/ency/article/000502.htm"
+      }
+    ],
+    "diseases": [
+      "polycystic-kidney-disease"
+    ]
+  },
+  {
+    "id": "nosebleeds",
+    "name": "Nosebleeds",
+    "aliases": [
+      "Epistaxis"
+    ],
+    "summary": "Bleeding from one or both nostrils.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Nosebleed",
+        "url": "https://medlineplus.gov/ency/article/003106.htm"
+      }
+    ],
+    "diseases": [
+      "aplastic-anemia"
     ]
   },
   {
@@ -1398,7 +1928,27 @@
       }
     ],
     "diseases": [
-      "prostate-cancer"
+      "prostate-cancer",
+      "hemorrhagic-cystitis"
+    ]
+  },
+  {
+    "id": "rapid-breathing",
+    "name": "Rapid breathing",
+    "aliases": [
+      "Tachypnea"
+    ],
+    "summary": "Breathing faster than expected for the situation.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Metabolic acidosis",
+        "url": "https://medlineplus.gov/ency/article/000335.htm"
+      }
+    ],
+    "diseases": [
+      "alcoholic-ketoacidosis",
+      "metabolic-acidosis"
     ]
   },
   {
@@ -1451,6 +2001,24 @@
     ]
   },
   {
+    "id": "runny-nose",
+    "name": "Runny nose",
+    "aliases": [
+      "Rhinorrhea"
+    ],
+    "summary": "Fluid draining from the nose.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "Disease Ontology • swine influenza",
+        "url": "https://disease-ontology.org/term/DOID:0050211/"
+      }
+    ],
+    "diseases": [
+      "swine-influenza"
+    ]
+  },
+  {
     "id": "seizures",
     "name": "Seizures",
     "aliases": [
@@ -1465,7 +2033,28 @@
       }
     ],
     "diseases": [
-      "hypoglycemia"
+      "hypoglycemia",
+      "hypoparathyroidism",
+      "hypophosphatemia",
+      "id-86"
+    ]
+  },
+  {
+    "id": "short-stature",
+    "name": "Short stature",
+    "aliases": [
+      "Low height for age"
+    ],
+    "summary": "Height substantially below what is expected for age and sex.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Short stature",
+        "url": "https://medlineplus.gov/ency/article/003271.htm"
+      }
+    ],
+    "diseases": [
+      "nedgsaf"
     ]
   },
   {
@@ -1506,7 +2095,27 @@
       "influenza",
       "measles",
       "mononucleosis",
+      "swine-influenza",
       "syphilis"
+    ]
+  },
+  {
+    "id": "speech-delay",
+    "name": "Delayed speech and language",
+    "aliases": [
+      "Speech delay",
+      "Language delay"
+    ],
+    "summary": "Speech or language skills emerge later than expected.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Speech and Language Problems in Children",
+        "url": "https://medlineplus.gov/speechandlanguageproblemsinchildren.html"
+      }
+    ],
+    "diseases": [
+      "hackmann-di-donato"
     ]
   },
   {
@@ -1544,6 +2153,10 @@
       }
     ],
     "diseases": [
+      "acute-lymphoblastic-leukemia",
+      "chronic-lymphocytic-leukemia",
+      "hodgkin-lymphoma",
+      "non-hodgkin-lymphoma",
       "mononucleosis"
     ]
   },
@@ -1581,6 +2194,7 @@
       }
     ],
     "diseases": [
+      "hypoparathyroidism",
       "vitamin-b12-deficiency"
     ]
   },
@@ -1599,7 +2213,13 @@
       }
     ],
     "diseases": [
-      "hemophilia"
+      "acute-lymphoblastic-leukemia",
+      "acute-myeloid-leukemia",
+      "chronic-lymphocytic-leukemia",
+      "disseminated-intravascular-coagulation",
+      "hemophilia",
+      "leukemia",
+      "hepatocellular-carcinoma"
     ]
   },
   {
@@ -1617,8 +2237,11 @@
       }
     ],
     "diseases": [
+      "hypogonadism",
       "prolactinoma",
       "type-1-diabetes",
+      "hyperglycemia",
+      "sca7",
       "myasthenia-gravis"
     ]
   },
@@ -1643,15 +2266,23 @@
     "diseases": [
       "myocardial-infarction",
       "acute-pancreatitis",
+      "cholestasis",
+      "chronic-pancreatitis",
+      "pancreatitis",
       "congenital-adrenal-hyperplasia",
       "diabetic-ketoacidosis",
       "food-allergy",
       "hepatitis-a",
       "hepatitis-c",
+      "swine-influenza",
+      "viral-hepatitis",
+      "alcoholic-ketoacidosis",
       "galactosemia",
       "hypercalcemia",
       "wilson-disease",
-      "migraine"
+      "migraine",
+      "interstitial-nephritis",
+      "pneumonia"
     ]
   },
   {
@@ -1670,7 +2301,8 @@
     ],
     "diseases": [
       "food-allergy",
-      "asthma"
+      "asthma",
+      "copd"
     ]
   }
 ]

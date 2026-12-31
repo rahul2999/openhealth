@@ -1,0 +1,23 @@
+{
+  "id": "global-delay",
+  "name": "Global developmental delay",
+  "aliases": [
+    "Delayed development in several areas"
+  ],
+  "summary": "Slower development across multiple areas such as language, learning and movement.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "Disease Ontology • autosomal recessive intellectual developmental disorder 86",
+      "url": "https://disease-ontology.org/term/DOID:0061389/"
+    },
+    {
+      "title": "MedlinePlus • Developmental milestones record",
+      "url": "https://medlineplus.gov/ency/article/002002.htm"
+    }
+  ],
+  "diseases": [
+    "hackmann-di-donato",
+    "id-86"
+  ]
+}

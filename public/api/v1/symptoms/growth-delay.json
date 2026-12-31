@@ -1,0 +1,18 @@
+{
+  "id": "growth-delay",
+  "name": "Delayed growth",
+  "aliases": [
+    "Growth delay"
+  ],
+  "summary": "Physical growth that progresses more slowly than expected for age.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Cystic fibrosis",
+      "url": "https://medlineplus.gov/ency/article/000107.htm"
+    }
+  ],
+  "diseases": [
+    "cystic-fibrosis"
+  ]
+}

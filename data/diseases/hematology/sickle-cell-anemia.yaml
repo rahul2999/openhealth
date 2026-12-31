@@ -1,0 +1,24 @@
+id: sickle-cell-anemia
+name: Sickle cell anemia
+aliases:
+  - Hemoglobin SS disease
+  - HbSS
+summary: An inherited form of sickle cell disease involving hemoglobin S. A blood count evaluates
+  anemia and hemoglobin testing identifies the pattern of hemoglobin types.
+sources:
+  - ref-000527
+  - ref-sickle-cell-disease
+  - doid-10923
+review_status: draft
+category: Blood
+doid: DOID:10923
+symptoms:
+  - fatigue
+  - pallor
+  - breathlessness
+  - jaundice
+  - chest-pain
+  - joint-pain
+tests:
+  - cbc
+  - hb-electrophoresis

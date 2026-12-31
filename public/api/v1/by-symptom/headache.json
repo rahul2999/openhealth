@@ -6,9 +6,12 @@
     "systemic-lupus",
     "diabetic-ketoacidosis",
     "hypoglycemia",
+    "hypogonadism",
+    "hypopituitarism",
     "primary-aldosteronism",
     "prolactinoma",
     "anemia",
+    "autoimmune-hemolytic-anemia",
     "hemolytic-anemia",
     "common-cold",
     "covid-19",
@@ -19,6 +22,8 @@
     "mononucleosis",
     "mumps",
     "syphilis",
-    "migraine"
+    "hyperglycemia",
+    "migraine",
+    "viral-pneumonia"
   ]
 }

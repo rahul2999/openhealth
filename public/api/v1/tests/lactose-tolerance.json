@@ -1,0 +1,21 @@
+{
+  "id": "lactose-tolerance",
+  "name": "Lactose tolerance blood test",
+  "aliases": [
+    "Blood glucose lactose tolerance test"
+  ],
+  "summary": "Compares blood glucose measurements over time after lactose intake to assess digestion of lactose.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lactose Tolerance Tests",
+      "url": "https://medlineplus.gov/lab-tests/lactose-tolerance-tests/"
+    }
+  ],
+  "diseases": [
+    "lactose-intolerance"
+  ],
+  "biomarkers": [
+    "glucose"
+  ]
+}

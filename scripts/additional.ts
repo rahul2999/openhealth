@@ -28,10 +28,20 @@ export function additional(
   eligible: Map<string, string>,
   hp: Map<string, string>,
   excluded: Set<string>,
+  synonyms: Map<string, Set<string>>,
 ) {
+  const author = new Set<string>()
+  for (const [id, r] of rows) {
+    if (
+      Object.values(r.byFeature).some((studies) =>
+        studies.some((s) => s.reference.startsWith('OMIM:')),
+      )
+    )
+      author.add(id)
+  }
   const existing = new Set(
     [...rows]
-      .filter(([, r]) => Object.keys(r.byFeature).length)
+      .filter(([id, r]) => !author.has(id) && Object.keys(r.byFeature).length)
       .map(([id]) => id),
   )
   const normalize = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '')
@@ -43,6 +53,22 @@ export function additional(
     .parse(
       parse(readFileSync('data/clinical/definition-features.yaml', 'utf8')),
     )
+  const definitions = z
+    .record(
+      z.string().regex(/^DOID:\d+$/),
+      z.record(
+        z.string().regex(/^HP:\d{7}$/),
+        z
+          .string()
+          .min(4)
+          .regex(/^[a-z0-9 -]+$/),
+      ),
+    )
+    .parse(
+      parse(readFileSync('data/clinical/definition-findings.yaml', 'utf8')),
+    )
+  for (const id of Object.keys(definitions))
+    if (!valid.has(id)) throw Error('Unknown definition ' + id)
   const source = readFileSync('data/clinical/dismech.tsv', 'utf8')
   if (
     createHash('sha256').update(source).digest('hex') !==
@@ -90,6 +116,24 @@ export function additional(
     })
   }
   for (const term of terms) {
+    // Only explicitly selected pairs from this exact definition. Never infer
+    // an association just because a word appears in another description.
+    const definition = term.definition?.toLowerCase() ?? ''
+    for (const [h, phrase] of Object.entries(definitions[term.id] ?? {})) {
+      const offset = definition.search(new RegExp('\\b' + phrase + '\\b'))
+      if (offset < 0 || !synonyms.get(h)?.has(phrase))
+        throw Error(
+          'Check definition phrase ' + term.id + ' ' + h + ' ' + phrase,
+        )
+      add(term.id, h, {
+        ...empty,
+        line: offset + 1,
+        disease: term.id,
+        reference: term.id,
+        evidence: 'DO_DEFINITION',
+        phrase,
+      })
+    }
     for (const [i, phrase] of definitionPhrases(
       term.definition ?? '',
     ).entries()) {
@@ -107,6 +151,7 @@ export function additional(
   return {
     withDefinitionFeatures: added.definitions.size,
     withDismech: added.dismech.size,
-    withHpo: existing.size,
+    withHpo: existing.size + author.size,
+    withAuthorStatements: author.size,
   }
 }

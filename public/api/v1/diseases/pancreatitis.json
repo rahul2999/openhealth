@@ -1,0 +1,30 @@
+{
+  "id": "pancreatitis",
+  "name": "Pancreatitis",
+  "aliases": [
+    "Inflammation of the pancreas"
+  ],
+  "summary": "Inflammation of the pancreas can be acute or chronic. Pancreatic enzyme levels may rise, particularly in acute disease. Clinicians consider symptoms and imaging as well.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NIDDK • Symptoms & Causes of Pancreatitis",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis/symptoms-causes"
+    },
+    {
+      "title": "NIDDK • Diagnosis of Pancreatitis",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis/diagnosis"
+    }
+  ],
+  "category": "Digestive",
+  "doid": "DOID:4989",
+  "symptoms": [
+    "abdominal-pain",
+    "nausea",
+    "vomiting"
+  ],
+  "tests": [
+    "amylase-test",
+    "lipase-test"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "alcoholic-ketoacidosis",
+  "name": "Alcoholic ketoacidosis",
+  "aliases": [
+    "Alcohol-related ketoacidosis"
+  ],
+  "summary": "A serious acid-base disturbance associated with alcohol use and ketone accumulation. Blood gases assess acidity. Other tests assess complications. Suspected cases need emergency care.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Alcoholic ketoacidosis",
+      "url": "https://medlineplus.gov/ency/article/000323.htm"
+    }
+  ],
+  "category": "Metabolic",
+  "doid": "DOID:0080949",
+  "symptoms": [
+    "abdominal-pain",
+    "fatigue",
+    "nausea",
+    "vomiting",
+    "rapid-breathing"
+  ],
+  "tests": [
+    "abg",
+    "liver-panel",
+    "cbc",
+    "pt-inr"
+  ]
+}

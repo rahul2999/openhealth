@@ -1,0 +1,27 @@
+id: viral-hepatitis
+name: Viral hepatitis
+aliases:
+  - Viral inflammation of the liver
+summary: Several viruses can cause liver inflammation. The relevant antibody or antigen tests depend
+  on the suspected virus and timing. Liver tests assess the effects on the liver.
+sources:
+  - ref-hepatitis
+  - ref-hepatitis-testing
+  - hav
+  - hcv
+review_status: draft
+category: Infection
+doid: DOID:1884
+symptoms:
+  - fever
+  - fatigue
+  - loss-of-appetite
+  - nausea
+  - vomiting
+  - abdominal-pain
+  - joint-pain
+  - jaundice
+tests:
+  - hav-igm-test
+  - hcv-antibody-test
+  - liver-panel

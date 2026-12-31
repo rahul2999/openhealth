@@ -1,0 +1,29 @@
+{
+  "id": "chronic-lymphocytic-leukemia",
+  "name": "Chronic lymphocytic leukemia",
+  "aliases": [
+    "CLL"
+  ],
+  "summary": "A leukemia involving lymphocytes that can develop slowly. A blood count with differential can reveal a change before symptoms appear.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Chronic Lymphocytic Leukemia",
+      "url": "https://medlineplus.gov/chroniclymphocyticleukemia.html"
+    }
+  ],
+  "category": "Blood",
+  "doid": "DOID:1040",
+  "symptoms": [
+    "fatigue",
+    "fever",
+    "swollen-glands",
+    "easy-bruising",
+    "unusual-bleeding",
+    "weight-loss"
+  ],
+  "tests": [
+    "cbc",
+    "differential"
+  ]
+}

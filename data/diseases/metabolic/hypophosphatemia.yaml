@@ -1,0 +1,21 @@
+id: hypophosphatemia
+name: Hypophosphatemia
+aliases:
+  - Low blood phosphate
+summary: Blood phosphate is below the expected range. When investigating the cause, clinicians may
+  also assess parathyroid hormone and vitamin D.
+sources:
+  - ref-000307
+  - phosphate-test
+review_status: draft
+category: Metabolic
+doid: DOID:0050336
+symptoms:
+  - bone-pain
+  - muscle-weakness
+  - confusion
+  - seizures
+tests:
+  - phosphate-test
+  - pth
+  - vitamin-d

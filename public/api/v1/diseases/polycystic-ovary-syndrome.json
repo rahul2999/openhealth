@@ -1,0 +1,32 @@
+{
+  "id": "polycystic-ovary-syndrome",
+  "name": "Polycystic ovary syndrome",
+  "aliases": [
+    "PCOS"
+  ],
+  "summary": "A hormonal condition that can affect menstrual cycles and hair growth. Hormone tests help evaluate possible causes of these changes. No single result establishes PCOS.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • PCOS",
+      "url": "https://medlineplus.gov/polycysticovarysyndrome.html"
+    },
+    {
+      "title": "MedlinePlus • Polyendocrine metabolic ovarian syndrome",
+      "url": "https://medlineplus.gov/ency/article/000369.htm"
+    }
+  ],
+  "category": "Endocrine",
+  "doid": "DOID:11612",
+  "symptoms": [
+    "irregular-periods",
+    "weight-gain",
+    "excess-hair",
+    "hair-thinning"
+  ],
+  "tests": [
+    "testosterone-test",
+    "fsh",
+    "lh"
+  ]
+}

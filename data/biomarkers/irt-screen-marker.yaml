@@ -1,0 +1,10 @@
+id: irt-screen-marker
+name: Immunoreactive trypsinogen
+aliases:
+  - IRT
+summary: A pancreatic protein measured in a newborn blood sample.
+sources:
+  - ref-003409
+review_status: draft
+tests:
+  - irt-screen

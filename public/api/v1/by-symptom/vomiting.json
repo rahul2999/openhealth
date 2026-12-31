@@ -4,14 +4,22 @@
   "diseases": [
     "myocardial-infarction",
     "acute-pancreatitis",
+    "cholestasis",
+    "chronic-pancreatitis",
+    "pancreatitis",
     "congenital-adrenal-hyperplasia",
     "diabetic-ketoacidosis",
     "food-allergy",
     "hepatitis-a",
     "hepatitis-c",
+    "swine-influenza",
+    "viral-hepatitis",
+    "alcoholic-ketoacidosis",
     "galactosemia",
     "hypercalcemia",
     "wilson-disease",
-    "migraine"
+    "migraine",
+    "interstitial-nephritis",
+    "pneumonia"
   ]
 }

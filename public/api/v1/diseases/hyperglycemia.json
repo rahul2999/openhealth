@@ -1,0 +1,30 @@
+{
+  "id": "hyperglycemia",
+  "name": "Hyperglycemia",
+  "aliases": [
+    "High blood sugar"
+  ],
+  "summary": "High blood glucose can have several causes. The timing of the blood sample and the clinical circumstances affect interpretation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hyperglycemia",
+      "url": "https://medlineplus.gov/hyperglycemia.html"
+    },
+    {
+      "title": "MedlinePlus • Blood glucose",
+      "url": "https://medlineplus.gov/lab-tests/blood-glucose-test/"
+    }
+  ],
+  "category": "Metabolic",
+  "doid": "DOID:4195",
+  "symptoms": [
+    "thirst",
+    "fatigue",
+    "headache",
+    "vision"
+  ],
+  "tests": [
+    "blood-glucose"
+  ]
+}

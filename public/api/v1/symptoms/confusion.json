@@ -13,8 +13,13 @@
     }
   ],
   "diseases": [
+    "hepatic-encephalopathy",
     "diabetic-ketoacidosis",
+    "hyperparathyroidism",
     "hypoglycemia",
+    "disseminated-intravascular-coagulation",
+    "hypophosphatemia",
+    "metabolic-acidosis",
     "vitamin-b12-deficiency"
   ]
 }

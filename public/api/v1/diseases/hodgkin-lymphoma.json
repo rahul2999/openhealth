@@ -1,0 +1,29 @@
+{
+  "id": "hodgkin-lymphoma",
+  "name": "Hodgkin lymphoma",
+  "aliases": [
+    "Hodgkin disease",
+    "Hodgkin's lymphoma"
+  ],
+  "summary": "This lymphoma may cause painless swelling of lymph nodes. Blood counts and LDH can contribute to the evaluation. Diagnosis generally requires tissue examination.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hodgkin Lymphoma",
+      "url": "https://medlineplus.gov/hodgkinlymphoma.html"
+    }
+  ],
+  "category": "Blood",
+  "doid": "DOID:8567",
+  "symptoms": [
+    "swollen-glands",
+    "fever",
+    "night-sweats",
+    "weight-loss",
+    "fatigue"
+  ],
+  "tests": [
+    "cbc",
+    "ldh"
+  ]
+}

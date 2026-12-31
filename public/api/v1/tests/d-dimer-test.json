@@ -14,7 +14,8 @@
   ],
   "diseases": [
     "deep-vein-thrombosis",
-    "pulmonary-embolism"
+    "pulmonary-embolism",
+    "disseminated-intravascular-coagulation"
   ],
   "biomarkers": [
     "d-dimer"

@@ -1,0 +1,17 @@
+id: hackmann-di-donato
+name: Hackmann-Di Donato syndrome
+aliases:
+  - MRXSHD
+summary: An X-linked developmental disorder that can affect muscle tone, speech and the age at which
+  walking begins.
+sources:
+  - doid-0061462
+review_status: draft
+category: Neurological
+doid: DOID:0061462
+symptoms:
+  - global-delay
+  - low-tone
+  - speech-delay
+  - motor-delay
+tests: []

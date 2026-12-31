@@ -13,7 +13,9 @@
     }
   ],
   "diseases": [
+    "hypoparathyroidism",
     "primary-aldosteronism",
+    "rickets",
     "chronic-kidney-disease"
   ]
 }

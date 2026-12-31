@@ -13,7 +13,9 @@
     }
   ],
   "diseases": [
-    "anemia"
+    "anemia",
+    "aplastic-anemia",
+    "autoimmune-hemolytic-anemia"
   ],
   "biomarkers": [
     "reticulocytes-marker"

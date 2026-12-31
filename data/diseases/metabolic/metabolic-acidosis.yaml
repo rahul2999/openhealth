@@ -1,0 +1,19 @@
+id: metabolic-acidosis
+name: Metabolic acidosis
+aliases:
+  - Metabolic acid buildup
+summary: Acid accumulation or loss of bicarbonate can disturb blood acidity. Blood gases and
+  chemistry tests assess the imbalance. Ketones and lactate can help identify particular causes.
+sources:
+  - ref-000335
+review_status: draft
+category: Metabolic
+doid: DOID:0050758
+symptoms:
+  - rapid-breathing
+  - confusion
+tests:
+  - abg
+  - bmp
+  - ketone-test
+  - lactate-test

@@ -1,0 +1,22 @@
+id: interstitial-nephritis
+name: Interstitial nephritis
+aliases:
+  - Tubulointerstitial nephritis
+summary: Inflammation in the tissue between kidney tubules can affect filtration. Blood tests help
+  assess kidney function alongside urine testing.
+sources:
+  - ref-000464
+review_status: draft
+category: Kidney and urinary
+doid: DOID:1063
+symptoms:
+  - bloody-urine
+  - fever
+  - nausea
+  - vomiting
+  - edema
+  - weight-gain
+tests:
+  - bun-test
+  - serum-creatinine
+  - cbc

@@ -1,0 +1,18 @@
+{
+  "id": "short-stature",
+  "name": "Short stature",
+  "aliases": [
+    "Low height for age"
+  ],
+  "summary": "Height substantially below what is expected for age and sex.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Short stature",
+      "url": "https://medlineplus.gov/ency/article/003271.htm"
+    }
+  ],
+  "diseases": [
+    "nedgsaf"
+  ]
+}

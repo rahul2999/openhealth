@@ -1,0 +1,21 @@
+id: polycystic-ovary-syndrome
+name: Polycystic ovary syndrome
+aliases:
+  - PCOS
+summary: A hormonal condition that can affect menstrual cycles and hair growth. Hormone tests help
+  evaluate possible causes of these changes. No single result establishes PCOS.
+sources:
+  - ref-polycysticovarysyndrome
+  - ref-000369
+review_status: draft
+category: Endocrine
+doid: DOID:11612
+symptoms:
+  - irregular-periods
+  - weight-gain
+  - excess-hair
+  - hair-thinning
+tests:
+  - testosterone-test
+  - fsh
+  - lh

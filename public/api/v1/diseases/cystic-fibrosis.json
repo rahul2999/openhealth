@@ -1,0 +1,31 @@
+{
+  "id": "cystic-fibrosis",
+  "name": "Cystic fibrosis",
+  "aliases": [
+    "CF"
+  ],
+  "summary": "A genetic condition affecting mucus and other secretions. Newborn blood screening may measure immunoreactive trypsinogen. A positive screen requires follow-up such as a sweat chloride test.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Neonatal cystic fibrosis screening test",
+      "url": "https://medlineplus.gov/ency/article/003409.htm"
+    },
+    {
+      "title": "MedlinePlus • Cystic fibrosis",
+      "url": "https://medlineplus.gov/ency/article/000107.htm"
+    }
+  ],
+  "category": "Respiratory",
+  "doid": "DOID:1485",
+  "symptoms": [
+    "cough",
+    "nausea",
+    "loss-of-appetite",
+    "weight-loss",
+    "growth-delay"
+  ],
+  "tests": [
+    "irt-screen"
+  ]
+}

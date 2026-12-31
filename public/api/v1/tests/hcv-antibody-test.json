@@ -13,7 +13,8 @@
     }
   ],
   "diseases": [
-    "hepatitis-c"
+    "hepatitis-c",
+    "viral-hepatitis"
   ],
   "biomarkers": [
     "hcv-antibody"

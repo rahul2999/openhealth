@@ -1,0 +1,19 @@
+{
+  "id": "intellectual-disability",
+  "name": "Intellectual disability",
+  "aliases": [
+    "Impaired intellectual development"
+  ],
+  "summary": "Limitations in intellectual functioning and everyday adaptive skills that begin during development.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Intellectual disability",
+      "url": "https://medlineplus.gov/ency/article/001523.htm"
+    }
+  ],
+  "diseases": [
+    "id-86",
+    "ohdo-syndrome"
+  ]
+}

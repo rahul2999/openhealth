@@ -2,6 +2,9 @@
   "id": "hb-electrophoresis",
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
   "diseases": [
-    "sickle-cell-disease"
+    "beta-thalassemia",
+    "sickle-cell-anemia",
+    "sickle-cell-disease",
+    "thalassemia"
   ]
 }

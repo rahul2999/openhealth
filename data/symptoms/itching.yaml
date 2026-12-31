@@ -1,0 +1,8 @@
+id: itching
+name: Itching
+aliases:
+  - Pruritus
+summary: A skin sensation that creates the urge to scratch.
+sources:
+  - ref-itching
+review_status: draft

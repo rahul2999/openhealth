@@ -13,7 +13,10 @@
     }
   ],
   "diseases": [
-    "sickle-cell-disease"
+    "beta-thalassemia",
+    "sickle-cell-anemia",
+    "sickle-cell-disease",
+    "thalassemia"
   ],
   "biomarkers": [
     "hb-electrophoresis-marker"

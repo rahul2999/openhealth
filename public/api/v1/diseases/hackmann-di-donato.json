@@ -1,0 +1,24 @@
+{
+  "id": "hackmann-di-donato",
+  "name": "Hackmann-Di Donato syndrome",
+  "aliases": [
+    "MRXSHD"
+  ],
+  "summary": "An X-linked developmental disorder that can affect muscle tone, speech and the age at which walking begins.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "Disease Ontology • syndromic X-linked intellectual developmental disorder Hackmann-Di Donato type",
+      "url": "https://disease-ontology.org/term/DOID:0061462/"
+    }
+  ],
+  "category": "Neurological",
+  "doid": "DOID:0061462",
+  "symptoms": [
+    "global-delay",
+    "low-tone",
+    "speech-delay",
+    "motor-delay"
+  ],
+  "tests": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "restrictive-cardiomyopathy",
+  "name": "Restrictive cardiomyopathy",
+  "aliases": [
+    "Restrictive heart muscle disease"
+  ],
+  "summary": "A stiff heart muscle can limit filling between beats. Iron studies may help investigate iron overload as a possible cause.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Restrictive cardiomyopathy",
+      "url": "https://medlineplus.gov/ency/article/000189.htm"
+    }
+  ],
+  "category": "Heart",
+  "doid": "DOID:397",
+  "symptoms": [
+    "breathlessness",
+    "cough",
+    "fatigue",
+    "edema",
+    "chest-pain"
+  ],
+  "tests": [
+    "iron-panel"
+  ]
+}

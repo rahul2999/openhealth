@@ -12,7 +12,9 @@
       "url": "https://medlineplus.gov/lab-tests/ammonia-levels/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "hepatic-encephalopathy"
+  ],
   "biomarkers": [
     "ammonia-test-marker"
   ]

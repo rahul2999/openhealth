@@ -12,7 +12,9 @@
       "url": "https://medlineplus.gov/lab-tests/lactic-acid-test/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "metabolic-acidosis"
+  ],
   "biomarkers": [
     "lactate-test-marker"
   ]

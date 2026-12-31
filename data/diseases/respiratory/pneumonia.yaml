@@ -1,0 +1,24 @@
+id: pneumonia
+name: Pneumonia
+aliases:
+  - Lung infection with pneumonia
+summary: An infection of the lungs that can affect breathing. A blood count may show signs of
+  infection. Blood gases may be checked in severe illness.
+sources:
+  - ref-pneumonia
+  - ref-pneumonia-diagnosis
+review_status: draft
+category: Respiratory
+doid: DOID:552
+symptoms:
+  - fever
+  - chills
+  - cough
+  - breathlessness
+  - chest-pain
+  - nausea
+  - vomiting
+  - loose-stools
+tests:
+  - cbc
+  - abg

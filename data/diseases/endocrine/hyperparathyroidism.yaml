@@ -1,0 +1,24 @@
+id: hyperparathyroidism
+name: Hyperparathyroidism
+aliases:
+  - Excess parathyroid hormone
+summary: Excess parathyroid hormone can affect bones and mineral balance. Calcium, phosphate and
+  kidney function help clinicians interpret the hormone result.
+sources:
+  - ref-001215
+review_status: draft
+category: Endocrine
+doid: DOID:13543
+symptoms:
+  - bone-pain
+  - confusion
+  - fatigue
+  - frequent-urination
+  - nausea
+  - loss-of-appetite
+tests:
+  - calcium-test
+  - pth
+  - phosphate-test
+  - serum-creatinine
+  - bun-test

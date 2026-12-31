@@ -1,0 +1,32 @@
+{
+  "id": "hepatic-encephalopathy",
+  "name": "Hepatic encephalopathy",
+  "aliases": [
+    "HE"
+  ],
+  "summary": "Impaired liver function can affect thinking and alertness. An ammonia result alone cannot establish the diagnosis. Other blood tests help assess liver function and possible contributors.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Loss of brain function - liver disease",
+      "url": "https://medlineplus.gov/ency/article/000302.htm"
+    },
+    {
+      "title": "MedlinePlus • Ammonia blood test",
+      "url": "https://medlineplus.gov/lab-tests/ammonia-levels/"
+    }
+  ],
+  "category": "Digestive",
+  "doid": "DOID:13413",
+  "symptoms": [
+    "confusion"
+  ],
+  "tests": [
+    "liver-panel",
+    "ammonia-test",
+    "pt-inr",
+    "cbc",
+    "potassium-test",
+    "serum-creatinine"
+  ]
+}

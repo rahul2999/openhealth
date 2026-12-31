@@ -1,0 +1,10 @@
+id: altered-gait
+name: Changes in walking
+aliases:
+  - Gait disturbance
+  - Abnormal gait
+summary: A change or difficulty in the way a person walks.
+sources:
+  - ref-003198
+  - doid-0070813
+review_status: draft

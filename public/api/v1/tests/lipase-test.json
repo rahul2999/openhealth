@@ -13,7 +13,9 @@
     }
   ],
   "diseases": [
-    "acute-pancreatitis"
+    "acute-pancreatitis",
+    "chronic-pancreatitis",
+    "pancreatitis"
   ],
   "biomarkers": [
     "lipase"

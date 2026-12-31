@@ -2,7 +2,13 @@
   "id": "night-sweats",
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
   "diseases": [
+    "primary-ovarian-insufficiency",
+    "acute-lymphoblastic-leukemia",
     "chronic-myeloid-leukemia",
-    "pulmonary-tuberculosis"
+    "hodgkin-lymphoma",
+    "leukemia",
+    "non-hodgkin-lymphoma",
+    "pulmonary-tuberculosis",
+    "tuberculosis"
   ]
 }

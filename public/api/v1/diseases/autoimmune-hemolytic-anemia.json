@@ -1,0 +1,35 @@
+{
+  "id": "autoimmune-hemolytic-anemia",
+  "name": "Autoimmune hemolytic anemia",
+  "aliases": [
+    "AIHA"
+  ],
+  "summary": "Antibodies may cause premature destruction of red blood cells. The direct antiglobulin test looks for coating of red cells. Other tests help assess cell breakdown.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Immune hemolytic anemia",
+      "url": "https://medlineplus.gov/ency/article/000576.htm"
+    },
+    {
+      "title": "MedlinePlus • Coombs test",
+      "url": "https://medlineplus.gov/ency/article/003344.htm"
+    }
+  ],
+  "category": "Blood",
+  "doid": "DOID:718",
+  "symptoms": [
+    "fatigue",
+    "headache",
+    "pallor",
+    "breathlessness",
+    "abdominal-pain"
+  ],
+  "tests": [
+    "direct-antiglobulin",
+    "reticulocytes",
+    "bilirubin-test",
+    "haptoglobin",
+    "ldh"
+  ]
+}

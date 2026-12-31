@@ -1,0 +1,9 @@
+id: low-tone
+name: Low muscle tone
+aliases:
+  - Hypotonia
+summary: Reduced resistance when a relaxed muscle is moved or stretched. Strength and tone are
+  separate findings.
+sources:
+  - ref-003298
+review_status: draft

@@ -16,7 +16,8 @@
   "diseases": [
     "type-2-diabetes",
     "hypoglycemia",
-    "type-1-diabetes"
+    "type-1-diabetes",
+    "hyperglycemia"
   ],
   "biomarkers": [
     "glucose"

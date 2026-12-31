@@ -23,7 +23,12 @@
   "diseases": [
     "myocardial-infarction",
     "pulmonary-embolism",
+    "restrictive-cardiomyopathy",
+    "sickle-cell-anemia",
     "pulmonary-tuberculosis",
-    "aat-deficiency"
+    "tuberculosis",
+    "aat-deficiency",
+    "pneumonia",
+    "viral-pneumonia"
   ]
 }

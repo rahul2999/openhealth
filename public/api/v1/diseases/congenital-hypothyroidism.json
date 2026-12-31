@@ -1,0 +1,33 @@
+{
+  "id": "congenital-hypothyroidism",
+  "name": "Congenital hypothyroidism",
+  "aliases": [
+    "Neonatal hypothyroidism"
+  ],
+  "summary": "A shortage of thyroid hormone present at birth. Newborn screening can include TSH and can detect a problem before symptoms become apparent.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Neonatal hypothyroidism",
+      "url": "https://medlineplus.gov/ency/article/001193.htm"
+    },
+    {
+      "title": "MedlinePlus • Congenital hypothyroidism",
+      "url": "https://medlineplus.gov/genetics/condition/congenital-hypothyroidism/"
+    },
+    {
+      "title": "MedlinePlus • TSH",
+      "url": "https://medlineplus.gov/lab-tests/tsh-thyroid-stimulating-hormone-test/"
+    }
+  ],
+  "category": "Endocrine",
+  "doid": "DOID:0050328",
+  "symptoms": [
+    "constipation",
+    "jaundice",
+    "low-tone"
+  ],
+  "tests": [
+    "tsh"
+  ]
+}

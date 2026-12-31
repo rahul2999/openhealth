@@ -1,0 +1,24 @@
+id: autoimmune-hemolytic-anemia
+name: Autoimmune hemolytic anemia
+aliases:
+  - AIHA
+summary: Antibodies may cause premature destruction of red blood cells. The direct antiglobulin test
+  looks for coating of red cells. Other tests help assess cell breakdown.
+sources:
+  - ref-000576
+  - ref-003344
+review_status: draft
+category: Blood
+doid: DOID:718
+symptoms:
+  - fatigue
+  - headache
+  - pallor
+  - breathlessness
+  - abdominal-pain
+tests:
+  - direct-antiglobulin
+  - reticulocytes
+  - bilirubin-test
+  - haptoglobin
+  - ldh

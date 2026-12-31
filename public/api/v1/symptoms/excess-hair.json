@@ -1,0 +1,18 @@
+{
+  "id": "excess-hair",
+  "name": "Excess facial or body hair",
+  "aliases": [
+    "Hirsutism"
+  ],
+  "summary": "Coarse hair growth in areas such as the face, chest or abdomen in women.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Polyendocrine metabolic ovarian syndrome",
+      "url": "https://medlineplus.gov/ency/article/000369.htm"
+    }
+  ],
+  "diseases": [
+    "polycystic-ovary-syndrome"
+  ]
+}

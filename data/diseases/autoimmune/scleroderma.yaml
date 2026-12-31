@@ -1,0 +1,20 @@
+id: scleroderma
+name: Scleroderma
+aliases:
+  - Dermatosclerosis
+summary: A group of conditions involving hardening of skin and sometimes internal organs. Blood
+  tests can help assess autoimmunity and kidney involvement, particularly in systemic disease.
+sources:
+  - ref-000429
+review_status: draft
+category: Autoimmune
+doid: DOID:419
+symptoms:
+  - joint-pain
+  - joint-stiffness
+  - joint-swelling
+  - cough
+tests:
+  - ana
+  - cbc
+  - serum-creatinine

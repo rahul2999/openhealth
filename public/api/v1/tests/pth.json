@@ -13,7 +13,11 @@
     }
   ],
   "diseases": [
-    "primary-hyperparathyroidism"
+    "hyperparathyroidism",
+    "hypoparathyroidism",
+    "primary-hyperparathyroidism",
+    "hypophosphatemia",
+    "rickets"
   ],
   "biomarkers": [
     "pth-marker"

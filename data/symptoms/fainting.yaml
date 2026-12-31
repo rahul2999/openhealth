@@ -1,0 +1,8 @@
+id: fainting
+name: Fainting
+aliases:
+  - Syncope
+summary: A temporary loss of consciousness followed by recovery.
+sources:
+  - ref-fainting
+review_status: draft

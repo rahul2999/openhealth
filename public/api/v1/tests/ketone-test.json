@@ -13,7 +13,8 @@
     }
   ],
   "diseases": [
-    "diabetic-ketoacidosis"
+    "diabetic-ketoacidosis",
+    "metabolic-acidosis"
   ],
   "biomarkers": [
     "ketone-test-marker"

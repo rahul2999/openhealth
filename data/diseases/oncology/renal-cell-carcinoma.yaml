@@ -1,0 +1,21 @@
+id: renal-cell-carcinoma
+name: Renal cell carcinoma
+aliases:
+  - RCC
+summary: A kidney cancer that may cause blood in urine or pain in the side. Blood counts and liver
+  tests can contribute to assessment. Imaging is important for identifying a kidney mass.
+sources:
+  - ref-000516
+review_status: draft
+category: Cancer
+doid: DOID:4450
+symptoms:
+  - abdominal-pain
+  - back-pain
+  - bloody-urine
+  - weight-loss
+  - fever
+  - pallor
+tests:
+  - cbc
+  - liver-panel

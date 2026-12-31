@@ -1,0 +1,28 @@
+{
+  "id": "cholestasis",
+  "name": "Cholestasis",
+  "aliases": [
+    "Reduced bile flow"
+  ],
+  "summary": "Bile flow slows or stops. Bilirubin and alkaline phosphatase may rise. Other tests help locate the cause.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Cholestasis",
+      "url": "https://medlineplus.gov/ency/article/000215.htm"
+    }
+  ],
+  "category": "Digestive",
+  "doid": "DOID:13580",
+  "symptoms": [
+    "itching",
+    "nausea",
+    "vomiting",
+    "abdominal-pain",
+    "jaundice"
+  ],
+  "tests": [
+    "bilirubin-test",
+    "alp-test"
+  ]
+}

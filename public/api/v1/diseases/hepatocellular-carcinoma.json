@@ -1,0 +1,32 @@
+{
+  "id": "hepatocellular-carcinoma",
+  "name": "Hepatocellular carcinoma",
+  "aliases": [
+    "HCC"
+  ],
+  "summary": "A cancer originating in liver cells. Liver function tests and alpha-fetoprotein can contribute to assessment alongside imaging. AFP alone cannot confirm the diagnosis.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Liver cancer - hepatocellular carcinoma",
+      "url": "https://medlineplus.gov/ency/article/000280.htm"
+    },
+    {
+      "title": "MedlinePlus • Alpha-fetoprotein test",
+      "url": "https://medlineplus.gov/lab-tests/alpha-fetoprotein-afp-tumor-marker-test/"
+    }
+  ],
+  "category": "Cancer",
+  "doid": "DOID:684",
+  "symptoms": [
+    "abdominal-pain",
+    "easy-bruising",
+    "unusual-bleeding",
+    "jaundice",
+    "weight-loss"
+  ],
+  "tests": [
+    "liver-panel",
+    "afp"
+  ]
+}

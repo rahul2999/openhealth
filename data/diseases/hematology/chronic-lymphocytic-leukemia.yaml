@@ -1,0 +1,21 @@
+id: chronic-lymphocytic-leukemia
+name: Chronic lymphocytic leukemia
+aliases:
+  - CLL
+summary: A leukemia involving lymphocytes that can develop slowly. A blood count with differential
+  can reveal a change before symptoms appear.
+sources:
+  - ref-chroniclymphocyticleukemia
+review_status: draft
+category: Blood
+doid: DOID:1040
+symptoms:
+  - fatigue
+  - fever
+  - swollen-glands
+  - easy-bruising
+  - unusual-bleeding
+  - weight-loss
+tests:
+  - cbc
+  - differential

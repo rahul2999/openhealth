@@ -1,0 +1,36 @@
+{
+  "id": "hypopituitarism",
+  "name": "Hypopituitarism",
+  "aliases": [
+    "Pituitary hormone deficiency"
+  ],
+  "summary": "The pituitary makes too little of one or more hormones. Symptoms and the relevant blood tests depend on which hormone systems are affected.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hypopituitarism",
+      "url": "https://medlineplus.gov/ency/article/000343.htm"
+    }
+  ],
+  "category": "Endocrine",
+  "doid": "DOID:9406",
+  "symptoms": [
+    "abdominal-pain",
+    "dizziness",
+    "fatigue",
+    "headache",
+    "loss-of-appetite",
+    "fainting",
+    "irregular-periods"
+  ],
+  "tests": [
+    "acth",
+    "cortisol-test",
+    "estradiol-test",
+    "fsh",
+    "igf1",
+    "lh",
+    "tsh",
+    "testosterone-test"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "poststreptococcal-glomerulonephritis",
+  "name": "Acute poststreptococcal glomerulonephritis",
+  "aliases": [
+    "PSGN"
+  ],
+  "summary": "Inflammation of kidney filters can follow a streptococcal infection. Complement and creatinine results contribute to the assessment alongside urine findings and evidence of recent infection.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Poststreptococcal glomerulonephritis (GN)",
+      "url": "https://medlineplus.gov/ency/article/000503.htm"
+    }
+  ],
+  "category": "Kidney and urinary",
+  "doid": "DOID:14064",
+  "symptoms": [
+    "bloody-urine",
+    "edema",
+    "joint-pain",
+    "joint-stiffness",
+    "joint-swelling"
+  ],
+  "tests": [
+    "complement",
+    "serum-creatinine"
+  ]
+}

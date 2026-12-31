@@ -1,0 +1,22 @@
+{
+  "id": "edema",
+  "name": "Swelling from fluid buildup",
+  "aliases": [
+    "Edema",
+    "Oedema"
+  ],
+  "summary": "Extra fluid collecting in body tissues can cause swelling.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Edema",
+      "url": "https://medlineplus.gov/edema.html"
+    }
+  ],
+  "diseases": [
+    "restrictive-cardiomyopathy",
+    "interstitial-nephritis",
+    "nephrotic-syndrome",
+    "poststreptococcal-glomerulonephritis"
+  ]
+}

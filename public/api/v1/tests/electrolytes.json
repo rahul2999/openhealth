@@ -12,7 +12,9 @@
       "url": "https://medlineplus.gov/lab-tests/electrolyte-panel/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "acute-lymphoblastic-leukemia"
+  ],
   "biomarkers": [
     "bicarbonate",
     "chloride",

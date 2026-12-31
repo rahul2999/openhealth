@@ -13,7 +13,8 @@
     }
   ],
   "diseases": [
-    "acromegaly"
+    "acromegaly",
+    "hypopituitarism"
   ],
   "biomarkers": [
     "igf1-marker"

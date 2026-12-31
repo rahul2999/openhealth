@@ -13,7 +13,14 @@
     }
   ],
   "diseases": [
-    "chronic-kidney-disease"
+    "scleroderma",
+    "hepatic-encephalopathy",
+    "hyperparathyroidism",
+    "chronic-kidney-disease",
+    "interstitial-nephritis",
+    "nephrotic-syndrome",
+    "polycystic-kidney-disease",
+    "poststreptococcal-glomerulonephritis"
   ],
   "biomarkers": [
     "creatinine"

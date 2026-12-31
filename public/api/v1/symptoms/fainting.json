@@ -1,0 +1,18 @@
+{
+  "id": "fainting",
+  "name": "Fainting",
+  "aliases": [
+    "Syncope"
+  ],
+  "summary": "A temporary loss of consciousness followed by recovery.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Syncope",
+      "url": "https://medlineplus.gov/fainting.html"
+    }
+  ],
+  "diseases": [
+    "hypopituitarism"
+  ]
+}

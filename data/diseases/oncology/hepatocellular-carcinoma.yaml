@@ -1,0 +1,21 @@
+id: hepatocellular-carcinoma
+name: Hepatocellular carcinoma
+aliases:
+  - HCC
+summary: A cancer originating in liver cells. Liver function tests and alpha-fetoprotein can
+  contribute to assessment alongside imaging. AFP alone cannot confirm the diagnosis.
+sources:
+  - ref-000280
+  - afp
+review_status: draft
+category: Cancer
+doid: DOID:684
+symptoms:
+  - abdominal-pain
+  - easy-bruising
+  - unusual-bleeding
+  - jaundice
+  - weight-loss
+tests:
+  - liver-panel
+  - afp

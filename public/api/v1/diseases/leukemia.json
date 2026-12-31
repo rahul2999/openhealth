@@ -1,0 +1,27 @@
+{
+  "id": "leukemia",
+  "name": "Leukemia",
+  "aliases": [
+    "Leukaemia"
+  ],
+  "summary": "Cancers that begin in blood-forming tissue can affect several blood cell counts. Identifying the type requires further evaluation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Leukemia",
+      "url": "https://medlineplus.gov/leukemia.html"
+    }
+  ],
+  "category": "Blood",
+  "doid": "DOID:1240",
+  "symptoms": [
+    "fatigue",
+    "fever",
+    "night-sweats",
+    "easy-bruising",
+    "unusual-bleeding"
+  ],
+  "tests": [
+    "cbc"
+  ]
+}

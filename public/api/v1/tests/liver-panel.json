@@ -12,7 +12,17 @@
       "url": "https://medlineplus.gov/lab-tests/liver-function-tests/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "hepatic-encephalopathy",
+    "acute-lymphoblastic-leukemia",
+    "non-hodgkin-lymphoma",
+    "viral-hepatitis",
+    "alcoholic-ketoacidosis",
+    "colon-cancer",
+    "colorectal-cancer",
+    "hepatocellular-carcinoma",
+    "renal-cell-carcinoma"
+  ],
   "biomarkers": [
     "albumin",
     "alp",

@@ -1,0 +1,30 @@
+{
+  "id": "beta-thalassemia",
+  "name": "Beta thalassemia",
+  "aliases": [
+    "Beta thalassaemia"
+  ],
+  "summary": "Reduced beta globin production can cause anemia. A blood count and testing for hemoglobin fractions contribute to diagnosis.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Beta thalassemia",
+      "url": "https://medlineplus.gov/genetics/condition/beta-thalassemia/"
+    },
+    {
+      "title": "MedlinePlus • Thalassemia",
+      "url": "https://medlineplus.gov/ency/article/000587.htm"
+    }
+  ],
+  "category": "Blood",
+  "doid": "DOID:12241",
+  "symptoms": [
+    "pallor",
+    "fatigue",
+    "jaundice"
+  ],
+  "tests": [
+    "cbc",
+    "hb-electrophoresis"
+  ]
+}

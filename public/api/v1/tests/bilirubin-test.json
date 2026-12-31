@@ -12,7 +12,10 @@
       "url": "https://medlineplus.gov/lab-tests/bilirubin-blood-test/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "cholestasis",
+    "autoimmune-hemolytic-anemia"
+  ],
   "biomarkers": [
     "bilirubin-test-marker-2",
     "bilirubin-test-marker-3",

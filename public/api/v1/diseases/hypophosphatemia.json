@@ -1,0 +1,32 @@
+{
+  "id": "hypophosphatemia",
+  "name": "Hypophosphatemia",
+  "aliases": [
+    "Low blood phosphate"
+  ],
+  "summary": "Blood phosphate is below the expected range. When investigating the cause, clinicians may also assess parathyroid hormone and vitamin D.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hypophosphatemia",
+      "url": "https://medlineplus.gov/ency/article/000307.htm"
+    },
+    {
+      "title": "MedlinePlus • Blood phosphate",
+      "url": "https://medlineplus.gov/lab-tests/phosphate-in-blood-test/"
+    }
+  ],
+  "category": "Metabolic",
+  "doid": "DOID:0050336",
+  "symptoms": [
+    "bone-pain",
+    "muscle-weakness",
+    "confusion",
+    "seizures"
+  ],
+  "tests": [
+    "phosphate-test",
+    "pth",
+    "vitamin-d"
+  ]
+}

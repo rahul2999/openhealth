@@ -1,0 +1,15 @@
+id: sca7
+name: Spinocerebellar ataxia type 7
+aliases:
+  - SCA7
+summary: An inherited condition affecting coordinated movement and vision. Visual loss may progress
+  over time.
+sources:
+  - doid-0050958
+review_status: draft
+category: Neurological
+doid: DOID:0050958
+symptoms:
+  - ataxia
+  - vision
+tests: []

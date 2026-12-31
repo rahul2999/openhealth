@@ -12,7 +12,11 @@
       "url": "https://medlineplus.gov/lab-tests/prothrombin-time-test-and-inr-ptinr/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "hepatic-encephalopathy",
+    "disseminated-intravascular-coagulation",
+    "alcoholic-ketoacidosis"
+  ],
   "biomarkers": [
     "pt-inr-marker"
   ]

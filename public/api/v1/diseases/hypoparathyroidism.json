@@ -1,0 +1,29 @@
+{
+  "id": "hypoparathyroidism",
+  "name": "Hypoparathyroidism",
+  "aliases": [
+    "Parathyroid hormone deficiency"
+  ],
+  "summary": "Insufficient parathyroid hormone can lower blood calcium. Calcium, magnesium and parathyroid hormone levels help clarify the cause.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hypoparathyroidism",
+      "url": "https://medlineplus.gov/ency/article/000385.htm"
+    }
+  ],
+  "category": "Endocrine",
+  "doid": "DOID:11199",
+  "symptoms": [
+    "tingling",
+    "muscle-cramps",
+    "abdominal-pain",
+    "dry-skin",
+    "seizures"
+  ],
+  "tests": [
+    "pth",
+    "calcium-test",
+    "magnesium-test"
+  ]
+}

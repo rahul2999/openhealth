@@ -2,11 +2,17 @@
   "id": "loose-stools",
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
   "diseases": [
+    "chronic-pancreatitis",
     "crohns-disease",
+    "lactose-intolerance",
     "ulcerative-colitis",
     "addison-disease",
     "congenital-adrenal-hyperplasia",
     "food-allergy",
-    "hepatitis-a"
+    "hepatitis-a",
+    "swine-influenza",
+    "colon-cancer",
+    "colorectal-cancer",
+    "pneumonia"
   ]
 }

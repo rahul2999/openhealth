@@ -1,0 +1,18 @@
+id: alpha-thalassemia
+name: Alpha thalassemia
+aliases:
+  - Alpha thalassaemia
+summary: Reduced production of alpha globin affects hemoglobin. Symptoms vary considerably. A blood
+  count can show anemia or small red cells and genetic testing may be needed.
+sources:
+  - ref-alpha-thalassemia
+  - ref-000587
+review_status: draft
+category: Blood
+doid: DOID:1099
+symptoms:
+  - pallor
+  - fatigue
+  - jaundice
+tests:
+  - cbc

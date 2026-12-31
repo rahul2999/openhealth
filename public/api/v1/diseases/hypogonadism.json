@@ -1,0 +1,27 @@
+{
+  "id": "hypogonadism",
+  "name": "Hypogonadism",
+  "aliases": [
+    "Gonadal hormone deficiency"
+  ],
+  "summary": "Reduced gonadal hormone production can have several causes. Headache and visual symptoms can occur with a pituitary cause. The choice of hormone tests depends on the clinical context.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hypogonadism",
+      "url": "https://medlineplus.gov/ency/article/001195.htm"
+    }
+  ],
+  "category": "Endocrine",
+  "doid": "DOID:1924",
+  "symptoms": [
+    "headache",
+    "vision"
+  ],
+  "tests": [
+    "lh",
+    "fsh",
+    "testosterone-test",
+    "prolactin-test"
+  ]
+}

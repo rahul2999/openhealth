@@ -90,10 +90,22 @@ export function crosswalk(
   return links
 }
 
-export function supplementalLinks(terms: Term[], pairs: unknown) {
+export function supplementalLinks(
+  terms: Term[],
+  pairs: unknown,
+  variants: unknown = {},
+) {
+  const names = z
+    .record(z.string().regex(/^DOID:\d+$/), z.string().trim().min(1))
+    .parse(variants)
+  const normalize = (name: string) =>
+    name.toLowerCase().replace(/[\s,'/.-]+/g, '')
   const selected = z
     .record(z.string().regex(/^DOID:\d+$/), z.string().regex(/^OMIM:\d+$/))
     .parse(pairs)
+  for (const id of Object.keys(names))
+    if (!Object.hasOwn(selected, id))
+      throw Error('Orphan annotation name ' + id)
   const byId = new Map(terms.map((term) => [term.id, term]))
   const counts = new Map<string, number>()
   for (const term of terms)
@@ -109,7 +121,14 @@ export function supplementalLinks(terms: Term[], pairs: unknown) {
       counts.get(key) !== 1
     )
       throw Error('Invalid Disease Ontology cross-reference ' + id)
-    extra.set(key, term)
+    const name = names[id] ?? term.name
+    if (
+      ![term.name, ...term.aliases].some(
+        (n) => normalize(n) === normalize(name),
+      )
+    )
+      throw Error('Unverified annotation name ' + id)
+    extra.set(key, { ...term, name })
   }
   return extra
 }
@@ -119,6 +138,7 @@ export function annotations(
   links: ReturnType<typeof crosswalk>,
   labels: Map<string, string>,
   excluded = new Set<string>(),
+  authorStatements = new Map<string, Term>(),
 ) {
   const rows = new Map<
     string,
@@ -148,7 +168,7 @@ export function annotations(
     if (!link || aspect !== 'P' || !labels.has(hp)) continue
     if (
       link.exactName &&
-      link.exactName.toLowerCase() !== diseaseName.toLowerCase()
+      link.exactName.toLowerCase() !== diseaseName.trim().toLowerCase()
     )
       throw Error('Mismatched disease name ' + link.id)
     const { id, mondo } = link
@@ -160,9 +180,22 @@ export function annotations(
       excluded.add(id + '|' + hp)
       continue
     }
+    if (qualifier || !['TAS', 'PCS'].includes(evidence)) continue
+    // This exception only accepts traceable HPO author statements for the
+    // same record independently identified by Mondo and Disease Ontology.
+    const selected = authorStatements.get(disease)
+    const statement =
+      selected?.id === id &&
+      mondo &&
+      evidence === 'TAS' &&
+      reference === disease &&
+      /^OMIM:[1-9]\d*$/.test(disease) &&
+      !/susceptib|predispos|somatic|risk allele/i.test(diseaseName) &&
+      ![selected.name, ...selected.aliases, diseaseName].some(
+        (name) => name.toLowerCase() === labels.get(hp)!.toLowerCase(),
+      )
     if (
-      qualifier ||
-      !['TAS', 'PCS'].includes(evidence) ||
+      !statement &&
       !reference.split(';').every((ref) => /^(PMID|ORPHA):[1-9]\d*$/.test(ref))
     )
       continue
@@ -198,15 +231,28 @@ export async function clinical(
   root: string,
 ) {
   const hp = new Map<string, string>()
+  const synonyms = new Map<string, Set<string>>()
   for (const s of stanzas(await release('vocabulary'))) {
     const id = s.match(/^id: (HP:\d+)$/m)?.[1],
       name = s.match(/^name: (.+)$/m)?.[1]
-    if (id && name) hp.set(id, name)
+    if (id && name) {
+      hp.set(id, name)
+      synonyms.set(
+        id,
+        new Set([
+          name.toLowerCase(),
+          ...Array.from(s.matchAll(/^synonym: "([^"]+)" EXACT /gm), (m) =>
+            m[1].toLowerCase(),
+          ),
+        ]),
+      )
+    }
   }
   const terms = directory.terms.filter((t) => t.id !== 'DOID:4')
   const extra = supplementalLinks(
     terms,
     parse(readFileSync('data/clinical/cross-references.yaml', 'utf8')),
+    parse(readFileSync('data/clinical/annotation-names.yaml', 'utf8')),
   )
   const eligible = new Map<string, string>()
   const excluded = new Set<string>()
@@ -216,8 +262,25 @@ export async function clinical(
     extra,
     eligible,
   )
-  const rows = annotations(await release('annotations'), links, hp, excluded)
-  const originCounts = additional(terms, rows, eligible, hp, excluded)
+  const selected = supplementalLinks(
+    terms,
+    parse(readFileSync('data/clinical/author-statements.yaml', 'utf8')),
+  )
+  for (const [mim, term] of selected) {
+    const link = links.get(mim)
+    if (!link?.mondo || link.id !== term.id)
+      throw Error('Mondo mismatch for ' + mim)
+  }
+  const rows = annotations(
+    await release('annotations'),
+    links,
+    hp,
+    excluded,
+    selected,
+  )
+  const originCounts = additional(terms, rows, eligible, hp, excluded, synonyms)
+  if (originCounts.withAuthorStatements !== selected.size)
+    throw Error('Missing selected HPO statement')
   for (const term of extra.values())
     if (!Object.keys(rows.get(term.id)?.byFeature ?? {}).length)
       throw Error('Missing clinical evidence ' + term.id)

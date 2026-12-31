@@ -1,0 +1,18 @@
+{
+  "id": "bile-acids-marker",
+  "name": "Serum bile acids",
+  "aliases": [
+    "Total bile acids"
+  ],
+  "summary": "Bile acids in the bloodstream. Concentrations can change in several liver disorders.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "Mayo Clinic Laboratories • Bile acids, total, serum",
+      "url": "https://www.mayocliniclabs.com/test-catalog/Overview/84689"
+    }
+  ],
+  "tests": [
+    "bile-acids"
+  ]
+}

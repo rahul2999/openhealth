@@ -1,0 +1,26 @@
+{
+  "id": "copd",
+  "name": "Chronic obstructive pulmonary disease",
+  "aliases": [
+    "COPD"
+  ],
+  "summary": "A lung disease that restricts airflow. Spirometry is central to diagnosis. Arterial blood gases can help evaluate oxygen and carbon dioxide levels in some cases.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • COPD",
+      "url": "https://medlineplus.gov/copd.html"
+    }
+  ],
+  "category": "Respiratory",
+  "doid": "DOID:3083",
+  "symptoms": [
+    "cough",
+    "wheezing",
+    "breathlessness",
+    "fatigue"
+  ],
+  "tests": [
+    "abg"
+  ]
+}

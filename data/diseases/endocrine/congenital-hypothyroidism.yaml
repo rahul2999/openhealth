@@ -1,0 +1,19 @@
+id: congenital-hypothyroidism
+name: Congenital hypothyroidism
+aliases:
+  - Neonatal hypothyroidism
+summary: A shortage of thyroid hormone present at birth. Newborn screening can include TSH and can
+  detect a problem before symptoms become apparent.
+sources:
+  - ref-001193
+  - ref-congenital-hypothyroidism
+  - tsh
+review_status: draft
+category: Endocrine
+doid: DOID:0050328
+symptoms:
+  - constipation
+  - jaundice
+  - low-tone
+tests:
+  - tsh

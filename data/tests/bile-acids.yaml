@@ -1,0 +1,8 @@
+id: bile-acids
+name: Total serum bile acid test
+aliases:
+  - Serum bile acid assay
+summary: Measures the combined concentration of bile acids circulating in serum.
+sources:
+  - ref-84689
+review_status: draft

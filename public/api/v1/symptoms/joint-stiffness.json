@@ -13,6 +13,8 @@
     }
   ],
   "diseases": [
-    "rheumatoid-arthritis"
+    "rheumatoid-arthritis",
+    "scleroderma",
+    "poststreptococcal-glomerulonephritis"
   ]
 }

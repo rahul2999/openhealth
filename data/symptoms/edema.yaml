@@ -1,0 +1,9 @@
+id: edema
+name: Swelling from fluid buildup
+aliases:
+  - Edema
+  - Oedema
+summary: Extra fluid collecting in body tissues can cause swelling.
+sources:
+  - ref-edema
+review_status: draft

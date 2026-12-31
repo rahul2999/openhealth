@@ -12,7 +12,9 @@
       "url": "https://medlineplus.gov/lab-tests/estrogen-levels-test/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "hypopituitarism"
+  ],
   "biomarkers": [
     "estradiol-test-marker"
   ]

@@ -1,5 +1,9 @@
 {
   "id": "lh",
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
-  "diseases": []
+  "diseases": [
+    "hypogonadism",
+    "hypopituitarism",
+    "polycystic-ovary-syndrome"
+  ]
 }

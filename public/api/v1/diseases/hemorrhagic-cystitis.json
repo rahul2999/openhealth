@@ -1,0 +1,22 @@
+{
+  "id": "hemorrhagic-cystitis",
+  "name": "Hemorrhagic cystitis",
+  "aliases": [
+    "Haemorrhagic cystitis"
+  ],
+  "summary": "Inflammation of the bladder associated with bleeding into the urinary tract.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "Disease Ontology • hemorrhagic cystitis",
+      "url": "https://disease-ontology.org/term/DOID:0050859/"
+    }
+  ],
+  "category": "Kidney and urinary",
+  "doid": "DOID:0050859",
+  "symptoms": [
+    "painful-urination",
+    "bloody-urine"
+  ],
+  "tests": []
+}

@@ -1,0 +1,9 @@
+id: bloody-urine
+name: Blood in urine
+aliases:
+  - Hematuria
+  - Haematuria
+summary: Red blood cells in urine, sometimes detected only on testing.
+sources:
+  - ref-003138
+review_status: draft

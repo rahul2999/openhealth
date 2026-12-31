@@ -13,7 +13,8 @@
     }
   ],
   "diseases": [
-    "pulmonary-tuberculosis"
+    "pulmonary-tuberculosis",
+    "tuberculosis"
   ],
   "biomarkers": [
     "tb-response"

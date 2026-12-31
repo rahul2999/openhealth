@@ -1,0 +1,27 @@
+{
+  "id": "nephrotic-syndrome",
+  "name": "Nephrotic syndrome",
+  "aliases": [
+    "Nephrosis syndrome"
+  ],
+  "summary": "Loss of protein in urine can lead to fluid retention. Blood tests assess protein levels and kidney function alongside urine testing.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Nephrotic syndrome",
+      "url": "https://medlineplus.gov/ency/article/000490.htm"
+    }
+  ],
+  "category": "Kidney and urinary",
+  "doid": "DOID:1184",
+  "symptoms": [
+    "edema",
+    "weight-gain"
+  ],
+  "tests": [
+    "albumin-test",
+    "serum-creatinine",
+    "bun-test",
+    "bmp"
+  ]
+}

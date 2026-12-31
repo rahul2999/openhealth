@@ -2,8 +2,11 @@
   "id": "bone-pain",
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
   "diseases": [
+    "hyperparathyroidism",
     "primary-hyperparathyroidism",
     "chronic-myeloid-leukemia",
-    "multiple-myeloma"
+    "multiple-myeloma",
+    "hypophosphatemia",
+    "rickets"
   ]
 }

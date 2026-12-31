@@ -1,0 +1,10 @@
+id: direct-antiglobulin-marker
+name: Red cell-bound antibodies
+aliases:
+  - RBC-bound antibodies
+summary: Antibodies attached to red blood cells, which may contribute to their destruction.
+sources:
+  - ref-003344
+review_status: draft
+tests:
+  - direct-antiglobulin

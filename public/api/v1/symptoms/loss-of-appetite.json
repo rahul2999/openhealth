@@ -14,8 +14,15 @@
   ],
   "diseases": [
     "autoimmune-hepatitis",
+    "hyperparathyroidism",
+    "hypopituitarism",
+    "acute-myeloid-leukemia",
     "mumps",
+    "swine-influenza",
+    "viral-hepatitis",
     "hypercalcemia",
-    "vitamin-b12-deficiency"
+    "vitamin-b12-deficiency",
+    "cystic-fibrosis",
+    "viral-pneumonia"
   ]
 }

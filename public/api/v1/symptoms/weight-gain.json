@@ -13,6 +13,9 @@
     }
   ],
   "diseases": [
-    "hypothyroidism"
+    "hypothyroidism",
+    "polycystic-ovary-syndrome",
+    "interstitial-nephritis",
+    "nephrotic-syndrome"
   ]
 }

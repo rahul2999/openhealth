@@ -20,9 +20,31 @@
     ],
     "diseases": [
       "iron-deficiency-anemia",
+      "scleroderma",
+      "hepatic-encephalopathy",
+      "acute-lymphoblastic-leukemia",
+      "acute-myeloid-leukemia",
+      "alpha-thalassemia",
       "anemia",
+      "aplastic-anemia",
+      "beta-thalassemia",
+      "chronic-lymphocytic-leukemia",
       "chronic-myeloid-leukemia",
-      "mononucleosis"
+      "disseminated-intravascular-coagulation",
+      "hodgkin-lymphoma",
+      "leukemia",
+      "non-hodgkin-lymphoma",
+      "sickle-cell-anemia",
+      "thalassemia",
+      "mononucleosis",
+      "alcoholic-ketoacidosis",
+      "colon-cancer",
+      "colorectal-cancer",
+      "renal-cell-carcinoma",
+      "interstitial-nephritis",
+      "polycystic-kidney-disease",
+      "pneumonia",
+      "viral-pneumonia"
     ],
     "biomarkers": [
       "erythrocytes",
@@ -77,7 +99,9 @@
     "diseases": [
       "hypothyroidism",
       "hyperthyroidism",
-      "graves-disease"
+      "congenital-hypothyroidism",
+      "graves-disease",
+      "hypopituitarism"
     ],
     "biomarkers": [
       "thyrotropin"
@@ -153,7 +177,8 @@
     "diseases": [
       "type-2-diabetes",
       "hypoglycemia",
-      "type-1-diabetes"
+      "type-1-diabetes",
+      "hyperglycemia"
     ],
     "biomarkers": [
       "glucose"
@@ -194,7 +219,13 @@
         "url": "https://medlineplus.gov/lab-tests/arterial-blood-gas-abg-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "alcoholic-ketoacidosis",
+      "metabolic-acidosis",
+      "copd",
+      "pneumonia",
+      "viral-pneumonia"
+    ],
     "biomarkers": [
       "abg-marker-2",
       "abg-marker-3",
@@ -236,7 +267,9 @@
         "url": "https://medlineplus.gov/lab-tests/adrenocorticotropic-hormone-acth/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "hypopituitarism"
+    ],
     "biomarkers": [
       "acth-marker"
     ]
@@ -255,7 +288,9 @@
         "url": "https://medlineplus.gov/lab-tests/alpha-fetoprotein-afp-tumor-marker-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "hepatocellular-carcinoma"
+    ],
     "biomarkers": [
       "afp-marker"
     ]
@@ -293,7 +328,9 @@
         "url": "https://medlineplus.gov/lab-tests/albumin-blood-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "nephrotic-syndrome"
+    ],
     "biomarkers": [
       "albumin"
     ]
@@ -333,7 +370,10 @@
         "url": "https://medlineplus.gov/lab-tests/alkaline-phosphatase/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "cholestasis",
+      "rickets"
+    ],
     "biomarkers": [
       "alp"
     ]
@@ -390,7 +430,9 @@
         "url": "https://medlineplus.gov/lab-tests/ammonia-levels/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "hepatic-encephalopathy"
+    ],
     "biomarkers": [
       "ammonia-test-marker"
     ]
@@ -410,7 +452,9 @@
       }
     ],
     "diseases": [
-      "acute-pancreatitis"
+      "acute-pancreatitis",
+      "chronic-pancreatitis",
+      "pancreatitis"
     ],
     "biomarkers": [
       "amylase"
@@ -431,6 +475,7 @@
       }
     ],
     "diseases": [
+      "scleroderma",
       "systemic-lupus"
     ],
     "biomarkers": [
@@ -638,6 +683,25 @@
     ]
   },
   {
+    "id": "bile-acids",
+    "name": "Total serum bile acid test",
+    "aliases": [
+      "Serum bile acid assay"
+    ],
+    "summary": "Measures the combined concentration of bile acids circulating in serum.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "Mayo Clinic Laboratories • Bile acids, total, serum",
+        "url": "https://www.mayocliniclabs.com/test-catalog/Overview/84689"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "bile-acids-marker"
+    ]
+  },
+  {
     "id": "bilirubin-test",
     "name": "Bilirubin blood test",
     "aliases": [
@@ -651,7 +715,10 @@
         "url": "https://medlineplus.gov/lab-tests/bilirubin-blood-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "cholestasis",
+      "autoimmune-hemolytic-anemia"
+    ],
     "biomarkers": [
       "bilirubin-test-marker-2",
       "bilirubin-test-marker-3",
@@ -672,7 +739,11 @@
         "url": "https://medlineplus.gov/lab-tests/blood-smear/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "acute-lymphoblastic-leukemia",
+      "acute-myeloid-leukemia",
+      "disseminated-intravascular-coagulation"
+    ],
     "biomarkers": [
       "blood-smear-marker"
     ]
@@ -691,7 +762,10 @@
         "url": "https://medlineplus.gov/lab-tests/basic-metabolic-panel-bmp/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "metabolic-acidosis",
+      "nephrotic-syndrome"
+    ],
     "biomarkers": [
       "bicarbonate",
       "bun",
@@ -717,7 +791,11 @@
         "url": "https://medlineplus.gov/lab-tests/bun-blood-urea-nitrogen/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "hyperparathyroidism",
+      "interstitial-nephritis",
+      "nephrotic-syndrome"
+    ],
     "biomarkers": [
       "bun"
     ]
@@ -819,7 +897,10 @@
       }
     ],
     "diseases": [
-      "hypercalcemia"
+      "hyperparathyroidism",
+      "hypoparathyroidism",
+      "hypercalcemia",
+      "rickets"
     ],
     "biomarkers": [
       "calcium"
@@ -879,7 +960,10 @@
         "url": "https://medlineplus.gov/lab-tests/cea-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "colon-cancer",
+      "colorectal-cancer"
+    ],
     "biomarkers": [
       "cea-marker"
     ]
@@ -1034,7 +1118,9 @@
         "url": "https://medlineplus.gov/lab-tests/complement-blood-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "poststreptococcal-glomerulonephritis"
+    ],
     "biomarkers": [
       "complement-marker-2",
       "complement-marker-3",
@@ -1056,7 +1142,8 @@
       }
     ],
     "diseases": [
-      "addison-disease"
+      "addison-disease",
+      "hypopituitarism"
     ],
     "biomarkers": [
       "cortisol-test-marker"
@@ -1100,7 +1187,8 @@
     ],
     "diseases": [
       "deep-vein-thrombosis",
-      "pulmonary-embolism"
+      "pulmonary-embolism",
+      "disseminated-intravascular-coagulation"
     ],
     "biomarkers": [
       "d-dimer"
@@ -1160,7 +1248,11 @@
         "url": "https://medlineplus.gov/lab-tests/blood-differential/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "acute-lymphoblastic-leukemia",
+      "chronic-lymphocytic-leukemia",
+      "non-hodgkin-lymphoma"
+    ],
     "biomarkers": [
       "basophils",
       "differential-marker",
@@ -1168,6 +1260,28 @@
       "lymphocytes",
       "monocytes",
       "neutrophils"
+    ]
+  },
+  {
+    "id": "direct-antiglobulin",
+    "name": "Direct antiglobulin test",
+    "aliases": [
+      "Direct Coombs test",
+      "DAT"
+    ],
+    "summary": "Detects antibodies attached to red blood cells in a blood sample.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Coombs test",
+        "url": "https://medlineplus.gov/ency/article/003344.htm"
+      }
+    ],
+    "diseases": [
+      "autoimmune-hemolytic-anemia"
+    ],
+    "biomarkers": [
+      "direct-antiglobulin-marker"
     ]
   },
   {
@@ -1205,7 +1319,9 @@
         "url": "https://medlineplus.gov/lab-tests/electrolyte-panel/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "acute-lymphoblastic-leukemia"
+    ],
     "biomarkers": [
       "bicarbonate",
       "chloride",
@@ -1250,7 +1366,9 @@
         "url": "https://medlineplus.gov/lab-tests/estrogen-levels-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "hypopituitarism"
+    ],
     "biomarkers": [
       "estradiol-test-marker"
     ]
@@ -1292,7 +1410,9 @@
         "url": "https://medlineplus.gov/ency/article/003650.htm"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "disseminated-intravascular-coagulation"
+    ],
     "biomarkers": [
       "fibrinogen-test-marker"
     ]
@@ -1353,7 +1473,12 @@
         "url": "https://medlineplus.gov/lab-tests/follicle-stimulating-hormone-fsh-levels-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "hypogonadism",
+      "hypopituitarism",
+      "polycystic-ovary-syndrome",
+      "primary-ovarian-insufficiency"
+    ],
     "biomarkers": [
       "fsh-marker"
     ]
@@ -1491,6 +1616,7 @@
       }
     ],
     "diseases": [
+      "autoimmune-hemolytic-anemia",
       "hemolytic-anemia"
     ],
     "biomarkers": [
@@ -1512,7 +1638,8 @@
       }
     ],
     "diseases": [
-      "hepatitis-a"
+      "hepatitis-a",
+      "viral-hepatitis"
     ],
     "biomarkers": [
       "hav-igm"
@@ -1533,7 +1660,10 @@
       }
     ],
     "diseases": [
-      "sickle-cell-disease"
+      "beta-thalassemia",
+      "sickle-cell-anemia",
+      "sickle-cell-disease",
+      "thalassemia"
     ],
     "biomarkers": [
       "hb-electrophoresis-marker"
@@ -1554,7 +1684,8 @@
       }
     ],
     "diseases": [
-      "hepatitis-c"
+      "hepatitis-c",
+      "viral-hepatitis"
     ],
     "biomarkers": [
       "hcv-antibody"
@@ -1716,7 +1847,8 @@
       }
     ],
     "diseases": [
-      "acromegaly"
+      "acromegaly",
+      "hypopituitarism"
     ],
     "biomarkers": [
       "igf1-marker"
@@ -1737,7 +1869,8 @@
       }
     ],
     "diseases": [
-      "pulmonary-tuberculosis"
+      "pulmonary-tuberculosis",
+      "tuberculosis"
     ],
     "biomarkers": [
       "tb-response"
@@ -1823,6 +1956,7 @@
     ],
     "diseases": [
       "iron-deficiency-anemia",
+      "restrictive-cardiomyopathy",
       "hemochromatosis"
     ],
     "biomarkers": [
@@ -1830,6 +1964,27 @@
       "tibc",
       "transferrin",
       "tsat"
+    ]
+  },
+  {
+    "id": "irt-screen",
+    "name": "Newborn immunoreactive trypsinogen test",
+    "aliases": [
+      "IRT screen"
+    ],
+    "summary": "Measures a pancreatic protein as part of newborn screening for cystic fibrosis. An abnormal screen requires further evaluation.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Neonatal cystic fibrosis screening test",
+        "url": "https://medlineplus.gov/ency/article/003409.htm"
+      }
+    ],
+    "diseases": [
+      "cystic-fibrosis"
+    ],
+    "biomarkers": [
+      "irt-screen-marker"
     ]
   },
   {
@@ -1847,7 +2002,8 @@
       }
     ],
     "diseases": [
-      "diabetic-ketoacidosis"
+      "diabetic-ketoacidosis",
+      "metabolic-acidosis"
     ],
     "biomarkers": [
       "ketone-test-marker"
@@ -1889,9 +2045,32 @@
         "url": "https://medlineplus.gov/lab-tests/lactic-acid-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "metabolic-acidosis"
+    ],
     "biomarkers": [
       "lactate-test-marker"
+    ]
+  },
+  {
+    "id": "lactose-tolerance",
+    "name": "Lactose tolerance blood test",
+    "aliases": [
+      "Blood glucose lactose tolerance test"
+    ],
+    "summary": "Compares blood glucose measurements over time after lactose intake to assess digestion of lactose.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lactose Tolerance Tests",
+        "url": "https://medlineplus.gov/lab-tests/lactose-tolerance-tests/"
+      }
+    ],
+    "diseases": [
+      "lactose-intolerance"
+    ],
+    "biomarkers": [
+      "glucose"
     ]
   },
   {
@@ -1908,7 +2087,10 @@
         "url": "https://medlineplus.gov/lab-tests/lactate-dehydrogenase-ldh-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "autoimmune-hemolytic-anemia",
+      "hodgkin-lymphoma"
+    ],
     "biomarkers": [
       "ldh-marker"
     ]
@@ -1927,7 +2109,11 @@
         "url": "https://medlineplus.gov/lab-tests/luteinizing-hormone-lh-levels-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "hypogonadism",
+      "hypopituitarism",
+      "polycystic-ovary-syndrome"
+    ],
     "biomarkers": [
       "lh-marker"
     ]
@@ -1947,7 +2133,9 @@
       }
     ],
     "diseases": [
-      "acute-pancreatitis"
+      "acute-pancreatitis",
+      "chronic-pancreatitis",
+      "pancreatitis"
     ],
     "biomarkers": [
       "lipase"
@@ -1990,7 +2178,17 @@
         "url": "https://medlineplus.gov/lab-tests/liver-function-tests/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "hepatic-encephalopathy",
+      "acute-lymphoblastic-leukemia",
+      "non-hodgkin-lymphoma",
+      "viral-hepatitis",
+      "alcoholic-ketoacidosis",
+      "colon-cancer",
+      "colorectal-cancer",
+      "hepatocellular-carcinoma",
+      "renal-cell-carcinoma"
+    ],
     "biomarkers": [
       "albumin",
       "alp",
@@ -2056,7 +2254,9 @@
         "url": "https://medlineplus.gov/lab-tests/magnesium-blood-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "hypoparathyroidism"
+    ],
     "biomarkers": [
       "magnesium-test-marker"
     ]
@@ -2261,7 +2461,11 @@
         "url": "https://medlineplus.gov/lab-tests/phosphate-in-blood-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "hyperparathyroidism",
+      "hypophosphatemia",
+      "rickets"
+    ],
     "biomarkers": [
       "phosphate-test-marker"
     ]
@@ -2324,6 +2528,25 @@
     ]
   },
   {
+    "id": "platelet-aggregation",
+    "name": "Platelet aggregation test",
+    "aliases": [
+      "Platelet aggregometry"
+    ],
+    "summary": "Assesses the ability of platelets in a blood sample to clump together.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Platelet aggregation test",
+        "url": "https://medlineplus.gov/ency/article/003669.htm"
+      }
+    ],
+    "diseases": [],
+    "biomarkers": [
+      "platelet-aggregation-marker"
+    ]
+  },
+  {
     "id": "potassium-test",
     "name": "Potassium blood test",
     "aliases": [
@@ -2337,7 +2560,9 @@
         "url": "https://medlineplus.gov/lab-tests/potassium-blood-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "hepatic-encephalopathy"
+    ],
     "biomarkers": [
       "potassium"
     ]
@@ -2416,6 +2641,7 @@
       }
     ],
     "diseases": [
+      "hypogonadism",
       "prolactinoma"
     ],
     "biomarkers": [
@@ -2477,7 +2703,11 @@
         "url": "https://medlineplus.gov/lab-tests/prothrombin-time-test-and-inr-ptinr/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "hepatic-encephalopathy",
+      "disseminated-intravascular-coagulation",
+      "alcoholic-ketoacidosis"
+    ],
     "biomarkers": [
       "pt-inr-marker"
     ]
@@ -2497,7 +2727,11 @@
       }
     ],
     "diseases": [
-      "primary-hyperparathyroidism"
+      "hyperparathyroidism",
+      "hypoparathyroidism",
+      "primary-hyperparathyroidism",
+      "hypophosphatemia",
+      "rickets"
     ],
     "biomarkers": [
       "pth-marker"
@@ -2517,7 +2751,9 @@
         "url": "https://medlineplus.gov/lab-tests/partial-thromboplastin-time-ptt-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "disseminated-intravascular-coagulation"
+    ],
     "biomarkers": [
       "ptt-marker"
     ]
@@ -2617,7 +2853,9 @@
       }
     ],
     "diseases": [
-      "anemia"
+      "anemia",
+      "aplastic-anemia",
+      "autoimmune-hemolytic-anemia"
     ],
     "biomarkers": [
       "reticulocytes-marker"
@@ -2659,7 +2897,14 @@
       }
     ],
     "diseases": [
-      "chronic-kidney-disease"
+      "scleroderma",
+      "hepatic-encephalopathy",
+      "hyperparathyroidism",
+      "chronic-kidney-disease",
+      "interstitial-nephritis",
+      "nephrotic-syndrome",
+      "polycystic-kidney-disease",
+      "poststreptococcal-glomerulonephritis"
     ],
     "biomarkers": [
       "creatinine"
@@ -2680,6 +2925,7 @@
       }
     ],
     "diseases": [
+      "non-hodgkin-lymphoma",
       "gout"
     ],
     "biomarkers": [
@@ -2820,7 +3066,11 @@
         "url": "https://medlineplus.gov/lab-tests/testosterone-levels-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "hypogonadism",
+      "hypopituitarism",
+      "polycystic-ovary-syndrome"
+    ],
     "biomarkers": [
       "testosterone-test-marker"
     ]
@@ -2935,7 +3185,10 @@
         "url": "https://medlineplus.gov/lab-tests/vitamin-d-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "hypophosphatemia",
+      "rickets"
+    ],
     "biomarkers": [
       "vitamin-d-marker"
     ]

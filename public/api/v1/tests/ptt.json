@@ -12,7 +12,9 @@
       "url": "https://medlineplus.gov/lab-tests/partial-thromboplastin-time-ptt-test/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "disseminated-intravascular-coagulation"
+  ],
   "biomarkers": [
     "ptt-marker"
   ]

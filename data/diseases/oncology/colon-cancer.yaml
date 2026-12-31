@@ -1,0 +1,22 @@
+id: colon-cancer
+name: Colon cancer
+aliases:
+  - Cancer of the colon
+summary: A cancer arising in the colon. Blood counts and liver tests can help assess health after
+  diagnosis. CEA is a follow-up marker in selected cases.
+sources:
+  - ref-000262
+  - ref-colorectalcancer
+  - med-cea-test
+review_status: draft
+category: Cancer
+doid: DOID:219
+symptoms:
+  - abdominal-pain
+  - constipation
+  - loose-stools
+  - weight-loss
+tests:
+  - cbc
+  - liver-panel
+  - cea

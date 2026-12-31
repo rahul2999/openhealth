@@ -1,0 +1,38 @@
+{
+  "id": "sickle-cell-anemia",
+  "name": "Sickle cell anemia",
+  "aliases": [
+    "Hemoglobin SS disease",
+    "HbSS"
+  ],
+  "summary": "An inherited form of sickle cell disease involving hemoglobin S. A blood count evaluates anemia and hemoglobin testing identifies the pattern of hemoglobin types.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Sickle cell disease",
+      "url": "https://medlineplus.gov/ency/article/000527.htm"
+    },
+    {
+      "title": "MedlinePlus • Sickle cell disease",
+      "url": "https://medlineplus.gov/genetics/condition/sickle-cell-disease/"
+    },
+    {
+      "title": "Disease Ontology • sickle cell anemia",
+      "url": "https://disease-ontology.org/term/DOID:10923/"
+    }
+  ],
+  "category": "Blood",
+  "doid": "DOID:10923",
+  "symptoms": [
+    "fatigue",
+    "pallor",
+    "breathlessness",
+    "jaundice",
+    "chest-pain",
+    "joint-pain"
+  ],
+  "tests": [
+    "cbc",
+    "hb-electrophoresis"
+  ]
+}

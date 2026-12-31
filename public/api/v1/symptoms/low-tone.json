@@ -1,0 +1,20 @@
+{
+  "id": "low-tone",
+  "name": "Low muscle tone",
+  "aliases": [
+    "Hypotonia"
+  ],
+  "summary": "Reduced resistance when a relaxed muscle is moved or stretched. Strength and tone are separate findings.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hypotonia",
+      "url": "https://medlineplus.gov/ency/article/003298.htm"
+    }
+  ],
+  "diseases": [
+    "congenital-hypothyroidism",
+    "hackmann-di-donato",
+    "id-86"
+  ]
+}

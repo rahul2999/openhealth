@@ -1,0 +1,20 @@
+id: swine-influenza
+name: Swine influenza
+aliases:
+  - Swine flu
+summary: An influenza infection in which respiratory and digestive symptoms have been reported.
+sources:
+  - doid-0050211
+review_status: draft
+category: Infection
+doid: DOID:0050211
+symptoms:
+  - fever
+  - cough
+  - runny-nose
+  - sore-throat
+  - nausea
+  - vomiting
+  - loose-stools
+  - loss-of-appetite
+tests: []

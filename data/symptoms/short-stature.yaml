@@ -1,0 +1,8 @@
+id: short-stature
+name: Short stature
+aliases:
+  - Low height for age
+summary: Height substantially below what is expected for age and sex.
+sources:
+  - ref-003271
+review_status: draft

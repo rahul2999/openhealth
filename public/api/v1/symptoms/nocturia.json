@@ -1,0 +1,18 @@
+{
+  "id": "nocturia",
+  "name": "Urinating at night",
+  "aliases": [
+    "Nocturia"
+  ],
+  "summary": "Waking from sleep to pass urine.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Polycystic kidney disease",
+      "url": "https://medlineplus.gov/ency/article/000502.htm"
+    }
+  ],
+  "diseases": [
+    "polycystic-kidney-disease"
+  ]
+}

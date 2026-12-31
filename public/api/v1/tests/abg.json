@@ -12,7 +12,13 @@
       "url": "https://medlineplus.gov/lab-tests/arterial-blood-gas-abg-test/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "alcoholic-ketoacidosis",
+    "metabolic-acidosis",
+    "copd",
+    "pneumonia",
+    "viral-pneumonia"
+  ],
   "biomarkers": [
     "abg-marker-2",
     "abg-marker-3",

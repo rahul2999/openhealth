@@ -12,7 +12,11 @@
       "url": "https://medlineplus.gov/lab-tests/testosterone-levels-test/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "hypogonadism",
+    "hypopituitarism",
+    "polycystic-ovary-syndrome"
+  ],
   "biomarkers": [
     "testosterone-test-marker"
   ]

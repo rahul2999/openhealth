@@ -14,6 +14,7 @@
   ],
   "diseases": [
     "celiac-disease",
+    "lactose-intolerance",
     "ovarian-cancer"
   ]
 }

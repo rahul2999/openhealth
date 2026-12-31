@@ -1,0 +1,26 @@
+{
+  "id": "lactose-intolerance",
+  "name": "Lactose intolerance",
+  "aliases": [
+    "Milk sugar intolerance"
+  ],
+  "summary": "Difficulty digesting lactose can cause symptoms after eating dairy foods. One form of tolerance testing tracks blood glucose. A breath test is a different approach.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lactose Tolerance Tests",
+      "url": "https://medlineplus.gov/lab-tests/lactose-tolerance-tests/"
+    }
+  ],
+  "category": "Digestive",
+  "doid": "DOID:10604",
+  "symptoms": [
+    "loose-stools",
+    "abdominal-pain",
+    "bloating",
+    "nausea"
+  ],
+  "tests": [
+    "lactose-tolerance"
+  ]
+}

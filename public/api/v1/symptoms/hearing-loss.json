@@ -1,0 +1,20 @@
+{
+  "id": "hearing-loss",
+  "name": "Hearing loss",
+  "aliases": [
+    "Hearing impairment",
+    "Reduced hearing"
+  ],
+  "summary": "Reduced ability to hear sounds in one or both ears.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hearing Problems in Children",
+      "url": "https://medlineplus.gov/hearingproblemsinchildren.html"
+    }
+  ],
+  "diseases": [
+    "ohdo-syndrome",
+    "bvvls2"
+  ]
+}

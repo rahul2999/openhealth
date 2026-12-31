@@ -1,0 +1,23 @@
+id: viral-pneumonia
+name: Viral pneumonia
+aliases:
+  - Pneumonia caused by a virus
+summary: A virus causes infection in the lungs. A blood count can help assess illness and blood
+  gases can show how well oxygen reaches the blood. Neither identifies a particular virus.
+sources:
+  - ref-000073
+review_status: draft
+category: Respiratory
+doid: DOID:10533
+symptoms:
+  - fever
+  - chills
+  - cough
+  - breathlessness
+  - fatigue
+  - headache
+  - chest-pain
+  - loss-of-appetite
+tests:
+  - cbc
+  - abg

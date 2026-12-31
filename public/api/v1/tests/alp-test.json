@@ -12,7 +12,10 @@
       "url": "https://medlineplus.gov/lab-tests/alkaline-phosphatase/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "cholestasis",
+    "rickets"
+  ],
   "biomarkers": [
     "alp"
   ]

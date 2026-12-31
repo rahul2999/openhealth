@@ -12,7 +12,9 @@
       "url": "https://medlineplus.gov/lab-tests/potassium-blood-test/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "hepatic-encephalopathy"
+  ],
   "biomarkers": [
     "potassium"
   ]

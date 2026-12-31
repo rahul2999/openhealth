@@ -13,7 +13,8 @@
     }
   ],
   "diseases": [
-    "addison-disease"
+    "addison-disease",
+    "hypopituitarism"
   ],
   "biomarkers": [
     "cortisol-test-marker"

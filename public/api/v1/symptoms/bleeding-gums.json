@@ -1,0 +1,18 @@
+{
+  "id": "bleeding-gums",
+  "name": "Bleeding gums",
+  "aliases": [
+    "Gingival bleeding"
+  ],
+  "summary": "Bleeding along the edge of the gums.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Aplastic anemia",
+      "url": "https://medlineplus.gov/ency/article/000554.htm"
+    }
+  ],
+  "diseases": [
+    "aplastic-anemia"
+  ]
+}

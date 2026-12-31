@@ -13,6 +13,9 @@
     }
   ],
   "diseases": [
-    "hypoglycemia"
+    "hypoglycemia",
+    "hypoparathyroidism",
+    "hypophosphatemia",
+    "id-86"
   ]
 }

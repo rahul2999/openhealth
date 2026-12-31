@@ -31,15 +31,20 @@
   "diseases": [
     "autoimmune-hepatitis",
     "rheumatoid-arthritis",
+    "scleroderma",
     "systemic-lupus",
     "primary-hyperparathyroidism",
     "hemophilia",
+    "sickle-cell-anemia",
     "dengue",
     "hepatitis-a",
     "hepatitis-b",
     "hepatitis-c",
     "lyme-disease",
+    "viral-hepatitis",
     "hemochromatosis",
+    "polycystic-kidney-disease",
+    "poststreptococcal-glomerulonephritis",
     "gout"
   ]
 }

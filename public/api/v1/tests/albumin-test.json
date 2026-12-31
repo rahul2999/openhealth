@@ -12,7 +12,9 @@
       "url": "https://medlineplus.gov/lab-tests/albumin-blood-test/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "nephrotic-syndrome"
+  ],
   "biomarkers": [
     "albumin"
   ]

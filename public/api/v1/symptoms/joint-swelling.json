@@ -18,7 +18,9 @@
   ],
   "diseases": [
     "rheumatoid-arthritis",
+    "scleroderma",
     "hemophilia",
+    "poststreptococcal-glomerulonephritis",
     "gout"
   ]
 }

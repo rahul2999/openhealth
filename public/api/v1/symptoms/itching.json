@@ -1,0 +1,19 @@
+{
+  "id": "itching",
+  "name": "Itching",
+  "aliases": [
+    "Pruritus"
+  ],
+  "summary": "A skin sensation that creates the urge to scratch.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Itching",
+      "url": "https://medlineplus.gov/itching.html"
+    }
+  ],
+  "diseases": [
+    "cholestasis",
+    "hypercholanemia-1"
+  ]
+}

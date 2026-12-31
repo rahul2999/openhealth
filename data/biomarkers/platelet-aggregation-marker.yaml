@@ -1,0 +1,10 @@
+id: platelet-aggregation-marker
+name: Platelet aggregation
+aliases:
+  - Platelet clumping response
+summary: A measure of how platelets respond to stimuli by forming clumps.
+sources:
+  - ref-003669
+review_status: draft
+tests:
+  - platelet-aggregation

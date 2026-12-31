@@ -14,7 +14,14 @@
   ],
   "diseases": [
     "iron-deficiency-anemia",
+    "alpha-thalassemia",
+    "aplastic-anemia",
+    "autoimmune-hemolytic-anemia",
+    "beta-thalassemia",
     "hemolytic-anemia",
-    "vitamin-b12-deficiency"
+    "sickle-cell-anemia",
+    "thalassemia",
+    "vitamin-b12-deficiency",
+    "renal-cell-carcinoma"
   ]
 }

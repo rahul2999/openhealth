@@ -1,0 +1,27 @@
+{
+  "id": "polycystic-kidney-disease",
+  "name": "Polycystic kidney disease",
+  "aliases": [
+    "PKD"
+  ],
+  "summary": "Multiple cysts develop in the kidneys. Imaging shows the cysts. Blood tests help assess kidney function and check for anemia.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Polycystic kidney disease",
+      "url": "https://medlineplus.gov/ency/article/000502.htm"
+    }
+  ],
+  "category": "Kidney and urinary",
+  "doid": "DOID:0080322",
+  "symptoms": [
+    "abdominal-pain",
+    "bloody-urine",
+    "nocturia",
+    "joint-pain"
+  ],
+  "tests": [
+    "serum-creatinine",
+    "cbc"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "swine-influenza",
+  "name": "Swine influenza",
+  "aliases": [
+    "Swine flu"
+  ],
+  "summary": "An influenza infection in which respiratory and digestive symptoms have been reported.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "Disease Ontology • swine influenza",
+      "url": "https://disease-ontology.org/term/DOID:0050211/"
+    }
+  ],
+  "category": "Infection",
+  "doid": "DOID:0050211",
+  "symptoms": [
+    "fever",
+    "cough",
+    "runny-nose",
+    "sore-throat",
+    "nausea",
+    "vomiting",
+    "loose-stools",
+    "loss-of-appetite"
+  ],
+  "tests": []
+}

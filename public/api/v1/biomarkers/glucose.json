@@ -18,11 +18,16 @@
     {
       "title": "MedlinePlus • Basic Metabolic Panel (BMP)",
       "url": "https://medlineplus.gov/lab-tests/basic-metabolic-panel-bmp/"
+    },
+    {
+      "title": "MedlinePlus • Lactose Tolerance Tests",
+      "url": "https://medlineplus.gov/lab-tests/lactose-tolerance-tests/"
     }
   ],
   "tests": [
     "cmp",
     "blood-glucose",
-    "bmp"
+    "bmp",
+    "lactose-tolerance"
   ]
 }

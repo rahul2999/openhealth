@@ -1,0 +1,22 @@
+{
+  "id": "sca7",
+  "name": "Spinocerebellar ataxia type 7",
+  "aliases": [
+    "SCA7"
+  ],
+  "summary": "An inherited condition affecting coordinated movement and vision. Visual loss may progress over time.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "Disease Ontology • spinocerebellar ataxia 7",
+      "url": "https://disease-ontology.org/term/DOID:0050958/"
+    }
+  ],
+  "category": "Neurological",
+  "doid": "DOID:0050958",
+  "symptoms": [
+    "ataxia",
+    "vision"
+  ],
+  "tests": []
+}

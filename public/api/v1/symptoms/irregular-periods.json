@@ -1,0 +1,20 @@
+{
+  "id": "irregular-periods",
+  "name": "Irregular periods",
+  "aliases": [
+    "Irregular menstruation"
+  ],
+  "summary": "Menstrual bleeding that occurs at irregular intervals.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Polyendocrine metabolic ovarian syndrome",
+      "url": "https://medlineplus.gov/ency/article/000369.htm"
+    }
+  ],
+  "diseases": [
+    "hypopituitarism",
+    "polycystic-ovary-syndrome",
+    "primary-ovarian-insufficiency"
+  ]
+}

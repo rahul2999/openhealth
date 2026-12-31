@@ -1,0 +1,22 @@
+{
+  "id": "direct-antiglobulin",
+  "name": "Direct antiglobulin test",
+  "aliases": [
+    "Direct Coombs test",
+    "DAT"
+  ],
+  "summary": "Detects antibodies attached to red blood cells in a blood sample.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Coombs test",
+      "url": "https://medlineplus.gov/ency/article/003344.htm"
+    }
+  ],
+  "diseases": [
+    "autoimmune-hemolytic-anemia"
+  ],
+  "biomarkers": [
+    "direct-antiglobulin-marker"
+  ]
+}

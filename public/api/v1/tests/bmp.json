@@ -12,7 +12,10 @@
       "url": "https://medlineplus.gov/lab-tests/basic-metabolic-panel-bmp/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "metabolic-acidosis",
+    "nephrotic-syndrome"
+  ],
   "biomarkers": [
     "bicarbonate",
     "bun",

@@ -1,0 +1,34 @@
+{
+  "id": "acute-lymphoblastic-leukemia",
+  "name": "Acute lymphoblastic leukemia",
+  "aliases": [
+    "ALL",
+    "Acute lymphocytic leukemia"
+  ],
+  "summary": "An acute leukemia affecting immature lymphoid cells. A count and smear assess the cells. Chemistry tests help assess organ function and complications.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Acute Lymphoblastic Leukemia",
+      "url": "https://medlineplus.gov/acutelymphocyticleukemia.html"
+    }
+  ],
+  "category": "Blood",
+  "doid": "DOID:9952",
+  "symptoms": [
+    "fatigue",
+    "fever",
+    "night-sweats",
+    "easy-bruising",
+    "unusual-bleeding",
+    "breathlessness",
+    "swollen-glands"
+  ],
+  "tests": [
+    "cbc",
+    "differential",
+    "blood-smear",
+    "liver-panel",
+    "electrolytes"
+  ]
+}

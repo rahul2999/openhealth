@@ -12,7 +12,9 @@
       "url": "https://medlineplus.gov/lab-tests/magnesium-blood-test/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "hypoparathyroidism"
+  ],
   "biomarkers": [
     "magnesium-test-marker"
   ]

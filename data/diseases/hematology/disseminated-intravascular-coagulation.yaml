@@ -1,0 +1,22 @@
+id: disseminated-intravascular-coagulation
+name: Disseminated intravascular coagulation
+aliases:
+  - DIC
+summary: A serious disorder that can cause both clotting and bleeding. Clinicians assess blood
+  counts and several clotting tests together. Suspected DIC requires emergency care.
+sources:
+  - ref-000573
+review_status: draft
+category: Blood
+doid: DOID:11247
+symptoms:
+  - unusual-bleeding
+  - breathlessness
+  - confusion
+tests:
+  - cbc
+  - blood-smear
+  - ptt
+  - pt-inr
+  - fibrinogen-test
+  - d-dimer-test

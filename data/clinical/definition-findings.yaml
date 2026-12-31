@@ -1,0 +1,1025 @@
+# Pinned Disease Ontology definition phrases keyed by disease and HPO feature.
+# Each value must occur verbatim and match an HPO name or exact synonym (case insensitive).
+DOID:0050004:
+  HP:0003418: "back pain"
+  HP:6001268: "hematospermia"
+DOID:0050125:
+  HP:0000225: "bleeding gums"
+  HP:0000978: "easy bruising"
+DOID:0050144:
+  HP:0000246: "sinusitis"
+  HP:0002110: "bronchiectasis"
+DOID:0050211:
+  HP:0001254: "lethargy"
+  HP:0001945: "fever"
+  HP:0002013: "vomiting"
+  HP:0002014: "diarrhea"
+  HP:0002018: "nausea"
+  HP:0012735: "coughing"
+  HP:0031417: "runny nose"
+  HP:0033050: "sore throat"
+DOID:0050336:
+  HP:0002653: "bone pain"
+  HP:0002758: "osteoarthritis"
+DOID:0050444:
+  HP:0001249: "intellectual disability"
+  HP:0001433: "hepatosplenomegaly"
+  HP:0008064: "ichthyosis"
+DOID:0050530:
+  HP:0001324: "muscular weakness"
+  HP:0002878: "respiratory failure"
+DOID:0050557:
+  HP:0001252: "hypotonia"
+  HP:0001324: "muscle weakness"
+  HP:0003306: "spinal rigidity"
+DOID:0050585:
+  HP:0000855: "insulin resistance"
+  HP:0001397: "fatty liver"
+  HP:0003712: "muscular hypertrophy"
+DOID:0050639:
+  HP:0000989: "pruritus"
+DOID:0050709:
+  HP:0007359: "partial seizures"
+DOID:0050713:
+  HP:0002486: "myotonia"
+  HP:0003128: "lactic acidosis"
+DOID:0050732:
+  HP:0001250: "seizures"
+  HP:0001254: "lethargy"
+  HP:0001508: "failure to thrive"
+  HP:0001889: "megaloblastic anemia"
+DOID:0050733:
+  HP:0001250: "seizures"
+  HP:0001254: "lethargy"
+  HP:0001508: "failure to thrive"
+  HP:0001889: "megaloblastic anemia"
+DOID:0050765:
+  HP:0001927: "acanthocytosis"
+DOID:0050767:
+  HP:0000316: "hypertelorism"
+  HP:0000445: "wide nose"
+  HP:0002084: "encephalocele"
+DOID:0050798:
+  HP:0000750: "speech delay"
+  HP:0001249: "mental retardation"
+  HP:0001250: "seizures"
+DOID:0050810:
+  HP:0005599: "loss of hair color"
+DOID:0050812:
+  HP:0001156: "brachydactyly"
+  HP:0001288: "abnormal gait"
+  HP:0002751: "kyphoscoliosis"
+  HP:0002979: "bowed lower limbs"
+  HP:0004322: "short stature"
+DOID:0050823:
+  HP:0001662: "bradycardia"
+  HP:0002615: "hypotension"
+DOID:0050848:
+  HP:0002104: "apnea"
+  HP:0040213: "hypopnea"
+DOID:0050853:
+  HP:0000989: "pruritus"
+DOID:0050859:
+  HP:0000790: "hematuria"
+  HP:0100518: "dysuria"
+DOID:0050880:
+  HP:0001249: "intellectual disability"
+  HP:0001252: "hypotonia"
+  HP:0001324: "muscle weakness"
+DOID:0050952:
+  HP:0007256: "pyramidal tract signs"
+  HP:0009830: "peripheral neuropathy"
+DOID:0050955:
+  HP:0001251: "ataxia"
+  HP:0001283: "bulbar palsy"
+  HP:0003202: "muscle atrophy"
+DOID:0050958:
+  HP:0000572: "vision loss"
+  HP:0001251: "ataxia"
+  HP:0001508: "failure to thrive"
+DOID:0050987:
+  HP:0000639: "nystagmus"
+  HP:0001257: "spasticity"
+DOID:0050988:
+  HP:0000496: "abnormal eye movements"
+DOID:0051014:
+  HP:0001257: "spasticity"
+  HP:0001260: "dysarthria"
+  HP:0007256: "pyramidal signs"
+  HP:0012332: "dysautonomia"
+  HP:0025406: "weakness"
+DOID:0051015:
+  HP:0001251: "ataxia"
+  HP:0100543: "cognitive impairment"
+DOID:0051066:
+  HP:0000092: "tubular atrophy"
+  HP:0002634: "arteriosclerosis"
+  HP:0004737: "global glomerulosclerosis"
+DOID:0060054:
+  HP:0000020: "urinary incontinence"
+  HP:0000802: "impotence"
+  HP:0001278: "orthostatic hypotension"
+  HP:0002579: "gastrointestinal dysmotility"
+DOID:0060218:
+  HP:0001009: "telangiectasia"
+  HP:0003761: "calcinosis"
+  HP:0011838: "sclerodactyly"
+DOID:0060247:
+  HP:0001552: "barrel-shaped chest"
+  HP:0009826: "short limbs"
+DOID:0060286:
+  HP:0000252: "microcephaly"
+  HP:0001276: "hypertonia"
+  HP:0001298: "encephalopathy"
+  HP:0001410: "liver dysfunction"
+  HP:0001510: "growth retardation"
+  HP:0001638: "cardiomyopathy"
+DOID:0060288:
+  HP:0001999: "facial dysmorphism"
+  HP:0009826: "limb shortening"
+DOID:0060289:
+  HP:0000365: "hearing impairment"
+  HP:0000508: "ptosis"
+  HP:0000581: "blepharophimosis"
+  HP:0001249: "intellectual disability"
+DOID:0060292:
+  HP:0000327: "maxillary hypoplasia"
+  HP:0000437: "flat nasal tip"
+  HP:0002000: "short columella"
+DOID:0060359:
+  HP:0001363: "craniosynostosis"
+DOID:0060373:
+  HP:0001999: "dysmorphic facies"
+DOID:0060378:
+  HP:0004322: "short stature"
+  HP:0005349: "hypoplasia of the epiglottis"
+  HP:0010442: "polydactyly"
+  HP:0410030: "cleft lip"
+DOID:0060379:
+  HP:0000365: "deafness"
+  HP:0000494: "downslanted palpebral fissures"
+DOID:0060380:
+  HP:0005802: "coalescence of tarsal bones"
+DOID:0060382:
+  HP:0000316: "hypertelorism"
+  HP:0000456: "bifid nasal tip"
+  HP:0000486: "strabismus"
+  HP:0000506: "telecanthus"
+  HP:0004322: "short stature"
+  HP:0010297: "bifid tongue"
+  HP:0010442: "polydactyly"
+DOID:0060407:
+  HP:0001249: "mental retardation"
+DOID:0060430:
+  HP:0004325: "low weight"
+DOID:0060470:
+  HP:0001249: "intellectual disability"
+  HP:0001266: "choreoathetosis"
+  HP:0001999: "dysmorphic facial features"
+  HP:0002650: "scoliosis"
+DOID:0060538:
+  HP:0005521: "disseminated intravascular coagulation"
+DOID:0060597:
+  HP:0001974: "leukocytosis"
+DOID:0060611:
+  HP:0000855: "insulin resistance"
+  HP:0012743: "abdominal obesity"
+DOID:0060646:
+  HP:0004395: "malnutrition"
+DOID:0060648:
+  HP:0000627: "posterior embryotoxon"
+  HP:0001083: "ectopia lentis"
+  HP:0007676: "iris hypoplasia"
+  HP:0009918: "corectopia"
+  HP:0011496: "corneal vascularization"
+  HP:0011500: "polycoria"
+DOID:0060732:
+  HP:0000243: "trigonocephaly"
+  HP:0000316: "hypertelorism"
+  HP:0000343: "long philtrum"
+  HP:0000377: "malformed external ears"
+  HP:0000463: "anteverted nares"
+  HP:0001263: "delayed psychomotor development"
+  HP:0001276: "hypertonia"
+  HP:0011220: "prominent forehead"
+DOID:0060753:
+  HP:0002076: "migraine"
+DOID:0060773:
+  HP:0000175: "cleft palate"
+  HP:0000668: "hypodontia"
+  HP:0000674: "anodontia"
+  HP:0000691: "microdontia"
+  HP:0000972: "palmoplantar hyperkeratosis"
+  HP:0001159: "syndactyly"
+  HP:0002164: "onychodysplasia"
+  HP:0410030: "cleft lip"
+DOID:0060819:
+  HP:0001249: "intellectual disability"
+  HP:0001250: "seizures"
+  HP:0001999: "dysmorphic facial features"
+DOID:0060842:
+  HP:0000528: "anophthalmia"
+  HP:0410030: "cleft lip"
+DOID:0060858:
+  HP:0000787: "nephrolithiasis"
+  HP:0001508: "failure to thrive"
+  HP:0008947: "infantile hypotonia"
+DOID:0060887:
+  HP:0001347: "hyperreflexia"
+  HP:0002196: "myelopathy"
+DOID:0060924:
+  HP:0000405: "conductive hearing impairment"
+DOID:0060961:
+  HP:0004322: "short stature"
+  HP:0005819: "brachymesophalangy"
+DOID:0061005:
+  HP:0001873: "thrombocytopenia"
+DOID:0061026:
+  HP:0004447: "poikilocytosis"
+  HP:0004835: "microspherocytosis"
+DOID:0061106:
+  HP:0000662: "night blindness"
+DOID:0061115:
+  HP:0000162: "glossoptosis"
+  HP:0000175: "cleft palate"
+  HP:0000347: "micrognathia"
+  HP:0001252: "hypotonia"
+  HP:0001270: "delayed motor milestones"
+DOID:0061170:
+  HP:0001945: "fever"
+  HP:0001974: "leukocytosis"
+  HP:0011897: "neutrophilia"
+  HP:0012490: "panniculitis"
+DOID:0061181:
+  HP:0000989: "itching"
+  HP:0002630: "fat malabsorption"
+DOID:0061202:
+  HP:0001252: "hypotonia"
+  HP:0001254: "lethargy"
+  HP:0001270: "delayed motor development"
+  HP:0002421: "poor head control"
+  HP:0025406: "weakness"
+DOID:0061230:
+  HP:0001324: "muscle weakness"
+  HP:0002515: "waddling gait"
+  HP:0100252: "diaphyseal dysplasia"
+DOID:0061305:
+  HP:0000789: "infertility"
+DOID:0061330:
+  HP:0032438: "platelet anisocytosis"
+DOID:0061354:
+  HP:0001875: "neutropenia"
+DOID:0061364:
+  HP:0012385: "camptodactyly"
+DOID:0061385:
+  HP:0001263: "global developmental delay"
+DOID:0061387:
+  HP:0001999: "dysmorphic facial features"
+  HP:0004322: "short stature"
+DOID:0061388:
+  HP:0000717: "autism"
+  HP:0001252: "hypotonia"
+  HP:0001263: "global developmental delay"
+DOID:0061389:
+  HP:0001249: "intellectual disability"
+  HP:0001250: "seizures"
+  HP:0001252: "hypotonia"
+  HP:0001263: "global developmental delay"
+DOID:0061402:
+  HP:0001279: "syncope"
+DOID:0061403:
+  HP:0000822: "hypertension"
+  HP:0001639: "hypertrophic cardiomyopathy"
+DOID:0061405:
+  HP:0001670: "asymmetric septal hypertrophy"
+  HP:0005110: "atrial fibrillation"
+DOID:0061406:
+  HP:0000023: "inguinal hernia"
+  HP:0001156: "brachydactyly"
+  HP:0001159: "syndactyly"
+  HP:0001363: "craniosynostosis"
+  HP:0004322: "short stature"
+  HP:0030084: "clinodactyly"
+DOID:0061407:
+  HP:0001252: "muscle hypotonia"
+  HP:0001382: "joint hypermobility"
+  HP:0001999: "facial dysmorphism"
+DOID:0061408:
+  HP:0003701: "proximal muscle weakness"
+DOID:0061412:
+  HP:0012664: "reduced left ventricular ejection fraction"
+DOID:0061419:
+  HP:0000407: "sensorineural hearing impairment"
+  HP:0000677: "oligodontia"
+  HP:0002164: "onychodysplasia"
+  HP:0011136: "absent sweat glands"
+DOID:0061431:
+  HP:0001875: "neutropenia"
+  HP:0002509: "limb hypertonia"
+  HP:0002721: "immunodeficiency"
+  HP:0004313: "hypogammaglobulinemia"
+  HP:0012758: "neurodevelopmental delay"
+DOID:0061432:
+  HP:0002093: "respiratory insufficiency"
+  HP:0002804: "arthrogryposis multiplex congenita"
+  HP:0011968: "poor feeding"
+  HP:0034353: "limb spasticity"
+DOID:0061434:
+  HP:0001373: "joint dislocations"
+  HP:0001382: "joint hypermobility"
+  HP:0003010: "prolonged bleeding time"
+DOID:0061443:
+  HP:0000751: "personality changes"
+DOID:0061444:
+  HP:0001319: "neonatal hypotonia"
+  HP:0002093: "respiratory insufficiency"
+  HP:0011968: "feeding difficulties"
+DOID:0061445:
+  HP:0000982: "palmoplantar keratoderma"
+  HP:0008404: "nail dystrophy"
+DOID:0061446:
+  HP:0002197: "generalized seizures"
+DOID:0061448:
+  HP:0002376: "developmental regression"
+DOID:0061452:
+  HP:0001880: "eosinophilia"
+DOID:0061454:
+  HP:0002099: "asthma"
+  HP:0410151: "eosinophilic esophagitis"
+DOID:0061455:
+  HP:0002376: "psychomotor regression"
+DOID:0061460:
+  HP:0000717: "autism"
+  HP:0000750: "speech delay"
+  HP:0001263: "global developmental delay"
+  HP:0031936: "delayed walking"
+DOID:0061461:
+  HP:0001249: "intellectual disability"
+  HP:0001263: "delayed psychomotor development"
+DOID:0061462:
+  HP:0000098: "tall stature"
+  HP:0000750: "delayed speech"
+  HP:0001252: "hypotonia"
+  HP:0001263: "global developmental delay"
+  HP:0100807: "long fingers"
+DOID:0070029:
+  HP:0001257: "spasticity"
+  HP:0001268: "mental deterioration"
+DOID:0070297:
+  HP:0001249: "nonprogressive mental retardation"
+DOID:0070311:
+  HP:0000798: "oligozoospermia"
+  HP:0012207: "asthenozoospermia"
+DOID:0070315:
+  HP:0001631: "atrial septal defect"
+DOID:0070328:
+  HP:0000952: "jaundice"
+  HP:0001399: "liver failure"
+  HP:0004326: "cachexia"
+DOID:0070331:
+  HP:0000508: "ptosis"
+  HP:0000602: "ophthalmoplegia"
+  HP:0002579: "gastrointestinal dysmotility"
+  HP:0004326: "cachexia"
+  HP:0009830: "peripheral neuropathy"
+DOID:0070348:
+  HP:0001324: "muscle weakness"
+DOID:0070355:
+  HP:0000017: "nocturia"
+DOID:0070476:
+  HP:0001263: "global developmental delay"
+  HP:0004322: "short stature"
+DOID:0070487:
+  HP:0001337: "tremor"
+  HP:0002067: "bradykinesia"
+DOID:0070515:
+  HP:0000750: "language delay"
+DOID:0070517:
+  HP:0000505: "visual impairment"
+DOID:0070534:
+  HP:0004308: "ventricular arrhythmias"
+DOID:0070535:
+  HP:0004308: "ventricular arrhythmias"
+DOID:0070564:
+  HP:0000622: "blurred vision"
+  HP:0000711: "restlessness"
+  HP:0001250: "seizures"
+  HP:0001259: "coma"
+  HP:0001289: "confusion"
+  HP:0002018: "nausea"
+  HP:0002315: "headache"
+  HP:0002329: "somnolence"
+DOID:0070698:
+  HP:0001252: "hypotonia"
+  HP:0001344: "absent speech"
+  HP:0002540: "inability to walk"
+  HP:0031936: "delayed walking"
+DOID:0070704:
+  HP:0000677: "oligodontia"
+  HP:0000691: "microdontia"
+  HP:0006482: "malformed teeth"
+DOID:0070707:
+  HP:0006350: "obliteration of the pulp chamber"
+DOID:0070716:
+  HP:0000252: "microcephaly"
+  HP:0001321: "cerebellar hypoplasia"
+  HP:0001339: "lissencephaly"
+  HP:0001344: "absent speech"
+  HP:0002119: "enlarged ventricles"
+  HP:0009879: "simplified gyral pattern"
+DOID:0070732:
+  HP:0000083: "renal failure"
+DOID:0070734:
+  HP:0003546: "exercise intolerance"
+DOID:0070739:
+  HP:0001257: "spasticity"
+  HP:0004305: "involuntary movements"
+DOID:0070743:
+  HP:0000508: "ptosis"
+DOID:0070745:
+  HP:0000252: "microcephaly"
+  HP:0001263: "global developmental delay"
+  HP:0001332: "dystonia"
+  HP:0008936: "truncal hypotonia"
+  HP:0034353: "appendicular spasticity"
+DOID:0070750:
+  HP:0001251: "cerebellar ataxia"
+DOID:0070751:
+  HP:0001249: "intellectual disability"
+  HP:0001251: "ataxia"
+  HP:0001252: "hypotonia"
+  HP:0001263: "delayed psychomotor development"
+  HP:0001332: "dystonia"
+DOID:0070752:
+  HP:0002059: "cerebral atrophy"
+  HP:0002500: "white matter abnormalities"
+DOID:0070756:
+  HP:0001263: "delayed psychomotor development"
+  HP:0001344: "absent speech development"
+  HP:0002066: "ataxic gait"
+  HP:0002540: "inability to walk"
+DOID:0070759:
+  HP:0000508: "ptosis"
+DOID:0070760:
+  HP:0001274: "absent corpus callosum"
+DOID:0070762:
+  HP:0012735: "cough"
+DOID:0070763:
+  HP:0000246: "sinusitis"
+  HP:0003251: "male infertility"
+  HP:0012387: "bronchitis"
+DOID:0070764:
+  HP:0003251: "male infertility"
+  HP:0012387: "bronchitis"
+DOID:0070767:
+  HP:0000246: "sinusitis"
+  HP:0002099: "asthma"
+  HP:0012384: "rhinitis"
+DOID:0070777:
+  HP:0000252: "microcephaly"
+  HP:0001252: "hypotonia"
+  HP:0001257: "spasticity"
+  HP:0100022: "movement disorder"
+DOID:0070788:
+  HP:0001268: "cognitive decline"
+  HP:0020403: "hemiplegic migraine"
+DOID:0070790:
+  HP:0000486: "strabismus"
+  HP:0000508: "ptosis"
+  HP:0002317: "unsteady gait"
+  HP:0008947: "infantile hypotonia"
+  HP:0009088: "speech articulation difficulties"
+  HP:0031936: "delayed walking"
+DOID:0070793:
+  HP:0001999: "dysmorphic facial features"
+DOID:0070796:
+  HP:0000365: "hearing impairment"
+  HP:0002561: "athelia"
+DOID:0070803:
+  HP:0000252: "microcephaly"
+  HP:0004322: "short stature"
+DOID:0070806:
+  HP:0000407: "sensorineural hearing loss"
+  HP:0000505: "visual impairment"
+  HP:0007108: "demyelinating peripheral neuropathy"
+DOID:0070813:
+  HP:0000252: "microcephaly"
+  HP:0001270: "delayed motor development"
+  HP:0001344: "absent speech"
+  HP:0001999: "dysmorphic facies"
+  HP:0002064: "spastic gait"
+  HP:0004322: "short stature"
+DOID:0070825:
+  HP:0003498: "disproportionate short stature"
+DOID:0070828:
+  HP:0007663: "reduced visual acuity"
+DOID:0070829:
+  HP:0000252: "microcephaly"
+DOID:0070833:
+  HP:0001760: "foot deformities"
+DOID:0070834:
+  HP:0001265: "hyporeflexia"
+  HP:0001288: "gait abnormalities"
+  HP:0010871: "sensory ataxia"
+DOID:0070835:
+  HP:0002460: "distal muscle weakness"
+DOID:0070839:
+  HP:0002460: "distal muscle weakness"
+DOID:0070849:
+  HP:0000132: "menorrhagia"
+  HP:0000421: "epistaxis"
+  HP:0004846: "excessive bleeding during surgery"
+  HP:0030140: "oral cavity bleeding"
+DOID:0070853:
+  HP:0001251: "ataxia"
+DOID:0070854:
+  HP:0001344: "absent speech"
+  HP:0001875: "neutropenia"
+  HP:0001903: "anemia"
+  HP:0002540: "inability to walk"
+  HP:0002750: "delayed bone age"
+  HP:0011974: "myelofibrosis"
+  HP:0012758: "neurodevelopmental delay"
+DOID:0070862:
+  HP:0000252: "microcephaly"
+  HP:0000750: "speech delay"
+  HP:0001270: "motor delay"
+  HP:0001999: "dysmorphic facial features"
+DOID:0070871:
+  HP:0000924: "skeletal abnormalities"
+  HP:0001999: "dysmorphic facial features"
+  HP:0002650: "scoliosis"
+  HP:0002958: "immune dysregulation"
+  HP:0004322: "short stature"
+DOID:0080049:
+  HP:0003027: "mesomelia"
+  HP:0010884: "acromelia"
+DOID:0080067:
+  HP:0003487: "extensor plantar responses"
+DOID:0080103:
+  HP:0001252: "hypotonia"
+  HP:0002486: "myotonia"
+DOID:0080110:
+  HP:0001762: "club feet"
+  HP:0004322: "short stature"
+DOID:0080127:
+  HP:0001319: "neonatal hypotonia"
+  HP:0002344: "neurologic deterioration"
+  HP:0003128: "lactic acidosis"
+DOID:0080194:
+  HP:0000162: "glossoptosis"
+  HP:0000175: "cleft palate"
+  HP:0000347: "micrognathia"
+  HP:0001252: "hypotonia"
+  HP:0001270: "delayed motor milestones"
+  HP:0001508: "failure to thrive"
+DOID:0080253:
+  HP:0000347: "micrognathia"
+  HP:0002085: "occipital encephalocele"
+  HP:0010442: "polydactyly"
+DOID:0080376:
+  HP:0008070: "sparse hair"
+  HP:0011341: "long upper lip"
+DOID:0080388:
+  HP:0000093: "proteinuria"
+DOID:0080492:
+  HP:0001510: "growth delay"
+DOID:0080535:
+  HP:0001332: "dystonia"
+DOID:0080623:
+  HP:0000407: "sensorineural hearing loss"
+DOID:0080624:
+  HP:0000407: "sensorineural hearing loss"
+DOID:0080716:
+  HP:0001250: "seizures"
+  HP:0001252: "hypotonia"
+  HP:0001263: "global developmental delay"
+  HP:0001508: "failure to thrive"
+  HP:0001935: "microcytic anemia"
+  HP:0006554: "acute liver failure"
+DOID:0080724:
+  HP:0000347: "micrognathia"
+  HP:0000568: "microphthalmia"
+  HP:0001510: "growth retardation"
+  HP:0001999: "facial dysmorphism"
+  HP:0003508: "proportionate short stature"
+  HP:0011220: "prominent forehead"
+DOID:0080735:
+  HP:0000407: "sensorineural hearing impairment"
+  HP:0000974: "hyperelastic skin"
+  HP:0001382: "joint hypermobility"
+  HP:0002650: "scoliosis"
+  HP:0003198: "myopathy"
+DOID:0080737:
+  HP:0000974: "skin hyperextensibility"
+  HP:0000978: "bruisability"
+  HP:0001324: "muscle weakness"
+  HP:0001373: "joint dislocations"
+  HP:0003198: "myopathy"
+DOID:0080741:
+  HP:0001250: "seizures"
+DOID:0080809:
+  HP:0030828: "wheezing"
+DOID:0080823:
+  HP:0005943: "respiratory arrest"
+DOID:0080856:
+  HP:0002136: "broad-based gait"
+  HP:0002172: "postural instability"
+DOID:0080868:
+  HP:0000869: "secondary amenorrhea"
+DOID:0080883:
+  HP:0002148: "hypophosphatemia"
+  HP:0002901: "hypocalcemia"
+DOID:0080990:
+  HP:0000218: "high-arched palate"
+  HP:0000272: "malar hypoplasia"
+  HP:0000286: "epicanthal folds"
+  HP:0000316: "widely spaced eyes"
+  HP:0000347: "micrognathia"
+  HP:0000369: "low-set ears"
+  HP:0000494: "downslanted palpebral fissures"
+  HP:0000508: "ptosis"
+  HP:0000767: "pectus excavatum"
+  HP:0000954: "single palmar crease"
+  HP:0001999: "distinctive facies"
+  HP:0002943: "thoracic scoliosis"
+  HP:0030084: "clinodactyly"
+DOID:0080992:
+  HP:0002913: "myoglobinuria"
+  HP:0003201: "rhabdomyolysis"
+  HP:0003326: "muscle pain"
+DOID:0081012:
+  HP:0100806: "sepsis"
+DOID:0081013:
+  HP:0034032: "central cyanosis"
+DOID:0081015:
+  HP:0000602: "ophthalmoplegia"
+DOID:0081019:
+  HP:0001488: "bilateral ptosis"
+DOID:0081043:
+  HP:0000506: "telecanthus"
+  HP:0045025: "narrow palpebral fissures"
+DOID:0081058:
+  HP:0000103: "polyuria"
+DOID:0081072:
+  HP:0001999: "facial dysmorphism"
+DOID:0081073:
+  HP:0000316: "hypertelorism"
+  HP:0000574: "thick eyebrows"
+  HP:0003196: "short nose"
+  HP:0011220: "prominent forehead"
+DOID:0081081:
+  HP:0003256: "coagulopathy"
+DOID:0081120:
+  HP:0000509: "conjunctivitis"
+  HP:0500044: "upper eyelid retraction"
+DOID:0081242:
+  HP:0006530: "interstitial lung disease"
+DOID:0081305:
+  HP:0001250: "seizures"
+DOID:0081323:
+  HP:0001596: "hair loss"
+  HP:0003326: "muscle pain"
+  HP:0012378: "fatigue"
+DOID:0081335:
+  HP:0003552: "muscle stiffness"
+DOID:0081337:
+  HP:0001252: "hypotonia"
+  HP:0025406: "weakness"
+DOID:0081370:
+  HP:0000164: "dental abnormalities"
+DOID:0081467:
+  HP:0001249: "intellectual disability"
+  HP:0001250: "seizures"
+DOID:0081468:
+  HP:0000717: "autism"
+DOID:0090008:
+  HP:0001999: "facial dysmorphism"
+DOID:0090066:
+  HP:0001876: "pancytopenia"
+  HP:0002721: "immune deficiency"
+DOID:0090069:
+  HP:0002936: "distal sensory impairment"
+DOID:0090100:
+  HP:0000365: "deafness"
+DOID:0110332:
+  HP:0000563: "keratoconus"
+DOID:0110729:
+  HP:0100543: "cognitive impairment"
+DOID:0110733:
+  HP:0001250: "seizures"
+  HP:0001251: "ataxia"
+DOID:0110734:
+  HP:0001300: "parkinsonism"
+  HP:0001332: "dystonia"
+DOID:0110951:
+  HP:0000407: "sensorineural hearing loss"
+DOID:0110953:
+  HP:0000407: "sensorineural hearing loss"
+DOID:0110954:
+  HP:0000407: "sensorineural hearing loss"
+DOID:0110955:
+  HP:0000407: "sensorineural hearing loss"
+DOID:0110968:
+  HP:0005819: "brachymesophalangy"
+DOID:0111046:
+  HP:0001873: "thrombocytopenia"
+  HP:0001902: "giant platelets"
+DOID:0111047:
+  HP:0000421: "epistaxis"
+  HP:0031364: "ecchymoses"
+DOID:0111058:
+  HP:0003540: "platelet aggregation defect"
+DOID:0111075:
+  HP:0005172: "left posterior hemiblock"
+DOID:0111159:
+  HP:0001249: "intellectual disability"
+  HP:0001510: "growth deficiency"
+  HP:0003808: "abnormal muscle tone"
+DOID:0111184:
+  HP:0001508: "failure to thrive"
+  HP:0002401: "stroke-like episodes"
+DOID:0111199:
+  HP:0001604: "vocal cord paresis"
+DOID:0111226:
+  HP:0001290: "generalized hypotonia"
+  HP:0001488: "bilateral ptosis"
+  HP:0030319: "facial weakness"
+DOID:0111229:
+  HP:0001324: "muscle weakness"
+  HP:0007260: "cobblestone lissencephaly"
+DOID:0111294:
+  HP:0001250: "seizures"
+DOID:0111302:
+  HP:0001250: "seizures"
+DOID:0111332:
+  HP:0001249: "intellectual disability"
+DOID:0111375:
+  HP:0000175: "cleft palate"
+  HP:0001511: "intrauterine growth restriction"
+  HP:0001558: "decreased fetal movements"
+  HP:0002089: "lung hypoplasia"
+DOID:0111419:
+  HP:0002155: "hypertriglyceridemia"
+DOID:0111421:
+  HP:0012238: "hyperchylomicronemia"
+DOID:0111604:
+  HP:0000160: "microstomia"
+  HP:0001762: "club foot"
+  HP:0001999: "distinctive facies"
+DOID:0111655:
+  HP:0008404: "onychodystrophy"
+DOID:0111667:
+  HP:0000969: "edema"
+  HP:0001508: "failure to thrive"
+  HP:0002014: "diarrhea"
+  HP:0003075: "hypoproteinemia"
+DOID:0111700:
+  HP:0001662: "bradycardia"
+DOID:0111720:
+  HP:0000568: "microphthalmia"
+DOID:0111748:
+  HP:0001252: "hypotonia"
+  HP:0003128: "lactic acidemia"
+DOID:0111798:
+  HP:0000083: "renal insufficiency"
+  HP:0000787: "nephrolithiasis"
+  HP:0002150: "hypercalciuria"
+DOID:0111830:
+  HP:0002171: "gliosis"
+DOID:0111874:
+  HP:0008070: "hypotrichosis"
+DOID:0112027:
+  HP:0001249: "intellectual disability"
+DOID:0112204:
+  HP:0002169: "clonus"
+  HP:0008936: "axial hypotonia"
+DOID:0112232:
+  HP:0000252: "microcephaly"
+DOID:0112255:
+  HP:0001252: "hypotonia"
+  HP:0001889: "megaloblastic anemia"
+  HP:0002156: "homocystinuria"
+DOID:0112256:
+  HP:0001252: "hypotonia"
+  HP:0001889: "megaloblastic anemia"
+  HP:0002156: "homocystinuria"
+DOID:0112289:
+  HP:0000252: "microcephaly"
+  HP:0001999: "unusual facies"
+DOID:0112295:
+  HP:0000926: "flattened vertebrae"
+DOID:0112302:
+  HP:0003300: "oval vertebral bodies"
+DOID:0112305:
+  HP:0000271: "abnormal face"
+  HP:0002979: "bowed legs"
+  HP:0003307: "hyperlordosis"
+  HP:0004322: "short stature"
+DOID:10016:
+  HP:0002666: "pheochromocytoma"
+  HP:0002865: "medullary thyroid carcinoma"
+  HP:0031023: "multiple mucosal neuromas"
+DOID:10138:
+  HP:0000662: "nyctalopia"
+DOID:10175:
+  HP:0030644: "blind spot enlargement"
+DOID:10600:
+  HP:0100035: "phonic tics"
+DOID:1062:
+  HP:0002909: "generalized aminoaciduria"
+  HP:0003076: "glucosuria"
+  HP:0003109: "phosphaturia"
+DOID:10915:
+  HP:0000602: "ophthalmoplegia"
+  HP:0001251: "ataxia"
+DOID:1094:
+  HP:0000752: "hyperactivity"
+DOID:11119:
+  HP:0100033: "tics"
+DOID:11486:
+  HP:0009916: "anisocoria"
+DOID:11554:
+  HP:0001089: "iris atrophy"
+DOID:11599:
+  HP:0031284: "flushing"
+DOID:11612:
+  HP:0000141: "amenorrhea"
+  HP:0000876: "oligomenorrhea"
+  HP:0001007: "hirsutism"
+DOID:11712:
+  HP:0000855: "insulin resistance"
+  HP:0009125: "lipodystrophy"
+DOID:1184:
+  HP:0003073: "hypoalbuminemia"
+  HP:0003077: "hyperlipidemia"
+  HP:0100724: "hypercoagulability"
+DOID:12118:
+  HP:0002094: "shortness of breath"
+  HP:0002105: "hemoptysis"
+DOID:12169:
+  HP:0003401: "tingling"
+DOID:1229:
+  HP:0000746: "delusions"
+DOID:12294:
+  HP:0002329: "somnolence"
+  HP:0025288: "excessive sleep"
+DOID:12403:
+  HP:0032007: "maceration"
+DOID:12522:
+  HP:0001945: "fever"
+  HP:0012735: "cough"
+  HP:0025143: "chills"
+DOID:12554:
+  HP:0001873: "thrombocytopenia"
+  HP:0001878: "hemolytic anemia"
+DOID:12558:
+  HP:0000602: "ophthalmoplegia"
+DOID:12849:
+  HP:0000750: "delayed language development"
+DOID:12930:
+  HP:0001640: "enlarged heart"
+DOID:1340:
+  HP:0001896: "reticulocytopenia"
+DOID:13403:
+  HP:0006824: "cranial nerve palsy"
+  HP:0012486: "myelitis"
+DOID:13404:
+  HP:0012122: "anterior uveitis"
+DOID:13593:
+  HP:0001250: "seizures"
+DOID:1389:
+  HP:0009830: "peripheral neuropathy"
+  HP:0033748: "numbness"
+DOID:13945:
+  HP:0100543: "cognitive impairment"
+DOID:14219:
+  HP:0004918: "hyperchloremic metabolic acidosis"
+DOID:14221:
+  HP:0000842: "hyperinsulinemia"
+  HP:0000855: "insulin resistance"
+  HP:0001952: "glucose intolerance"
+  HP:0012743: "abdominal obesity"
+DOID:14292:
+  HP:0000989: "itching"
+DOID:14453:
+  HP:0001945: "fever"
+  HP:0012735: "cough"
+DOID:1470:
+  HP:0000713: "psychomotor agitation"
+  HP:0012378: "fatigue"
+DOID:14711:
+  HP:0000256: "macrocephaly"
+  HP:0000752: "hyperactivity"
+  HP:0001252: "hypotonia"
+  HP:0011304: "broad thumbs"
+DOID:14759:
+  HP:0000978: "easy bruising"
+  HP:0010648: "translucent skin"
+DOID:14784:
+  HP:0001251: "cerebellar ataxia"
+DOID:1554:
+  HP:0000989: "itching"
+DOID:1596:
+  HP:0000737: "irritability"
+DOID:1672:
+  HP:0002094: "shortness of breath"
+DOID:2364:
+  HP:0000989: "itching"
+DOID:2384:
+  HP:0001251: "ataxia"
+DOID:2476:
+  HP:0001257: "spasticity"
+DOID:2527:
+  HP:0000969: "edema"
+DOID:2710:
+  HP:0002315: "headache"
+  HP:0012378: "fatigue"
+DOID:2730:
+  HP:0001944: "dehydration"
+DOID:2790:
+  HP:0000989: "itching"
+DOID:2942:
+  HP:0001945: "fever"
+  HP:0002094: "shortness of breath"
+  HP:0012735: "cough"
+  HP:0030828: "wheezing"
+DOID:3083:
+  HP:0033541: "irreversible airflow obstruction"
+DOID:3156:
+  HP:0001010: "hypopigmentation"
+DOID:3209:
+  HP:0001944: "dehydration"
+DOID:3535:
+  HP:0001251: "ataxia"
+  HP:0001268: "cognitive decline"
+DOID:3602:
+  HP:0002354: "memory loss"
+DOID:3762:
+  HP:0001639: "hypertrophic cardiomyopathy"
+  HP:0002240: "hepatomegaly"
+  HP:0003128: "lactic acidosis"
+  HP:0003198: "myopathy"
+DOID:3819:
+  HP:0200034: "papules"
+DOID:422:
+  HP:0001252: "hypotonia"
+  HP:0001324: "muscle weakness"
+DOID:4306:
+  HP:0003401: "tingling"
+  HP:0025406: "weakness"
+  HP:0033748: "numbness"
+DOID:4448:
+  HP:0000572: "vision loss"
+DOID:450:
+  HP:0003202: "muscle wasting"
+  HP:0025406: "weakness"
+DOID:4603:
+  HP:0001030: "skin fragility"
+DOID:4644:
+  HP:0001944: "dehydration"
+DOID:4837:
+  HP:0002797: "osteolysis"
+DOID:4873:
+  HP:0025406: "weakness"
+DOID:4890:
+  HP:0001336: "myoclonus"
+DOID:4976:
+  HP:0000969: "edema"
+DOID:5112:
+  HP:0001251: "ataxia"
+  HP:0001875: "neutropenia"
+DOID:5162:
+  HP:0033401: "tissue ischemia"
+DOID:5362:
+  HP:0200034: "papules"
+DOID:594:
+  HP:0001962: "heart palpitations"
+  HP:0002094: "shortness of breath"
+DOID:6263:
+  HP:0000969: "edema"
+DOID:631:
+  HP:0000716: "depression"
+  HP:0002360: "sleep disturbances"
+  HP:0012378: "fatigue"
+DOID:6620:
+  HP:0001875: "neutropenia"
+DOID:6676:
+  HP:0001513: "obesity"
+  HP:0008734: "small testes"
+DOID:7347:
+  HP:0000855: "insulin resistance"
+DOID:824:
+  HP:0000225: "gingival bleeding"
+DOID:8455:
+  HP:0001897: "normocytic anemia"
+DOID:8456:
+  HP:0001397: "fatty liver"
+DOID:848:
+  HP:0002829: "joint pain"
+DOID:9212:
+  HP:0000982: "palmoplantar keratoderma"
+DOID:9778:
+  HP:0002027: "abdominal pain"
+DOID:9849:
+  HP:0002321: "vertigo"

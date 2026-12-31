@@ -2,9 +2,13 @@
   "id": "chills",
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
   "diseases": [
+    "non-hodgkin-lymphoma",
     "bacterial-sepsis",
     "covid-19",
     "influenza",
-    "malaria"
+    "malaria",
+    "tuberculosis",
+    "pneumonia",
+    "viral-pneumonia"
   ]
 }

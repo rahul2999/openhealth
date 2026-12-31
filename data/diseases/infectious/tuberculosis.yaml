@@ -1,0 +1,22 @@
+id: tuberculosis
+name: Tuberculosis
+aliases:
+  - TB
+summary: Active TB can cause systemic symptoms. Cough and chest pain can occur when the lungs are
+  affected. An IGRA checks for infection and cannot distinguish latent infection from active
+  disease.
+sources:
+  - ref-tuberculosis
+  - tb
+review_status: draft
+category: Infection
+doid: DOID:399
+symptoms:
+  - fever
+  - chills
+  - night-sweats
+  - fatigue
+  - cough
+  - chest-pain
+tests:
+  - igra

@@ -595,6 +595,24 @@
     ]
   },
   {
+    "id": "bile-acids-marker",
+    "name": "Serum bile acids",
+    "aliases": [
+      "Total bile acids"
+    ],
+    "summary": "Bile acids in the bloodstream. Concentrations can change in several liver disorders.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "Mayo Clinic Laboratories • Bile acids, total, serum",
+        "url": "https://www.mayocliniclabs.com/test-catalog/Overview/84689"
+      }
+    ],
+    "tests": [
+      "bile-acids"
+    ]
+  },
+  {
     "id": "bilirubin-test-marker-2",
     "name": "Direct bilirubin",
     "aliases": [
@@ -1195,6 +1213,24 @@
     ]
   },
   {
+    "id": "direct-antiglobulin-marker",
+    "name": "Red cell-bound antibodies",
+    "aliases": [
+      "RBC-bound antibodies"
+    ],
+    "summary": "Antibodies attached to red blood cells, which may contribute to their destruction.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Coombs test",
+        "url": "https://medlineplus.gov/ency/article/003344.htm"
+      }
+    ],
+    "tests": [
+      "direct-antiglobulin"
+    ]
+  },
+  {
     "id": "ebv-antibody",
     "name": "Epstein-Barr antibodies",
     "aliases": [
@@ -1588,12 +1624,17 @@
       {
         "title": "MedlinePlus • Basic Metabolic Panel (BMP)",
         "url": "https://medlineplus.gov/lab-tests/basic-metabolic-panel-bmp/"
+      },
+      {
+        "title": "MedlinePlus • Lactose Tolerance Tests",
+        "url": "https://medlineplus.gov/lab-tests/lactose-tolerance-tests/"
       }
     ],
     "tests": [
       "cmp",
       "blood-glucose",
-      "bmp"
+      "bmp",
+      "lactose-tolerance"
     ]
   },
   {
@@ -2044,6 +2085,24 @@
     ],
     "tests": [
       "insulin-test"
+    ]
+  },
+  {
+    "id": "irt-screen-marker",
+    "name": "Immunoreactive trypsinogen",
+    "aliases": [
+      "IRT"
+    ],
+    "summary": "A pancreatic protein measured in a newborn blood sample.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Neonatal cystic fibrosis screening test",
+        "url": "https://medlineplus.gov/ency/article/003409.htm"
+      }
+    ],
+    "tests": [
+      "irt-screen"
     ]
   },
   {
@@ -2599,6 +2658,24 @@
     "tests": [
       "pku-screen",
       "plasma-amino-acids"
+    ]
+  },
+  {
+    "id": "platelet-aggregation-marker",
+    "name": "Platelet aggregation",
+    "aliases": [
+      "Platelet clumping response"
+    ],
+    "summary": "A measure of how platelets respond to stimuli by forming clumps.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Platelet aggregation test",
+        "url": "https://medlineplus.gov/ency/article/003669.htm"
+      }
+    ],
+    "tests": [
+      "platelet-aggregation"
     ]
   },
   {

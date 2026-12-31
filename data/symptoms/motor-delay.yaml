@@ -1,0 +1,8 @@
+id: motor-delay
+name: Delayed motor milestones
+aliases:
+  - Motor delay
+summary: Movement skills such as sitting or walking develop later than expected.
+sources:
+  - ref-002002
+review_status: draft

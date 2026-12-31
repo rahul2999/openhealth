@@ -4,6 +4,8 @@
   "diseases": [
     "hypothyroidism",
     "hyperthyroidism",
-    "graves-disease"
+    "congenital-hypothyroidism",
+    "graves-disease",
+    "hypopituitarism"
   ]
 }

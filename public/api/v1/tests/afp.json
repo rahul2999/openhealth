@@ -12,7 +12,9 @@
       "url": "https://medlineplus.gov/lab-tests/alpha-fetoprotein-afp-tumor-marker-test/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "hepatocellular-carcinoma"
+  ],
   "biomarkers": [
     "afp-marker"
   ]

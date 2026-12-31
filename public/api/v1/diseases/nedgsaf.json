@@ -1,0 +1,24 @@
+{
+  "id": "nedgsaf",
+  "name": "Neurodevelopmental disorder with progressive ataxia, absent speech and poor growth",
+  "aliases": [
+    "NEDGSAF"
+  ],
+  "summary": "A developmental condition in which motor skills can emerge late. Walking, speech and physical growth may also be affected.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "Disease Ontology • progressive ataxia absent speech neurodevelopmental disorder with poor growth and dysmorphic facies",
+      "url": "https://disease-ontology.org/term/DOID:0070813/"
+    }
+  ],
+  "category": "Neurological",
+  "doid": "DOID:0070813",
+  "symptoms": [
+    "motor-delay",
+    "altered-gait",
+    "short-stature",
+    "microcephaly"
+  ],
+  "tests": []
+}

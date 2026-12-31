@@ -12,7 +12,12 @@
       "url": "https://medlineplus.gov/lab-tests/follicle-stimulating-hormone-fsh-levels-test/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "hypogonadism",
+    "hypopituitarism",
+    "polycystic-ovary-syndrome",
+    "primary-ovarian-insufficiency"
+  ],
   "biomarkers": [
     "fsh-marker"
   ]

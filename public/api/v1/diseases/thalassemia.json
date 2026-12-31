@@ -1,0 +1,35 @@
+{
+  "id": "thalassemia",
+  "name": "Thalassemia",
+  "aliases": [
+    "Thalassaemia"
+  ],
+  "summary": "Inherited conditions that reduce hemoglobin production. Blood counts and hemoglobin patterns can help distinguish forms of thalassemia.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NHLBI • Thalassemia - Diagnosis",
+      "url": "https://www.nhlbi.nih.gov/health/thalassemia/diagnosis"
+    },
+    {
+      "title": "NHLBI • Thalassemia - Symptoms",
+      "url": "https://www.nhlbi.nih.gov/health/thalassemia/symptoms"
+    },
+    {
+      "title": "MedlinePlus • Thalassemia",
+      "url": "https://medlineplus.gov/ency/article/000587.htm"
+    }
+  ],
+  "category": "Blood",
+  "doid": "DOID:10241",
+  "symptoms": [
+    "fatigue",
+    "pallor",
+    "breathlessness",
+    "jaundice"
+  ],
+  "tests": [
+    "cbc",
+    "hb-electrophoresis"
+  ]
+}

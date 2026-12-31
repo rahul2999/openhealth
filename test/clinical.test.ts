@@ -71,6 +71,12 @@ test('every imported feature has traceable evidence from the pinned source row',
   const mappings = parse(
     readFileSync('data/clinical/definition-features.yaml', 'utf8'),
   )
+  const definitions = parse(
+    readFileSync('data/clinical/definition-findings.yaml', 'utf8'),
+  )
+  const statements = parse(
+    readFileSync('data/clinical/author-statements.yaml', 'utf8'),
+  )
   const extra = new Set(
     readFileSync('data/clinical/dismech.tsv', 'utf8').trim().split('\n'),
   )
@@ -90,6 +96,26 @@ test('every imported feature has traceable evidence from the pinned source row',
         total++
         assert.ok(index.labels[hp] && studies.length)
         for (const s of studies) {
+          if (s.evidence === 'DO_DEFINITION') {
+            assert.equal(s.disease, id)
+            assert.equal(s.reference, id)
+            assert.equal(definitions[id][hp], s.phrase)
+            assert.ok(
+              terms
+                .get(id)!
+                .definition!.toLowerCase()
+                .startsWith(s.phrase!, s.line - 1),
+            )
+            assert.ok(citation(id))
+            continue
+          }
+          if (s.reference.startsWith('OMIM:')) {
+            assert.equal(s.evidence, 'TAS')
+            assert.equal(s.disease, s.reference)
+            assert.equal(statements[id], s.reference)
+            assert.deepEqual(terms.get(id)!.omim, [s.reference])
+            assert.ok(record.mondo)
+          }
           if (s.evidence === 'DO') {
             assert.equal(s.disease, id)
             assert.equal(s.reference, id)
@@ -327,4 +353,98 @@ test('the lab catalog keeps sourced standalone assays and direct profile links s
     ).biomarkers.includes('leucine'),
   )
   assert.equal(index.assays['HP:0010911'], 'plasma-amino-acids')
+})
+
+test('a traceable MIM statement requires agreement between the reference, selected term and Mondo', () => {
+  const term = read<Ontology>('ontology').terms.find(
+    (t) => t.id === 'DOID:0111520',
+  )!
+  const disease = 'OMIM:609286'
+  const links = new Map([[disease, { id: term.id, mondo: 'MONDO:1' }]])
+  const selected = new Map([[disease, term]])
+  const labels = new Map([['HP:0001250', 'Seizure']])
+  function row(code = 'TAS', ref = disease, q = '', name = 'Example') {
+    return [
+      disease,
+      name,
+      q,
+      'HP:0001250',
+      ref,
+      code,
+      '',
+      '',
+      '',
+      '',
+      'P',
+      '',
+    ].join('\t')
+  }
+  const features = (text: string) =>
+    annotations(text, links, labels, new Set(), selected).get(term.id)
+      ?.byFeature['HP:0001250']
+  assert.equal(features(row())?.length, 1)
+  assert.equal(features(row('IEA')), undefined)
+  assert.equal(features(row('PCS')), undefined)
+  assert.equal(features(row('TAS', 'OMIM:1')), undefined)
+  assert.equal(
+    features(row('TAS', disease, '', 'Example susceptibility')),
+    undefined,
+  )
+  assert.equal(features(row() + '\n' + row('TAS', disease, 'NOT')), undefined)
+  assert.equal(annotations(row(), links, labels).size, 0)
+  assert.equal(
+    annotations(
+      row(),
+      new Map([[disease, { id: term.id }]]),
+      labels,
+      new Set(),
+      selected,
+    ).size,
+    0,
+  )
+  assert.ok(index.counts.withAuthorStatements > 0)
+})
+test('name variants must be listed for the same unique cross-reference', () => {
+  const term = read<Ontology>('ontology').terms.find(
+    (t) => t.id === 'DOID:0070705',
+  )!
+  const pairs = { [term.id]: 'OMIM:621440' }
+  const name = 'Dentin dysplasia, type IB'
+  assert.equal(
+    supplementalLinks([term], pairs, { [term.id]: name }).get('OMIM:621440')
+      ?.name,
+    name,
+  )
+  assert.throws(() =>
+    supplementalLinks([term], pairs, {
+      [term.id]: 'Dentin dysplasia, type IC',
+    }),
+  )
+  assert.throws(() => supplementalLinks([term], {}, { [term.id]: name }))
+})
+test('developmental findings match plain-language selections and sourced profiles retain lab context', () => {
+  assert.ok(
+    matchAll(
+      index.records['DOID:0061389'],
+      ['low-tone', 'global-delay'],
+      index,
+    ),
+  )
+  const record = index.records['DOID:718']
+  assert.ok(record.tests.includes('direct-antiglobulin'))
+  assert.ok(
+    read<LibraryData['diseases'][number]>(
+      'diseases/' + record.profile,
+    ).sources.some((s) => s.url.endsWith('003344.htm')),
+  )
+  assert.equal(index.assays['HP:0003540'], 'platelet-aggregation')
+  assert.equal(index.assays['HP:0012202'], 'bile-acids')
+  assert.equal(
+    index.counts.withDirectTests +
+      index.counts.withMeasurements -
+      Object.values(index.records).filter(
+        (r) => r.tests.length && r.measurements.length,
+      ).length,
+    index.counts.withAnyLabLink,
+  )
 })

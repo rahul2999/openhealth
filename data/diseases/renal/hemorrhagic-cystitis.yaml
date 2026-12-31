@@ -1,0 +1,14 @@
+id: hemorrhagic-cystitis
+name: Hemorrhagic cystitis
+aliases:
+  - Haemorrhagic cystitis
+summary: Inflammation of the bladder associated with bleeding into the urinary tract.
+sources:
+  - doid-0050859
+review_status: draft
+category: Kidney and urinary
+doid: DOID:0050859
+symptoms:
+  - painful-urination
+  - bloody-urine
+tests: []

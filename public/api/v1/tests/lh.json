@@ -12,7 +12,11 @@
       "url": "https://medlineplus.gov/lab-tests/luteinizing-hormone-lh-levels-test/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "hypogonadism",
+    "hypopituitarism",
+    "polycystic-ovary-syndrome"
+  ],
   "biomarkers": [
     "lh-marker"
   ]

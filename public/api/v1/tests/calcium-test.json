@@ -13,7 +13,10 @@
     }
   ],
   "diseases": [
-    "hypercalcemia"
+    "hyperparathyroidism",
+    "hypoparathyroidism",
+    "hypercalcemia",
+    "rickets"
   ],
   "biomarkers": [
     "calcium"

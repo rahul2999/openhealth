@@ -12,7 +12,11 @@
       "url": "https://medlineplus.gov/lab-tests/blood-smear/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "acute-lymphoblastic-leukemia",
+    "acute-myeloid-leukemia",
+    "disseminated-intravascular-coagulation"
+  ],
   "biomarkers": [
     "blood-smear-marker"
   ]

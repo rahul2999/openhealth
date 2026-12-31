@@ -12,7 +12,9 @@
       "url": "https://medlineplus.gov/lab-tests/complement-blood-test/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "poststreptococcal-glomerulonephritis"
+  ],
   "biomarkers": [
     "complement-marker-2",
     "complement-marker-3",

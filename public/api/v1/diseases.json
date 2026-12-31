@@ -257,6 +257,34 @@
     ]
   },
   {
+    "id": "scleroderma",
+    "name": "Scleroderma",
+    "aliases": [
+      "Dermatosclerosis"
+    ],
+    "summary": "A group of conditions involving hardening of skin and sometimes internal organs. Blood tests can help assess autoimmunity and kidney involvement, particularly in systemic disease.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Scleroderma",
+        "url": "https://medlineplus.gov/ency/article/000429.htm"
+      }
+    ],
+    "category": "Autoimmune",
+    "doid": "DOID:419",
+    "symptoms": [
+      "joint-pain",
+      "joint-stiffness",
+      "joint-swelling",
+      "cough"
+    ],
+    "tests": [
+      "ana",
+      "cbc",
+      "serum-creatinine"
+    ]
+  },
+  {
     "id": "systemic-lupus",
     "name": "Systemic lupus erythematosus",
     "aliases": [
@@ -389,6 +417,33 @@
     ]
   },
   {
+    "id": "restrictive-cardiomyopathy",
+    "name": "Restrictive cardiomyopathy",
+    "aliases": [
+      "Restrictive heart muscle disease"
+    ],
+    "summary": "A stiff heart muscle can limit filling between beats. Iron studies may help investigate iron overload as a possible cause.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Restrictive cardiomyopathy",
+        "url": "https://medlineplus.gov/ency/article/000189.htm"
+      }
+    ],
+    "category": "Heart",
+    "doid": "DOID:397",
+    "symptoms": [
+      "breathlessness",
+      "cough",
+      "fatigue",
+      "edema",
+      "chest-pain"
+    ],
+    "tests": [
+      "iron-panel"
+    ]
+  },
+  {
     "id": "acute-pancreatitis",
     "name": "Acute pancreatitis",
     "aliases": [
@@ -418,6 +473,66 @@
     "tests": [
       "lipase-test",
       "amylase-test"
+    ]
+  },
+  {
+    "id": "cholestasis",
+    "name": "Cholestasis",
+    "aliases": [
+      "Reduced bile flow"
+    ],
+    "summary": "Bile flow slows or stops. Bilirubin and alkaline phosphatase may rise. Other tests help locate the cause.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Cholestasis",
+        "url": "https://medlineplus.gov/ency/article/000215.htm"
+      }
+    ],
+    "category": "Digestive",
+    "doid": "DOID:13580",
+    "symptoms": [
+      "itching",
+      "nausea",
+      "vomiting",
+      "abdominal-pain",
+      "jaundice"
+    ],
+    "tests": [
+      "bilirubin-test",
+      "alp-test"
+    ]
+  },
+  {
+    "id": "chronic-pancreatitis",
+    "name": "Chronic pancreatitis",
+    "aliases": [
+      "Chronic inflammation of the pancreas"
+    ],
+    "summary": "Long-term pancreatic damage can affect digestion and weight. Enzyme tests can be part of the assessment but results alone cannot rule out chronic disease.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Chronic pancreatitis",
+        "url": "https://medlineplus.gov/ency/article/000221.htm"
+      },
+      {
+        "title": "NIDDK • Diagnosis of Pancreatitis",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis/diagnosis"
+      }
+    ],
+    "category": "Digestive",
+    "doid": "DOID:0051065",
+    "symptoms": [
+      "abdominal-pain",
+      "weight-loss",
+      "loose-stools",
+      "nausea",
+      "vomiting"
+    ],
+    "tests": [
+      "amylase-test",
+      "lipase-test"
     ]
   },
   {
@@ -479,6 +594,94 @@
       "cough"
     ],
     "tests": []
+  },
+  {
+    "id": "hepatic-encephalopathy",
+    "name": "Hepatic encephalopathy",
+    "aliases": [
+      "HE"
+    ],
+    "summary": "Impaired liver function can affect thinking and alertness. An ammonia result alone cannot establish the diagnosis. Other blood tests help assess liver function and possible contributors.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Loss of brain function - liver disease",
+        "url": "https://medlineplus.gov/ency/article/000302.htm"
+      },
+      {
+        "title": "MedlinePlus • Ammonia blood test",
+        "url": "https://medlineplus.gov/lab-tests/ammonia-levels/"
+      }
+    ],
+    "category": "Digestive",
+    "doid": "DOID:13413",
+    "symptoms": [
+      "confusion"
+    ],
+    "tests": [
+      "liver-panel",
+      "ammonia-test",
+      "pt-inr",
+      "cbc",
+      "potassium-test",
+      "serum-creatinine"
+    ]
+  },
+  {
+    "id": "lactose-intolerance",
+    "name": "Lactose intolerance",
+    "aliases": [
+      "Milk sugar intolerance"
+    ],
+    "summary": "Difficulty digesting lactose can cause symptoms after eating dairy foods. One form of tolerance testing tracks blood glucose. A breath test is a different approach.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lactose Tolerance Tests",
+        "url": "https://medlineplus.gov/lab-tests/lactose-tolerance-tests/"
+      }
+    ],
+    "category": "Digestive",
+    "doid": "DOID:10604",
+    "symptoms": [
+      "loose-stools",
+      "abdominal-pain",
+      "bloating",
+      "nausea"
+    ],
+    "tests": [
+      "lactose-tolerance"
+    ]
+  },
+  {
+    "id": "pancreatitis",
+    "name": "Pancreatitis",
+    "aliases": [
+      "Inflammation of the pancreas"
+    ],
+    "summary": "Inflammation of the pancreas can be acute or chronic. Pancreatic enzyme levels may rise, particularly in acute disease. Clinicians consider symptoms and imaging as well.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NIDDK • Symptoms & Causes of Pancreatitis",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis/symptoms-causes"
+      },
+      {
+        "title": "NIDDK • Diagnosis of Pancreatitis",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis/diagnosis"
+      }
+    ],
+    "category": "Digestive",
+    "doid": "DOID:4989",
+    "symptoms": [
+      "abdominal-pain",
+      "nausea",
+      "vomiting"
+    ],
+    "tests": [
+      "amylase-test",
+      "lipase-test"
+    ]
   },
   {
     "id": "ulcerative-colitis",
@@ -605,6 +808,39 @@
     ]
   },
   {
+    "id": "congenital-hypothyroidism",
+    "name": "Congenital hypothyroidism",
+    "aliases": [
+      "Neonatal hypothyroidism"
+    ],
+    "summary": "A shortage of thyroid hormone present at birth. Newborn screening can include TSH and can detect a problem before symptoms become apparent.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Neonatal hypothyroidism",
+        "url": "https://medlineplus.gov/ency/article/001193.htm"
+      },
+      {
+        "title": "MedlinePlus • Congenital hypothyroidism",
+        "url": "https://medlineplus.gov/genetics/condition/congenital-hypothyroidism/"
+      },
+      {
+        "title": "MedlinePlus • TSH",
+        "url": "https://medlineplus.gov/lab-tests/tsh-thyroid-stimulating-hormone-test/"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:0050328",
+    "symptoms": [
+      "constipation",
+      "jaundice",
+      "low-tone"
+    ],
+    "tests": [
+      "tsh"
+    ]
+  },
+  {
     "id": "diabetes-insipidus",
     "name": "Diabetes insipidus",
     "aliases": [
@@ -691,6 +927,38 @@
     ]
   },
   {
+    "id": "hyperparathyroidism",
+    "name": "Hyperparathyroidism",
+    "aliases": [
+      "Excess parathyroid hormone"
+    ],
+    "summary": "Excess parathyroid hormone can affect bones and mineral balance. Calcium, phosphate and kidney function help clinicians interpret the hormone result.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hyperparathyroidism",
+        "url": "https://medlineplus.gov/ency/article/001215.htm"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:13543",
+    "symptoms": [
+      "bone-pain",
+      "confusion",
+      "fatigue",
+      "frequent-urination",
+      "nausea",
+      "loss-of-appetite"
+    ],
+    "tests": [
+      "calcium-test",
+      "pth",
+      "phosphate-test",
+      "serum-creatinine",
+      "bun-test"
+    ]
+  },
+  {
     "id": "hypoglycemia",
     "name": "Hypoglycemia",
     "aliases": [
@@ -720,6 +988,130 @@
     "tests": [
       "blood-glucose",
       "insulin-test"
+    ]
+  },
+  {
+    "id": "hypogonadism",
+    "name": "Hypogonadism",
+    "aliases": [
+      "Gonadal hormone deficiency"
+    ],
+    "summary": "Reduced gonadal hormone production can have several causes. Headache and visual symptoms can occur with a pituitary cause. The choice of hormone tests depends on the clinical context.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hypogonadism",
+        "url": "https://medlineplus.gov/ency/article/001195.htm"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:1924",
+    "symptoms": [
+      "headache",
+      "vision"
+    ],
+    "tests": [
+      "lh",
+      "fsh",
+      "testosterone-test",
+      "prolactin-test"
+    ]
+  },
+  {
+    "id": "hypoparathyroidism",
+    "name": "Hypoparathyroidism",
+    "aliases": [
+      "Parathyroid hormone deficiency"
+    ],
+    "summary": "Insufficient parathyroid hormone can lower blood calcium. Calcium, magnesium and parathyroid hormone levels help clarify the cause.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hypoparathyroidism",
+        "url": "https://medlineplus.gov/ency/article/000385.htm"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:11199",
+    "symptoms": [
+      "tingling",
+      "muscle-cramps",
+      "abdominal-pain",
+      "dry-skin",
+      "seizures"
+    ],
+    "tests": [
+      "pth",
+      "calcium-test",
+      "magnesium-test"
+    ]
+  },
+  {
+    "id": "hypopituitarism",
+    "name": "Hypopituitarism",
+    "aliases": [
+      "Pituitary hormone deficiency"
+    ],
+    "summary": "The pituitary makes too little of one or more hormones. Symptoms and the relevant blood tests depend on which hormone systems are affected.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hypopituitarism",
+        "url": "https://medlineplus.gov/ency/article/000343.htm"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:9406",
+    "symptoms": [
+      "abdominal-pain",
+      "dizziness",
+      "fatigue",
+      "headache",
+      "loss-of-appetite",
+      "fainting",
+      "irregular-periods"
+    ],
+    "tests": [
+      "acth",
+      "cortisol-test",
+      "estradiol-test",
+      "fsh",
+      "igf1",
+      "lh",
+      "tsh",
+      "testosterone-test"
+    ]
+  },
+  {
+    "id": "polycystic-ovary-syndrome",
+    "name": "Polycystic ovary syndrome",
+    "aliases": [
+      "PCOS"
+    ],
+    "summary": "A hormonal condition that can affect menstrual cycles and hair growth. Hormone tests help evaluate possible causes of these changes. No single result establishes PCOS.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • PCOS",
+        "url": "https://medlineplus.gov/polycysticovarysyndrome.html"
+      },
+      {
+        "title": "MedlinePlus • Polyendocrine metabolic ovarian syndrome",
+        "url": "https://medlineplus.gov/ency/article/000369.htm"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:11612",
+    "symptoms": [
+      "irregular-periods",
+      "weight-gain",
+      "excess-hair",
+      "hair-thinning"
+    ],
+    "tests": [
+      "testosterone-test",
+      "fsh",
+      "lh"
     ]
   },
   {
@@ -786,6 +1178,35 @@
     ]
   },
   {
+    "id": "primary-ovarian-insufficiency",
+    "name": "Primary ovarian insufficiency",
+    "aliases": [
+      "POI",
+      "Premature ovarian failure"
+    ],
+    "summary": "Reduced ovarian function before age 40 can cause periods to become infrequent or stop. FSH testing contributes to the assessment.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Primary Ovarian Insufficiency",
+        "url": "https://medlineplus.gov/primaryovarianinsufficiency.html"
+      },
+      {
+        "title": "MedlinePlus • Premature ovarian failure",
+        "url": "https://medlineplus.gov/ency/article/001163.htm"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:5426",
+    "symptoms": [
+      "irregular-periods",
+      "night-sweats"
+    ],
+    "tests": [
+      "fsh"
+    ]
+  },
+  {
     "id": "prolactinoma",
     "name": "Prolactinoma",
     "aliases": [
@@ -843,6 +1264,99 @@
     ]
   },
   {
+    "id": "acute-lymphoblastic-leukemia",
+    "name": "Acute lymphoblastic leukemia",
+    "aliases": [
+      "ALL",
+      "Acute lymphocytic leukemia"
+    ],
+    "summary": "An acute leukemia affecting immature lymphoid cells. A count and smear assess the cells. Chemistry tests help assess organ function and complications.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Acute Lymphoblastic Leukemia",
+        "url": "https://medlineplus.gov/acutelymphocyticleukemia.html"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:9952",
+    "symptoms": [
+      "fatigue",
+      "fever",
+      "night-sweats",
+      "easy-bruising",
+      "unusual-bleeding",
+      "breathlessness",
+      "swollen-glands"
+    ],
+    "tests": [
+      "cbc",
+      "differential",
+      "blood-smear",
+      "liver-panel",
+      "electrolytes"
+    ]
+  },
+  {
+    "id": "acute-myeloid-leukemia",
+    "name": "Acute myeloid leukemia",
+    "aliases": [
+      "AML"
+    ],
+    "summary": "An acute cancer of blood-forming cells. A blood count and smear evaluate the number and appearance of blood cells. Further testing establishes the type.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Acute Myeloid Leukemia",
+        "url": "https://medlineplus.gov/acutemyeloidleukemia.html"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:9119",
+    "symptoms": [
+      "fever",
+      "fatigue",
+      "breathlessness",
+      "unusual-bleeding",
+      "easy-bruising",
+      "weight-loss",
+      "loss-of-appetite"
+    ],
+    "tests": [
+      "cbc",
+      "blood-smear"
+    ]
+  },
+  {
+    "id": "alpha-thalassemia",
+    "name": "Alpha thalassemia",
+    "aliases": [
+      "Alpha thalassaemia"
+    ],
+    "summary": "Reduced production of alpha globin affects hemoglobin. Symptoms vary considerably. A blood count can show anemia or small red cells and genetic testing may be needed.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Alpha thalassemia",
+        "url": "https://medlineplus.gov/genetics/condition/alpha-thalassemia/"
+      },
+      {
+        "title": "MedlinePlus • Thalassemia",
+        "url": "https://medlineplus.gov/ency/article/000587.htm"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:1099",
+    "symptoms": [
+      "pallor",
+      "fatigue",
+      "jaundice"
+    ],
+    "tests": [
+      "cbc"
+    ]
+  },
+  {
     "id": "anemia",
     "name": "Anemia",
     "aliases": [
@@ -889,6 +1403,133 @@
     ]
   },
   {
+    "id": "aplastic-anemia",
+    "name": "Aplastic anemia",
+    "aliases": [
+      "Aplastic anaemia"
+    ],
+    "summary": "Reduced bone marrow production affects multiple types of blood cells. Low counts and few new red cells can prompt further marrow evaluation.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Aplastic anemia",
+        "url": "https://medlineplus.gov/ency/article/000554.htm"
+      },
+      {
+        "title": "MedlinePlus • Complete blood count",
+        "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:12449",
+    "symptoms": [
+      "fatigue",
+      "pallor",
+      "breathlessness",
+      "easy-bruising",
+      "bleeding-gums",
+      "nosebleeds"
+    ],
+    "tests": [
+      "reticulocytes",
+      "cbc"
+    ]
+  },
+  {
+    "id": "autoimmune-hemolytic-anemia",
+    "name": "Autoimmune hemolytic anemia",
+    "aliases": [
+      "AIHA"
+    ],
+    "summary": "Antibodies may cause premature destruction of red blood cells. The direct antiglobulin test looks for coating of red cells. Other tests help assess cell breakdown.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Immune hemolytic anemia",
+        "url": "https://medlineplus.gov/ency/article/000576.htm"
+      },
+      {
+        "title": "MedlinePlus • Coombs test",
+        "url": "https://medlineplus.gov/ency/article/003344.htm"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:718",
+    "symptoms": [
+      "fatigue",
+      "headache",
+      "pallor",
+      "breathlessness",
+      "abdominal-pain"
+    ],
+    "tests": [
+      "direct-antiglobulin",
+      "reticulocytes",
+      "bilirubin-test",
+      "haptoglobin",
+      "ldh"
+    ]
+  },
+  {
+    "id": "beta-thalassemia",
+    "name": "Beta thalassemia",
+    "aliases": [
+      "Beta thalassaemia"
+    ],
+    "summary": "Reduced beta globin production can cause anemia. A blood count and testing for hemoglobin fractions contribute to diagnosis.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Beta thalassemia",
+        "url": "https://medlineplus.gov/genetics/condition/beta-thalassemia/"
+      },
+      {
+        "title": "MedlinePlus • Thalassemia",
+        "url": "https://medlineplus.gov/ency/article/000587.htm"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:12241",
+    "symptoms": [
+      "pallor",
+      "fatigue",
+      "jaundice"
+    ],
+    "tests": [
+      "cbc",
+      "hb-electrophoresis"
+    ]
+  },
+  {
+    "id": "chronic-lymphocytic-leukemia",
+    "name": "Chronic lymphocytic leukemia",
+    "aliases": [
+      "CLL"
+    ],
+    "summary": "A leukemia involving lymphocytes that can develop slowly. A blood count with differential can reveal a change before symptoms appear.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Chronic Lymphocytic Leukemia",
+        "url": "https://medlineplus.gov/chroniclymphocyticleukemia.html"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:1040",
+    "symptoms": [
+      "fatigue",
+      "fever",
+      "swollen-glands",
+      "easy-bruising",
+      "unusual-bleeding",
+      "weight-loss"
+    ],
+    "tests": [
+      "cbc",
+      "differential"
+    ]
+  },
+  {
     "id": "chronic-myeloid-leukemia",
     "name": "Chronic myeloid leukemia",
     "aliases": [
@@ -914,6 +1555,36 @@
     "tests": [
       "cbc",
       "bcr-abl"
+    ]
+  },
+  {
+    "id": "disseminated-intravascular-coagulation",
+    "name": "Disseminated intravascular coagulation",
+    "aliases": [
+      "DIC"
+    ],
+    "summary": "A serious disorder that can cause both clotting and bleeding. Clinicians assess blood counts and several clotting tests together. Suspected DIC requires emergency care.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Disseminated intravascular coagulation (DIC)",
+        "url": "https://medlineplus.gov/ency/article/000573.htm"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:11247",
+    "symptoms": [
+      "unusual-bleeding",
+      "breathlessness",
+      "confusion"
+    ],
+    "tests": [
+      "cbc",
+      "blood-smear",
+      "ptt",
+      "pt-inr",
+      "fibrinogen-test",
+      "d-dimer-test"
     ]
   },
   {
@@ -975,6 +1646,62 @@
     ]
   },
   {
+    "id": "hodgkin-lymphoma",
+    "name": "Hodgkin lymphoma",
+    "aliases": [
+      "Hodgkin disease",
+      "Hodgkin's lymphoma"
+    ],
+    "summary": "This lymphoma may cause painless swelling of lymph nodes. Blood counts and LDH can contribute to the evaluation. Diagnosis generally requires tissue examination.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hodgkin Lymphoma",
+        "url": "https://medlineplus.gov/hodgkinlymphoma.html"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:8567",
+    "symptoms": [
+      "swollen-glands",
+      "fever",
+      "night-sweats",
+      "weight-loss",
+      "fatigue"
+    ],
+    "tests": [
+      "cbc",
+      "ldh"
+    ]
+  },
+  {
+    "id": "leukemia",
+    "name": "Leukemia",
+    "aliases": [
+      "Leukaemia"
+    ],
+    "summary": "Cancers that begin in blood-forming tissue can affect several blood cell counts. Identifying the type requires further evaluation.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Leukemia",
+        "url": "https://medlineplus.gov/leukemia.html"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:1240",
+    "symptoms": [
+      "fatigue",
+      "fever",
+      "night-sweats",
+      "easy-bruising",
+      "unusual-bleeding"
+    ],
+    "tests": [
+      "cbc"
+    ]
+  },
+  {
     "id": "multiple-myeloma",
     "name": "Multiple myeloma",
     "aliases": [
@@ -1016,6 +1743,75 @@
     ]
   },
   {
+    "id": "non-hodgkin-lymphoma",
+    "name": "Non-Hodgkin lymphoma",
+    "aliases": [
+      "NHL"
+    ],
+    "summary": "A group of lymphatic cancers. Blood counts and chemistry tests assess blood cells and organ function. A biopsy helps identify the specific lymphoma.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Non-Hodgkin lymphoma",
+        "url": "https://medlineplus.gov/ency/article/000581.htm"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:0060060",
+    "symptoms": [
+      "swollen-glands",
+      "fever",
+      "chills",
+      "fatigue",
+      "night-sweats",
+      "weight-loss"
+    ],
+    "tests": [
+      "cbc",
+      "differential",
+      "serum-urate",
+      "liver-panel"
+    ]
+  },
+  {
+    "id": "sickle-cell-anemia",
+    "name": "Sickle cell anemia",
+    "aliases": [
+      "Hemoglobin SS disease",
+      "HbSS"
+    ],
+    "summary": "An inherited form of sickle cell disease involving hemoglobin S. A blood count evaluates anemia and hemoglobin testing identifies the pattern of hemoglobin types.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Sickle cell disease",
+        "url": "https://medlineplus.gov/ency/article/000527.htm"
+      },
+      {
+        "title": "MedlinePlus • Sickle cell disease",
+        "url": "https://medlineplus.gov/genetics/condition/sickle-cell-disease/"
+      },
+      {
+        "title": "Disease Ontology • sickle cell anemia",
+        "url": "https://disease-ontology.org/term/DOID:10923/"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:10923",
+    "symptoms": [
+      "fatigue",
+      "pallor",
+      "breathlessness",
+      "jaundice",
+      "chest-pain",
+      "joint-pain"
+    ],
+    "tests": [
+      "cbc",
+      "hb-electrophoresis"
+    ]
+  },
+  {
     "id": "sickle-cell-disease",
     "name": "Sickle cell disease",
     "aliases": [
@@ -1040,6 +1836,41 @@
       "jaundice"
     ],
     "tests": [
+      "hb-electrophoresis"
+    ]
+  },
+  {
+    "id": "thalassemia",
+    "name": "Thalassemia",
+    "aliases": [
+      "Thalassaemia"
+    ],
+    "summary": "Inherited conditions that reduce hemoglobin production. Blood counts and hemoglobin patterns can help distinguish forms of thalassemia.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NHLBI • Thalassemia - Diagnosis",
+        "url": "https://www.nhlbi.nih.gov/health/thalassemia/diagnosis"
+      },
+      {
+        "title": "NHLBI • Thalassemia - Symptoms",
+        "url": "https://www.nhlbi.nih.gov/health/thalassemia/symptoms"
+      },
+      {
+        "title": "MedlinePlus • Thalassemia",
+        "url": "https://medlineplus.gov/ency/article/000587.htm"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:10241",
+    "symptoms": [
+      "fatigue",
+      "pallor",
+      "breathlessness",
+      "jaundice"
+    ],
+    "tests": [
+      "cbc",
       "hb-electrophoresis"
     ]
   },
@@ -1485,6 +2316,34 @@
     ]
   },
   {
+    "id": "swine-influenza",
+    "name": "Swine influenza",
+    "aliases": [
+      "Swine flu"
+    ],
+    "summary": "An influenza infection in which respiratory and digestive symptoms have been reported.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "Disease Ontology • swine influenza",
+        "url": "https://disease-ontology.org/term/DOID:0050211/"
+      }
+    ],
+    "category": "Infection",
+    "doid": "DOID:0050211",
+    "symptoms": [
+      "fever",
+      "cough",
+      "runny-nose",
+      "sore-throat",
+      "nausea",
+      "vomiting",
+      "loose-stools",
+      "loss-of-appetite"
+    ],
+    "tests": []
+  },
+  {
     "id": "syphilis",
     "name": "Syphilis",
     "aliases": [
@@ -1514,6 +2373,112 @@
     ],
     "tests": [
       "syphilis-screen"
+    ]
+  },
+  {
+    "id": "tuberculosis",
+    "name": "Tuberculosis",
+    "aliases": [
+      "TB"
+    ],
+    "summary": "Active TB can cause systemic symptoms. Cough and chest pain can occur when the lungs are affected. An IGRA checks for infection and cannot distinguish latent infection from active disease.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Tuberculosis",
+        "url": "https://medlineplus.gov/tuberculosis.html"
+      },
+      {
+        "title": "MedlinePlus • Tuberculosis screening",
+        "url": "https://medlineplus.gov/lab-tests/tuberculosis-screening/"
+      }
+    ],
+    "category": "Infection",
+    "doid": "DOID:399",
+    "symptoms": [
+      "fever",
+      "chills",
+      "night-sweats",
+      "fatigue",
+      "cough",
+      "chest-pain"
+    ],
+    "tests": [
+      "igra"
+    ]
+  },
+  {
+    "id": "viral-hepatitis",
+    "name": "Viral hepatitis",
+    "aliases": [
+      "Viral inflammation of the liver"
+    ],
+    "summary": "Several viruses can cause liver inflammation. The relevant antibody or antigen tests depend on the suspected virus and timing. Liver tests assess the effects on the liver.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hepatitis",
+        "url": "https://medlineplus.gov/hepatitis.html"
+      },
+      {
+        "title": "MedlinePlus • Hepatitis Testing",
+        "url": "https://medlineplus.gov/lab-tests/hepatitis-testing/"
+      },
+      {
+        "title": "CDC • Clinical screening and diagnosis for hepatitis A",
+        "url": "https://www.cdc.gov/hepatitis-a/hcp/diagnosis-testing/index.html"
+      },
+      {
+        "title": "CDC • Clinical screening and diagnosis for hepatitis C",
+        "url": "https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html"
+      }
+    ],
+    "category": "Infection",
+    "doid": "DOID:1884",
+    "symptoms": [
+      "fever",
+      "fatigue",
+      "loss-of-appetite",
+      "nausea",
+      "vomiting",
+      "abdominal-pain",
+      "joint-pain",
+      "jaundice"
+    ],
+    "tests": [
+      "hav-igm-test",
+      "hcv-antibody-test",
+      "liver-panel"
+    ]
+  },
+  {
+    "id": "alcoholic-ketoacidosis",
+    "name": "Alcoholic ketoacidosis",
+    "aliases": [
+      "Alcohol-related ketoacidosis"
+    ],
+    "summary": "A serious acid-base disturbance associated with alcohol use and ketone accumulation. Blood gases assess acidity. Other tests assess complications. Suspected cases need emergency care.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Alcoholic ketoacidosis",
+        "url": "https://medlineplus.gov/ency/article/000323.htm"
+      }
+    ],
+    "category": "Metabolic",
+    "doid": "DOID:0080949",
+    "symptoms": [
+      "abdominal-pain",
+      "fatigue",
+      "nausea",
+      "vomiting",
+      "rapid-breathing"
+    ],
+    "tests": [
+      "abg",
+      "liver-panel",
+      "cbc",
+      "pt-inr"
     ]
   },
   {
@@ -1596,6 +2561,145 @@
     ]
   },
   {
+    "id": "hypercholanemia-1",
+    "name": "Familial hypercholanemia 1",
+    "aliases": [
+      "TJP2-related familial hypercholanemia"
+    ],
+    "summary": "An inherited disorder of bile acid handling. Itching and difficulty absorbing fats can occur.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "Disease Ontology • familial hypercholanemia 1",
+        "url": "https://disease-ontology.org/term/DOID:0061181/"
+      }
+    ],
+    "category": "Metabolic",
+    "doid": "DOID:0061181",
+    "symptoms": [
+      "itching"
+    ],
+    "tests": []
+  },
+  {
+    "id": "hyperglycemia",
+    "name": "Hyperglycemia",
+    "aliases": [
+      "High blood sugar"
+    ],
+    "summary": "High blood glucose can have several causes. The timing of the blood sample and the clinical circumstances affect interpretation.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hyperglycemia",
+        "url": "https://medlineplus.gov/hyperglycemia.html"
+      },
+      {
+        "title": "MedlinePlus • Blood glucose",
+        "url": "https://medlineplus.gov/lab-tests/blood-glucose-test/"
+      }
+    ],
+    "category": "Metabolic",
+    "doid": "DOID:4195",
+    "symptoms": [
+      "thirst",
+      "fatigue",
+      "headache",
+      "vision"
+    ],
+    "tests": [
+      "blood-glucose"
+    ]
+  },
+  {
+    "id": "hypophosphatemia",
+    "name": "Hypophosphatemia",
+    "aliases": [
+      "Low blood phosphate"
+    ],
+    "summary": "Blood phosphate is below the expected range. When investigating the cause, clinicians may also assess parathyroid hormone and vitamin D.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hypophosphatemia",
+        "url": "https://medlineplus.gov/ency/article/000307.htm"
+      },
+      {
+        "title": "MedlinePlus • Blood phosphate",
+        "url": "https://medlineplus.gov/lab-tests/phosphate-in-blood-test/"
+      }
+    ],
+    "category": "Metabolic",
+    "doid": "DOID:0050336",
+    "symptoms": [
+      "bone-pain",
+      "muscle-weakness",
+      "confusion",
+      "seizures"
+    ],
+    "tests": [
+      "phosphate-test",
+      "pth",
+      "vitamin-d"
+    ]
+  },
+  {
+    "id": "metabolic-acidosis",
+    "name": "Metabolic acidosis",
+    "aliases": [
+      "Metabolic acid buildup"
+    ],
+    "summary": "Acid accumulation or loss of bicarbonate can disturb blood acidity. Blood gases and chemistry tests assess the imbalance. Ketones and lactate can help identify particular causes.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Metabolic acidosis",
+        "url": "https://medlineplus.gov/ency/article/000335.htm"
+      }
+    ],
+    "category": "Metabolic",
+    "doid": "DOID:0050758",
+    "symptoms": [
+      "rapid-breathing",
+      "confusion"
+    ],
+    "tests": [
+      "abg",
+      "bmp",
+      "ketone-test",
+      "lactate-test"
+    ]
+  },
+  {
+    "id": "rickets",
+    "name": "Rickets",
+    "aliases": [
+      "Childhood rickets"
+    ],
+    "summary": "Impaired mineralization softens growing bones. Blood tests can help identify abnormalities of vitamin D, calcium or phosphate metabolism.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Rickets",
+        "url": "https://medlineplus.gov/ency/article/000344.htm"
+      }
+    ],
+    "category": "Metabolic",
+    "doid": "DOID:10609",
+    "symptoms": [
+      "bone-pain",
+      "muscle-cramps",
+      "muscle-weakness"
+    ],
+    "tests": [
+      "calcium-test",
+      "phosphate-test",
+      "vitamin-d",
+      "alp-test",
+      "pth"
+    ]
+  },
+  {
     "id": "vitamin-b12-deficiency",
     "name": "Vitamin B12 deficiency",
     "aliases": [
@@ -1658,6 +2762,54 @@
     ]
   },
   {
+    "id": "hackmann-di-donato",
+    "name": "Hackmann-Di Donato syndrome",
+    "aliases": [
+      "MRXSHD"
+    ],
+    "summary": "An X-linked developmental disorder that can affect muscle tone, speech and the age at which walking begins.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "Disease Ontology • syndromic X-linked intellectual developmental disorder Hackmann-Di Donato type",
+        "url": "https://disease-ontology.org/term/DOID:0061462/"
+      }
+    ],
+    "category": "Neurological",
+    "doid": "DOID:0061462",
+    "symptoms": [
+      "global-delay",
+      "low-tone",
+      "speech-delay",
+      "motor-delay"
+    ],
+    "tests": []
+  },
+  {
+    "id": "id-86",
+    "name": "Autosomal recessive intellectual developmental disorder 86",
+    "aliases": [
+      "DMAP1-related intellectual developmental disorder"
+    ],
+    "summary": "This inherited condition has variable effects on development. Low muscle tone and seizures have been reported.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "Disease Ontology • autosomal recessive intellectual developmental disorder 86",
+        "url": "https://disease-ontology.org/term/DOID:0061389/"
+      }
+    ],
+    "category": "Neurological",
+    "doid": "DOID:0061389",
+    "symptoms": [
+      "global-delay",
+      "intellectual-disability",
+      "low-tone",
+      "seizures"
+    ],
+    "tests": []
+  },
+  {
     "id": "migraine",
     "name": "Migraine",
     "aliases": [
@@ -1678,6 +2830,97 @@
       "nausea",
       "vomiting",
       "light-sensitivity"
+    ],
+    "tests": []
+  },
+  {
+    "id": "nedgsaf",
+    "name": "Neurodevelopmental disorder with progressive ataxia, absent speech and poor growth",
+    "aliases": [
+      "NEDGSAF"
+    ],
+    "summary": "A developmental condition in which motor skills can emerge late. Walking, speech and physical growth may also be affected.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "Disease Ontology • progressive ataxia absent speech neurodevelopmental disorder with poor growth and dysmorphic facies",
+        "url": "https://disease-ontology.org/term/DOID:0070813/"
+      }
+    ],
+    "category": "Neurological",
+    "doid": "DOID:0070813",
+    "symptoms": [
+      "motor-delay",
+      "altered-gait",
+      "short-stature",
+      "microcephaly"
+    ],
+    "tests": []
+  },
+  {
+    "id": "ohdo-syndrome",
+    "name": "Ohdo syndrome",
+    "aliases": [
+      "Ohdo syndrome with blepharophimosis"
+    ],
+    "summary": "This syndrome can affect eyelid development, hearing and intellectual functioning.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "Disease Ontology • Ohdo syndrome",
+        "url": "https://disease-ontology.org/term/DOID:0060289/"
+      }
+    ],
+    "category": "Neurological",
+    "doid": "DOID:0060289",
+    "symptoms": [
+      "drooping-eyelid",
+      "hearing-loss",
+      "intellectual-disability"
+    ],
+    "tests": []
+  },
+  {
+    "id": "sca7",
+    "name": "Spinocerebellar ataxia type 7",
+    "aliases": [
+      "SCA7"
+    ],
+    "summary": "An inherited condition affecting coordinated movement and vision. Visual loss may progress over time.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "Disease Ontology • spinocerebellar ataxia 7",
+        "url": "https://disease-ontology.org/term/DOID:0050958/"
+      }
+    ],
+    "category": "Neurological",
+    "doid": "DOID:0050958",
+    "symptoms": [
+      "ataxia",
+      "vision"
+    ],
+    "tests": []
+  },
+  {
+    "id": "bvvls2",
+    "name": "Brown-Vialetto-Van Laere syndrome 2",
+    "aliases": [
+      "SCABD2"
+    ],
+    "summary": "A neurological condition in which hearing loss and weakness can start in childhood. The muscles used to breathe can also be affected.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "Disease Ontology • Brown-Vialetto-Van Laere syndrome 2",
+        "url": "https://disease-ontology.org/term/DOID:0080786/"
+      }
+    ],
+    "category": "Neuromuscular",
+    "doid": "DOID:0080786",
+    "symptoms": [
+      "hearing-loss",
+      "muscle-weakness"
     ],
     "tests": []
   },
@@ -1762,6 +3005,110 @@
     ],
     "tests": [
       "achr"
+    ]
+  },
+  {
+    "id": "colon-cancer",
+    "name": "Colon cancer",
+    "aliases": [
+      "Cancer of the colon"
+    ],
+    "summary": "A cancer arising in the colon. Blood counts and liver tests can help assess health after diagnosis. CEA is a follow-up marker in selected cases.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Colorectal cancer",
+        "url": "https://medlineplus.gov/ency/article/000262.htm"
+      },
+      {
+        "title": "MedlinePlus • Colorectal Cancer",
+        "url": "https://medlineplus.gov/colorectalcancer.html"
+      },
+      {
+        "title": "MedlinePlus • CEA Test",
+        "url": "https://medlineplus.gov/lab-tests/cea-test/"
+      }
+    ],
+    "category": "Cancer",
+    "doid": "DOID:219",
+    "symptoms": [
+      "abdominal-pain",
+      "constipation",
+      "loose-stools",
+      "weight-loss"
+    ],
+    "tests": [
+      "cbc",
+      "liver-panel",
+      "cea"
+    ]
+  },
+  {
+    "id": "colorectal-cancer",
+    "name": "Colorectal cancer",
+    "aliases": [
+      "Bowel cancer"
+    ],
+    "summary": "Cancer of the colon or rectum can affect bowel habits. After diagnosis blood counts can reveal anemia and liver tests assess liver function. CEA may help monitor treatment or recurrence.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Colorectal cancer",
+        "url": "https://medlineplus.gov/ency/article/000262.htm"
+      },
+      {
+        "title": "MedlinePlus • Colorectal Cancer",
+        "url": "https://medlineplus.gov/colorectalcancer.html"
+      },
+      {
+        "title": "MedlinePlus • CEA Test",
+        "url": "https://medlineplus.gov/lab-tests/cea-test/"
+      }
+    ],
+    "category": "Cancer",
+    "doid": "DOID:9256",
+    "symptoms": [
+      "abdominal-pain",
+      "constipation",
+      "loose-stools",
+      "weight-loss"
+    ],
+    "tests": [
+      "cbc",
+      "liver-panel",
+      "cea"
+    ]
+  },
+  {
+    "id": "hepatocellular-carcinoma",
+    "name": "Hepatocellular carcinoma",
+    "aliases": [
+      "HCC"
+    ],
+    "summary": "A cancer originating in liver cells. Liver function tests and alpha-fetoprotein can contribute to assessment alongside imaging. AFP alone cannot confirm the diagnosis.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Liver cancer - hepatocellular carcinoma",
+        "url": "https://medlineplus.gov/ency/article/000280.htm"
+      },
+      {
+        "title": "MedlinePlus • Alpha-fetoprotein test",
+        "url": "https://medlineplus.gov/lab-tests/alpha-fetoprotein-afp-tumor-marker-test/"
+      }
+    ],
+    "category": "Cancer",
+    "doid": "DOID:684",
+    "symptoms": [
+      "abdominal-pain",
+      "easy-bruising",
+      "unusual-bleeding",
+      "jaundice",
+      "weight-loss"
+    ],
+    "tests": [
+      "liver-panel",
+      "afp"
     ]
   },
   {
@@ -1880,6 +3227,35 @@
     ]
   },
   {
+    "id": "renal-cell-carcinoma",
+    "name": "Renal cell carcinoma",
+    "aliases": [
+      "RCC"
+    ],
+    "summary": "A kidney cancer that may cause blood in urine or pain in the side. Blood counts and liver tests can contribute to assessment. Imaging is important for identifying a kidney mass.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Renal cell carcinoma",
+        "url": "https://medlineplus.gov/ency/article/000516.htm"
+      }
+    ],
+    "category": "Cancer",
+    "doid": "DOID:4450",
+    "symptoms": [
+      "abdominal-pain",
+      "back-pain",
+      "bloody-urine",
+      "weight-loss",
+      "fever",
+      "pallor"
+    ],
+    "tests": [
+      "cbc",
+      "liver-panel"
+    ]
+  },
+  {
     "id": "chronic-kidney-disease",
     "name": "Chronic kidney disease",
     "aliases": [
@@ -1914,6 +3290,140 @@
       "serum-creatinine",
       "kidney-filtration",
       "cmp"
+    ]
+  },
+  {
+    "id": "hemorrhagic-cystitis",
+    "name": "Hemorrhagic cystitis",
+    "aliases": [
+      "Haemorrhagic cystitis"
+    ],
+    "summary": "Inflammation of the bladder associated with bleeding into the urinary tract.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "Disease Ontology • hemorrhagic cystitis",
+        "url": "https://disease-ontology.org/term/DOID:0050859/"
+      }
+    ],
+    "category": "Kidney and urinary",
+    "doid": "DOID:0050859",
+    "symptoms": [
+      "painful-urination",
+      "bloody-urine"
+    ],
+    "tests": []
+  },
+  {
+    "id": "interstitial-nephritis",
+    "name": "Interstitial nephritis",
+    "aliases": [
+      "Tubulointerstitial nephritis"
+    ],
+    "summary": "Inflammation in the tissue between kidney tubules can affect filtration. Blood tests help assess kidney function alongside urine testing.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Interstitial nephritis",
+        "url": "https://medlineplus.gov/ency/article/000464.htm"
+      }
+    ],
+    "category": "Kidney and urinary",
+    "doid": "DOID:1063",
+    "symptoms": [
+      "bloody-urine",
+      "fever",
+      "nausea",
+      "vomiting",
+      "edema",
+      "weight-gain"
+    ],
+    "tests": [
+      "bun-test",
+      "serum-creatinine",
+      "cbc"
+    ]
+  },
+  {
+    "id": "nephrotic-syndrome",
+    "name": "Nephrotic syndrome",
+    "aliases": [
+      "Nephrosis syndrome"
+    ],
+    "summary": "Loss of protein in urine can lead to fluid retention. Blood tests assess protein levels and kidney function alongside urine testing.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Nephrotic syndrome",
+        "url": "https://medlineplus.gov/ency/article/000490.htm"
+      }
+    ],
+    "category": "Kidney and urinary",
+    "doid": "DOID:1184",
+    "symptoms": [
+      "edema",
+      "weight-gain"
+    ],
+    "tests": [
+      "albumin-test",
+      "serum-creatinine",
+      "bun-test",
+      "bmp"
+    ]
+  },
+  {
+    "id": "polycystic-kidney-disease",
+    "name": "Polycystic kidney disease",
+    "aliases": [
+      "PKD"
+    ],
+    "summary": "Multiple cysts develop in the kidneys. Imaging shows the cysts. Blood tests help assess kidney function and check for anemia.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Polycystic kidney disease",
+        "url": "https://medlineplus.gov/ency/article/000502.htm"
+      }
+    ],
+    "category": "Kidney and urinary",
+    "doid": "DOID:0080322",
+    "symptoms": [
+      "abdominal-pain",
+      "bloody-urine",
+      "nocturia",
+      "joint-pain"
+    ],
+    "tests": [
+      "serum-creatinine",
+      "cbc"
+    ]
+  },
+  {
+    "id": "poststreptococcal-glomerulonephritis",
+    "name": "Acute poststreptococcal glomerulonephritis",
+    "aliases": [
+      "PSGN"
+    ],
+    "summary": "Inflammation of kidney filters can follow a streptococcal infection. Complement and creatinine results contribute to the assessment alongside urine findings and evidence of recent infection.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Poststreptococcal glomerulonephritis (GN)",
+        "url": "https://medlineplus.gov/ency/article/000503.htm"
+      }
+    ],
+    "category": "Kidney and urinary",
+    "doid": "DOID:14064",
+    "symptoms": [
+      "bloody-urine",
+      "edema",
+      "joint-pain",
+      "joint-stiffness",
+      "joint-swelling"
+    ],
+    "tests": [
+      "complement",
+      "serum-creatinine"
     ]
   },
   {
@@ -1965,6 +3475,129 @@
       "cough"
     ],
     "tests": []
+  },
+  {
+    "id": "copd",
+    "name": "Chronic obstructive pulmonary disease",
+    "aliases": [
+      "COPD"
+    ],
+    "summary": "A lung disease that restricts airflow. Spirometry is central to diagnosis. Arterial blood gases can help evaluate oxygen and carbon dioxide levels in some cases.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • COPD",
+        "url": "https://medlineplus.gov/copd.html"
+      }
+    ],
+    "category": "Respiratory",
+    "doid": "DOID:3083",
+    "symptoms": [
+      "cough",
+      "wheezing",
+      "breathlessness",
+      "fatigue"
+    ],
+    "tests": [
+      "abg"
+    ]
+  },
+  {
+    "id": "cystic-fibrosis",
+    "name": "Cystic fibrosis",
+    "aliases": [
+      "CF"
+    ],
+    "summary": "A genetic condition affecting mucus and other secretions. Newborn blood screening may measure immunoreactive trypsinogen. A positive screen requires follow-up such as a sweat chloride test.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Neonatal cystic fibrosis screening test",
+        "url": "https://medlineplus.gov/ency/article/003409.htm"
+      },
+      {
+        "title": "MedlinePlus • Cystic fibrosis",
+        "url": "https://medlineplus.gov/ency/article/000107.htm"
+      }
+    ],
+    "category": "Respiratory",
+    "doid": "DOID:1485",
+    "symptoms": [
+      "cough",
+      "nausea",
+      "loss-of-appetite",
+      "weight-loss",
+      "growth-delay"
+    ],
+    "tests": [
+      "irt-screen"
+    ]
+  },
+  {
+    "id": "pneumonia",
+    "name": "Pneumonia",
+    "aliases": [
+      "Lung infection with pneumonia"
+    ],
+    "summary": "An infection of the lungs that can affect breathing. A blood count may show signs of infection. Blood gases may be checked in severe illness.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Pneumonia",
+        "url": "https://medlineplus.gov/pneumonia.html"
+      },
+      {
+        "title": "NHLBI • Pneumonia - Diagnosis",
+        "url": "https://www.nhlbi.nih.gov/health/pneumonia/diagnosis"
+      }
+    ],
+    "category": "Respiratory",
+    "doid": "DOID:552",
+    "symptoms": [
+      "fever",
+      "chills",
+      "cough",
+      "breathlessness",
+      "chest-pain",
+      "nausea",
+      "vomiting",
+      "loose-stools"
+    ],
+    "tests": [
+      "cbc",
+      "abg"
+    ]
+  },
+  {
+    "id": "viral-pneumonia",
+    "name": "Viral pneumonia",
+    "aliases": [
+      "Pneumonia caused by a virus"
+    ],
+    "summary": "A virus causes infection in the lungs. A blood count can help assess illness and blood gases can show how well oxygen reaches the blood. Neither identifies a particular virus.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Viral pneumonia",
+        "url": "https://medlineplus.gov/ency/article/000073.htm"
+      }
+    ],
+    "category": "Respiratory",
+    "doid": "DOID:10533",
+    "symptoms": [
+      "fever",
+      "chills",
+      "cough",
+      "breathlessness",
+      "fatigue",
+      "headache",
+      "chest-pain",
+      "loss-of-appetite"
+    ],
+    "tests": [
+      "cbc",
+      "abg"
+    ]
   },
   {
     "id": "gout",

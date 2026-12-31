@@ -1,0 +1,23 @@
+{
+  "id": "altered-gait",
+  "name": "Changes in walking",
+  "aliases": [
+    "Gait disturbance",
+    "Abnormal gait"
+  ],
+  "summary": "A change or difficulty in the way a person walks.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Movement - uncoordinated",
+      "url": "https://medlineplus.gov/ency/article/003198.htm"
+    },
+    {
+      "title": "Disease Ontology • progressive ataxia absent speech neurodevelopmental disorder with poor growth and dysmorphic facies",
+      "url": "https://disease-ontology.org/term/DOID:0070813/"
+    }
+  ],
+  "diseases": [
+    "nedgsaf"
+  ]
+}

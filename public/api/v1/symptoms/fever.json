@@ -48,8 +48,14 @@
     "granulomatosis-with-polyangiitis",
     "rheumatoid-arthritis",
     "acute-pancreatitis",
+    "acute-lymphoblastic-leukemia",
+    "acute-myeloid-leukemia",
+    "chronic-lymphocytic-leukemia",
     "chronic-myeloid-leukemia",
+    "hodgkin-lymphoma",
+    "leukemia",
     "multiple-myeloma",
+    "non-hodgkin-lymphoma",
     "bacterial-sepsis",
     "common-cold",
     "covid-19",
@@ -63,6 +69,13 @@
     "measles",
     "mononucleosis",
     "mumps",
-    "pulmonary-tuberculosis"
+    "pulmonary-tuberculosis",
+    "swine-influenza",
+    "tuberculosis",
+    "viral-hepatitis",
+    "renal-cell-carcinoma",
+    "interstitial-nephritis",
+    "pneumonia",
+    "viral-pneumonia"
   ]
 }

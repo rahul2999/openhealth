@@ -1,0 +1,8 @@
+id: bleeding-gums
+name: Bleeding gums
+aliases:
+  - Gingival bleeding
+summary: Bleeding along the edge of the gums.
+sources:
+  - ref-000554
+review_status: draft

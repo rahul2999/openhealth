@@ -1,0 +1,9 @@
+id: irt-screen
+name: Newborn immunoreactive trypsinogen test
+aliases:
+  - IRT screen
+summary: Measures a pancreatic protein as part of newborn screening for cystic fibrosis. An abnormal
+  screen requires further evaluation.
+sources:
+  - ref-003409
+review_status: draft

@@ -1,0 +1,22 @@
+id: alcoholic-ketoacidosis
+name: Alcoholic ketoacidosis
+aliases:
+  - Alcohol-related ketoacidosis
+summary: A serious acid-base disturbance associated with alcohol use and ketone accumulation. Blood
+  gases assess acidity. Other tests assess complications. Suspected cases need emergency care.
+sources:
+  - ref-000323
+review_status: draft
+category: Metabolic
+doid: DOID:0080949
+symptoms:
+  - abdominal-pain
+  - fatigue
+  - nausea
+  - vomiting
+  - rapid-breathing
+tests:
+  - abg
+  - liver-panel
+  - cbc
+  - pt-inr

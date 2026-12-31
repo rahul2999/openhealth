@@ -1,0 +1,15 @@
+id: ohdo-syndrome
+name: Ohdo syndrome
+aliases:
+  - Ohdo syndrome with blepharophimosis
+summary: This syndrome can affect eyelid development, hearing and intellectual functioning.
+sources:
+  - doid-0060289
+review_status: draft
+category: Neurological
+doid: DOID:0060289
+symptoms:
+  - drooping-eyelid
+  - hearing-loss
+  - intellectual-disability
+tests: []

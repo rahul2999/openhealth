@@ -1,0 +1,36 @@
+{
+  "id": "colon-cancer",
+  "name": "Colon cancer",
+  "aliases": [
+    "Cancer of the colon"
+  ],
+  "summary": "A cancer arising in the colon. Blood counts and liver tests can help assess health after diagnosis. CEA is a follow-up marker in selected cases.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Colorectal cancer",
+      "url": "https://medlineplus.gov/ency/article/000262.htm"
+    },
+    {
+      "title": "MedlinePlus • Colorectal Cancer",
+      "url": "https://medlineplus.gov/colorectalcancer.html"
+    },
+    {
+      "title": "MedlinePlus • CEA Test",
+      "url": "https://medlineplus.gov/lab-tests/cea-test/"
+    }
+  ],
+  "category": "Cancer",
+  "doid": "DOID:219",
+  "symptoms": [
+    "abdominal-pain",
+    "constipation",
+    "loose-stools",
+    "weight-loss"
+  ],
+  "tests": [
+    "cbc",
+    "liver-panel",
+    "cea"
+  ]
+}

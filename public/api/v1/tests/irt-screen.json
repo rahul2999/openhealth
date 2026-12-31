@@ -1,0 +1,21 @@
+{
+  "id": "irt-screen",
+  "name": "Newborn immunoreactive trypsinogen test",
+  "aliases": [
+    "IRT screen"
+  ],
+  "summary": "Measures a pancreatic protein as part of newborn screening for cystic fibrosis. An abnormal screen requires further evaluation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Neonatal cystic fibrosis screening test",
+      "url": "https://medlineplus.gov/ency/article/003409.htm"
+    }
+  ],
+  "diseases": [
+    "cystic-fibrosis"
+  ],
+  "biomarkers": [
+    "irt-screen-marker"
+  ]
+}

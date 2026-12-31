@@ -1,0 +1,31 @@
+{
+  "id": "non-hodgkin-lymphoma",
+  "name": "Non-Hodgkin lymphoma",
+  "aliases": [
+    "NHL"
+  ],
+  "summary": "A group of lymphatic cancers. Blood counts and chemistry tests assess blood cells and organ function. A biopsy helps identify the specific lymphoma.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Non-Hodgkin lymphoma",
+      "url": "https://medlineplus.gov/ency/article/000581.htm"
+    }
+  ],
+  "category": "Blood",
+  "doid": "DOID:0060060",
+  "symptoms": [
+    "swollen-glands",
+    "fever",
+    "chills",
+    "fatigue",
+    "night-sweats",
+    "weight-loss"
+  ],
+  "tests": [
+    "cbc",
+    "differential",
+    "serum-urate",
+    "liver-panel"
+  ]
+}

@@ -6,15 +6,26 @@
     "heart-failure",
     "myocardial-infarction",
     "pulmonary-embolism",
+    "restrictive-cardiomyopathy",
     "diabetic-ketoacidosis",
+    "acute-lymphoblastic-leukemia",
+    "acute-myeloid-leukemia",
     "anemia",
+    "aplastic-anemia",
+    "autoimmune-hemolytic-anemia",
+    "disseminated-intravascular-coagulation",
     "hemolytic-anemia",
+    "sickle-cell-anemia",
+    "thalassemia",
     "bacterial-sepsis",
     "covid-19",
     "vitamin-b12-deficiency",
     "myasthenia-gravis",
     "medullary-thyroid-carcinoma",
     "aat-deficiency",
-    "asthma"
+    "asthma",
+    "copd",
+    "pneumonia",
+    "viral-pneumonia"
   ]
 }

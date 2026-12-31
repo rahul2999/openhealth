@@ -1,5 +1,9 @@
 {
   "id": "differential",
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
-  "diseases": []
+  "diseases": [
+    "acute-lymphoblastic-leukemia",
+    "chronic-lymphocytic-leukemia",
+    "non-hodgkin-lymphoma"
+  ]
 }

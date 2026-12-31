@@ -13,8 +13,11 @@
     }
   ],
   "diseases": [
+    "hypogonadism",
     "prolactinoma",
     "type-1-diabetes",
+    "hyperglycemia",
+    "sca7",
     "myasthenia-gravis"
   ]
 }

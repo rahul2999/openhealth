@@ -1,0 +1,18 @@
+{
+  "id": "nosebleeds",
+  "name": "Nosebleeds",
+  "aliases": [
+    "Epistaxis"
+  ],
+  "summary": "Bleeding from one or both nostrils.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Nosebleed",
+      "url": "https://medlineplus.gov/ency/article/003106.htm"
+    }
+  ],
+  "diseases": [
+    "aplastic-anemia"
+  ]
+}

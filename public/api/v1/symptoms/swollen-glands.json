@@ -13,6 +13,10 @@
     }
   ],
   "diseases": [
+    "acute-lymphoblastic-leukemia",
+    "chronic-lymphocytic-leukemia",
+    "hodgkin-lymphoma",
+    "non-hodgkin-lymphoma",
     "mononucleosis"
   ]
 }

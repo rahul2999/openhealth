@@ -1,0 +1,8 @@
+id: microcephaly
+name: Small head circumference
+aliases:
+  - Microcephaly
+summary: Head size substantially smaller than expected for age and sex.
+sources:
+  - ref-003272
+review_status: draft

@@ -1,0 +1,18 @@
+{
+  "id": "microcephaly",
+  "name": "Small head circumference",
+  "aliases": [
+    "Microcephaly"
+  ],
+  "summary": "Head size substantially smaller than expected for age and sex.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Microcephaly",
+      "url": "https://medlineplus.gov/ency/article/003272.htm"
+    }
+  ],
+  "diseases": [
+    "nedgsaf"
+  ]
+}

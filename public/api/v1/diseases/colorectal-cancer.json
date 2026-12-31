@@ -1,0 +1,36 @@
+{
+  "id": "colorectal-cancer",
+  "name": "Colorectal cancer",
+  "aliases": [
+    "Bowel cancer"
+  ],
+  "summary": "Cancer of the colon or rectum can affect bowel habits. After diagnosis blood counts can reveal anemia and liver tests assess liver function. CEA may help monitor treatment or recurrence.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Colorectal cancer",
+      "url": "https://medlineplus.gov/ency/article/000262.htm"
+    },
+    {
+      "title": "MedlinePlus • Colorectal Cancer",
+      "url": "https://medlineplus.gov/colorectalcancer.html"
+    },
+    {
+      "title": "MedlinePlus • CEA Test",
+      "url": "https://medlineplus.gov/lab-tests/cea-test/"
+    }
+  ],
+  "category": "Cancer",
+  "doid": "DOID:9256",
+  "symptoms": [
+    "abdominal-pain",
+    "constipation",
+    "loose-stools",
+    "weight-loss"
+  ],
+  "tests": [
+    "cbc",
+    "liver-panel",
+    "cea"
+  ]
+}

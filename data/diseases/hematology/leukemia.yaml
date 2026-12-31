@@ -1,0 +1,19 @@
+id: leukemia
+name: Leukemia
+aliases:
+  - Leukaemia
+summary: Cancers that begin in blood-forming tissue can affect several blood cell counts.
+  Identifying the type requires further evaluation.
+sources:
+  - ref-leukemia
+review_status: draft
+category: Blood
+doid: DOID:1240
+symptoms:
+  - fatigue
+  - fever
+  - night-sweats
+  - easy-bruising
+  - unusual-bleeding
+tests:
+  - cbc

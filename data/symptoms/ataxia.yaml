@@ -1,0 +1,8 @@
+id: ataxia
+name: Difficulty coordinating movements
+aliases:
+  - Ataxia
+summary: Impaired control of movement that can affect balance or precision.
+sources:
+  - ref-003198
+review_status: draft

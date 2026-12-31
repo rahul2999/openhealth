@@ -21,8 +21,10 @@
     }
   ],
   "diseases": [
+    "scleroderma",
     "heart-failure",
     "pulmonary-embolism",
+    "restrictive-cardiomyopathy",
     "gerd",
     "food-allergy",
     "common-cold",
@@ -30,7 +32,13 @@
     "influenza",
     "measles",
     "pulmonary-tuberculosis",
+    "swine-influenza",
+    "tuberculosis",
     "aat-deficiency",
-    "asthma"
+    "asthma",
+    "copd",
+    "cystic-fibrosis",
+    "pneumonia",
+    "viral-pneumonia"
   ]
 }

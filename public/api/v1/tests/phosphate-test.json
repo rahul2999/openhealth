@@ -12,7 +12,11 @@
       "url": "https://medlineplus.gov/lab-tests/phosphate-in-blood-test/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "hyperparathyroidism",
+    "hypophosphatemia",
+    "rickets"
+  ],
   "biomarkers": [
     "phosphate-test-marker"
   ]

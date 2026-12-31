@@ -1,0 +1,18 @@
+{
+  "id": "runny-nose",
+  "name": "Runny nose",
+  "aliases": [
+    "Rhinorrhea"
+  ],
+  "summary": "Fluid draining from the nose.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "Disease Ontology • swine influenza",
+      "url": "https://disease-ontology.org/term/DOID:0050211/"
+    }
+  ],
+  "diseases": [
+    "swine-influenza"
+  ]
+}

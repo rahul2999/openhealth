@@ -1,0 +1,19 @@
+{
+  "id": "rapid-breathing",
+  "name": "Rapid breathing",
+  "aliases": [
+    "Tachypnea"
+  ],
+  "summary": "Breathing faster than expected for the situation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Metabolic acidosis",
+      "url": "https://medlineplus.gov/ency/article/000335.htm"
+    }
+  ],
+  "diseases": [
+    "alcoholic-ketoacidosis",
+    "metabolic-acidosis"
+  ]
+}

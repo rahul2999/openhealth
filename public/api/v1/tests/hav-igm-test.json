@@ -13,7 +13,8 @@
     }
   ],
   "diseases": [
-    "hepatitis-a"
+    "hepatitis-a",
+    "viral-hepatitis"
   ],
   "biomarkers": [
     "hav-igm"

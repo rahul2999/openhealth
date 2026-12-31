@@ -17,11 +17,17 @@
     }
   ],
   "diseases": [
+    "chronic-pancreatitis",
     "crohns-disease",
+    "lactose-intolerance",
     "ulcerative-colitis",
     "addison-disease",
     "congenital-adrenal-hyperplasia",
     "food-allergy",
-    "hepatitis-a"
+    "hepatitis-a",
+    "swine-influenza",
+    "colon-cancer",
+    "colorectal-cancer",
+    "pneumonia"
   ]
 }

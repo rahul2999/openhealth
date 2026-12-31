@@ -1,0 +1,23 @@
+{
+  "id": "ohdo-syndrome",
+  "name": "Ohdo syndrome",
+  "aliases": [
+    "Ohdo syndrome with blepharophimosis"
+  ],
+  "summary": "This syndrome can affect eyelid development, hearing and intellectual functioning.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "Disease Ontology • Ohdo syndrome",
+      "url": "https://disease-ontology.org/term/DOID:0060289/"
+    }
+  ],
+  "category": "Neurological",
+  "doid": "DOID:0060289",
+  "symptoms": [
+    "drooping-eyelid",
+    "hearing-loss",
+    "intellectual-disability"
+  ],
+  "tests": []
+}

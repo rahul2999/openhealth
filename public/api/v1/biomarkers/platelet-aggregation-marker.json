@@ -1,0 +1,18 @@
+{
+  "id": "platelet-aggregation-marker",
+  "name": "Platelet aggregation",
+  "aliases": [
+    "Platelet clumping response"
+  ],
+  "summary": "A measure of how platelets respond to stimuli by forming clumps.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Platelet aggregation test",
+      "url": "https://medlineplus.gov/ency/article/003669.htm"
+    }
+  ],
+  "tests": [
+    "platelet-aggregation"
+  ]
+}

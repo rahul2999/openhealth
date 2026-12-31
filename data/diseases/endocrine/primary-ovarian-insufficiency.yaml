@@ -1,0 +1,18 @@
+id: primary-ovarian-insufficiency
+name: Primary ovarian insufficiency
+aliases:
+  - POI
+  - Premature ovarian failure
+summary: Reduced ovarian function before age 40 can cause periods to become infrequent or stop. FSH
+  testing contributes to the assessment.
+sources:
+  - ref-primaryovarianinsufficiency
+  - ref-001163
+review_status: draft
+category: Endocrine
+doid: DOID:5426
+symptoms:
+  - irregular-periods
+  - night-sweats
+tests:
+  - fsh

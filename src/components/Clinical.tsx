@@ -69,6 +69,7 @@ export function Attribution() {
 }
 const evidenceTypes: Record<string, string> = {
   DO: 'Disease Ontology symptom statement',
+  DO_DEFINITION: 'Disease Ontology definition · unreviewed',
   DISMECH: 'DisMech · AI-curated, unreviewed',
   PCS: 'Published clinical study',
   TAS: 'Traceable author statement',
@@ -120,7 +121,12 @@ export function Evidence({
           </a>
           {studies?.map((study) => (
             <div key={study.evidence + study.reference + study.line}>
-              <strong>{evidenceTypes[study.evidence]}</strong> · {study.disease}
+              <strong>
+                {study.reference.startsWith('OMIM:')
+                  ? 'HPO author statement citing OMIM · unreviewed'
+                  : evidenceTypes[study.evidence]}
+              </strong>{' '}
+              · {study.disease}
               <div>
                 {study.reference.split(';').map((ref) => (
                   <a

@@ -12,7 +12,11 @@
       "url": "https://medlineplus.gov/lab-tests/bun-blood-urea-nitrogen/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "hyperparathyroidism",
+    "interstitial-nephritis",
+    "nephrotic-syndrome"
+  ],
   "biomarkers": [
     "bun"
   ]

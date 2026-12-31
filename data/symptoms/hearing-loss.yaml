@@ -1,0 +1,9 @@
+id: hearing-loss
+name: Hearing loss
+aliases:
+  - Hearing impairment
+  - Reduced hearing
+summary: Reduced ability to hear sounds in one or both ears.
+sources:
+  - ref-hearingproblemsinchildren
+review_status: draft

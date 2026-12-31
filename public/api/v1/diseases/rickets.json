@@ -1,0 +1,29 @@
+{
+  "id": "rickets",
+  "name": "Rickets",
+  "aliases": [
+    "Childhood rickets"
+  ],
+  "summary": "Impaired mineralization softens growing bones. Blood tests can help identify abnormalities of vitamin D, calcium or phosphate metabolism.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Rickets",
+      "url": "https://medlineplus.gov/ency/article/000344.htm"
+    }
+  ],
+  "category": "Metabolic",
+  "doid": "DOID:10609",
+  "symptoms": [
+    "bone-pain",
+    "muscle-cramps",
+    "muscle-weakness"
+  ],
+  "tests": [
+    "calcium-test",
+    "phosphate-test",
+    "vitamin-d",
+    "alp-test",
+    "pth"
+  ]
+}

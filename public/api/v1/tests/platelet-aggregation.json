@@ -1,0 +1,19 @@
+{
+  "id": "platelet-aggregation",
+  "name": "Platelet aggregation test",
+  "aliases": [
+    "Platelet aggregometry"
+  ],
+  "summary": "Assesses the ability of platelets in a blood sample to clump together.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Platelet aggregation test",
+      "url": "https://medlineplus.gov/ency/article/003669.htm"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "platelet-aggregation-marker"
+  ]
+}

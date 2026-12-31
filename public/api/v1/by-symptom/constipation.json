@@ -4,8 +4,11 @@
   "diseases": [
     "crohns-disease",
     "ulcerative-colitis",
+    "congenital-hypothyroidism",
     "primary-hyperparathyroidism",
     "hypercalcemia",
+    "colon-cancer",
+    "colorectal-cancer",
     "ovarian-cancer"
   ]
 }

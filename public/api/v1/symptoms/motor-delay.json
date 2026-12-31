@@ -1,0 +1,19 @@
+{
+  "id": "motor-delay",
+  "name": "Delayed motor milestones",
+  "aliases": [
+    "Motor delay"
+  ],
+  "summary": "Movement skills such as sitting or walking develop later than expected.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Developmental milestones record",
+      "url": "https://medlineplus.gov/ency/article/002002.htm"
+    }
+  ],
+  "diseases": [
+    "hackmann-di-donato",
+    "nedgsaf"
+  ]
+}

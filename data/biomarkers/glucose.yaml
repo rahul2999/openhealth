@@ -7,8 +7,10 @@ sources:
   - cmp
   - glucose
   - med-basic-metabolic-panel-bmp
+  - ref-lactose-tolerance-tests
 review_status: draft
 tests:
   - cmp
   - blood-glucose
   - bmp
+  - lactose-tolerance

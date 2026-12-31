@@ -1,0 +1,10 @@
+id: bile-acids-marker
+name: Serum bile acids
+aliases:
+  - Total bile acids
+summary: Bile acids in the bloodstream. Concentrations can change in several liver disorders.
+sources:
+  - ref-84689
+review_status: draft
+tests:
+  - bile-acids

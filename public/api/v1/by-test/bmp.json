@@ -1,5 +1,8 @@
 {
   "id": "bmp",
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
-  "diseases": []
+  "diseases": [
+    "metabolic-acidosis",
+    "nephrotic-syndrome"
+  ]
 }

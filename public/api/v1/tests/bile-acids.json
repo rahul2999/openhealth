@@ -1,0 +1,19 @@
+{
+  "id": "bile-acids",
+  "name": "Total serum bile acid test",
+  "aliases": [
+    "Serum bile acid assay"
+  ],
+  "summary": "Measures the combined concentration of bile acids circulating in serum.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "Mayo Clinic Laboratories • Bile acids, total, serum",
+      "url": "https://www.mayocliniclabs.com/test-catalog/Overview/84689"
+    }
+  ],
+  "diseases": [],
+  "biomarkers": [
+    "bile-acids-marker"
+  ]
+}

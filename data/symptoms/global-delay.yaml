@@ -1,0 +1,9 @@
+id: global-delay
+name: Global developmental delay
+aliases:
+  - Delayed development in several areas
+summary: Slower development across multiple areas such as language, learning and movement.
+sources:
+  - doid-0061389
+  - ref-002002
+review_status: draft

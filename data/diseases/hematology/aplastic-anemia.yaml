@@ -1,0 +1,22 @@
+id: aplastic-anemia
+name: Aplastic anemia
+aliases:
+  - Aplastic anaemia
+summary: Reduced bone marrow production affects multiple types of blood cells. Low counts and few
+  new red cells can prompt further marrow evaluation.
+sources:
+  - ref-000554
+  - cbc
+review_status: draft
+category: Blood
+doid: DOID:12449
+symptoms:
+  - fatigue
+  - pallor
+  - breathlessness
+  - easy-bruising
+  - bleeding-gums
+  - nosebleeds
+tests:
+  - reticulocytes
+  - cbc

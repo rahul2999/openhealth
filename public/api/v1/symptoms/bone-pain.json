@@ -13,8 +13,11 @@
     }
   ],
   "diseases": [
+    "hyperparathyroidism",
     "primary-hyperparathyroidism",
     "chronic-myeloid-leukemia",
-    "multiple-myeloma"
+    "multiple-myeloma",
+    "hypophosphatemia",
+    "rickets"
   ]
 }

@@ -1,5 +1,15 @@
 {
   "id": "liver-panel",
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
-  "diseases": []
+  "diseases": [
+    "hepatic-encephalopathy",
+    "acute-lymphoblastic-leukemia",
+    "non-hodgkin-lymphoma",
+    "viral-hepatitis",
+    "alcoholic-ketoacidosis",
+    "colon-cancer",
+    "colorectal-cancer",
+    "hepatocellular-carcinoma",
+    "renal-cell-carcinoma"
+  ]
 }

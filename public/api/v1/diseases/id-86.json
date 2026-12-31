@@ -1,0 +1,24 @@
+{
+  "id": "id-86",
+  "name": "Autosomal recessive intellectual developmental disorder 86",
+  "aliases": [
+    "DMAP1-related intellectual developmental disorder"
+  ],
+  "summary": "This inherited condition has variable effects on development. Low muscle tone and seizures have been reported.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "Disease Ontology • autosomal recessive intellectual developmental disorder 86",
+      "url": "https://disease-ontology.org/term/DOID:0061389/"
+    }
+  ],
+  "category": "Neurological",
+  "doid": "DOID:0061389",
+  "symptoms": [
+    "global-delay",
+    "intellectual-disability",
+    "low-tone",
+    "seizures"
+  ],
+  "tests": []
+}

@@ -1,0 +1,33 @@
+{
+  "id": "aplastic-anemia",
+  "name": "Aplastic anemia",
+  "aliases": [
+    "Aplastic anaemia"
+  ],
+  "summary": "Reduced bone marrow production affects multiple types of blood cells. Low counts and few new red cells can prompt further marrow evaluation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Aplastic anemia",
+      "url": "https://medlineplus.gov/ency/article/000554.htm"
+    },
+    {
+      "title": "MedlinePlus • Complete blood count",
+      "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/"
+    }
+  ],
+  "category": "Blood",
+  "doid": "DOID:12449",
+  "symptoms": [
+    "fatigue",
+    "pallor",
+    "breathlessness",
+    "easy-bruising",
+    "bleeding-gums",
+    "nosebleeds"
+  ],
+  "tests": [
+    "reticulocytes",
+    "cbc"
+  ]
+}

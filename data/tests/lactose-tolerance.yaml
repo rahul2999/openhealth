@@ -1,0 +1,8 @@
+id: lactose-tolerance
+name: Lactose tolerance blood test
+aliases:
+  - Blood glucose lactose tolerance test
+summary: Compares blood glucose measurements over time after lactose intake to assess digestion of lactose.
+sources:
+  - ref-lactose-tolerance-tests
+review_status: draft

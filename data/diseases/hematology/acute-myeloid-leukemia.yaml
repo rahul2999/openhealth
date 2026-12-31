@@ -1,0 +1,22 @@
+id: acute-myeloid-leukemia
+name: Acute myeloid leukemia
+aliases:
+  - AML
+summary: An acute cancer of blood-forming cells. A blood count and smear evaluate the number and
+  appearance of blood cells. Further testing establishes the type.
+sources:
+  - ref-acutemyeloidleukemia
+review_status: draft
+category: Blood
+doid: DOID:9119
+symptoms:
+  - fever
+  - fatigue
+  - breathlessness
+  - unusual-bleeding
+  - easy-bruising
+  - weight-loss
+  - loss-of-appetite
+tests:
+  - cbc
+  - blood-smear

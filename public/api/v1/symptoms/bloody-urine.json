@@ -1,0 +1,23 @@
+{
+  "id": "bloody-urine",
+  "name": "Blood in urine",
+  "aliases": [
+    "Hematuria",
+    "Haematuria"
+  ],
+  "summary": "Red blood cells in urine, sometimes detected only on testing.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Urine - bloody",
+      "url": "https://medlineplus.gov/ency/article/003138.htm"
+    }
+  ],
+  "diseases": [
+    "renal-cell-carcinoma",
+    "hemorrhagic-cystitis",
+    "interstitial-nephritis",
+    "polycystic-kidney-disease",
+    "poststreptococcal-glomerulonephritis"
+  ]
+}

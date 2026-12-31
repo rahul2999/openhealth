@@ -1,0 +1,13 @@
+id: hypercholanemia-1
+name: Familial hypercholanemia 1
+aliases:
+  - TJP2-related familial hypercholanemia
+summary: An inherited disorder of bile acid handling. Itching and difficulty absorbing fats can occur.
+sources:
+  - doid-0061181
+review_status: draft
+category: Metabolic
+doid: DOID:0061181
+symptoms:
+  - itching
+tests: []

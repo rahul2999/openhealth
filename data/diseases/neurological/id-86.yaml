@@ -1,0 +1,17 @@
+id: id-86
+name: Autosomal recessive intellectual developmental disorder 86
+aliases:
+  - DMAP1-related intellectual developmental disorder
+summary: This inherited condition has variable effects on development. Low muscle tone and seizures
+  have been reported.
+sources:
+  - doid-0061389
+review_status: draft
+category: Neurological
+doid: DOID:0061389
+symptoms:
+  - global-delay
+  - intellectual-disability
+  - low-tone
+  - seizures
+tests: []
