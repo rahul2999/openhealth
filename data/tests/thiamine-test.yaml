@@ -1,0 +1,9 @@
+id: thiamine-test
+name: Thiamine blood test
+aliases:
+  - Vitamin B1 blood test
+summary: Checks the level of vitamin B1 in blood when deficiency is a concern.
+sources:
+  - ref-000339
+  - med-vitamin-b-test
+review_status: draft

@@ -1,0 +1,2473 @@
+# Explicit selections from the pinned Mondo release. @ denotes a structured relationship.
+DOID:0002116:
+  mondo: MONDO:0005085
+  features:
+    HP:0001141: "severe vision loss"
+DOID:0050130:
+  mondo: MONDO:0000250
+  features:
+    HP:0032485: "@disease_has_feature"
+DOID:0050198:
+  mondo: MONDO:0017878
+  features:
+    HP:0001259: "coma"
+    HP:0002829: "arthralgia"
+    HP:0003326: "myalgia"
+    HP:0031258: "delirium"
+DOID:0050246:
+  mondo: MONDO:0000291
+  features:
+    HP:0000651: "double vision"
+    HP:0001324: "muscular weakness"
+    HP:0001945: "fever"
+    HP:0003470: "paralysis"
+DOID:0050513:
+  mondo: MONDO:0000339
+  features:
+    HP:0003470: "paralysis"
+DOID:0050514:
+  mondo: MONDO:0000340
+  features:
+    HP:0003470: "paralysis"
+DOID:0050515:
+  mondo: MONDO:0000341
+  features:
+    HP:0003394: "muscle spasms"
+    HP:0003470: "paralysis"
+DOID:0050593:
+  mondo: MONDO:0000365
+  features:
+    HP:0000557: "buphthalmos"
+    HP:0000613: "photophobia"
+    HP:0000643: "blepharospasm"
+    HP:0007765: "deep anterior chamber"
+    HP:0007906: "elevated intraocular pressure"
+DOID:0050596:
+  mondo: MONDO:0000367
+  features:
+    HP:0002014: "diarrhea"
+    HP:0002018: "nausea"
+    HP:0002019: "constipation"
+    HP:0002027: "abdominal pain"
+    HP:0410281: "indigestion"
+DOID:0050597:
+  mondo: MONDO:0008412
+  features:
+    HP:0001433: "@disease_has_feature"
+    HP:0001880: "@disease_has_feature"
+    HP:0002573: "@disease_has_feature"
+DOID:0050669:
+  mondo: MONDO:0000396
+  features:
+    HP:0001276: "@disease_has_feature"
+DOID:0050672:
+  mondo: MONDO:0022697
+  features:
+    HP:0001260: "dysarthria"
+    HP:0002307: "drooling"
+DOID:0050821:
+  mondo: MONDO:0000466
+  features:
+    HP:0012248: "prolonged pr interval"
+DOID:0050830:
+  mondo: MONDO:0005386
+  features:
+    HP:0012531: "pain"
+DOID:0050892:
+  mondo: MONDO:0004974
+  features:
+    HP:0001337: "tremor"
+    HP:0001945: "fever"
+    HP:0001962: "palpitations"
+    HP:0002027: "abdominal pain"
+    HP:0002315: "headaches"
+DOID:0050920:
+  mondo: MONDO:0006470
+  features:
+    HP:0033050: "sore throat"
+DOID:0050931:
+  mondo: MONDO:0006356
+  features:
+    HP:0012531: "pain"
+DOID:0060001:
+  mondo: MONDO:0005567
+  features:
+    HP:0000716: "depression"
+    HP:0000738: "hallucinations"
+    HP:0000739: "anxiety"
+    HP:0001337: "tremors"
+    HP:0002018: "nausea"
+    HP:0100785: "insomnia"
+DOID:0060002:
+  mondo: MONDO:0007361
+  features:
+    HP:0004431: "@disease_has_feature"
+DOID:0060062:
+  mondo: MONDO:0000608
+  features:
+    HP:0002149: "@disease_has_feature"
+DOID:0060167:
+  mondo: MONDO:0000694
+  features:
+    HP:0000737: "irritability"
+    HP:0000739: "anxiety"
+DOID:0060183:
+  mondo: MONDO:0000703
+  features:
+    HP:0002014: "diarrhea"
+DOID:0060184:
+  mondo: MONDO:0000704
+  features:
+    HP:0002014: "diarrhea"
+DOID:0060215:
+  mondo: MONDO:0016430
+  features:
+    HP:0001250: "seizures"
+    HP:0001289: "confusion"
+    HP:0002315: "headaches"
+DOID:0060287:
+  mondo: MONDO:0000733
+  features:
+    HP:0000540: "hyperopia"
+DOID:0060294:
+  mondo: MONDO:0015526
+  features:
+    HP:0000975: "profuse sweating"
+DOID:0060326:
+  mondo: MONDO:0019773
+  features:
+    HP:0000238: "hydrocephalus"
+    HP:0002827: "hip dislocation"
+    HP:0003396: "syringomyelia"
+DOID:0060334:
+  mondo: MONDO:0020525
+  features:
+    HP:0003074: "hyperglycemia"
+DOID:0060454:
+  mondo: MONDO:0013026
+  features:
+    HP:0000495: "recurrent corneal erosions"
+    HP:0000529: "progressive loss of vision"
+DOID:0060669:
+  mondo: MONDO:0000820
+  features:
+    HP:0001250: "seizures"
+    HP:0002315: "headaches"
+DOID:0070160:
+  mondo: MONDO:0009751
+  features:
+    HP:0010871: "sensory ataxia"
+DOID:0070324:
+  mondo: MONDO:0018223
+  features:
+    HP:0001433: "hepatosplenomegaly"
+    HP:0001876: "pancytopenia"
+    HP:0001945: "fever"
+    HP:0033834: "malaise"
+DOID:0070488:
+  mondo: MONDO:0700200
+  features:
+    HP:0001337: "tremor"
+    HP:0002063: "rigidity"
+    HP:0002067: "bradykinesia"
+DOID:0070630:
+  mondo: MONDO:0018256
+  features:
+    HP:0001744: "splenomegaly"
+    HP:0002240: "hepatomegaly"
+DOID:0080090:
+  mondo: MONDO:0019948
+  features:
+    HP:0003323: "progressive muscle weakness"
+DOID:0080165:
+  mondo: MONDO:0015689
+  features:
+    HP:0000988: "skin rash"
+    HP:0001744: "splenomegaly"
+    HP:0001824: "weight loss"
+    HP:0001873: "thrombocytopenia"
+    HP:0001880: "eosinophilia"
+    HP:0001903: "anemia"
+    HP:0001945: "fever"
+    HP:0002716: "lymphadenopathy"
+    HP:0010783: "erythema"
+    HP:0011897: "neutrophilia"
+    HP:0012735: "cough"
+DOID:0080166:
+  mondo: MONDO:0015690
+  features:
+    HP:0001744: "splenomegaly"
+    HP:0001824: "weight loss"
+    HP:0001880: "eosinophilia"
+    HP:0001903: "anemia"
+    HP:0001945: "fever"
+    HP:0001974: "leukocytosis"
+    HP:0012311: "monocytosis"
+DOID:0080187:
+  mondo: MONDO:0019451
+  features:
+    HP:0001974: "leukocytosis"
+DOID:0080211:
+  mondo: MONDO:0019465
+  features:
+    HP:0002716: "lymphadenopathy"
+DOID:0080541:
+  mondo: MONDO:0023419
+  features:
+    HP:0001249: "intellectual disability"
+    HP:0001250: "seizures"
+DOID:0080632:
+  mondo: MONDO:0100428
+  features:
+    HP:0001252: "hypotonia"
+    HP:0001283: "bulbar palsy"
+    HP:0002093: "respiratory insufficiency"
+DOID:0080767:
+  mondo: MONDO:0022519
+  features:
+    HP:0001945: "fever"
+    HP:0002014: "diarrhea"
+    HP:0002094: "shortness of breath"
+    HP:0002315: "headache"
+    HP:0012378: "fatigue"
+    HP:0033050: "sore throat"
+    HP:0100749: "chest pain"
+DOID:0080777:
+  mondo: MONDO:0006279
+  features:
+    HP:0001945: "fever"
+    HP:0002094: "dyspnea"
+    HP:0002105: "hemoptysis"
+    HP:0012735: "cough"
+    HP:0100749: "chest pain"
+DOID:0080835:
+  mondo: MONDO:0043275
+  features:
+    HP:0000252: "microcephaly"
+    HP:0000952: "jaundice"
+    HP:0001433: "hepatosplenomegaly"
+    HP:0001945: "fever"
+    HP:0011968: "feeding difficulties"
+    HP:0012115: "hepatitis"
+    HP:0012424: "chorioretinitis"
+DOID:0080855:
+  mondo: MONDO:0021095
+  features:
+    HP:0001337: "tremor"
+    HP:0002063: "muscle rigidity"
+    HP:0002067: "bradykinesia"
+    HP:0002172: "postural instability"
+DOID:0080932:
+  mondo: MONDO:0017906
+  features:
+    HP:0000989: "pruritus"
+DOID:0081041:
+  mondo: MONDO:0019461
+  features:
+    HP:0001744: "splenomegaly"
+DOID:0081057:
+  mondo: MONDO:0023227
+  features:
+    HP:0000103: "polyuria"
+DOID:0081089:
+  mondo: MONDO:0018437
+  features:
+    HP:0000212: "gingival hyperplasia"
+    HP:0001894: "thrombocytosis"
+    HP:0001974: "leukocytosis"
+    HP:0002653: "bone pain"
+    HP:0002716: "lymphadenopathy"
+    HP:0012378: "fatigue"
+DOID:0081096:
+  mondo: MONDO:0018436
+  features:
+    HP:0001433: "hepatosplenomegaly"
+    HP:0001873: "thrombocytopenia"
+    HP:0001903: "anemia"
+    HP:0011974: "myelofibrosis"
+    HP:0012378: "fatigue"
+DOID:0081261:
+  mondo: MONDO:0016705
+  features:
+    HP:0001250: "seizures"
+    HP:0002315: "headaches"
+DOID:0081291:
+  mondo: MONDO:0019976
+  features:
+    HP:0100543: "cognitive impairment"
+DOID:0081307:
+  mondo: MONDO:0019466
+  features:
+    HP:0001824: "weight loss"
+    HP:0001945: "fever"
+    HP:0002094: "dyspnea"
+    HP:0012735: "cough"
+    HP:0100749: "chest pain"
+DOID:0081311:
+  mondo: MONDO:0020324
+  features:
+    HP:0001433: "hepatosplenomegaly"
+    HP:0001873: "thrombocytopenia"
+DOID:0081314:
+  mondo: MONDO:0016727
+  features:
+    HP:0002013: "vomiting"
+    HP:0002018: "nausea"
+    HP:0002315: "headache"
+    HP:0002384: "complex partial seizures"
+DOID:0081413:
+  mondo: MONDO:0017886
+  features:
+    HP:0000790: "hematuria"
+    HP:0001903: "anemia"
+    HP:0001945: "fever"
+    HP:0012378: "fatigue"
+    HP:0030157: "flank pain"
+DOID:0090022:
+  mondo: MONDO:0011709
+  features:
+    HP:0001171: "split-hand"
+DOID:0090027:
+  mondo: MONDO:0010736
+  features:
+    HP:0001171: "split-hand"
+DOID:0090058:
+  mondo: MONDO:0011249
+  features:
+    HP:0007325: "generalized dystonia"
+DOID:0110117:
+  mondo: MONDO:0013767
+  features:
+    HP:0001433: "hepatosplenomegaly"
+    HP:0010702: "hypergammaglobulinemia"
+    HP:0012311: "monocytosis"
+DOID:0110829:
+  mondo: MONDO:0010775
+  features:
+    HP:0000407: "sensorineural hearing impairment"
+DOID:0110963:
+  mondo: MONDO:0007213
+  features:
+    HP:0001156: "brachydactyly"
+DOID:0110973:
+  mondo: MONDO:0010538
+  features:
+    HP:0001156: "brachydactyly"
+    HP:0003502: "mild short stature"
+    HP:0009536: "short index fingers"
+DOID:0111037:
+  mondo: MONDO:0011698
+  features:
+    HP:0002240: "hepatomegaly"
+    HP:0003235: "hypermethioninemia"
+DOID:0111139:
+  mondo: MONDO:0015448
+  features:
+    HP:0000365: "hearing impairment"
+    HP:0001252: "hypotonia"
+    HP:0001298: "encephalopathy"
+    HP:0001508: "failure to thrive"
+    HP:0001638: "cardiomyopathy"
+    HP:0001943: "hypoglycemia"
+    HP:0003128: "lactic acidosis"
+    HP:0003198: "myopathy"
+DOID:0111152:
+  mondo: MONDO:0019754
+  features:
+    HP:0001433: "hepatosplenomegaly"
+    HP:0001945: "fever"
+    HP:0002716: "lymphadenopathy"
+DOID:0111396:
+  mondo: MONDO:0020337
+  features:
+    HP:0001972: "macrocytic anemia"
+    HP:0002650: "scoliosis"
+DOID:0111689:
+  mondo: MONDO:0000160
+  features:
+    HP:0040148: "cortical myoclonus"
+DOID:0111743:
+  mondo: MONDO:0033482
+  features:
+    HP:0000651: "diplopia"
+    HP:0001260: "dysarthria"
+    HP:0001310: "dysmetria"
+    HP:0002066: "gait ataxia"
+DOID:0111754:
+  mondo: MONDO:0020478
+  features:
+    HP:0001257: "spasticity"
+    HP:0001298: "encephalopathy"
+    HP:0001300: "parkinsonism"
+    HP:0001332: "dystonia"
+    HP:0002174: "postural tremor"
+    HP:0002425: "anarthria"
+    HP:0009830: "peripheral neuropathy"
+DOID:1002:
+  mondo: MONDO:0000918
+  features:
+    HP:0002027: "abdominal pain"
+DOID:10027:
+  mondo: MONDO:0005977
+  features:
+    HP:0000020: "urinary incontinence"
+    HP:0000618: "blindness"
+    HP:0000751: "personality changes"
+    HP:0001251: "ataxia"
+    HP:0002066: "@disease_has_feature"
+    HP:0003401: "@disease_has_feature"
+    HP:0012531: "pain"
+    HP:0100963: "@disease_has_feature"
+DOID:10071:
+  mondo: MONDO:0000935
+  features:
+    HP:0001609: "hoarseness"
+DOID:10128:
+  mondo: MONDO:0000945
+  features:
+    HP:0000969: "edema"
+DOID:10187:
+  mondo: MONDO:0000963
+  features:
+    HP:0002013: "vomiting"
+    HP:0002015: "dysphagia"
+    HP:0002835: "aspiration"
+DOID:10194:
+  mondo: MONDO:0000968
+  features:
+    HP:0000790: "hematuria"
+    HP:0012531: "pain"
+DOID:1022:
+  mondo: MONDO:0000979
+  features:
+    HP:0200034: "papules"
+DOID:10247:
+  mondo: MONDO:0000986
+  features:
+    HP:0100749: "chest pain"
+DOID:10250:
+  mondo: MONDO:0005829
+  features:
+    HP:0001254: "@disease_has_feature"
+DOID:10303:
+  mondo: MONDO:0006969
+  features:
+    HP:0000217: "dry mouth"
+    HP:0012531: "pain"
+DOID:10324:
+  mondo: MONDO:0006653
+  features:
+    HP:0002094: "shortness of breath"
+DOID:10368:
+  mondo: MONDO:0001017
+  features:
+    HP:0033839: "testicular pain"
+DOID:10375:
+  mondo: MONDO:0001019
+  features:
+    HP:0000505: "impaired vision"
+DOID:10567:
+  mondo: MONDO:0001066
+  features:
+    HP:0000962: "@disease_has_feature"
+DOID:10573:
+  mondo: MONDO:0001068
+  features:
+    HP:0001324: "muscle weakness"
+    HP:0002653: "bone pain"
+    HP:0100512: "@disease_has_feature"
+DOID:10603:
+  mondo: MONDO:0001076
+  features:
+    HP:0003074: "hyperglycemia"
+DOID:10606:
+  mondo: MONDO:0005673
+  features:
+    HP:0001824: "weight loss"
+    HP:0002014: "diarrhea"
+    HP:0002024: "malabsorption"
+    HP:0002027: "abdominal pain"
+DOID:10607:
+  mondo: MONDO:0001078
+  features:
+    HP:0001903: "anemia"
+    HP:0002024: "malabsorption"
+    HP:0002039: "anorexia"
+DOID:10688:
+  mondo: MONDO:0001100
+  features:
+    HP:0030834: "shoulder pain"
+DOID:10754:
+  mondo: MONDO:0005441
+  features:
+    HP:0001945: "fever"
+    HP:0010783: "erythema"
+DOID:10762:
+  mondo: MONDO:0005080
+  features:
+    HP:0001541: "ascites"
+DOID:10787:
+  mondo: MONDO:0001119
+  features:
+    HP:0030166: "night sweats"
+    HP:0031217: "hot flashes"
+DOID:10790:
+  mondo: MONDO:0001120
+  features:
+    HP:0002315: "headache"
+    HP:0031417: "nasal discharge"
+DOID:10792:
+  mondo: MONDO:0001122
+  features:
+    HP:0002315: "headache"
+    HP:0031417: "nasal discharge"
+DOID:10793:
+  mondo: MONDO:0001123
+  features:
+    HP:0002315: "headache"
+    HP:0031417: "nasal discharge"
+DOID:10823:
+  mondo: MONDO:0001133
+  features:
+    HP:0000083: "renal failure"
+    HP:0001085: "papilledema"
+DOID:10871:
+  mondo: MONDO:0005150
+  features:
+    HP:0000572: "loss of vision"
+DOID:10873:
+  mondo: MONDO:0005417
+  features:
+    HP:0011506: "choroidal neovascularization"
+DOID:10883:
+  mondo: MONDO:0005791
+  features:
+    HP:0001945: "fever"
+    HP:0033050: "sore throat"
+DOID:10887:
+  mondo: MONDO:0005127
+  features:
+    HP:0001596: "@disease_has_feature"
+    HP:0003474: "@disease_has_feature"
+    HP:0200034: "papules"
+DOID:1089:
+  mondo: MONDO:0006995
+  features:
+    HP:0002650: "scoliosis"
+    HP:0003419: "low back pain"
+DOID:10936:
+  mondo: MONDO:0001161
+  features:
+    HP:0000741: "@disease_has_feature"
+DOID:10965:
+  mondo: MONDO:0001167
+  features:
+    HP:0001257: "spasticity"
+    HP:0001276: "hypertonia"
+DOID:10966:
+  mondo: MONDO:0006835
+  features:
+    HP:0000093: "proteinuria"
+DOID:10967:
+  mondo: MONDO:0001168
+  features:
+    HP:0001276: "increased muscle tone"
+DOID:10970:
+  mondo: MONDO:0016215
+  features:
+    HP:0001276: "increased muscle tone"
+DOID:10973:
+  mondo: MONDO:0001173
+  features:
+    HP:0001945: "fever"
+    HP:0002013: "vomiting"
+    HP:0002018: "nausea"
+    HP:0003419: "lower back pain"
+DOID:10991:
+  mondo: MONDO:0006505
+  features:
+    HP:0001269: "hemiparesis"
+    HP:0001324: "muscle weakness"
+    HP:0004305: "involuntary movements"
+DOID:10992:
+  mondo: MONDO:0011716
+  features:
+    HP:0001250: "seizures"
+    HP:0001259: "coma"
+    HP:0001945: "fever"
+    HP:0002013: "vomiting"
+    HP:0002018: "nausea"
+    HP:0002315: "headache"
+    HP:0012378: "fatigue"
+    HP:0025258: "neck stiffness"
+DOID:1106:
+  mondo: MONDO:0001188
+  features:
+    HP:0002015: "dysphagia"
+DOID:11111:
+  mondo: MONDO:0005510
+  features:
+    HP:0010946: "dilatation of the renal pelvis"
+DOID:11153:
+  mondo: MONDO:0006581
+  features:
+    HP:0200034: "papules"
+DOID:11162:
+  mondo: MONDO:0021113
+  features:
+    HP:0012416: "hypercarbia"
+DOID:11164:
+  mondo: MONDO:0009016
+  features:
+    HP:0007663: "decreased visual acuity"
+    HP:0012531: "pain"
+DOID:11203:
+  mondo: MONDO:0001224
+  features:
+    HP:0000509: "conjunctivitis"
+DOID:11227:
+  mondo: MONDO:0005634
+  features:
+    HP:0000613: "@disease_has_feature"
+DOID:1123:
+  mondo: MONDO:0005095
+  features:
+    HP:0100686: "enthesitis"
+DOID:11249:
+  mondo: MONDO:0001244
+  features:
+    HP:0000967: "petechiae"
+    HP:0031364: "ecchymoses"
+DOID:11267:
+  mondo: MONDO:0001250
+  features:
+    HP:0007957: "@disease_has_feature"
+DOID:11329:
+  mondo: MONDO:0007074
+  features:
+    HP:0001218: "autoamputation"
+DOID:1138:
+  mondo: MONDO:0001275
+  features:
+    HP:0012531: "pain"
+DOID:11387:
+  mondo: MONDO:0005752
+  features:
+    HP:0000020: "urinary incontinence"
+    HP:0002607: "fecal incontinence"
+    HP:0012531: "pain"
+DOID:11396:
+  mondo: MONDO:0006932
+  features:
+    HP:0002094: "shortness of breath"
+    HP:0012735: "coughing"
+DOID:11400:
+  mondo: MONDO:0006939
+  features:
+    HP:0001289: "confusion"
+    HP:0001945: "fever"
+    HP:0012587: "bloody urine"
+    HP:0025143: "chills"
+    HP:0030157: "flank pain"
+    HP:0100515: "frequent urination"
+DOID:11424:
+  mondo: MONDO:0001282
+  features:
+    HP:0000789: "infertility"
+    HP:0034267: "pelvic pain"
+    HP:0100607: "painful menstruation"
+DOID:11427:
+  mondo: MONDO:0001283
+  features:
+    HP:0034267: "pelvic pain"
+DOID:11446:
+  mondo: MONDO:0006960
+  features:
+    HP:0012531: "pain"
+DOID:1156:
+  mondo: MONDO:0001314
+  features:
+    HP:0001945: "fever"
+    HP:0012531: "pain"
+DOID:1166:
+  mondo: MONDO:0001332
+  features:
+    HP:0001369: "arthritis"
+DOID:11759:
+  mondo: MONDO:0001357
+  features:
+    HP:0000980: "pallor"
+DOID:11797:
+  mondo: MONDO:0001369
+  features:
+    HP:0001609: "hoarseness"
+DOID:11823:
+  mondo: MONDO:0001382
+  features:
+    HP:0001541: "ascites"
+    HP:0002027: "abdominal pain"
+    HP:0012378: "fatigue"
+    HP:0033834: "malaise"
+DOID:11829:
+  mondo: MONDO:0001383
+  features:
+    HP:0030856: "posterior staphyloma"
+DOID:11885:
+  mondo: MONDO:0001398
+  features:
+    HP:0000126: "hydronephrosis"
+    HP:0000790: "hematuria"
+DOID:11914:
+  mondo: MONDO:0006769
+  features:
+    HP:0002013: "@disease_has_feature"
+DOID:11949:
+  mondo: MONDO:0005357
+  features:
+    HP:0000572: "visual loss"
+    HP:0000751: "personality changes"
+    HP:0001251: "ataxia"
+    HP:0001336: "myoclonus"
+    HP:0002360: "sleep disturbances"
+    HP:0002381: "aphasia"
+DOID:11990:
+  mondo: MONDO:0001413
+  features:
+    HP:0002716: "lymphadenopathy"
+DOID:11991:
+  mondo: MONDO:0001414
+  features:
+    HP:0011001: "@disease_has_feature"
+DOID:11996:
+  mondo: MONDO:0008541
+  features:
+    HP:0033839: "testicular pain"
+DOID:12001:
+  mondo: MONDO:0001417
+  features:
+    HP:0002094: "dyspnea"
+    HP:0010307: "stridor"
+    HP:0012735: "cough"
+    HP:0030828: "wheezing"
+DOID:12003:
+  mondo: MONDO:0001419
+  features:
+    HP:0002094: "dyspnea"
+    HP:0002105: "hemoptysis"
+    HP:0010307: "stridor"
+    HP:0012735: "coughing"
+DOID:1201:
+  mondo: MONDO:0001420
+  features:
+    HP:0012531: "pain"
+DOID:12010:
+  mondo: MONDO:0006649
+  features:
+    HP:0000572: "visual loss"
+DOID:1210:
+  mondo: MONDO:0005885
+  features:
+    HP:0000572: "@disease_has_feature"
+DOID:12120:
+  mondo: MONDO:0001437
+  features:
+    HP:0001945: "fever"
+    HP:0002094: "dyspnea"
+    HP:0012735: "cough"
+DOID:12155:
+  mondo: MONDO:0001449
+  features:
+    HP:0001251: "ataxia"
+    HP:0025258: "stiff neck"
+DOID:12337:
+  mondo: MONDO:0001498
+  features:
+    HP:0008734: "reduced testicular volume"
+DOID:12375:
+  mondo: MONDO:0005682
+  features:
+    HP:0001945: "fever"
+    HP:0002094: "dyspnea"
+    HP:0012735: "cough"
+    HP:0100749: "chest pain"
+DOID:12382:
+  mondo: MONDO:0006710
+  features:
+    HP:0000738: "hallucinations"
+DOID:12384:
+  mondo: MONDO:0001517
+  features:
+    HP:0001944: "dehydration"
+    HP:0001945: "fever"
+    HP:0002014: "diarrhea"
+    HP:0002027: "abdominal pain"
+    HP:0025085: "@disease_has_feature"
+DOID:12451:
+  mondo: MONDO:0006988
+  features:
+    HP:0000961: "cyanosis"
+DOID:12526:
+  mondo: MONDO:0006994
+  features:
+    HP:0012531: "pain"
+DOID:12550:
+  mondo: MONDO:0001548
+  features:
+    HP:0000639: "nystagmus"
+    HP:0001254: "lethargy"
+    HP:0001289: "confusion"
+    HP:0012164: "asterixis"
+DOID:12573:
+  mondo: MONDO:0001555
+  features:
+    HP:0001337: "tremor"
+    HP:0001649: "tachycardia"
+    HP:0001824: "weight loss"
+    HP:0001962: "palpitations"
+DOID:12594:
+  mondo: MONDO:0001558
+  features:
+    HP:0000278: "receding chin"
+    HP:0000369: "low-set ears"
+    HP:0001562: "oligohydramnios"
+    HP:0002089: "hypoplastic lungs"
+    HP:0002878: "respiratory failure"
+    HP:0010958: "bilateral renal agenesis"
+DOID:12638:
+  mondo: MONDO:0001560
+  features:
+    HP:0001944: "dehydration"
+    HP:0002587: "projectile vomiting"
+DOID:1278:
+  mondo: MONDO:0018983
+  features:
+    HP:0000508: "ptosis"
+    HP:0000622: "blurred vision"
+    HP:0012531: "pain"
+DOID:13002:
+  mondo: MONDO:0006983
+  features:
+    HP:0000360: "tinnitus"
+    HP:0000651: "diplopia"
+    HP:0001260: "dysarthria"
+    HP:0001279: "syncope"
+    HP:0002321: "vertigo"
+    HP:0012531: "pain"
+    HP:0033748: "numbness"
+DOID:13003:
+  mondo: MONDO:0001613
+  features:
+    HP:0001279: "syncope"
+    HP:0002321: "vertigo"
+DOID:13027:
+  mondo: MONDO:0001617
+  features:
+    HP:0002354: "memory loss"
+DOID:13033:
+  mondo: MONDO:0006672
+  features:
+    HP:0012531: "pain"
+DOID:13087:
+  mondo: MONDO:0007174
+  features:
+    HP:0001649: "tachycardia"
+    HP:0005110: "atrial fibrillation"
+DOID:13097:
+  mondo: MONDO:0001632
+  features:
+    HP:0000618: "blindness"
+    HP:0001269: "hemiparesis"
+    HP:0001289: "confusion"
+    HP:0002315: "headache"
+    HP:0100576: "amaurosis fugax"
+DOID:13117:
+  mondo: MONDO:0005898
+  features:
+    HP:0010783: "erythema"
+    HP:0012531: "pain"
+DOID:13147:
+  mondo: MONDO:0001649
+  features:
+    HP:0002015: "dysphagia"
+DOID:13196:
+  mondo: MONDO:0006833
+  features:
+    HP:0002015: "dysphagia"
+DOID:13227:
+  mondo: MONDO:0001666
+  features:
+    HP:0011510: "drusen"
+DOID:13316:
+  mondo: MONDO:0001684
+  features:
+    HP:0002024: "malabsorption"
+DOID:13357:
+  mondo: MONDO:0008207
+  features:
+    HP:0012531: "pain"
+DOID:13386:
+  mondo: MONDO:0001701
+  features:
+    HP:0002013: "vomiting"
+    HP:0002014: "diarrhea"
+    HP:0004396: "loss of appetite"
+DOID:13407:
+  mondo: MONDO:0001709
+  features:
+    HP:0003072: "hypercalcemia"
+DOID:13477:
+  mondo: MONDO:0001725
+  features:
+    HP:0001741: "phimosis"
+DOID:13523:
+  mondo: MONDO:0016566
+  features:
+    HP:0000969: "edema"
+    HP:0000989: "itching"
+    HP:0001025: "hives"
+    HP:0002829: "arthralgias"
+    HP:0012378: "fatigue"
+DOID:13603:
+  mondo: MONDO:0006874
+  features:
+    HP:0003573: "increased bilirubin"
+DOID:13664:
+  mondo: MONDO:0001773
+  features:
+    HP:0001289: "confusion"
+    HP:0001945: "fever"
+    HP:0002329: "somnolence"
+DOID:1373:
+  mondo: MONDO:0001783
+  features:
+    HP:0000132: "menorrhagia"
+DOID:13732:
+  mondo: MONDO:0006884
+  features:
+    HP:0012531: "pain"
+DOID:13760:
+  mondo: MONDO:0001794
+  features:
+    HP:0000989: "itching"
+DOID:13801:
+  mondo: MONDO:0005911
+  features:
+    HP:0000509: "conjunctivitis"
+    HP:0001945: "@disease_has_feature"
+    HP:0002716: "@disease_has_feature"
+    HP:0025439: "pharyngitis"
+DOID:13865:
+  mondo: MONDO:0001818
+  features:
+    HP:0012531: "pain"
+DOID:13884:
+  mondo: MONDO:0001823
+  features:
+    HP:0001279: "syncope"
+    HP:0001649: "tachycardia"
+    HP:0001662: "bradycardia"
+    HP:0011675: "@disease_has_feature"
+    HP:0012378: "fatigue"
+DOID:13921:
+  mondo: MONDO:0001832
+  features:
+    HP:0012531: "pain"
+DOID:13934:
+  mondo: MONDO:0001835
+  features:
+    HP:0030319: "facial weakness"
+DOID:1395:
+  mondo: MONDO:0015254
+  features:
+    HP:0000790: "hematuria"
+    HP:0001409: "portal hypertension"
+    HP:0001903: "anemia"
+    HP:0002014: "diarrhea"
+    HP:0002027: "abdominal pain"
+    HP:0004396: "loss of appetite"
+    HP:0100518: "dysuria"
+DOID:14021:
+  mondo: MONDO:0001858
+  features:
+    HP:0100749: "chest pain"
+DOID:14043:
+  mondo: MONDO:0006866
+  features:
+    HP:0001252: "hypotonia"
+    HP:0003473: "myasthenic weakness"
+DOID:14069:
+  mondo: MONDO:0005625
+  features:
+    HP:0001250: "seizures"
+    HP:0001259: "coma"
+DOID:14075:
+  mondo: MONDO:0001873
+  features:
+    HP:0000633: "decreased lacrimation"
+    HP:0010780: "hyperacusis"
+    HP:0030319: "facial muscle weakness"
+DOID:14107:
+  mondo: MONDO:0006721
+  features:
+    HP:0012531: "pain"
+DOID:14145:
+  mondo: MONDO:0006081
+  features:
+    HP:0002573: "rectal bleeding"
+    HP:0012531: "pain"
+    HP:0012702: "tenesmus"
+DOID:14223:
+  mondo: MONDO:0001910
+  features:
+    HP:0001369: "arthritis"
+    HP:0040319: "dark urine"
+DOID:14276:
+  mondo: MONDO:0006968
+  features:
+    HP:0012531: "pain"
+DOID:14320:
+  mondo: MONDO:0001942
+  features:
+    HP:0000711: "restlessness"
+    HP:0000737: "irritability"
+    HP:0002360: "sleep disturbance"
+    HP:0012378: "fatigue"
+DOID:14350:
+  mondo: MONDO:0001947
+  features:
+    HP:0001945: "fever"
+    HP:0001974: "leukocytosis"
+DOID:14374:
+  mondo: MONDO:0001951
+  features:
+    HP:0001880: "eosinophilia"
+    HP:0002716: "lymphadenopathy"
+DOID:14435:
+  mondo: MONDO:0001964
+  features:
+    HP:0000405: "@disease_has_feature"
+DOID:14443:
+  mondo: MONDO:0006534
+  features:
+    HP:0001025: "hives"
+DOID:14495:
+  mondo: MONDO:0001979
+  features:
+    HP:0000825: "hyperinsulinemic hypoglycemia"
+    HP:0001289: "confusion"
+    HP:0001824: "weight loss"
+    HP:0001943: "@disease_has_feature"
+    HP:0001962: "heart palpitations"
+    HP:0002013: "vomiting"
+    HP:0002014: "diarrhea"
+    HP:0002018: "nausea"
+    HP:0004395: "malnutrition"
+DOID:14525:
+  mondo: MONDO:0005942
+  features:
+    HP:0001397: "fatty liver"
+    HP:0001943: "hypoglycemia"
+    HP:0002181: "cerebral edema"
+DOID:14547:
+  mondo: MONDO:0001995
+  features:
+    HP:0000421: "epistaxis"
+DOID:14555:
+  mondo: MONDO:0001998
+  features:
+    HP:0000572: "loss of vision"
+    HP:0001085: "papilledema"
+DOID:1555:
+  mondo: MONDO:0005492
+  features:
+    HP:0010783: "erythema"
+DOID:1558:
+  mondo: MONDO:0010481
+  features:
+    HP:0000969: "edema"
+DOID:1580:
+  mondo: MONDO:0005019
+  features:
+    HP:0002206: "pulmonary fibrosis"
+    HP:0030880: "raynaud phenomenon"
+DOID:1587:
+  mondo: MONDO:0002048
+  features:
+    HP:0000979: "purpura"
+DOID:1638:
+  mondo: MONDO:0005696
+  features:
+    HP:0001250: "seizures"
+    HP:0002516: "intracranial hypertension"
+    HP:0012531: "pain"
+DOID:1659:
+  mondo: MONDO:0002071
+  features:
+    HP:0001250: "seizures"
+    HP:0001269: "hemiparesis"
+    HP:0002381: "aphasia"
+    HP:0012377: "hemianopsia"
+DOID:172:
+  mondo: MONDO:0002086
+  features:
+    HP:0025092: "epidermal acanthosis"
+DOID:1733:
+  mondo: MONDO:0015474
+  features:
+    HP:0002014: "diarrhea"
+DOID:1748:
+  mondo: MONDO:0006173
+  features:
+    HP:0012531: "pain"
+    HP:0025337: "red eye"
+DOID:1768:
+  mondo: MONDO:0002104
+  features:
+    HP:0000618: "blindness"
+    HP:0003470: "paralysis"
+DOID:1866:
+  mondo: MONDO:0006770
+  features:
+    HP:0012531: "pain"
+DOID:1970:
+  mondo: MONDO:0006207
+  features:
+    HP:0002027: "abdominal pain"
+    HP:0003270: "abdominal distension"
+DOID:1996:
+  mondo: MONDO:0002169
+  features:
+    HP:0001903: "anemia"
+    HP:0002584: "intestinal bleeding"
+DOID:2066:
+  mondo: MONDO:0002192
+  features:
+    HP:0000962: "hyperkeratosis"
+DOID:2093:
+  mondo: MONDO:0002205
+  features:
+    HP:0100518: "dysuria"
+DOID:2101:
+  mondo: MONDO:0024609
+  features:
+    HP:0000989: "pruritus"
+    HP:0012531: "pain"
+DOID:2113:
+  mondo: MONDO:0005707
+  features:
+    HP:0001945: "fever"
+    HP:0002013: "vomiting"
+    HP:0002014: "diarrhea"
+    HP:0002018: "nausea"
+    HP:0002027: "abdominal pain"
+DOID:2176:
+  mondo: MONDO:0002237
+  features:
+    HP:0001945: "fever"
+    HP:0001974: "leukocytosis"
+    HP:0012531: "pain"
+DOID:2223:
+  mondo: MONDO:0008495
+  features:
+    HP:0000421: "frequent nosebleeds"
+    HP:0000978: "easy bruising"
+    HP:0001903: "anemia"
+DOID:223:
+  mondo: MONDO:0002250
+  features:
+    HP:0000622: "blurred vision"
+    HP:0001260: "dysarthria"
+    HP:0001269: "hemiparesis"
+    HP:0002013: "vomiting"
+    HP:0002015: "dysphagia"
+    HP:0002301: "hemiplegia"
+    HP:0002315: "headache"
+    HP:0007185: "loss of consciousness"
+DOID:2237:
+  mondo: MONDO:0002251
+  features:
+    HP:0002027: "@disease_has_feature"
+DOID:2326:
+  mondo: MONDO:0002269
+  features:
+    HP:0002013: "vomiting"
+    HP:0002014: "diarrhea"
+DOID:2354:
+  mondo: MONDO:0005868
+  features:
+    HP:0001903: "@disease_has_feature"
+DOID:2367:
+  mondo: MONDO:0002283
+  features:
+    HP:0001251: "ataxia"
+    HP:0002273: "quadriparesis"
+    HP:6000717: "axonal spheroids"
+DOID:2430:
+  mondo: MONDO:0002295
+  features:
+    HP:0012531: "pain"
+DOID:2441:
+  mondo: MONDO:0002301
+  features:
+    HP:0000421: "epistaxis"
+DOID:2494:
+  mondo: MONDO:0002322
+  features:
+    HP:0001903: "anemia"
+DOID:2510:
+  mondo: MONDO:0005817
+  features:
+    HP:0002354: "memory loss"
+DOID:2518:
+  mondo: MONDO:0006882
+  features:
+    HP:0012531: "pain"
+    HP:0034751: "inguinal lymphadenopathy"
+DOID:2640:
+  mondo: MONDO:0006980
+  features:
+    HP:0001541: "ascites"
+    HP:0002202: "pleural effusion"
+DOID:2696:
+  mondo: MONDO:0006266
+  features:
+    HP:0000771: "gynecomastia"
+    HP:0046504: "decreased libido"
+DOID:2698:
+  mondo: MONDO:0002396
+  features:
+    HP:0000790: "hematuria"
+    HP:0001901: "polycythemia"
+DOID:2723:
+  mondo: MONDO:0002406
+  features:
+    HP:0000989: "itching"
+DOID:2731:
+  mondo: MONDO:0006617
+  features:
+    HP:0008066: "@disease_has_feature"
+DOID:2745:
+  mondo: MONDO:0002411
+  features:
+    HP:5200037: "lack of empathy"
+DOID:2763:
+  mondo: MONDO:0002416
+  features:
+    HP:0000421: "epistaxis"
+DOID:2768:
+  mondo: MONDO:0002419
+  features:
+    HP:0100035: "phonic tics"
+DOID:2769:
+  mondo: MONDO:0002420
+  features:
+    HP:0100033: "tics"
+DOID:2843:
+  mondo: MONDO:0002442
+  features:
+    HP:0001279: "syncope"
+    HP:0001664: "torsade de pointes"
+    HP:0004308: "ventricular arrhythmia"
+    HP:0011675: "@disease_has_feature"
+    HP:0031677: "polymorphic ventricular tachycardia"
+DOID:2917:
+  mondo: MONDO:0005576
+  features:
+    HP:0000979: "purpura"
+    HP:0003326: "muscle pain"
+    HP:0012378: "fatigue"
+DOID:2920:
+  mondo: MONDO:0002461
+  features:
+    HP:0004722: "thickening of the glomerular basement membrane"
+DOID:2951:
+  mondo: MONDO:0008015
+  features:
+    HP:0002013: "vomiting"
+    HP:0002018: "nausea"
+DOID:2981:
+  mondo: MONDO:0006821
+  features:
+    HP:0000103: "polyuria"
+DOID:3078:
+  mondo: MONDO:0016684
+  features:
+    HP:0000708: "behavioral changes"
+    HP:0001085: "papilledema"
+    HP:0001250: "seizures"
+    HP:0002013: "vomiting"
+    HP:0002315: "headache"
+DOID:3108:
+  mondo: MONDO:0005655
+  features:
+    HP:0002014: "diarrhea"
+DOID:3109:
+  mondo: MONDO:0005807
+  features:
+    HP:0001888: "@disease_has_feature"
+DOID:322:
+  mondo: MONDO:0002565
+  features:
+    HP:0003401: "paresthesia"
+    HP:0012531: "pain"
+DOID:3222:
+  mondo: MONDO:0020572
+  features:
+    HP:0000969: "edema"
+    HP:0012531: "pain"
+    HP:0012533: "allodynia"
+DOID:3230:
+  mondo: MONDO:0002570
+  features:
+    HP:0001250: "seizures"
+    HP:0001337: "tremors"
+    HP:0002018: "nausea"
+DOID:3282:
+  mondo: MONDO:0016974
+  features:
+    HP:0004313: "hypogammaglobulinemia"
+DOID:3292:
+  mondo: MONDO:0002594
+  features:
+    HP:0001945: "fever"
+    HP:0002315: "headache"
+    HP:0003326: "myalgia"
+    HP:0025143: "chills"
+DOID:3327:
+  mondo: MONDO:0006891
+  features:
+    HP:0002169: "clonus"
+DOID:3331:
+  mondo: MONDO:0002612
+  features:
+    HP:0001250: "seizures"
+DOID:3345:
+  mondo: MONDO:0002615
+  features:
+    HP:0003651: "foam cells"
+DOID:3347:
+  mondo: MONDO:0009807
+  features:
+    HP:0012531: "pain"
+DOID:3352:
+  mondo: MONDO:0002618
+  features:
+    HP:0012531: "pain"
+DOID:3368:
+  mondo: MONDO:0002625
+  features:
+    HP:0001903: "anemia"
+    HP:0001945: "fever"
+    HP:0001974: "leukocytosis"
+    HP:0012531: "pain"
+DOID:3369:
+  mondo: MONDO:0012817
+  features:
+    HP:0012531: "pain"
+DOID:3410:
+  mondo: MONDO:0006690
+  features:
+    HP:0002326: "transient ischemic attack"
+    HP:0100576: "amaurosis fugax"
+DOID:3419:
+  mondo: MONDO:0002640
+  features:
+    HP:0000520: "proptosis"
+    HP:0000572: "visual loss"
+    HP:0012531: "pain"
+DOID:3437:
+  mondo: MONDO:0002647
+  features:
+    HP:0001609: "hoarseness"
+    HP:0001686: "@disease_has_feature"
+    HP:0002015: "swallowing difficulties"
+    HP:0012735: "cough"
+    HP:0033050: "sore throat"
+DOID:3525:
+  mondo: MONDO:0006857
+  features:
+    HP:0002381: "aphasia"
+    HP:0033748: "numbness"
+DOID:3571:
+  mondo: MONDO:0002691
+  features:
+    HP:0002027: "@disease_has_feature"
+DOID:3572:
+  mondo: MONDO:0002692
+  features:
+    HP:0001250: "seizure"
+    HP:0002315: "headache"
+DOID:3574:
+  mondo: MONDO:0002693
+  features:
+    HP:0002315: "headache"
+DOID:3575:
+  mondo: MONDO:0002694
+  features:
+    HP:0001945: "fever"
+    HP:0012375: "chemosis"
+DOID:3611:
+  mondo: MONDO:0006638
+  features:
+    HP:0000505: "poor vision"
+    HP:0000541: "retinal detachment"
+    HP:0032118: "retinitis"
+DOID:3642:
+  mondo: MONDO:0006740
+  features:
+    HP:0000789: "infertility"
+    HP:0012378: "fatigue"
+DOID:3669:
+  mondo: MONDO:0005295
+  features:
+    HP:0012514: "leg pain"
+DOID:3689:
+  mondo: MONDO:0006682
+  features:
+    HP:0012531: "pain"
+DOID:3690:
+  mondo: MONDO:0006683
+  features:
+    HP:0001324: "muscle weakness"
+    HP:0003401: "paresthesia"
+    HP:0012531: "pain"
+DOID:3737:
+  mondo: MONDO:0006006
+  features:
+    HP:0025092: "acanthosis"
+DOID:3752:
+  mondo: MONDO:0002766
+  features:
+    HP:0001609: "hoarseness"
+    HP:0001824: "weight loss"
+    HP:0002015: "dysphagia"
+    HP:0033050: "throat pain"
+DOID:3817:
+  mondo: MONDO:0002782
+  features:
+    HP:0001324: "muscle weakness"
+DOID:3821:
+  mondo: MONDO:0006917
+  features:
+    HP:0010523: "alexia"
+    HP:0012377: "hemianopsia"
+DOID:3873:
+  mondo: MONDO:0016710
+  features:
+    HP:0000651: "diplopia"
+    HP:0001085: "papilledema"
+    HP:0002013: "vomiting"
+    HP:0002315: "headache"
+    HP:0002516: "increased intracranial pressure"
+DOID:3892:
+  mondo: MONDO:0024677
+  features:
+    HP:0001943: "hypoglycemia"
+DOID:3901:
+  mondo: MONDO:0007018
+  features:
+    HP:0000989: "pruritus"
+DOID:3910:
+  mondo: MONDO:0005061
+  features:
+    HP:0001945: "fever"
+    HP:0002094: "shortness of breath"
+    HP:0002105: "hemoptysis"
+    HP:0012735: "cough"
+    HP:0100749: "chest pain"
+DOID:3917:
+  mondo: MONDO:0002808
+  features:
+    HP:0001824: "weight loss"
+    HP:0002013: "vomiting"
+    HP:0002018: "nausea"
+    HP:0002027: "abdominal pain"
+DOID:3927:
+  mondo: MONDO:0006593
+  features:
+    HP:0002019: "constipation"
+    HP:0002027: "abdominal pain"
+DOID:3933:
+  mondo: MONDO:0006648
+  features:
+    HP:0012531: "pain"
+DOID:3982:
+  mondo: MONDO:0019772
+  features:
+    HP:0000643: "blepharospasm"
+    HP:0001332: "dystonia"
+    HP:0004373: "focal dystonia"
+    HP:0012048: "oromandibular dystonia"
+DOID:4006:
+  mondo: MONDO:0005611
+  features:
+    HP:0000790: "hematuria"
+DOID:4143:
+  mondo: MONDO:0002889
+  features:
+    HP:0000520: "@disease_has_feature"
+DOID:4157:
+  mondo: MONDO:0002897
+  features:
+    HP:0002716: "lymphadenopathy"
+DOID:4201:
+  mondo: MONDO:0002910
+  features:
+    HP:0003470: "paralysis"
+DOID:4305:
+  mondo: MONDO:0005674
+  features:
+    HP:0000969: "edema"
+    HP:0012531: "pain"
+DOID:4324:
+  mondo: MONDO:0002963
+  features:
+    HP:0000962: "hyperkeratosis"
+    HP:0025092: "acanthosis"
+    HP:0100792: "acantholysis"
+DOID:4385:
+  mondo: MONDO:0002979
+  features:
+    HP:0000962: "hyperkeratosis"
+DOID:4388:
+  mondo: MONDO:0002981
+  features:
+    HP:0012531: "pain"
+DOID:4394:
+  mondo: MONDO:0002984
+  features:
+    HP:0200034: "papules"
+DOID:4398:
+  mondo: MONDO:0015597
+  features:
+    HP:0001369: "arthritis"
+    HP:0001803: "nail pitting"
+    HP:0001806: "onycholysis"
+    HP:0008404: "nail dystrophy"
+    HP:0200039: "pustules"
+DOID:4399:
+  mondo: MONDO:0006521
+  features:
+    HP:0200039: "pustules"
+DOID:4432:
+  mondo: MONDO:0002993
+  features:
+    HP:0001824: "weight loss"
+    HP:0001903: "anemia"
+    HP:0002014: "diarrhea"
+    HP:0002570: "steatorrhea"
+DOID:4451:
+  mondo: MONDO:0005206
+  features:
+    HP:0000790: "hematuria"
+    HP:0002027: "abdominal pain"
+DOID:4465:
+  mondo: MONDO:0017884
+  features:
+    HP:0000790: "hematuria"
+    HP:0001824: "weight loss"
+    HP:0001945: "fever"
+    HP:0002653: "bone pain"
+    HP:0012378: "fatigue"
+    HP:0012735: "cough"
+    HP:0030157: "flank pain"
+DOID:4471:
+  mondo: MONDO:0017885
+  features:
+    HP:0000790: "hematuria"
+    HP:0001824: "weight loss"
+    HP:0001945: "fever"
+    HP:0012378: "fatigue"
+    HP:0030157: "flank pain"
+DOID:4472:
+  mondo: MONDO:0003011
+  features:
+    HP:0000790: "hematuria"
+    HP:0030157: "flank pain"
+DOID:4481:
+  mondo: MONDO:0011786
+  features:
+    HP:0000989: "itching"
+    HP:0001742: "nasal congestion"
+    HP:0002329: "drowsiness"
+    HP:0012378: "fatigue"
+    HP:0031417: "rhinorrhea"
+    HP:0033834: "malaise"
+DOID:4483:
+  mondo: MONDO:0003014
+  features:
+    HP:0031417: "nasal discharge"
+DOID:4491:
+  mondo: MONDO:0005907
+  features:
+    HP:0000988: "skin rash"
+    HP:0002094: "shortness of breath"
+    HP:0002315: "headaches"
+    HP:0002829: "joint pain"
+    HP:0012378: "fatigue"
+DOID:4500:
+  mondo: MONDO:0003019
+  features:
+    HP:0000103: "polyuria"
+    HP:0001281: "tetany"
+    HP:0001959: "polydipsia"
+    HP:0002615: "hypotension"
+    HP:0003326: "myalgia"
+DOID:4514:
+  mondo: MONDO:0003027
+  features:
+    HP:0000853: "@disease_has_feature"
+    HP:0005994: "nodular goiter"
+DOID:4543:
+  mondo: MONDO:0003040
+  features:
+    HP:0002354: "memory loss"
+DOID:4545:
+  mondo: MONDO:0006853
+  features:
+    HP:0012531: "pain"
+DOID:4633:
+  mondo: MONDO:0003065
+  features:
+    HP:0000421: "epistaxis"
+    HP:0000458: "anosmia"
+DOID:4688:
+  mondo: MONDO:0003095
+  features:
+    HP:0001609: "hoarseness"
+    HP:0002015: "dysphagia"
+DOID:4698:
+  mondo: MONDO:0003103
+  features:
+    HP:0002176: "spinal cord compression"
+    HP:0012531: "pain"
+DOID:4723:
+  mondo: MONDO:0006811
+  features:
+    HP:0000365: "deafness"
+    HP:0002018: "nausea"
+    HP:0002315: "headache"
+    HP:0006897: "abducens nerve palsy"
+    HP:0025258: "neck stiffness"
+DOID:4730:
+  mondo: MONDO:0006004
+  features:
+    HP:0001742: "nasal congestion"
+DOID:4751:
+  mondo: MONDO:0003122
+  features:
+    HP:0002063: "rigidity"
+DOID:4756:
+  mondo: MONDO:0003124
+  features:
+    HP:0000771: "gynecomastia"
+    HP:0000826: "precocious puberty"
+DOID:4776:
+  mondo: MONDO:0017236
+  features:
+    HP:0033316: "glomerular crescent formation"
+DOID:4779:
+  mondo: MONDO:0003135
+  features:
+    HP:0002907: "microscopic hematuria"
+DOID:4780:
+  mondo: MONDO:0003136
+  features:
+    HP:0000093: "proteinuria"
+    HP:0000790: "hematuria"
+DOID:4781:
+  mondo: MONDO:0003137
+  features:
+    HP:0000083: "renal failure"
+DOID:4782:
+  mondo: MONDO:0003138
+  features:
+    HP:0000093: "proteinuria"
+    HP:0000790: "hematuria"
+    HP:0002157: "azotemia"
+DOID:4783:
+  mondo: MONDO:0003139
+  features:
+    HP:0000093: "proteinuria"
+    HP:0000790: "hematuria"
+DOID:479:
+  mondo: MONDO:0003143
+  features:
+    HP:0000962: "hyperkeratosis"
+DOID:4790:
+  mondo: MONDO:0003144
+  features:
+    HP:0002013: "vomiting"
+    HP:0002018: "nausea"
+    HP:0002315: "headache"
+DOID:4796:
+  mondo: MONDO:0003147
+  features:
+    HP:0001289: "disorientation"
+    HP:0002013: "vomiting"
+    HP:0002018: "nausea"
+DOID:4848:
+  mondo: MONDO:0003165
+  features:
+    HP:0000639: "nystagmus"
+    HP:0000651: "diplopia"
+    HP:0001085: "papilledema"
+    HP:0001310: "dysmetria"
+    HP:0002013: "vomiting"
+    HP:0002018: "nausea"
+    HP:0002066: "gait ataxia"
+    HP:0002315: "headache"
+    HP:0002423: "long tract signs"
+DOID:4851:
+  mondo: MONDO:0016691
+  features:
+    HP:0000622: "blurred vision"
+    HP:0000639: "nystagmus"
+    HP:0001085: "papilledema"
+    HP:0001251: "ataxia"
+    HP:0002013: "vomiting"
+    HP:0002315: "headache"
+    HP:0007663: "decreased visual acuity"
+DOID:4866:
+  mondo: MONDO:0003175
+  features:
+    HP:0012531: "pain"
+DOID:4872:
+  mondo: MONDO:0003181
+  features:
+    HP:0002094: "shortness of breath"
+    HP:0012735: "cough"
+    HP:0100749: "chest pain"
+DOID:4928:
+  mondo: MONDO:0003210
+  features:
+    HP:0001824: "weight loss"
+    HP:0002027: "abdominal pain"
+    HP:0030166: "night sweats"
+    HP:0033834: "malaise"
+DOID:4932:
+  mondo: MONDO:0017590
+  features:
+    HP:0000952: "jaundice"
+    HP:0001824: "weight loss"
+    HP:0002013: "vomiting"
+    HP:0002018: "nausea"
+    HP:0002027: "abdominal pain"
+    HP:0002039: "anorexia"
+DOID:4962:
+  mondo: MONDO:0005903
+  features:
+    HP:0001698: "pericardial effusion"
+    HP:0005132: "@disease_has_feature"
+DOID:4985:
+  mondo: MONDO:0021039
+  features:
+    HP:0012531: "pain"
+DOID:5157:
+  mondo: MONDO:0003308
+  features:
+    HP:0002094: "shortness of breath"
+    HP:0012735: "cough"
+DOID:5199:
+  mondo: MONDO:0003329
+  features:
+    HP:0000126: "hydronephrosis"
+DOID:5208:
+  mondo: MONDO:0003332
+  features:
+    HP:0001541: "ascites"
+    HP:0002202: "pleural effusion"
+DOID:5222:
+  mondo: MONDO:0003336
+  features:
+    HP:0001250: "seizures"
+    HP:0001259: "coma"
+DOID:5232:
+  mondo: MONDO:0006655
+  features:
+    HP:0001659: "aortic regurgitation"
+DOID:5236:
+  mondo: MONDO:0003341
+  features:
+    HP:0012531: "pain"
+DOID:5304:
+  mondo: MONDO:0006045
+  features:
+    HP:0003072: "hypercalcemia"
+DOID:5306:
+  mondo: MONDO:0003386
+  features:
+    HP:0000790: "hematuria"
+    HP:0100518: "dysuria"
+DOID:5327:
+  mondo: MONDO:0008375
+  features:
+    HP:0000622: "blurred vision"
+DOID:5350:
+  mondo: MONDO:0006344
+  features:
+    HP:0002027: "abdominal pain"
+DOID:5384:
+  mondo: MONDO:0003420
+  features:
+    HP:0000952: "jaundice"
+    HP:0002027: "abdominal pain"
+DOID:5418:
+  mondo: MONDO:0005487
+  features:
+    HP:0000716: "depression"
+    HP:0000738: "hallucinations"
+    HP:0000746: "delusions"
+DOID:5502:
+  mondo: MONDO:0003472
+  features:
+    HP:0000989: "itching"
+DOID:5515:
+  mondo: MONDO:0006059
+  features:
+    HP:0000421: "epistaxis"
+    HP:0012531: "pain"
+DOID:5525:
+  mondo: MONDO:0006082
+  features:
+    HP:0000989: "pruritus"
+    HP:0012531: "pain"
+DOID:5527:
+  mondo: MONDO:0003490
+  features:
+    HP:0000952: "jaundice"
+    HP:0001824: "weight loss"
+    HP:0002013: "vomiting"
+    HP:0002018: "nausea"
+    HP:0002027: "abdominal pain"
+    HP:0002039: "anorexia"
+DOID:5615:
+  mondo: MONDO:0003545
+  features:
+    HP:0002176: "spinal cord compression"
+    HP:0012531: "pain"
+DOID:5628:
+  mondo: MONDO:0003553
+  features:
+    HP:0000952: "jaundice"
+    HP:0001824: "weight loss"
+    HP:0002013: "vomiting"
+    HP:0002018: "nausea"
+    HP:0002027: "abdominal pain"
+    HP:0002039: "anorexia"
+DOID:5680:
+  mondo: MONDO:0006446
+  features:
+    HP:0012531: "pain"
+DOID:5681:
+  mondo: MONDO:0003581
+  features:
+    HP:0002027: "abdominal pain"
+DOID:5694:
+  mondo: MONDO:0003586
+  features:
+    HP:0002015: "dysphagia"
+    HP:0002018: "nausea"
+    HP:0033050: "throat discomfort"
+DOID:5696:
+  mondo: MONDO:0003588
+  features:
+    HP:0001618: "dysphonia"
+    HP:0002015: "dysphagia"
+DOID:5730:
+  mondo: MONDO:0003616
+  features:
+    HP:0000789: "infertility"
+DOID:5732:
+  mondo: MONDO:0003618
+  features:
+    HP:0001945: "fever"
+    HP:0034267: "pelvic pain"
+DOID:5733:
+  mondo: MONDO:0003619
+  features:
+    HP:0001945: "fever"
+    HP:0002013: "vomiting"
+    HP:0002018: "nausea"
+    HP:0003419: "lower back pain"
+DOID:5742:
+  mondo: MONDO:0006346
+  features:
+    HP:0001824: "weight loss"
+    HP:0002014: "diarrhea"
+    HP:0002018: "nausea"
+    HP:0002027: "abdominal pain"
+DOID:5751:
+  mondo: MONDO:0003630
+  features:
+    HP:0000952: "jaundice"
+    HP:0001824: "weight loss"
+    HP:0002027: "abdominal pain"
+DOID:5769:
+  mondo: MONDO:0003640
+  features:
+    HP:0000962: "hyperkeratosis"
+DOID:5870:
+  mondo: MONDO:0005749
+  features:
+    HP:0001824: "weight loss"
+    HP:0001945: "fever"
+    HP:0002094: "dyspnea"
+    HP:0002878: "respiratory failure"
+    HP:0012735: "cough"
+DOID:5908:
+  mondo: MONDO:0003698
+  features:
+    HP:0000962: "hyperkeratosis"
+    HP:0025092: "acanthosis"
+DOID:5958:
+  mondo: MONDO:0003715
+  features:
+    HP:0000790: "blood in urine"
+    HP:0002027: "abdominal pain"
+DOID:5974:
+  mondo: MONDO:0005221
+  features:
+    HP:0002907: "microscopic hematuria"
+DOID:6000:
+  mondo: MONDO:0005009
+  features:
+    HP:0000969: "edema"
+    HP:0002094: "shortness of breath"
+    HP:0030830: "rales"
+DOID:606:
+  mondo: MONDO:0003754
+  features:
+    HP:0003470: "paralysis"
+DOID:6249:
+  mondo: MONDO:0003826
+  features:
+    HP:0002098: "respiratory distress"
+    HP:0100749: "chest pain"
+DOID:6276:
+  mondo: MONDO:0006069
+  features:
+    HP:0011043: "@disease_has_feature"
+DOID:6297:
+  mondo: MONDO:0003846
+  features:
+    HP:0001945: "fever"
+    HP:0012531: "pain"
+DOID:6404:
+  mondo: MONDO:0006301
+  features:
+    HP:0001901: "polycythemia"
+DOID:6438:
+  mondo: MONDO:0003878
+  features:
+    HP:0000622: "blurred vision"
+    HP:0200026: "ocular pain"
+DOID:6524:
+  mondo: MONDO:0003912
+  features:
+    HP:0000622: "blurred vision"
+    HP:0200026: "ocular pain"
+DOID:6530:
+  mondo: MONDO:0003915
+  features:
+    HP:0004313: "hypogammaglobulinemia"
+DOID:6543:
+  mondo: MONDO:0011438
+  features:
+    HP:0200034: "papules"
+    HP:0200039: "pustules"
+DOID:6547:
+  mondo: MONDO:0003917
+  features:
+    HP:0001279: "syncope"
+    HP:0001698: "pericardial effusion"
+    HP:0011675: "arrhythmia"
+    HP:0100749: "chest pain"
+DOID:6692:
+  mondo: MONDO:0005663
+  features:
+    HP:0002321: "vertigo"
+    HP:0030766: "ear pain"
+    HP:0030833: "neck pain"
+DOID:6759:
+  mondo: MONDO:0017814
+  features:
+    HP:0002653: "bone pain"
+DOID:680:
+  mondo: MONDO:0005574
+  features:
+    HP:0002185: "@disease_has_feature"
+DOID:687:
+  mondo: MONDO:0018666
+  features:
+    HP:0001824: "weight loss"
+    HP:0002039: "anorexia"
+DOID:6888:
+  mondo: MONDO:0004030
+  features:
+    HP:0002907: "microscopic hematuria"
+DOID:6917:
+  mondo: MONDO:0006459
+  features:
+    HP:0004313: "hypogammaglobulinemia"
+DOID:6932:
+  mondo: MONDO:0004040
+  features:
+    HP:0000790: "hematuria"
+DOID:6935:
+  mondo: MONDO:0004043
+  features:
+    HP:0000790: "hematuria"
+DOID:6944:
+  mondo: MONDO:0006622
+  features:
+    HP:0000962: "hyperkeratosis"
+    HP:0025092: "acanthosis"
+DOID:6977:
+  mondo: MONDO:0004058
+  features:
+    HP:0002014: "diarrhea"
+    HP:0002900: "hypokalemia"
+    HP:0032448: "achlorhydria"
+DOID:7031:
+  mondo: MONDO:0004080
+  features:
+    HP:0001609: "hoarseness"
+DOID:713:
+  mondo: MONDO:0017600
+  features:
+    HP:0001744: "splenomegaly"
+DOID:7136:
+  mondo: MONDO:0004117
+  features:
+    HP:0000952: "jaundice"
+    HP:0001824: "weight loss"
+    HP:0002013: "vomiting"
+    HP:0002018: "nausea"
+    HP:0002027: "abdominal pain"
+    HP:0002039: "anorexia"
+DOID:7165:
+  mondo: MONDO:0006982
+  features:
+    HP:0001945: "fever"
+    HP:0002015: "dysphagia"
+    HP:0030833: "neck pain"
+DOID:7175:
+  mondo: MONDO:0004131
+  features:
+    HP:0025092: "acanthosis"
+DOID:727:
+  mondo: MONDO:0004169
+  features:
+    HP:0000708: "behavioral changes"
+    HP:0000716: "depression"
+    HP:0000739: "anxiety"
+    HP:0012531: "pain"
+DOID:7305:
+  mondo: MONDO:0016707
+  features:
+    HP:0001250: "seizures"
+    HP:0002013: "vomiting"
+    HP:0002315: "headaches"
+    HP:0007185: "loss of consciousness"
+DOID:743:
+  mondo: MONDO:0007448
+  features:
+    HP:0000989: "itching"
+DOID:7457:
+  mondo: MONDO:0005746
+  features:
+    HP:0000989: "pruritus"
+DOID:7474:
+  mondo: MONDO:0005112
+  features:
+    HP:0001824: "weight loss"
+    HP:0002094: "dyspnea"
+    HP:0002202: "pleural effusion"
+    HP:0012531: "pain"
+    HP:0025143: "chills"
+DOID:7475:
+  mondo: MONDO:0004235
+  features:
+    HP:0001945: "fever"
+    HP:0001974: "leukocytosis"
+    HP:0002019: "@disease_has_feature"
+    HP:0002027: "abdominal pain"
+DOID:7528:
+  mondo: MONDO:0004265
+  features:
+    HP:0001945: "fever"
+    HP:0002027: "abdominal pain"
+DOID:7558:
+  mondo: MONDO:0004279
+  features:
+    HP:0001279: "syncope"
+DOID:7575:
+  mondo: MONDO:0004286
+  features:
+    HP:0000952: "jaundice"
+    HP:0001824: "weight loss"
+    HP:0410019: "epigastric pain"
+DOID:7583:
+  mondo: MONDO:0004289
+  features:
+    HP:0001609: "hoarseness"
+DOID:7585:
+  mondo: MONDO:0004291
+  features:
+    HP:0002094: "dyspnea"
+    HP:0010307: "stridor"
+DOID:7587:
+  mondo: MONDO:0004293
+  features:
+    HP:0002015: "dysphagia"
+    HP:0002105: "hemoptysis"
+DOID:7602:
+  mondo: MONDO:0002631
+  features:
+    HP:0012531: "pain"
+DOID:7612:
+  mondo: MONDO:0004306
+  features:
+    HP:0012531: "pain"
+DOID:7643:
+  mondo: MONDO:0004316
+  features:
+    HP:0100792: "acantholysis"
+DOID:7651:
+  mondo: MONDO:0004319
+  features:
+    HP:0003072: "hypercalcemia"
+DOID:7684:
+  mondo: MONDO:0004328
+  features:
+    HP:0000421: "epistaxis"
+DOID:7729:
+  mondo: MONDO:0004343
+  features:
+    HP:0001824: "weight loss"
+    HP:0002014: "diarrhea"
+    HP:0002018: "nausea"
+    HP:0002027: "abdominal pain"
+DOID:775:
+  mondo: MONDO:0004351
+  features:
+    HP:0000554: "uveitis"
+    HP:0100832: "vitreous floaters"
+DOID:778:
+  mondo: MONDO:0004359
+  features:
+    HP:0000746: "delusion"
+DOID:7806:
+  mondo: MONDO:0004363
+  features:
+    HP:0001257: "spasticity"
+    HP:0012531: "pain"
+DOID:7910:
+  mondo: MONDO:0004394
+  features:
+    HP:0000421: "epistaxis"
+DOID:8106:
+  mondo: MONDO:0004463
+  features:
+    HP:0031020: "bone marrow hypercellularity"
+DOID:813:
+  mondo: MONDO:0004471
+  features:
+    HP:0012531: "pain"
+DOID:8153:
+  mondo: MONDO:0004482
+  features:
+    HP:0012531: "pain"
+DOID:8252:
+  mondo: MONDO:0004514
+  features:
+    HP:0033050: "sore throat"
+    HP:0034315: "chronic cough"
+DOID:8256:
+  mondo: MONDO:0002722
+  features:
+    HP:0012531: "pain"
+DOID:8283:
+  mondo: MONDO:0004522
+  features:
+    HP:0001945: "fever"
+    HP:0002013: "vomiting"
+    HP:0002018: "nausea"
+    HP:0002027: "abdominal pain"
+    HP:0025143: "chills"
+DOID:83:
+  mondo: MONDO:0005129
+  features:
+    HP:0000618: "blindness"
+DOID:8394:
+  mondo: MONDO:0004548
+  features:
+    HP:0000771: "gynecomastia"
+DOID:8398:
+  mondo: MONDO:0005178
+  features:
+    HP:0012531: "pain"
+DOID:840:
+  mondo: MONDO:0004549
+  features:
+    HP:0002094: "@disease_has_feature"
+DOID:8438:
+  mondo: MONDO:0006641
+  features:
+    HP:0002013: "vomiting"
+    HP:0012531: "pain"
+DOID:8439:
+  mondo: MONDO:0004566
+  features:
+    HP:0012051: "postprandial hypoglycemia"
+DOID:8465:
+  mondo: MONDO:0004579
+  features:
+    HP:0000572: "loss of vision"
+DOID:8544:
+  mondo: MONDO:0005404
+  features:
+    HP:0002315: "@disease_has_feature"
+DOID:8574:
+  mondo: MONDO:0006570
+  features:
+    HP:0000989: "itching"
+DOID:8643:
+  mondo: MONDO:0004627
+  features:
+    HP:0002013: "vomiting"
+    HP:0002027: "abdominal pain"
+DOID:870:
+  mondo: MONDO:0005244
+  features:
+    HP:0001324: "muscle weakness"
+    HP:0003401: "tingling"
+    HP:0012531: "pain"
+    HP:0033748: "numbness"
+DOID:874:
+  mondo: MONDO:0004652
+  features:
+    HP:0001945: "fever"
+    HP:0002094: "shortness of breath"
+    HP:0025143: "chills"
+    HP:0031245: "productive cough"
+    HP:0100749: "chest pain"
+DOID:8892:
+  mondo: MONDO:0006601
+  features:
+    HP:0000989: "itching"
+    HP:0200034: "papules"
+DOID:8913:
+  mondo: MONDO:0004678
+  features:
+    HP:0000989: "itching"
+    HP:0001596: "hair loss"
+DOID:900:
+  mondo: MONDO:0004694
+  features:
+    HP:0002094: "dyspnea"
+    HP:0012418: "hypoxemia"
+    HP:0033368: "platypnea"
+DOID:9021:
+  mondo: MONDO:0004697
+  features:
+    HP:0002015: "dysphagia"
+DOID:9043:
+  mondo: MONDO:0004702
+  features:
+    HP:0000962: "hyperkeratosis"
+DOID:9097:
+  mondo: MONDO:0006546
+  features:
+    HP:0000958: "dry skin"
+DOID:9111:
+  mondo: MONDO:0005446
+  features:
+    HP:0200034: "papules"
+DOID:9113:
+  mondo: MONDO:0005777
+  features:
+    HP:0003249: "@disease_has_feature"
+DOID:9146:
+  mondo: MONDO:0005445
+  features:
+    HP:0001824: "weight loss"
+    HP:0001903: "anemia"
+    HP:0001945: "fever"
+DOID:9155:
+  mondo: MONDO:0005859
+  features:
+    HP:0200034: "papules"
+DOID:9181:
+  mondo: MONDO:0005644
+  features:
+    HP:0001945: "fever"
+    HP:0002018: "nausea"
+    HP:0002027: "abdominal pain"
+    HP:0025085: "bloody diarrhea"
+DOID:9207:
+  mondo: MONDO:0005905
+  features:
+    HP:0012323: "@disease_has_feature"
+    HP:0045084: "@disease_has_feature"
+DOID:9312:
+  mondo: MONDO:0004757
+  features:
+    HP:0002315: "headache"
+    HP:0031417: "nasal discharge"
+DOID:9348:
+  mondo: MONDO:0004763
+  features:
+    HP:0000572: "vision loss"
+    HP:0002315: "headache"
+    HP:0030833: "neck pain"
+DOID:9360:
+  mondo: MONDO:0004765
+  features:
+    HP:0002094: "shortness of breath"
+    HP:0012735: "coughing"
+    HP:0030828: "wheezing"
+    HP:0031352: "chest tightness"
+DOID:9395:
+  mondo: MONDO:0005722
+  features:
+    HP:0010307: "stridor"
+    HP:0012735: "@disease_has_feature"
+    HP:0033121: "barking cough"
+DOID:9396:
+  mondo: MONDO:0004777
+  features:
+    HP:0001609: "hoarseness"
+    HP:0002015: "swallowing difficulties"
+    HP:0012735: "cough"
+    HP:0033050: "sore throat"
+DOID:9402:
+  mondo: MONDO:0004779
+  features:
+    HP:0001945: "fever"
+    HP:0012085: "pyuria"
+    HP:0012531: "pain"
+    HP:0034479: "enlarged epididymis"
+DOID:9408:
+  mondo: MONDO:0004781
+  features:
+    HP:0001962: "palpitations"
+    HP:0002094: "dyspnea"
+    HP:0100749: "chest pain"
+DOID:9463:
+  mondo: MONDO:0004795
+  features:
+    HP:0000969: "edema"
+    HP:0010783: "erythema"
+    HP:0012531: "pain"
+DOID:9471:
+  mondo: MONDO:0004796
+  features:
+    HP:0000613: "photophobia"
+    HP:0001250: "seizures"
+    HP:0001289: "confusion"
+    HP:0001945: "fever"
+    HP:0002013: "vomiting"
+    HP:0002315: "headache"
+    HP:0025258: "neck stiffness"
+DOID:9487:
+  mondo: MONDO:0007955
+  features:
+    HP:0002573: "rectal bleeding"
+DOID:9502:
+  mondo: MONDO:0004806
+  features:
+    HP:0001824: "weight loss"
+    HP:0001880: "eosinophilia"
+    HP:0001945: "fever"
+    HP:0002094: "dyspnea"
+    HP:0012735: "cough"
+DOID:9541:
+  mondo: MONDO:0004815
+  features:
+    HP:0001271: "polyneuropathy"
+DOID:960:
+  mondo: MONDO:0004832
+  features:
+    HP:0002015: "dysphagia"
+DOID:9600:
+  mondo: MONDO:0004833
+  features:
+    HP:0012531: "pain"
+DOID:9602:
+  mondo: MONDO:0004835
+  features:
+    HP:0012531: "pain"
+DOID:9640:
+  mondo: MONDO:0018903
+  features:
+    HP:0002716: "@disease_has_feature"
+    HP:0002829: "@disease_has_feature"
+    HP:0010783: "@disease_has_feature"
+DOID:9673:
+  mondo: MONDO:0004848
+  features:
+    HP:0000155: "@disease_has_feature"
+DOID:9675:
+  mondo: MONDO:0004849
+  features:
+    HP:0002094: "difficulty breathing"
+DOID:971:
+  mondo: MONDO:0004857
+  features:
+    HP:0012531: "pain"
+DOID:9740:
+  mondo: MONDO:0006916
+  features:
+    HP:0000952: "jaundice"
+    HP:0002013: "vomiting"
+    HP:0002018: "nausea"
+    HP:0012531: "pain"
+DOID:9786:
+  mondo: MONDO:0005684
+  features:
+    HP:0002015: "dysphagia"
+DOID:9848:
+  mondo: MONDO:0006744
+  features:
+    HP:0000360: "tinnitus"
+    HP:0000407: "sensorineural hearing loss"
+    HP:0002321: "vertigo"
+DOID:9868:
+  mondo: MONDO:0004905
+  features:
+    HP:0002014: "diarrhea"
+    HP:0002024: "malabsorption"
+    HP:0033589: "flatulence"
+DOID:9892:
+  mondo: MONDO:0017388
+  features:
+    HP:0001824: "weight loss"
+    HP:0002027: "abdominal pain"
+    HP:0002039: "anorexia"
+DOID:9911:
+  mondo: MONDO:0004919
+  features:
+    HP:0012531: "pain"
+DOID:9923:
+  mondo: MONDO:0004922
+  features:
+    HP:0011443: "@disease_has_feature"
+DOID:9931:
+  mondo: MONDO:0006015
+  features:
+    HP:0005521: "disseminated intravascular coagulation"
+    HP:0008207: "adrenocortical insufficiency"
+    HP:0031273: "shock"
+DOID:9957:
+  mondo: MONDO:0004934
+  features:
+    HP:0012531: "pain"
+DOID:9988:
+  mondo: MONDO:0004944
+  features:
+    HP:0000618: "blindness"
+    HP:0000716: "depression"
+    HP:0001250: "seizures"
+    HP:0003470: "paralysis"

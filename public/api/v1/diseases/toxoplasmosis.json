@@ -1,0 +1,34 @@
+{
+  "id": "toxoplasmosis",
+  "name": "Toxoplasmosis",
+  "aliases": [
+    "Toxoplasma infection"
+  ],
+  "summary": "A parasitic infection that can pass unnoticed. Brain and eye complications are a particular concern with weakened immunity.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Toxoplasmosis",
+      "url": "https://medlineplus.gov/ency/article/000637.htm"
+    },
+    {
+      "title": "MedlinePlus • Toxoplasma blood test",
+      "url": "https://medlineplus.gov/ency/article/003514.htm"
+    }
+  ],
+  "category": "Infection",
+  "doid": "DOID:9965",
+  "symptoms": [
+    "swollen-glands",
+    "headache",
+    "fever",
+    "muscle-pain",
+    "sore-throat",
+    "vision",
+    "confusion",
+    "seizures"
+  ],
+  "tests": [
+    "toxoplasma-serology"
+  ]
+}

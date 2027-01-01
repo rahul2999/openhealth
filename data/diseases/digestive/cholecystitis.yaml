@@ -1,0 +1,25 @@
+id: cholecystitis
+name: Cholecystitis
+aliases:
+  - Gallbladder inflammation
+summary: Gallbladder inflammation can occur suddenly or recur over time. The listed blood tests
+  relate to evaluation of an acute episode.
+sources:
+  - ref-000264
+  - ref-000217
+review_status: draft
+category: Digestive
+doid: DOID:1949
+symptoms:
+  - abdominal-pain
+  - back-pain
+  - fever
+  - nausea
+  - vomiting
+  - jaundice
+tests:
+  - amylase-test
+  - lipase-test
+  - bilirubin-test
+  - cbc
+  - liver-panel

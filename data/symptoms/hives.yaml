@@ -1,0 +1,8 @@
+id: hives
+name: Hives
+aliases:
+  - Urticaria
+summary: Raised welts on the skin that can itch.
+sources:
+  - ref-000846
+review_status: draft

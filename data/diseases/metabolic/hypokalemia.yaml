@@ -1,0 +1,19 @@
+id: hypokalemia
+name: Hypokalemia
+aliases:
+  - Low blood potassium
+summary: Blood potassium is below the expected range. Small changes may go unnoticed, while larger
+  falls can disrupt heart rhythm.
+sources:
+  - ref-000479
+review_status: draft
+category: Metabolic
+doid: DOID:4500
+symptoms:
+  - constipation
+  - palpitations
+  - fatigue
+  - muscle-weakness
+  - tingling
+tests:
+  - potassium-test

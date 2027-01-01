@@ -4,6 +4,7 @@
   "diseases": [
     "hypothyroidism",
     "hyperthyroidism",
-    "graves-disease"
+    "graves-disease",
+    "subacute-thyroiditis"
   ]
 }

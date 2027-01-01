@@ -1,0 +1,8 @@
+id: high-blood-pressure
+name: High blood pressure
+aliases:
+  - Hypertension
+summary: Blood pressure above the expected range, sometimes without noticeable symptoms.
+sources:
+  - ref-000340
+review_status: draft

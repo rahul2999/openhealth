@@ -1,0 +1,10 @@
+id: blood-culture-growth
+name: Microbial growth in blood culture
+aliases:
+  - Positive blood culture
+summary: Growth of microorganisms from a blood sample can indicate infection or contamination.
+sources:
+  - ref-003744
+review_status: draft
+tests:
+  - blood-culture

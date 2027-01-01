@@ -6,6 +6,8 @@
     "chronic-lymphocytic-leukemia",
     "hodgkin-lymphoma",
     "non-hodgkin-lymphoma",
-    "mononucleosis"
+    "mononucleosis",
+    "secondary-syphilis",
+    "toxoplasmosis"
   ]
 }

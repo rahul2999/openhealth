@@ -1,0 +1,16 @@
+id: agammaglobulinemia
+name: Agammaglobulinemia
+aliases:
+  - Agammaglobulinaemia
+summary: A severe shortage of antibodies reduces protection against infections, which may recur from
+  early childhood.
+sources:
+  - ref-001307
+review_status: draft
+category: Immunology
+doid: DOID:2583
+symptoms:
+  - recurrent-infections
+  - loose-stools
+tests:
+  - immunoglobulins

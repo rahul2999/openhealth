@@ -15,7 +15,8 @@
   "diseases": [
     "acute-lymphoblastic-leukemia",
     "chronic-lymphocytic-leukemia",
-    "non-hodgkin-lymphoma"
+    "non-hodgkin-lymphoma",
+    "osteomyelitis"
   ],
   "biomarkers": [
     "basophils",

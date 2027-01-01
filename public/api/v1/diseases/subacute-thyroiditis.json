@@ -1,0 +1,32 @@
+{
+  "id": "subacute-thyroiditis",
+  "name": "Subacute thyroiditis",
+  "aliases": [
+    "De Quervain thyroiditis"
+  ],
+  "summary": "Inflammation can make the thyroid painful and temporarily change the amount of thyroid hormone in the blood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Subacute thyroiditis",
+      "url": "https://medlineplus.gov/ency/article/000375.htm"
+    }
+  ],
+  "category": "Endocrine",
+  "doid": "DOID:7165",
+  "symptoms": [
+    "neck-pain",
+    "swallowing",
+    "hoarseness",
+    "fatigue",
+    "fever"
+  ],
+  "tests": [
+    "tsh",
+    "free-t4",
+    "t3",
+    "thyroglobulin",
+    "esr",
+    "crp"
+  ]
+}

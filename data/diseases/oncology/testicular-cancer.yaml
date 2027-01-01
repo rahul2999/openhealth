@@ -1,0 +1,21 @@
+id: testicular-cancer
+name: Testicular cancer
+aliases:
+  - Cancer of the testis
+summary: Cancer in a testicle may appear as a painless lump. Evaluation can include ultrasound and
+  blood tumor markers.
+sources:
+  - ref-001288
+  - ref-003510
+review_status: draft
+category: Cancer
+doid: DOID:2998
+symptoms:
+  - testicular-pain
+  - abdominal-pain
+  - back-pain
+  - gynecomastia
+tests:
+  - afp
+  - quantitative-hcg
+  - ldh

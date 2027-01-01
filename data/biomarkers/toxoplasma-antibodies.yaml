@@ -1,0 +1,11 @@
+id: toxoplasma-antibodies
+name: Toxoplasma antibodies
+aliases:
+  - Toxoplasma IgG and IgM
+summary: Antibodies that can appear in response to Toxoplasma infection. Interpretation depends on
+  the antibody class and timing.
+sources:
+  - ref-003514
+review_status: draft
+tests:
+  - toxoplasma-serology

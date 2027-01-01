@@ -7,23 +7,24 @@
     "path": "clinical/index.json",
     "counts": {
       "terms": 12479,
-      "withFindings": 6483,
+      "withFindings": 7146,
       "withCrossReference": 204,
-      "withDefinitionFeatures": 521,
+      "withMondoFindings": 470,
+      "withDefinitionFeatures": 767,
       "withDismech": 508,
       "withHpo": 5487,
       "withAuthorStatements": 287,
-      "withReportedFeatures": 6409,
-      "withSymptomLinks": 4476,
-      "withSymptomAndLab": 1498,
-      "withDirectTests": 106,
-      "withMeasurements": 1749,
-      "withAnyLabLink": 1841,
-      "withoutFindings": 5996,
-      "withoutLabLinks": 10638,
-      "associations": 126653
+      "withReportedFeatures": 7054,
+      "withSymptomLinks": 5020,
+      "withSymptomAndLab": 1600,
+      "withDirectTests": 136,
+      "withMeasurements": 1807,
+      "withAnyLabLink": 1926,
+      "withoutFindings": 5333,
+      "withoutLabLinks": 10553,
+      "associations": 128069
     },
-    "attribution": "This service uses the Human Phenotype Ontology (2026-12-09). Find out more at https://hpo.jax.org/. Human Phenotype Ontology Consortium. Disease mappings adapted from Mondo 2026-12-01 (https://mondo.monarchinitiative.org/). Includes Orphanet data via HPO (https://www.orphadata.com/). Mondo and Orphadata Science use https://creativecommons.org/licenses/by/4.0/. Additional evidence uses Disease Ontology 2026-12-22 (CC0) and AI-curated DisMech v0.1.51 (BSD-3-Clause, https://rahul2999.github.io/openhealth/dismech-license.txt).",
+    "attribution": "This service uses the Human Phenotype Ontology (2026-12-09). Find out more at https://hpo.jax.org/. Human Phenotype Ontology Consortium. Disease mappings and selected findings adapted from Mondo 2026-12-01 (https://mondo.monarchinitiative.org/). Includes Orphanet data via HPO (https://www.orphadata.com/). Mondo and Orphadata Science use https://creativecommons.org/licenses/by/4.0/. Additional evidence uses Disease Ontology 2026-12-22 (CC0) and AI-curated DisMech v0.1.51 (BSD-3-Clause, https://rahul2999.github.io/openhealth/dismech-license.txt).",
     "notice": "Reported features may include examination or laboratory findings and are not necessarily symptoms. Measurement links identify what an assay measures. They do not establish a clinical indication. These data have no clinical review and cannot diagnose or exclude a condition."
   },
   "ontology": {
@@ -39,25 +40,25 @@
   "collections": [
     {
       "name": "diseases",
-      "count": 123,
+      "count": 157,
       "path": "diseases.json",
       "record": "diseases/{id}.json"
     },
     {
       "name": "symptoms",
-      "count": 89,
+      "count": 104,
       "path": "symptoms.json",
       "record": "symptoms/{id}.json"
     },
     {
       "name": "tests",
-      "count": 148,
+      "count": 155,
       "path": "tests.json",
       "record": "tests/{id}.json"
     },
     {
       "name": "biomarkers",
-      "count": 189,
+      "count": 196,
       "path": "biomarkers.json",
       "record": "biomarkers/{id}.json"
     }

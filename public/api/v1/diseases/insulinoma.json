@@ -1,0 +1,33 @@
+{
+  "id": "insulinoma",
+  "name": "Insulinoma",
+  "aliases": [
+    "Insulin-producing pancreatic tumor"
+  ],
+  "summary": "A pancreatic tumor that releases insulin and can cause low blood sugar, particularly when a meal is delayed.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Insulinoma",
+      "url": "https://medlineplus.gov/ency/article/000387.htm"
+    }
+  ],
+  "category": "Endocrine",
+  "doid": "DOID:3892",
+  "symptoms": [
+    "confusion",
+    "vision",
+    "seizures",
+    "dizziness",
+    "headache",
+    "weight-gain",
+    "fast-heartbeat",
+    "palpitations",
+    "anxiety"
+  ],
+  "tests": [
+    "blood-glucose",
+    "insulin-test",
+    "c-peptide"
+  ]
+}

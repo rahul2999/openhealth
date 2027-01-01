@@ -13,11 +13,16 @@
     }
   ],
   "diseases": [
+    "cholecystitis",
+    "choledocholithiasis",
+    "drug-induced-hepatitis",
     "hepatic-encephalopathy",
+    "hepatitis",
     "acute-lymphoblastic-leukemia",
     "non-hodgkin-lymphoma",
     "viral-hepatitis",
     "alcoholic-ketoacidosis",
+    "reye-syndrome",
     "colon-cancer",
     "colorectal-cancer",
     "hepatocellular-carcinoma",

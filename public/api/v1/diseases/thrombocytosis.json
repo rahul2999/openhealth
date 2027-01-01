@@ -1,0 +1,23 @@
+{
+  "id": "thrombocytosis",
+  "name": "Thrombocytosis",
+  "aliases": [
+    "Elevated platelet count"
+  ],
+  "summary": "Platelet counts rise above the normal range. Many people have no symptoms, but bleeding can occur at very high counts.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "NHLBI • Thrombocythemia and thrombocytosis",
+      "url": "https://www.nhlbi.nih.gov/health/thrombocythemia-thrombocytosis"
+    }
+  ],
+  "category": "Blood",
+  "doid": "DOID:2228",
+  "symptoms": [
+    "unusual-bleeding"
+  ],
+  "tests": [
+    "cbc"
+  ]
+}

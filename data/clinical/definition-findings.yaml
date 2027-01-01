@@ -1023,3 +1023,680 @@ DOID:9778:
   HP:0002027: "abdominal pain"
 DOID:9849:
   HP:0002321: "vertigo"
+
+# Additional selections matched against active HPO names and exact synonyms.
+DOID:0050083:
+  HP:0001638: "cardiomyopathy"
+DOID:0050120:
+  HP:0001433: "hepatosplenomegaly"
+  HP:0001876: "pancytopenia"
+  HP:0001945: "fever"
+  HP:0002716: "lymphadenopathy"
+  HP:0012156: "hemophagocytosis"
+DOID:0050127:
+  HP:0001945: "fever"
+  HP:0012378: "fatigue"
+  HP:0012735: "cough"
+DOID:0050145:
+  HP:0002015: "difficulty swallowing"
+  HP:0012531: "pain"
+DOID:0050246:
+  HP:0002315: "headaches"
+DOID:0050250:
+  HP:0000491: "keratitis"
+  HP:0000969: "edema"
+  HP:6001385: "follicular conjunctivitis"
+DOID:0050251:
+  HP:0001945: "fever"
+  HP:0002013: "vomiting"
+  HP:0002315: "headache"
+DOID:0050253:
+  HP:0002013: "vomiting"
+  HP:0002014: "diarrhea"
+DOID:0050261:
+  HP:0000509: "conjunctivitis"
+  HP:0000613: "photophobia"
+  HP:0000618: "blindness"
+  HP:0000969: "edema"
+DOID:0050268:
+  HP:0000969: "edema"
+  HP:0012531: "pain"
+DOID:0050279:
+  HP:0012531: "pain"
+DOID:0050332:
+  HP:0001730: "progressive hearing loss"
+DOID:0050431:
+  HP:0011675: "arrhythmias"
+DOID:0050467:
+  HP:0000962: "hyperkeratosis"
+DOID:0050593:
+  HP:0000618: "blindness"
+DOID:0050597:
+  HP:0001433: "hepatosplenomegaly"
+  HP:0001880: "eosinophilia"
+  HP:0001945: "fever"
+  HP:0002014: "diarrhea"
+  HP:0002027: "abdominal pain"
+  HP:0012735: "cough"
+  HP:0025085: "bloody diarrhea"
+DOID:0050646:
+  HP:0002803: "congenital joint contractures"
+DOID:0050661:
+  HP:0000572: "vision loss"
+DOID:0050665:
+  HP:0000219: "thin upper lip"
+  HP:0000252: "microcephaly"
+  HP:0000319: "smooth philtrum"
+  HP:0008897: "postnatal growth deficiency"
+DOID:0050667:
+  HP:0100543: "cognitive deficits"
+DOID:0050670:
+  HP:0001252: "hypotonia"
+  HP:0001337: "tremors"
+DOID:0050672:
+  HP:0001252: "hypotonia"
+  HP:0001276: "hypertonia"
+DOID:0050673:
+  HP:0004305: "involuntary movements"
+DOID:0050690:
+  HP:0000926: "platyspondyly"
+DOID:0050706:
+  HP:0001250: "seizures"
+DOID:0050821:
+  HP:0012248: "prolonged pr interval"
+DOID:0050863:
+  HP:0000572: "vision loss"
+DOID:0050864:
+  HP:0000572: "vision loss"
+DOID:0050951:
+  HP:0002311: "poor coordination"
+DOID:0051000:
+  HP:0001945: "fever"
+DOID:0051010:
+  HP:0001249: "intellectual disability"
+DOID:0060002:
+  HP:0100665: "angioedema"
+DOID:0060040:
+  HP:4000070: "restricted interests"
+DOID:0060055:
+  HP:0001159: "syndactyly"
+  HP:0410030: "cleft lip"
+DOID:0060066:
+  HP:0001931: "hypochromic anemia"
+DOID:0060167:
+  HP:0000716: "depression"
+DOID:0060217:
+  HP:0000501: "glaucoma"
+  HP:0011483: "anterior synechiae"
+DOID:0060281:
+  HP:0001250: "seizures"
+DOID:0060294:
+  HP:0000975: "profuse sweating"
+DOID:0060311:
+  HP:0025267: "snoring"
+  HP:0031353: "otitis media with effusion"
+DOID:0060330:
+  HP:0410030: "cleft lip"
+DOID:0060334:
+  HP:0003074: "hyperglycemia"
+DOID:0060363:
+  HP:0040302: "hyperglycerolemia"
+DOID:0060454:
+  HP:0000495: "recurrent corneal erosions"
+DOID:0060751:
+  HP:0007359: "focal seizures"
+DOID:0060859:
+  HP:0001945: "fever"
+  HP:0002013: "vomiting"
+  HP:0002014: "diarrhea"
+  HP:0032155: "abdominal cramps"
+DOID:0060879:
+  HP:0002901: "hypocalcemia"
+DOID:0060888:
+  HP:0001974: "leukocytosis"
+DOID:0061100:
+  HP:0001249: "nonprogressive mental retardation"
+  HP:0011451: "microcephaly present at birth"
+DOID:0061171:
+  HP:0200043: "warts"
+DOID:0061272:
+  HP:0001638: "cardiomyopathy"
+  HP:0003546: "exercise intolerance"
+  HP:0011675: "arrhythmia"
+DOID:0061301:
+  HP:0001022: "albinism"
+DOID:0061327:
+  HP:0008222: "female infertility"
+DOID:0061329:
+  HP:0003540: "impaired platelet aggregation"
+DOID:0061368:
+  HP:0001263: "global developmental delay"
+DOID:0061390:
+  HP:0000969: "edema"
+DOID:0061391:
+  HP:0000969: "edema"
+DOID:0061393:
+  HP:0000282: "swelling of the face"
+DOID:0061394:
+  HP:0000969: "edema"
+DOID:0061401:
+  HP:0004308: "ventricular arrhythmias"
+DOID:0061437:
+  HP:0003251: "male infertility"
+DOID:0061447:
+  HP:0001250: "seizures"
+DOID:0061459:
+  HP:0003251: "male infertility"
+DOID:0070160:
+  HP:0010871: "sensory ataxia"
+DOID:0070176:
+  HP:0000027: "azoospermia"
+DOID:0070200:
+  HP:0001324: "muscle weakness"
+DOID:0070309:
+  HP:0001250: "seizures"
+DOID:0070319:
+  HP:0200039: "pustules"
+DOID:0070613:
+  HP:0003076: "glycosuria"
+DOID:0070648:
+  HP:0000282: "facial swelling"
+DOID:0070701:
+  HP:0000020: "bladder incontinence"
+  HP:0000217: "dry mouth"
+  HP:0001097: "dry eyes"
+  HP:0002019: "constipation"
+  HP:0012531: "pain"
+  HP:0012533: "allodynia"
+  HP:0033748: "hypoesthesia"
+DOID:0070708:
+  HP:0011001: "osteosclerosis"
+DOID:0070773:
+  HP:0000212: "gingival overgrowth"
+DOID:0070855:
+  HP:0000505: "visual impairment"
+  HP:0000639: "nystagmus"
+  HP:0001249: "intellectual disability"
+  HP:0001251: "ataxia"
+  HP:0001252: "hypotonia"
+DOID:0070856:
+  HP:0000572: "loss of vision"
+DOID:0070859:
+  HP:0030515: "moderate visual impairment"
+DOID:0070860:
+  HP:0030515: "moderate visual impairment"
+DOID:0080068:
+  HP:0007141: "sensorimotor neuropathy"
+DOID:0080165:
+  HP:0001880: "eosinophilia"
+DOID:0080166:
+  HP:0001880: "eosinophilia"
+DOID:0080167:
+  HP:0001880: "eosinophilia"
+DOID:0080187:
+  HP:0001974: "leukocytosis"
+DOID:0080205:
+  HP:0000076: "vesicoureteral reflux"
+DOID:0080223:
+  HP:0000962: "hyperkeratosis"
+DOID:0080307:
+  HP:0003323: "progressive muscle weakness"
+DOID:0080338:
+  HP:0001901: "polycythemia"
+DOID:0080810:
+  HP:0030828: "wheezing"
+DOID:0080841:
+  HP:0033804: "subepidermal blistering"
+DOID:0080954:
+  HP:0002828: "multiple joint contractures"
+DOID:0080994:
+  HP:0001250: "seizures"
+  HP:0001268: "progressive cognitive decline"
+DOID:0080995:
+  HP:0002181: "cerebral edema"
+DOID:0081044:
+  HP:0000445: "broad nose"
+DOID:0081057:
+  HP:0000103: "polyuria"
+DOID:0081076:
+  HP:0002716: "swollen lymph nodes"
+DOID:0081080:
+  HP:0031807: "basophilia"
+DOID:0081320:
+  HP:0000405: "conductive hearing loss"
+  HP:0100266: "fusion of carpal and tarsal bones"
+DOID:0081379:
+  HP:0003323: "progressive muscle weakness"
+DOID:0081391:
+  HP:0002381: "aphasia"
+DOID:0081469:
+  HP:0001263: "global developmental delay"
+  HP:0002342: "moderate intellectual disability"
+DOID:0090022:
+  HP:0001171: "split-hand"
+DOID:0090027:
+  HP:0001171: "split-hand"
+DOID:0110529:
+  HP:0001730: "progressive hearing loss"
+DOID:0110546:
+  HP:0001730: "progressive hearing loss"
+DOID:0110571:
+  HP:0001730: "progressive hearing loss"
+DOID:0110829:
+  HP:0000407: "sensorineural hearing impairment"
+DOID:0110838:
+  HP:0000510: "retinitis pigmentosa"
+  HP:0008625: "severe sensorineural hearing loss"
+DOID:0111151:
+  HP:0100749: "chest pain"
+DOID:0111162:
+  HP:0011368: "epidermal thickening"
+DOID:0111206:
+  HP:0002460: "distal limb weakness"
+DOID:0111267:
+  HP:0001324: "muscle weakness"
+DOID:0111363:
+  HP:0001930: "nonspherocytic hemolytic anemia"
+  HP:0020082: "heinz bodies"
+DOID:0111396:
+  HP:0001972: "macrocytic anemia"
+DOID:0111579:
+  HP:4000007: "bronchoconstriction"
+DOID:0111689:
+  HP:0040148: "cortical myoclonus"
+DOID:0111708:
+  HP:0000962: "hyperkeratosis"
+DOID:0111743:
+  HP:0001270: "delayed motor development"
+  HP:0002073: "progressive cerebellar ataxia"
+  HP:0004322: "short stature"
+DOID:0111754:
+  HP:0001138: "optic neuropathy"
+DOID:0111758:
+  HP:0000408: "bilateral progressive sensorineural hearing loss"
+DOID:0111759:
+  HP:0000407: "sensorineural hearing loss"
+DOID:0111942:
+  HP:0001880: "eosinophilia"
+DOID:0111946:
+  HP:0002728: "chronic mucocutaneous candidiasis"
+DOID:0111973:
+  HP:0001888: "lymphopenia"
+DOID:0112029:
+  HP:0002342: "moderate intellectual disability"
+DOID:0112057:
+  HP:0002342: "moderate intellectual disability"
+DOID:0112261:
+  HP:0000047: "hypospadias"
+  HP:0000048: "bifid scrotum"
+  HP:0000054: "micropenis"
+DOID:0112291:
+  HP:0004322: "short stature"
+DOID:0112375:
+  HP:0001249: "intellectual disability"
+  HP:0001324: "muscle weakness"
+DOID:10027:
+  HP:0002066: "gait ataxia"
+  HP:0003401: "paresthesia"
+  HP:0012531: "pain"
+  HP:0100963: "hyperesthesia"
+DOID:10071:
+  HP:0001609: "hoarseness"
+DOID:10324:
+  HP:0002094: "shortness of breath"
+DOID:10361:
+  HP:0001880: "eosinophilia"
+  HP:0001945: "fever"
+  HP:0002013: "vomiting"
+  HP:0002018: "nausea"
+  HP:0002315: "headache"
+  HP:0003401: "paresthesia"
+  HP:0012531: "pain"
+  HP:0025258: "neck stiffness"
+DOID:10376:
+  HP:0000505: "poor vision"
+DOID:10456:
+  HP:0001945: "fever"
+  HP:0002315: "headache"
+  HP:0003326: "myalgia"
+  HP:0012735: "coughing"
+  HP:0025143: "chills"
+  HP:0033050: "sore throat"
+DOID:10556:
+  HP:0002615: "hypotension"
+  HP:0031273: "shock"
+DOID:10567:
+  HP:0007556: "plantar hyperkeratosis"
+DOID:10568:
+  HP:0002653: "bone pain"
+  HP:0200034: "papule"
+DOID:10646:
+  HP:0000739: "anxiety"
+DOID:1070:
+  HP:0007906: "elevated intraocular pressure"
+DOID:10718:
+  HP:0002013: "vomiting"
+  HP:0002014: "diarrhea"
+  HP:0002018: "nausea"
+  HP:0002027: "abdominal pain"
+DOID:10790:
+  HP:0002315: "headache"
+DOID:10791:
+  HP:0002315: "headache"
+  HP:0012531: "pain"
+DOID:10794:
+  HP:0012531: "pain"
+DOID:10852:
+  HP:0000405: "conductive hearing loss"
+DOID:10865:
+  HP:0031750: "lateral rectus muscle weakness"
+DOID:10871:
+  HP:0000572: "loss of vision"
+DOID:10887:
+  HP:0001596: "alopecia"
+  HP:0033748: "hypoesthesia"
+DOID:10936:
+  HP:0000741: "apathy"
+DOID:10970:
+  HP:0001285: "spastic quadriparesis"
+DOID:11153:
+  HP:0200034: "papules"
+DOID:11155:
+  HP:0000958: "dry skin"
+DOID:11181:
+  HP:0000405: "conductive hearing impairment"
+DOID:11190:
+  HP:0010783: "erythema"
+DOID:11204:
+  HP:0009926: "watery eyes"
+DOID:11302:
+  HP:0000989: "skin itching"
+  HP:0200034: "papules"
+DOID:11329:
+  HP:0001218: "autoamputation"
+DOID:11717:
+  HP:0003074: "hyperglycemia"
+DOID:11759:
+  HP:0000980: "pallor"
+DOID:11776:
+  HP:0000572: "loss of vision"
+  HP:0012531: "pain"
+DOID:11990:
+  HP:0002716: "lymphadenopathy"
+DOID:1210:
+  HP:0000572: "loss of vision"
+DOID:1218:
+  HP:0001945: "fever"
+  HP:0002013: "vomiting"
+  HP:0002014: "diarrhea"
+  HP:0002018: "nausea"
+  HP:0002027: "abdominal pain"
+DOID:12357:
+  HP:0000360: "ringing in the ears"
+  HP:0002013: "vomiting"
+  HP:0002018: "nausea"
+  HP:0002321: "vertigo"
+DOID:12376:
+  HP:0001324: "muscle weakness"
+DOID:12475:
+  HP:0030839: "knee pain"
+DOID:12638:
+  HP:0002013: "vomiting"
+DOID:12683:
+  HP:0002013: "vomiting"
+  HP:0002018: "nausea"
+  HP:0002321: "vertigo"
+DOID:12919:
+  HP:0025143: "chills"
+DOID:12960:
+  HP:0001159: "syndactyly"
+  HP:0001363: "craniosynostosis"
+DOID:13080:
+  HP:0032153: "joint subluxation"
+DOID:13146:
+  HP:0032043: "painful swallowing"
+DOID:13276:
+  HP:0000975: "excessive sweating"
+  HP:0001945: "fever"
+  HP:0002315: "headache"
+  HP:0025143: "chills"
+  HP:0031246: "dry cough"
+  HP:0033050: "sore throat"
+  HP:0100749: "chest pain"
+DOID:13359:
+  HP:0000974: "skin hyperelasticity"
+  HP:0001030: "skin fragility"
+  HP:0001382: "joint hypermobility"
+DOID:13523:
+  HP:0100665: "angioedema"
+DOID:13534:
+  HP:0000365: "deafness"
+DOID:13722:
+  HP:0001250: "seizures"
+  HP:0002516: "increased intracranial pressure"
+DOID:13760:
+  HP:0000989: "itching"
+DOID:13768:
+  HP:0002014: "diarrhea"
+  HP:0002019: "constipation"
+  HP:0002027: "abdominal pain"
+  HP:0002240: "hepatomegaly"
+  HP:0030151: "cholangitis"
+  HP:0410281: "dyspepsia"
+DOID:1395:
+  HP:0000790: "hematuria"
+  HP:0001945: "fever"
+  HP:0002014: "diarrhea"
+  HP:0002018: "nausea"
+  HP:0002027: "abdominal pain"
+  HP:0003326: "myalgia"
+  HP:0025143: "chills"
+  HP:0033834: "malaise"
+DOID:14021:
+  HP:0100749: "chest pain"
+DOID:14067:
+  HP:0001945: "fever"
+DOID:14230:
+  HP:0000572: "loss of vision"
+DOID:14435:
+  HP:0000405: "conductive hearing loss"
+DOID:14449:
+  HP:0025733: "streak gonad"
+DOID:1555:
+  HP:0000988: "skin rash"
+DOID:1558:
+  HP:6000507: "non-pitting edema"
+DOID:1575:
+  HP:0012531: "pain"
+DOID:1733:
+  HP:0001824: "weight loss"
+  HP:0001944: "dehydration"
+  HP:0001945: "fever"
+  HP:0002013: "vomiting"
+  HP:0002014: "diarrhea"
+  HP:0002018: "nausea"
+  HP:0002027: "abdominal pain"
+DOID:1768:
+  HP:0000618: "blindness"
+  HP:0003470: "paralysis"
+  HP:0033748: "numbness"
+DOID:1862:
+  HP:0003401: "tingling"
+  HP:0033748: "numbness"
+DOID:1895:
+  HP:0200034: "papules"
+DOID:204:
+  HP:0012531: "pain"
+DOID:2051:
+  HP:0002315: "headache"
+  HP:0012531: "pain"
+DOID:222:
+  HP:0001945: "fever"
+  HP:0012531: "pain"
+DOID:2275:
+  HP:0001945: "fever"
+  HP:0012735: "cough"
+  HP:0030812: "enlarged tonsils"
+  HP:0031417: "runny nose"
+  HP:0033050: "sore throat"
+DOID:2326:
+  HP:0002013: "vomiting"
+  HP:0002014: "diarrhea"
+  HP:0002018: "nausea"
+  HP:0004396: "loss of appetite"
+DOID:2327:
+  HP:0002013: "vomiting"
+  HP:0002018: "nausea"
+  HP:0002027: "abdominal pain"
+  HP:0410281: "indigestion"
+DOID:2455:
+  HP:0010783: "erythema"
+  HP:0032007: "maceration"
+DOID:252:
+  HP:0000738: "hallucinations"
+  HP:0000746: "delusions"
+DOID:2703:
+  HP:0012531: "pain"
+DOID:2768:
+  HP:0100035: "phonic tics"
+DOID:2801:
+  HP:0002094: "shortness of breath"
+  HP:0011134: "low-grade fever"
+  HP:0031246: "dry cough"
+  HP:0033834: "malaise"
+DOID:2843:
+  HP:0011675: "irregular heartbeat"
+DOID:2964:
+  HP:0002829: "joint pain"
+DOID:3191:
+  HP:0001324: "muscle weakness"
+  HP:0003798: "nemaline bodies"
+DOID:3282:
+  HP:0004313: "hypogammaglobulinemia"
+DOID:3331:
+  HP:0001250: "seizures"
+DOID:3376:
+  HP:0012531: "pain"
+DOID:3437:
+  HP:0001609: "hoarse voice"
+  HP:0001686: "loss of voice"
+DOID:348:
+  HP:0100540: "eyelid edema"
+DOID:3652:
+  HP:0000737: "irritability"
+  HP:0001250: "seizure"
+  HP:0002013: "vomiting"
+  HP:0004396: "loss of appetite"
+DOID:3798:
+  HP:0001945: "fever"
+  HP:0002094: "shortness of breath"
+  HP:0012735: "cough"
+  HP:0100749: "chest pain"
+DOID:3818:
+  HP:0200034: "papules"
+DOID:4143:
+  HP:0000520: "proptosis"
+DOID:4184:
+  HP:0001513: "obesity"
+  HP:0004322: "short stature"
+DOID:4481:
+  HP:0000989: "itching"
+  HP:0001742: "nasal congestion"
+  HP:0031417: "runny nose"
+DOID:4483:
+  HP:0001742: "nasal congestion"
+  HP:0031417: "runny nose"
+DOID:4514:
+  HP:0000853: "goiter"
+DOID:4723:
+  HP:0002315: "headache"
+DOID:4962:
+  HP:0001698: "pericardial effusion"
+DOID:5501:
+  HP:0000737: "irritability"
+  HP:0000989: "itching"
+DOID:5524:
+  HP:0100792: "acantholysis"
+DOID:5870:
+  HP:0001945: "fever"
+  HP:0002094: "difficulty breathing"
+  HP:0012735: "cough"
+DOID:593:
+  HP:0000739: "anxiety"
+DOID:6680:
+  HP:0000746: "delusion"
+DOID:6692:
+  HP:0000360: "tinnitus"
+  HP:0000622: "blurred vision"
+  HP:0000639: "nystagmus"
+  HP:0100963: "hyperaesthesia"
+DOID:7457:
+  HP:0000989: "pruritus"
+DOID:7602:
+  HP:0012531: "pain"
+DOID:7651:
+  HP:0003072: "hypercalcemia"
+DOID:7725:
+  HP:0001250: "seizure"
+DOID:778:
+  HP:0000746: "delusions"
+DOID:8283:
+  HP:0001945: "fever"
+  HP:0002013: "vomiting"
+  HP:0002018: "nausea"
+  HP:0002027: "abdominal pain"
+DOID:840:
+  HP:0001945: "fever"
+  HP:0002094: "dyspnea"
+  HP:0012735: "cough"
+  HP:0025406: "asthenia"
+  HP:0030828: "wheezing"
+DOID:841:
+  HP:0001824: "weight loss"
+  HP:0001945: "fever"
+  HP:0002094: "shortness of breath"
+  HP:0004396: "loss of appetite"
+  HP:0012735: "cough"
+  HP:0025143: "chills"
+  HP:0033834: "malaise"
+DOID:8544:
+  HP:0012378: "tiredness"
+DOID:8619:
+  HP:0002329: "sleepiness"
+DOID:8743:
+  HP:4000054: "exanthem"
+DOID:8892:
+  HP:0200034: "papules"
+DOID:9146:
+  HP:0001824: "weight loss"
+  HP:0001945: "fever"
+DOID:9201:
+  HP:0200034: "papules"
+DOID:9240:
+  HP:0012531: "pain"
+DOID:9283:
+  HP:0007906: "elevated intraocular pressure"
+DOID:9392:
+  HP:0001945: "fever"
+  HP:0012735: "cough"
+DOID:9398:
+  HP:0001609: "hoarseness"
+  HP:0001945: "fever"
+  HP:0002307: "drooling"
+  HP:0010307: "stridor"
+DOID:9502:
+  HP:0002094: "shortness of breath"
+DOID:9507:
+  HP:0002315: "headache"
+  HP:0012531: "pain"
+DOID:9640:
+  HP:0002013: "vomiting"
+  HP:0002014: "diarrhea"
+  HP:0002315: "headache"
+  HP:0002716: "lymphadenopathy"
+  HP:0002829: "arthralgia"
+  HP:0010783: "erythema"
+  HP:0011134: "mild fever"
+  HP:0012735: "cough"
+  HP:0025143: "chills"
+  HP:0033834: "malaise"

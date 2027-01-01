@@ -1,0 +1,23 @@
+{
+  "id": "hemoptysis",
+  "name": "Coughing up blood",
+  "aliases": [
+    "Hemoptysis"
+  ],
+  "summary": "Blood or blood-streaked material brought up by coughing.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Pulmonary edema",
+      "url": "https://medlineplus.gov/ency/article/000140.htm"
+    },
+    {
+      "title": "MedlinePlus • Lung cancer",
+      "url": "https://medlineplus.gov/ency/article/007270.htm"
+    }
+  ],
+  "diseases": [
+    "lung-cancer",
+    "pulmonary-edema"
+  ]
+}

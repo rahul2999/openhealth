@@ -1,0 +1,22 @@
+{
+  "id": "thiamine",
+  "name": "Thiamine",
+  "aliases": [
+    "Vitamin B1"
+  ],
+  "summary": "A B vitamin involved in muscle function. Deficiency can cause beriberi.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Beriberi",
+      "url": "https://medlineplus.gov/ency/article/000339.htm"
+    },
+    {
+      "title": "MedlinePlus • Vitamin B Test",
+      "url": "https://medlineplus.gov/lab-tests/vitamin-b-test/"
+    }
+  ],
+  "tests": [
+    "thiamine-test"
+  ]
+}

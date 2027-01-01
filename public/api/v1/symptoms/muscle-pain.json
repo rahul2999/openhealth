@@ -22,12 +22,16 @@
   ],
   "diseases": [
     "systemic-lupus",
+    "endocarditis",
+    "cryoglobulinemia",
     "dengue",
     "influenza",
     "lyme-disease",
     "malaria",
     "mumps",
+    "secondary-syphilis",
     "syphilis",
+    "toxoplasmosis",
     "muscular-dystrophy",
     "polymyalgia-rheumatica"
   ]

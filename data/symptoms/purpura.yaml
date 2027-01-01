@@ -1,0 +1,8 @@
+id: purpura
+name: Purpura
+aliases:
+  - Purple bleeding spots
+summary: Discolored patches caused by bleeding into the skin.
+sources:
+  - ref-000540
+review_status: draft

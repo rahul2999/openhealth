@@ -13,6 +13,7 @@
     }
   ],
   "diseases": [
+    "allergic-rhinitis",
     "food-allergy"
   ],
   "biomarkers": [

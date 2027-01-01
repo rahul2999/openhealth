@@ -37,6 +37,14 @@ export function evidencePath(id: string) {
   return 'clinical/evidence/' + id.split(':')[1].slice(-2).padStart(2, '0')
 }
 export function citation(ref: string) {
+  if (/^NCIT:C\d+$/.test(ref))
+    return (
+      'https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/' +
+      ref.slice(5)
+    )
+  if (/^MESH:D\d+$/.test(ref))
+    return 'https://meshb.nlm.nih.gov/record/ui?ui=' + ref.slice(5)
+  if (/^MONDO:\d{7}$/.test(ref)) return 'https://monarchinitiative.org/' + ref
   const [kind, n] = ref.split(':')
   if (!/^\d+$/.test(n)) return
   if (kind === 'DOID') return 'https://disease-ontology.org/term/' + ref + '/'

@@ -1,0 +1,18 @@
+{
+  "id": "orthopnea",
+  "name": "Breathlessness when lying flat",
+  "aliases": [
+    "Orthopnea"
+  ],
+  "summary": "Difficulty breathing that occurs when lying down.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Pulmonary edema",
+      "url": "https://medlineplus.gov/ency/article/000140.htm"
+    }
+  ],
+  "diseases": [
+    "pulmonary-edema"
+  ]
+}

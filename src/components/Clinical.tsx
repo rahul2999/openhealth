@@ -46,8 +46,8 @@ export function Attribution() {
       <a href="https://hpo.jax.org/" target="_blank" rel="noreferrer">
         Human Phenotype Ontology
       </a>{' '}
-      (2026-12-09), Human Phenotype Ontology Consortium. Disease mappings
-      adapted from{' '}
+      (2026-12-09), Human Phenotype Ontology Consortium. Disease mappings and
+      selected findings adapted from{' '}
       <a
         href="https://mondo.monarchinitiative.org/"
         target="_blank"
@@ -68,6 +68,8 @@ export function Attribution() {
   )
 }
 const evidenceTypes: Record<string, string> = {
+  MONDO_DEFINITION: 'Mondo definition · unreviewed',
+  MONDO_FEATURE: 'Mondo feature relationship · unreviewed',
   DO: 'Disease Ontology symptom statement',
   DO_DEFINITION: 'Disease Ontology definition · unreviewed',
   DISMECH: 'DisMech · AI-curated, unreviewed',
@@ -126,7 +128,7 @@ export function Evidence({
                   ? 'HPO author statement citing OMIM · unreviewed'
                   : evidenceTypes[study.evidence]}
               </strong>{' '}
-              · {study.disease}
+              {!study.evidence.startsWith('MONDO_') && '· ' + study.disease}
               <div>
                 {study.reference.split(';').map((ref) => (
                   <a
@@ -147,11 +149,12 @@ export function Evidence({
                   study.onset && 'Onset ' + study.onset,
                   study.sex,
                   study.modifier,
-                  study.file
-                    ? 'DisMech phenotype ' + study.line
-                    : study.phrase
-                      ? 'Source wording “' + study.phrase + '”'
-                      : 'HPOA line ' + study.line,
+                  study.phrase && 'Source wording “' + study.phrase + '”',
+                  study.evidence.startsWith('MONDO_')
+                    ? 'Mondo release line ' + study.line
+                    : study.file
+                      ? 'DisMech phenotype ' + study.line
+                      : !study.phrase && 'HPOA line ' + study.line,
                 ]
                   .filter(Boolean)
                   .join(' · ')}

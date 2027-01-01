@@ -1,0 +1,22 @@
+{
+  "id": "infertility",
+  "name": "Infertility",
+  "aliases": [
+    "Difficulty conceiving"
+  ],
+  "summary": "Difficulty achieving pregnancy, which can involve factors affecting either partner.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Infertility",
+      "url": "https://medlineplus.gov/ency/article/001191.htm"
+    },
+    {
+      "title": "MedlinePlus • Prolactin test",
+      "url": "https://medlineplus.gov/lab-tests/prolactin-levels/"
+    }
+  ],
+  "diseases": [
+    "hyperprolactinemia"
+  ]
+}

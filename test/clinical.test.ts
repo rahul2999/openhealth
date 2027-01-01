@@ -1,3 +1,4 @@
+import { mondoFindings } from '../scripts/mondo.ts'
 import { definitionPhrases } from '../scripts/additional.ts'
 import { parse } from 'yaml'
 import { test } from 'node:test'
@@ -71,6 +72,14 @@ test('every imported feature has traceable evidence from the pinned source row',
   const mappings = parse(
     readFileSync('data/clinical/definition-features.yaml', 'utf8'),
   )
+  const mondoLines = readFileSync(
+    '.clinical-cache/mondo-base.obo',
+    'utf8',
+  ).split(/\r?\n/)
+  const chosen = parse(
+    readFileSync('data/clinical/mondo-findings.yaml', 'utf8'),
+  )
+  const seenMondo = new Set<string>()
   const definitions = parse(
     readFileSync('data/clinical/definition-findings.yaml', 'utf8'),
   )
@@ -96,6 +105,38 @@ test('every imported feature has traceable evidence from the pinned source row',
         total++
         assert.ok(index.labels[hp] && studies.length)
         for (const s of studies) {
+          if (s.evidence.startsWith('MONDO_')) {
+            seenMondo.add(id)
+            assert.equal(chosen[id].mondo, s.disease)
+            assert.equal(record.mondo, s.disease)
+            assert.equal(s.reference.split(';')[0], s.disease)
+            assert.ok(
+              s.reference
+                .split(';')
+                .every((ref) => citation(ref)?.startsWith('https://')),
+            )
+            const selection = chosen[id].features[hp]
+            const line = mondoLines[s.line - 1]
+            let start = s.line - 1
+            while (start > 0 && !mondoLines[start].startsWith('id: ')) start--
+            assert.equal(mondoLines[start], 'id: ' + s.disease)
+            if (s.evidence === 'MONDO_DEFINITION') {
+              assert.ok(s.phrase)
+              assert.equal(selection, s.phrase)
+              assert.ok(
+                line.startsWith('def: ') &&
+                  line.toLowerCase().includes(selection),
+              )
+            } else {
+              assert.equal(s.evidence, 'MONDO_FEATURE')
+              assert.ok(
+                line.startsWith(
+                  'relationship: ' + selection.slice(1) + ' ' + hp,
+                ),
+              )
+            }
+            continue
+          }
           if (s.evidence === 'DO_DEFINITION') {
             assert.equal(s.disease, id)
             assert.equal(s.reference, id)
@@ -193,6 +234,8 @@ test('every imported feature has traceable evidence from the pinned source row',
     assert.equal(seen.has(id), !!r.findings.length)
   assert.equal(total, index.counts.associations)
   assert.ok(total > 120000)
+  assert.equal(seenMondo.size, index.counts.withMondoFindings)
+  assert.equal(seenMondo.size, Object.keys(chosen).length)
   assert.equal(seen.size, index.counts.withReportedFeatures)
 })
 
@@ -447,4 +490,50 @@ test('developmental findings match plain-language selections and sourced profile
       ).length,
     index.counts.withAnyLabLink,
   )
+})
+
+test('Mondo imports only selected findings with matching identifiers and source text', () => {
+  const raw = {
+    'DOID:1': { mondo: 'MONDO:0000001', features: { 'HP:0001945': 'fever' } },
+  }
+  const source =
+    '[Term]\nid: MONDO:0000001\ndef: "Fever and cough." [NCIT:P378, PMID:123]'
+  const references: string[] = []
+  function run(input = source, id = 'DOID:1', label = 'fever') {
+    mondoFindings(
+      input,
+      new Map([['MONDO:0000001', id]]),
+      new Map([
+        ['HP:0001945', new Set([label])],
+        ['HP:0012735', new Set(['cough'])],
+      ]),
+      (_, hp, s) => {
+        assert.equal(hp, 'HP:0001945')
+        references.push(s.reference)
+      },
+      raw,
+    )
+  }
+  run()
+  assert.deepEqual(references, ['MONDO:0000001;PMID:123'])
+  assert.throws(() => run(source, 'DOID:2'), /mapping/)
+  assert.throws(() => run(source, undefined, 'pain'), /phrase/)
+  assert.throws(() => run(source.replace('Fever', 'Rash')), /phrase/)
+  assert.throws(
+    () => run(source.replace('0000001', '0000002')),
+    /Missing Mondo/,
+  )
+})
+
+test('direct test references remain separate from imported clinical findings', () => {
+  const insulinoma = index.records['DOID:3892']
+  assert.ok(insulinoma.symptoms.includes('palpitations'))
+  assert.ok(insulinoma.tests.includes('c-peptide'))
+  const profile = read<LibraryData['diseases'][number]>('diseases/insulinoma')
+  assert.ok(
+    profile.sources.some((s) => s.url.endsWith('/ency/article/000387.htm')),
+  )
+  assert.deepEqual(index.records['DOID:7475'].tests, [])
+  assert.equal(index.assays['HP:0004431'], 'complement')
+  assert.equal(index.assays['HP:0011043'], 'acth')
 })

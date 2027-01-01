@@ -1,0 +1,9 @@
+id: palpitations
+name: Palpitations
+aliases:
+  - Pounding heartbeat
+summary: A noticeable heartbeat that may feel like pounding or skipped beats.
+sources:
+  - ref-000479
+  - ref-000340
+review_status: draft

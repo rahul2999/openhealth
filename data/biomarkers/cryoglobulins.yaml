@@ -1,0 +1,10 @@
+id: cryoglobulins
+name: Cryoglobulins
+aliases:
+  - Cold-precipitating immunoglobulins
+summary: Antibodies that can form deposits as temperature falls and dissolve again with warming.
+sources:
+  - ref-003555
+review_status: draft
+tests:
+  - cryoglobulin-test

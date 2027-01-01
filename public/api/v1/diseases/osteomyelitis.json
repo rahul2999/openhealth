@@ -1,0 +1,30 @@
+{
+  "id": "osteomyelitis",
+  "name": "Osteomyelitis",
+  "aliases": [
+    "Bone infection"
+  ],
+  "summary": "Infection in bone can cause local pain and warmth. Symptoms can vary with age.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Osteomyelitis",
+      "url": "https://medlineplus.gov/ency/article/000437.htm"
+    }
+  ],
+  "category": "Infection",
+  "doid": "DOID:1019",
+  "symptoms": [
+    "bone-pain",
+    "excessive-sweating",
+    "fever",
+    "chills"
+  ],
+  "tests": [
+    "blood-culture",
+    "cbc",
+    "differential",
+    "crp",
+    "esr"
+  ]
+}

@@ -15,6 +15,7 @@
   "diseases": [
     "hepatic-encephalopathy",
     "disseminated-intravascular-coagulation",
+    "thrombocytopenia",
     "alcoholic-ketoacidosis"
   ],
   "biomarkers": [

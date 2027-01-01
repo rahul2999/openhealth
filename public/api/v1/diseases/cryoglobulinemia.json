@@ -1,0 +1,32 @@
+{
+  "id": "cryoglobulinemia",
+  "name": "Cryoglobulinemia",
+  "aliases": [
+    "Cryoglobulinaemia"
+  ],
+  "summary": "Proteins that precipitate in the cold circulate in the blood. The effects depend on the type of protein and organs involved.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Cryoglobulinemia",
+      "url": "https://medlineplus.gov/ency/article/000540.htm"
+    },
+    {
+      "title": "MedlinePlus • Cryoglobulins",
+      "url": "https://medlineplus.gov/ency/article/003555.htm"
+    }
+  ],
+  "category": "Immunology",
+  "doid": "DOID:2917",
+  "symptoms": [
+    "fatigue",
+    "muscle-pain",
+    "joint-pain",
+    "purpura"
+  ],
+  "tests": [
+    "cbc",
+    "complement",
+    "cryoglobulin-test"
+  ]
+}

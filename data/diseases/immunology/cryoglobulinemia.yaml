@@ -1,0 +1,21 @@
+id: cryoglobulinemia
+name: Cryoglobulinemia
+aliases:
+  - Cryoglobulinaemia
+summary: Proteins that precipitate in the cold circulate in the blood. The effects depend on the
+  type of protein and organs involved.
+sources:
+  - ref-000540
+  - ref-003555
+review_status: draft
+category: Immunology
+doid: DOID:2917
+symptoms:
+  - fatigue
+  - muscle-pain
+  - joint-pain
+  - purpura
+tests:
+  - cbc
+  - complement
+  - cryoglobulin-test

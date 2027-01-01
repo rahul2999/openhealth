@@ -1,0 +1,29 @@
+{
+  "id": "thrombocytopenia",
+  "name": "Thrombocytopenia",
+  "aliases": [
+    "Low platelet count"
+  ],
+  "summary": "A low platelet count can increase bleeding and bruising. Some people have no outward signs.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Thrombocytopenia",
+      "url": "https://medlineplus.gov/ency/article/000586.htm"
+    }
+  ],
+  "category": "Blood",
+  "doid": "DOID:1588",
+  "symptoms": [
+    "bleeding-gums",
+    "easy-bruising",
+    "nosebleeds",
+    "petechiae"
+  ],
+  "tests": [
+    "cbc",
+    "ptt",
+    "pt-inr",
+    "blood-smear"
+  ]
+}

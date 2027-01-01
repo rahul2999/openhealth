@@ -13,7 +13,8 @@
     }
   ],
   "diseases": [
-    "hepatic-encephalopathy"
+    "hepatic-encephalopathy",
+    "hypokalemia"
   ],
   "biomarkers": [
     "potassium"

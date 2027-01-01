@@ -4,6 +4,8 @@
   "diseases": [
     "type-2-diabetes",
     "hypoglycemia",
+    "insulinoma",
+    "pheochromocytoma",
     "type-1-diabetes",
     "hyperglycemia"
   ]

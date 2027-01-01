@@ -13,7 +13,8 @@
     }
   ],
   "diseases": [
-    "acute-lymphoblastic-leukemia"
+    "acute-lymphoblastic-leukemia",
+    "osteomalacia"
   ],
   "biomarkers": [
     "bicarbonate",

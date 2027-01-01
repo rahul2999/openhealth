@@ -1,0 +1,9 @@
+id: c1-inhibitor
+name: C1 inhibitor blood test
+aliases:
+  - C1 esterase inhibitor test
+summary: Measures the amount or activity of C1 inhibitor. These are distinct measurements.
+sources:
+  - ref-003353
+  - ref-001456
+review_status: draft

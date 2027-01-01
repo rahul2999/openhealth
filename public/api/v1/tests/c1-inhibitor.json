@@ -1,0 +1,25 @@
+{
+  "id": "c1-inhibitor",
+  "name": "C1 inhibitor blood test",
+  "aliases": [
+    "C1 esterase inhibitor test"
+  ],
+  "summary": "Measures the amount or activity of C1 inhibitor. These are distinct measurements.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • C1 esterase inhibitor",
+      "url": "https://medlineplus.gov/ency/article/003353.htm"
+    },
+    {
+      "title": "MedlinePlus • Hereditary angioedema",
+      "url": "https://medlineplus.gov/ency/article/001456.htm"
+    }
+  ],
+  "diseases": [
+    "hereditary-angioedema"
+  ],
+  "biomarkers": [
+    "c1-inhibitor-protein"
+  ]
+}

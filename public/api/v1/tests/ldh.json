@@ -14,7 +14,8 @@
   ],
   "diseases": [
     "autoimmune-hemolytic-anemia",
-    "hodgkin-lymphoma"
+    "hodgkin-lymphoma",
+    "testicular-cancer"
   ],
   "biomarkers": [
     "ldh-marker"

@@ -21,10 +21,12 @@
     "type-2-diabetes",
     "granulomatosis-with-polyangiitis",
     "systemic-lupus",
+    "endocarditis",
     "chronic-pancreatitis",
     "crohns-disease",
     "addison-disease",
     "graves-disease",
+    "pheochromocytoma",
     "type-1-diabetes",
     "acute-myeloid-leukemia",
     "chronic-lymphocytic-leukemia",
@@ -37,8 +39,10 @@
     "colon-cancer",
     "colorectal-cancer",
     "hepatocellular-carcinoma",
+    "lung-cancer",
     "pancreatic-cancer",
     "renal-cell-carcinoma",
+    "stomach-cancer",
     "cystic-fibrosis",
     "polymyalgia-rheumatica"
   ]

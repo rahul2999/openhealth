@@ -1,0 +1,37 @@
+{
+  "id": "pheochromocytoma",
+  "name": "Pheochromocytoma",
+  "aliases": [
+    "Phaeochromocytoma"
+  ],
+  "summary": "A tumor that can release bursts of hormones. Headaches and a pounding heartbeat may occur in episodes.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Pheochromocytoma",
+      "url": "https://medlineplus.gov/ency/article/000340.htm"
+    },
+    {
+      "title": "MedlinePlus • Catecholamine blood test",
+      "url": "https://medlineplus.gov/ency/article/003561.htm"
+    }
+  ],
+  "category": "Endocrine",
+  "doid": "DOID:0050771",
+  "symptoms": [
+    "headache",
+    "palpitations",
+    "high-blood-pressure",
+    "abdominal-pain",
+    "chest-pain",
+    "pallor",
+    "weight-loss",
+    "nausea",
+    "vomiting",
+    "breathlessness"
+  ],
+  "tests": [
+    "catecholamine-test",
+    "blood-glucose"
+  ]
+}

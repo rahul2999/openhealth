@@ -12,7 +12,9 @@
       "url": "https://medlineplus.gov/lab-tests/thyroglobulin/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "subacute-thyroiditis"
+  ],
   "biomarkers": [
     "thyroglobulin-marker"
   ]

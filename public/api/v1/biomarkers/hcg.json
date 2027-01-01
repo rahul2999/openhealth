@@ -1,0 +1,22 @@
+{
+  "id": "hcg",
+  "name": "Human chorionic gonadotropin",
+  "aliases": [
+    "hCG"
+  ],
+  "summary": "A hormone produced during pregnancy that can also be elevated in some tumors.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • HCG blood test - quantitative",
+      "url": "https://medlineplus.gov/ency/article/003510.htm"
+    },
+    {
+      "title": "MedlinePlus • Testicular cancer",
+      "url": "https://medlineplus.gov/ency/article/001288.htm"
+    }
+  ],
+  "tests": [
+    "quantitative-hcg"
+  ]
+}

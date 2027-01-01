@@ -4,6 +4,8 @@
   "diseases": [
     "iron-deficiency-anemia",
     "scleroderma",
+    "endocarditis",
+    "cholecystitis",
     "hepatic-encephalopathy",
     "acute-lymphoblastic-leukemia",
     "acute-myeloid-leukemia",
@@ -19,14 +21,22 @@
     "non-hodgkin-lymphoma",
     "sickle-cell-anemia",
     "thalassemia",
+    "thrombocytopenia",
+    "thrombocytosis",
+    "cryoglobulinemia",
     "mononucleosis",
+    "osteomyelitis",
+    "septic-arthritis",
     "alcoholic-ketoacidosis",
     "colon-cancer",
     "colorectal-cancer",
+    "lung-cancer",
     "renal-cell-carcinoma",
+    "stomach-cancer",
     "interstitial-nephritis",
     "polycystic-kidney-disease",
     "pneumonia",
+    "pulmonary-edema",
     "viral-pneumonia"
   ]
 }

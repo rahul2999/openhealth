@@ -13,7 +13,8 @@
     }
   ],
   "diseases": [
-    "hypoglycemia"
+    "hypoglycemia",
+    "insulinoma"
   ],
   "biomarkers": [
     "insulin-test-marker"

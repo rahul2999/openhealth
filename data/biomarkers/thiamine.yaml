@@ -1,0 +1,11 @@
+id: thiamine
+name: Thiamine
+aliases:
+  - Vitamin B1
+summary: A B vitamin involved in muscle function. Deficiency can cause beriberi.
+sources:
+  - ref-000339
+  - med-vitamin-b-test
+review_status: draft
+tests:
+  - thiamine-test

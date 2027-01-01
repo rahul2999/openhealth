@@ -14,7 +14,10 @@
   ],
   "diseases": [
     "celiac-disease",
+    "diverticulitis",
+    "hepatitis",
     "lactose-intolerance",
+    "peritonitis",
     "ovarian-cancer"
   ]
 }

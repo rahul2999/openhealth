@@ -1,0 +1,18 @@
+{
+  "id": "purpura",
+  "name": "Purpura",
+  "aliases": [
+    "Purple bleeding spots"
+  ],
+  "summary": "Discolored patches caused by bleeding into the skin.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Cryoglobulinemia",
+      "url": "https://medlineplus.gov/ency/article/000540.htm"
+    }
+  ],
+  "diseases": [
+    "cryoglobulinemia"
+  ]
+}

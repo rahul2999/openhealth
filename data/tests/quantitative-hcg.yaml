@@ -1,0 +1,10 @@
+id: quantitative-hcg
+name: Quantitative hCG blood test
+aliases:
+  - Serum beta-hCG
+summary: Measures the concentration of human chorionic gonadotropin. Uses include pregnancy
+  assessment and evaluation of certain tumors.
+sources:
+  - ref-003510
+  - ref-001288
+review_status: draft

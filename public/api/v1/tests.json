@@ -21,6 +21,8 @@
     "diseases": [
       "iron-deficiency-anemia",
       "scleroderma",
+      "endocarditis",
+      "cholecystitis",
       "hepatic-encephalopathy",
       "acute-lymphoblastic-leukemia",
       "acute-myeloid-leukemia",
@@ -36,14 +38,22 @@
       "non-hodgkin-lymphoma",
       "sickle-cell-anemia",
       "thalassemia",
+      "thrombocytopenia",
+      "thrombocytosis",
+      "cryoglobulinemia",
       "mononucleosis",
+      "osteomyelitis",
+      "septic-arthritis",
       "alcoholic-ketoacidosis",
       "colon-cancer",
       "colorectal-cancer",
+      "lung-cancer",
       "renal-cell-carcinoma",
+      "stomach-cancer",
       "interstitial-nephritis",
       "polycystic-kidney-disease",
       "pneumonia",
+      "pulmonary-edema",
       "viral-pneumonia"
     ],
     "biomarkers": [
@@ -101,7 +111,8 @@
       "hyperthyroidism",
       "congenital-hypothyroidism",
       "graves-disease",
-      "hypopituitarism"
+      "hypopituitarism",
+      "subacute-thyroiditis"
     ],
     "biomarkers": [
       "thyrotropin"
@@ -129,7 +140,8 @@
     "diseases": [
       "hypothyroidism",
       "hyperthyroidism",
-      "graves-disease"
+      "graves-disease",
+      "subacute-thyroiditis"
     ],
     "biomarkers": [
       "thyroxine"
@@ -177,6 +189,8 @@
     "diseases": [
       "type-2-diabetes",
       "hypoglycemia",
+      "insulinoma",
+      "pheochromocytoma",
       "type-1-diabetes",
       "hyperglycemia"
     ],
@@ -224,6 +238,7 @@
       "metabolic-acidosis",
       "copd",
       "pneumonia",
+      "pulmonary-edema",
       "viral-pneumonia"
     ],
     "biomarkers": [
@@ -289,7 +304,8 @@
       }
     ],
     "diseases": [
-      "hepatocellular-carcinoma"
+      "hepatocellular-carcinoma",
+      "testicular-cancer"
     ],
     "biomarkers": [
       "afp-marker"
@@ -372,6 +388,7 @@
     ],
     "diseases": [
       "cholestasis",
+      "osteomalacia",
       "rickets"
     ],
     "biomarkers": [
@@ -431,7 +448,8 @@
       }
     ],
     "diseases": [
-      "hepatic-encephalopathy"
+      "hepatic-encephalopathy",
+      "reye-syndrome"
     ],
     "biomarkers": [
       "ammonia-test-marker"
@@ -453,6 +471,8 @@
     ],
     "diseases": [
       "acute-pancreatitis",
+      "cholecystitis",
+      "choledocholithiasis",
       "chronic-pancreatitis",
       "pancreatitis"
     ],
@@ -537,6 +557,7 @@
       }
     ],
     "diseases": [
+      "psoriatic-arthritis",
       "rheumatoid-arthritis"
     ],
     "biomarkers": [
@@ -716,6 +737,7 @@
       }
     ],
     "diseases": [
+      "cholecystitis",
       "cholestasis",
       "autoimmune-hemolytic-anemia"
     ],
@@ -723,6 +745,29 @@
       "bilirubin-test-marker-2",
       "bilirubin-test-marker-3",
       "bilirubin"
+    ]
+  },
+  {
+    "id": "blood-culture",
+    "name": "Blood culture",
+    "aliases": [
+      "Microbial blood culture"
+    ],
+    "summary": "Looks for microorganisms in blood. A positive result requires interpretation because contamination can occur.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Blood culture",
+        "url": "https://medlineplus.gov/ency/article/003744.htm"
+      }
+    ],
+    "diseases": [
+      "endocarditis",
+      "osteomyelitis",
+      "septic-arthritis"
+    ],
+    "biomarkers": [
+      "blood-culture-growth"
     ]
   },
   {
@@ -742,7 +787,8 @@
     "diseases": [
       "acute-lymphoblastic-leukemia",
       "acute-myeloid-leukemia",
-      "disseminated-intravascular-coagulation"
+      "disseminated-intravascular-coagulation",
+      "thrombocytopenia"
     ],
     "biomarkers": [
       "blood-smear-marker"
@@ -814,9 +860,36 @@
         "url": "https://medlineplus.gov/lab-tests/c-peptide-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "insulinoma"
+    ],
     "biomarkers": [
       "c-peptide-marker"
+    ]
+  },
+  {
+    "id": "c1-inhibitor",
+    "name": "C1 inhibitor blood test",
+    "aliases": [
+      "C1 esterase inhibitor test"
+    ],
+    "summary": "Measures the amount or activity of C1 inhibitor. These are distinct measurements.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • C1 esterase inhibitor",
+        "url": "https://medlineplus.gov/ency/article/003353.htm"
+      },
+      {
+        "title": "MedlinePlus • Hereditary angioedema",
+        "url": "https://medlineplus.gov/ency/article/001456.htm"
+      }
+    ],
+    "diseases": [
+      "hereditary-angioedema"
+    ],
+    "biomarkers": [
+      "c1-inhibitor-protein"
     ]
   },
   {
@@ -900,6 +973,7 @@
       "hyperparathyroidism",
       "hypoparathyroidism",
       "hypercalcemia",
+      "osteomalacia",
       "rickets"
     ],
     "biomarkers": [
@@ -921,10 +995,32 @@
       }
     ],
     "diseases": [
+      "acute-myocardial-infarction",
       "myocardial-infarction"
     ],
     "biomarkers": [
       "troponin"
+    ]
+  },
+  {
+    "id": "catecholamine-test",
+    "name": "Catecholamine blood test",
+    "aliases": [
+      "Plasma catecholamines"
+    ],
+    "summary": "Measures catecholamines in blood. Stress and some medicines can influence the result.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Catecholamine blood test",
+        "url": "https://medlineplus.gov/ency/article/003561.htm"
+      }
+    ],
+    "diseases": [
+      "pheochromocytoma"
+    ],
+    "biomarkers": [
+      "catecholamines"
     ]
   },
   {
@@ -1119,6 +1215,8 @@
       }
     ],
     "diseases": [
+      "cryoglobulinemia",
+      "hereditary-angioedema",
       "poststreptococcal-glomerulonephritis"
     ],
     "biomarkers": [
@@ -1164,11 +1262,35 @@
       }
     ],
     "diseases": [
+      "endocarditis",
       "crohns-disease",
-      "ulcerative-colitis"
+      "ulcerative-colitis",
+      "subacute-thyroiditis",
+      "osteomyelitis"
     ],
     "biomarkers": [
       "crp-marker"
+    ]
+  },
+  {
+    "id": "cryoglobulin-test",
+    "name": "Cryoglobulin test",
+    "aliases": [
+      "Serum cryoglobulin test"
+    ],
+    "summary": "Checks for proteins in the blood that come out of solution in the cold.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Cryoglobulins",
+        "url": "https://medlineplus.gov/ency/article/003555.htm"
+      }
+    ],
+    "diseases": [
+      "cryoglobulinemia"
+    ],
+    "biomarkers": [
+      "cryoglobulins"
     ]
   },
   {
@@ -1251,7 +1373,8 @@
     "diseases": [
       "acute-lymphoblastic-leukemia",
       "chronic-lymphocytic-leukemia",
-      "non-hodgkin-lymphoma"
+      "non-hodgkin-lymphoma",
+      "osteomyelitis"
     ],
     "biomarkers": [
       "basophils",
@@ -1320,7 +1443,8 @@
       }
     ],
     "diseases": [
-      "acute-lymphoblastic-leukemia"
+      "acute-lymphoblastic-leukemia",
+      "osteomalacia"
     ],
     "biomarkers": [
       "bicarbonate",
@@ -1344,8 +1468,11 @@
       }
     ],
     "diseases": [
+      "endocarditis",
       "crohns-disease",
       "ulcerative-colitis",
+      "subacute-thyroiditis",
+      "osteomyelitis",
       "polymyalgia-rheumatica"
     ],
     "biomarkers": [
@@ -1911,7 +2038,10 @@
         "url": "https://medlineplus.gov/lab-tests/immunoglobulins-blood-test/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "agammaglobulinemia",
+      "selective-iga-deficiency"
+    ],
     "biomarkers": [
       "iga",
       "igg",
@@ -1934,7 +2064,8 @@
       }
     ],
     "diseases": [
-      "hypoglycemia"
+      "hypoglycemia",
+      "insulinoma"
     ],
     "biomarkers": [
       "insulin-test-marker"
@@ -2089,7 +2220,8 @@
     ],
     "diseases": [
       "autoimmune-hemolytic-anemia",
-      "hodgkin-lymphoma"
+      "hodgkin-lymphoma",
+      "testicular-cancer"
     ],
     "biomarkers": [
       "ldh-marker"
@@ -2134,6 +2266,8 @@
     ],
     "diseases": [
       "acute-pancreatitis",
+      "cholecystitis",
+      "choledocholithiasis",
       "chronic-pancreatitis",
       "pancreatitis"
     ],
@@ -2179,11 +2313,16 @@
       }
     ],
     "diseases": [
+      "cholecystitis",
+      "choledocholithiasis",
+      "drug-induced-hepatitis",
       "hepatic-encephalopathy",
+      "hepatitis",
       "acute-lymphoblastic-leukemia",
       "non-hodgkin-lymphoma",
       "viral-hepatitis",
       "alcoholic-ketoacidosis",
+      "reye-syndrome",
       "colon-cancer",
       "colorectal-cancer",
       "hepatocellular-carcinoma",
@@ -2464,6 +2603,7 @@
     "diseases": [
       "hyperparathyroidism",
       "hypophosphatemia",
+      "osteomalacia",
       "rickets"
     ],
     "biomarkers": [
@@ -2561,7 +2701,8 @@
       }
     ],
     "diseases": [
-      "hepatic-encephalopathy"
+      "hepatic-encephalopathy",
+      "hypokalemia"
     ],
     "biomarkers": [
       "potassium"
@@ -2641,6 +2782,7 @@
       }
     ],
     "diseases": [
+      "hyperprolactinemia",
       "hypogonadism",
       "prolactinoma"
     ],
@@ -2706,6 +2848,7 @@
     "diseases": [
       "hepatic-encephalopathy",
       "disseminated-intravascular-coagulation",
+      "thrombocytopenia",
       "alcoholic-ketoacidosis"
     ],
     "biomarkers": [
@@ -2731,6 +2874,7 @@
       "hypoparathyroidism",
       "primary-hyperparathyroidism",
       "hypophosphatemia",
+      "osteomalacia",
       "rickets"
     ],
     "biomarkers": [
@@ -2752,10 +2896,36 @@
       }
     ],
     "diseases": [
-      "disseminated-intravascular-coagulation"
+      "disseminated-intravascular-coagulation",
+      "thrombocytopenia"
     ],
     "biomarkers": [
       "ptt-marker"
+    ]
+  },
+  {
+    "id": "quantitative-hcg",
+    "name": "Quantitative hCG blood test",
+    "aliases": [
+      "Serum beta-hCG"
+    ],
+    "summary": "Measures the concentration of human chorionic gonadotropin. Uses include pregnancy assessment and evaluation of certain tumors.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • HCG blood test - quantitative",
+        "url": "https://medlineplus.gov/ency/article/003510.htm"
+      },
+      {
+        "title": "MedlinePlus • Testicular cancer",
+        "url": "https://medlineplus.gov/ency/article/001288.htm"
+      }
+    ],
+    "diseases": [
+      "testicular-cancer"
+    ],
+    "biomarkers": [
+      "hcg"
     ]
   },
   {
@@ -2876,6 +3046,7 @@
       }
     ],
     "diseases": [
+      "psoriatic-arthritis",
       "rheumatoid-arthritis"
     ],
     "biomarkers": [
@@ -2900,6 +3071,7 @@
       "scleroderma",
       "hepatic-encephalopathy",
       "hyperparathyroidism",
+      "osteomalacia",
       "chronic-kidney-disease",
       "interstitial-nephritis",
       "nephrotic-syndrome",
@@ -3006,6 +3178,7 @@
       }
     ],
     "diseases": [
+      "allergic-rhinitis",
       "food-allergy"
     ],
     "biomarkers": [
@@ -3027,6 +3200,7 @@
       }
     ],
     "diseases": [
+      "secondary-syphilis",
       "syphilis"
     ],
     "biomarkers": [
@@ -3047,7 +3221,9 @@
         "url": "https://medlineplus.gov/lab-tests/triiodothyronine-t3-tests/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "subacute-thyroiditis"
+    ],
     "biomarkers": [
       "t3-marker"
     ]
@@ -3076,6 +3252,31 @@
     ]
   },
   {
+    "id": "thiamine-test",
+    "name": "Thiamine blood test",
+    "aliases": [
+      "Vitamin B1 blood test"
+    ],
+    "summary": "Checks the level of vitamin B1 in blood when deficiency is a concern.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Beriberi",
+        "url": "https://medlineplus.gov/ency/article/000339.htm"
+      },
+      {
+        "title": "MedlinePlus • Vitamin B Test",
+        "url": "https://medlineplus.gov/lab-tests/vitamin-b-test/"
+      }
+    ],
+    "diseases": [
+      "beriberi"
+    ],
+    "biomarkers": [
+      "thiamine"
+    ]
+  },
+  {
     "id": "thyroglobulin",
     "name": "Thyroglobulin test",
     "aliases": [
@@ -3089,7 +3290,9 @@
         "url": "https://medlineplus.gov/lab-tests/thyroglobulin/"
       }
     ],
-    "diseases": [],
+    "diseases": [
+      "subacute-thyroiditis"
+    ],
     "biomarkers": [
       "thyroglobulin-marker"
     ]
@@ -3153,6 +3356,27 @@
     ]
   },
   {
+    "id": "toxoplasma-serology",
+    "name": "Toxoplasma antibody test",
+    "aliases": [
+      "Toxoplasma serology"
+    ],
+    "summary": "Looks for antibodies against Toxoplasma gondii. A positive result can reflect an earlier infection.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Toxoplasma blood test",
+        "url": "https://medlineplus.gov/ency/article/003514.htm"
+      }
+    ],
+    "diseases": [
+      "toxoplasmosis"
+    ],
+    "biomarkers": [
+      "toxoplasma-antibodies"
+    ]
+  },
+  {
     "id": "triglyceride-test",
     "name": "Triglycerides test",
     "aliases": [
@@ -3187,6 +3411,7 @@
     ],
     "diseases": [
       "hypophosphatemia",
+      "osteomalacia",
       "rickets"
     ],
     "biomarkers": [

@@ -12,7 +12,9 @@
       "url": "https://medlineplus.gov/lab-tests/triiodothyronine-t3-tests/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "subacute-thyroiditis"
+  ],
   "biomarkers": [
     "t3-marker"
   ]

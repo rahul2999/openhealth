@@ -1,0 +1,32 @@
+{
+  "id": "endocarditis",
+  "name": "Endocarditis",
+  "aliases": [
+    "Inflammation of the heart lining"
+  ],
+  "summary": "Inflammation affects the heart lining and often the valves. Blood cultures can help identify an infectious cause.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Endocarditis",
+      "url": "https://medlineplus.gov/ency/article/001098.htm"
+    }
+  ],
+  "category": "Heart",
+  "doid": "DOID:10314",
+  "symptoms": [
+    "fever",
+    "chills",
+    "fatigue",
+    "weight-loss",
+    "loss-of-appetite",
+    "muscle-pain",
+    "joint-pain"
+  ],
+  "tests": [
+    "blood-culture",
+    "cbc",
+    "crp",
+    "esr"
+  ]
+}

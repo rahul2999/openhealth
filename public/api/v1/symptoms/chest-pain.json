@@ -21,12 +21,15 @@
     }
   ],
   "diseases": [
+    "acute-myocardial-infarction",
     "myocardial-infarction",
     "pulmonary-embolism",
     "restrictive-cardiomyopathy",
+    "pheochromocytoma",
     "sickle-cell-anemia",
     "pulmonary-tuberculosis",
     "tuberculosis",
+    "lung-cancer",
     "aat-deficiency",
     "pneumonia",
     "viral-pneumonia"

@@ -1,0 +1,18 @@
+{
+  "id": "petechiae",
+  "name": "Petechiae",
+  "aliases": [
+    "Pinpoint bleeding spots"
+  ],
+  "summary": "Small red spots caused by bleeding under the skin.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Thrombocytopenia",
+      "url": "https://medlineplus.gov/ency/article/000586.htm"
+    }
+  ],
+  "diseases": [
+    "thrombocytopenia"
+  ]
+}

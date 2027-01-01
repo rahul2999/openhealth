@@ -1,0 +1,34 @@
+{
+  "id": "hereditary-angioedema",
+  "name": "Hereditary angioedema",
+  "aliases": [
+    "HAE"
+  ],
+  "summary": "Inherited episodes of deeper tissue swelling can involve the gut or airway. Testing may include C1 inhibitor and the complement protein C4.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hereditary angioedema",
+      "url": "https://medlineplus.gov/ency/article/001456.htm"
+    },
+    {
+      "title": "MedlinePlus • C1 esterase inhibitor",
+      "url": "https://medlineplus.gov/ency/article/003353.htm"
+    }
+  ],
+  "category": "Immunology",
+  "doid": "DOID:14735",
+  "symptoms": [
+    "hoarseness",
+    "abdominal-pain",
+    "edema",
+    "vomiting",
+    "dehydration",
+    "loose-stools",
+    "rash"
+  ],
+  "tests": [
+    "c1-inhibitor",
+    "complement"
+  ]
+}

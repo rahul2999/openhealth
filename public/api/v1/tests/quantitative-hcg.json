@@ -1,0 +1,25 @@
+{
+  "id": "quantitative-hcg",
+  "name": "Quantitative hCG blood test",
+  "aliases": [
+    "Serum beta-hCG"
+  ],
+  "summary": "Measures the concentration of human chorionic gonadotropin. Uses include pregnancy assessment and evaluation of certain tumors.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • HCG blood test - quantitative",
+      "url": "https://medlineplus.gov/ency/article/003510.htm"
+    },
+    {
+      "title": "MedlinePlus • Testicular cancer",
+      "url": "https://medlineplus.gov/ency/article/001288.htm"
+    }
+  ],
+  "diseases": [
+    "testicular-cancer"
+  ],
+  "biomarkers": [
+    "hcg"
+  ]
+}

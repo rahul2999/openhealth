@@ -1,0 +1,18 @@
+{
+  "id": "hives",
+  "name": "Hives",
+  "aliases": [
+    "Urticaria"
+  ],
+  "summary": "Raised welts on the skin that can itch.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Angioedema",
+      "url": "https://medlineplus.gov/ency/article/000846.htm"
+    }
+  ],
+  "diseases": [
+    "angioedema"
+  ]
+}

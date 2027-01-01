@@ -1,0 +1,15 @@
+id: thrombocytosis
+name: Thrombocytosis
+aliases:
+  - Elevated platelet count
+summary: Platelet counts rise above the normal range. Many people have no symptoms, but bleeding can
+  occur at very high counts.
+sources:
+  - ref-thrombocythemia-thrombocytosis
+review_status: draft
+category: Blood
+doid: DOID:2228
+symptoms:
+  - unusual-bleeding
+tests:
+  - cbc

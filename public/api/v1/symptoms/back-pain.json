@@ -13,8 +13,12 @@
     }
   ],
   "diseases": [
+    "psoriatic-arthritis",
+    "cholecystitis",
+    "choledocholithiasis",
     "pancreatic-cancer",
     "prostate-cancer",
-    "renal-cell-carcinoma"
+    "renal-cell-carcinoma",
+    "testicular-cancer"
   ]
 }

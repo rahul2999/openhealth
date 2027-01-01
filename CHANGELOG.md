@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Added sourced findings to 663 previously empty directory entries. Of these, 30 have disease-specific test links and 54 others have measurement links only. The remaining 5,333 entries have no sourced findings.
+- Added 34 unreviewed profiles, 15 symptoms and signs, seven blood tests and seven biomarker or result entries. Profile references include MedlinePlus and NHLBI.
+- Added evidence links for selected Mondo definitions and feature relationships, including the source line in the pinned release. Expanded disease-specific selections from Disease Ontology.
+
 - Linked 644 previously empty directory entries to sourced findings, leaving 5,996 without findings. Of the 644, 46 have disease-specific blood tests and 52 more have measurement links only.
 - Added 55 unreviewed profiles, 22 plain-language signs and symptoms, five blood tests and four biomarkers. The explorer now recognizes terms such as low muscle tone and hearing loss.
 - Added disease-specific definition excerpts, independently matched HPO author statements and 25 verified name variants. See the [evidence rules](docs/EVIDENCE.md).

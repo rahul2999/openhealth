@@ -1,0 +1,26 @@
+{
+  "id": "psoriatic-arthritis",
+  "name": "Psoriatic arthritis",
+  "aliases": [
+    "PsA"
+  ],
+  "summary": "Inflammatory joint disease associated with psoriasis. Rheumatoid factor and anti-CCP help investigate alternative causes of arthritis. Neither confirms psoriatic arthritis.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Psoriatic arthritis",
+      "url": "https://medlineplus.gov/ency/article/000413.htm"
+    }
+  ],
+  "category": "Autoimmune",
+  "doid": "DOID:9008",
+  "symptoms": [
+    "joint-swelling",
+    "nail-pits",
+    "back-pain"
+  ],
+  "tests": [
+    "rheumatoid-factor",
+    "anti-ccp"
+  ]
+}

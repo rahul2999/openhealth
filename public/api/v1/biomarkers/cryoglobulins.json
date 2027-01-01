@@ -1,0 +1,18 @@
+{
+  "id": "cryoglobulins",
+  "name": "Cryoglobulins",
+  "aliases": [
+    "Cold-precipitating immunoglobulins"
+  ],
+  "summary": "Antibodies that can form deposits as temperature falls and dissolve again with warming.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Cryoglobulins",
+      "url": "https://medlineplus.gov/ency/article/003555.htm"
+    }
+  ],
+  "tests": [
+    "cryoglobulin-test"
+  ]
+}

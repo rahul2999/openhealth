@@ -1,0 +1,21 @@
+{
+  "id": "toxoplasma-serology",
+  "name": "Toxoplasma antibody test",
+  "aliases": [
+    "Toxoplasma serology"
+  ],
+  "summary": "Looks for antibodies against Toxoplasma gondii. A positive result can reflect an earlier infection.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Toxoplasma blood test",
+      "url": "https://medlineplus.gov/ency/article/003514.htm"
+    }
+  ],
+  "diseases": [
+    "toxoplasmosis"
+  ],
+  "biomarkers": [
+    "toxoplasma-antibodies"
+  ]
+}

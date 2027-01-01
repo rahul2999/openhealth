@@ -1,0 +1,20 @@
+id: acute-myocardial-infarction
+name: Acute myocardial infarction
+aliases:
+  - Acute heart attack
+summary: An acute loss of blood supply damages heart muscle. Clinicians may check for changes in
+  troponin over time.
+sources:
+  - troponin
+review_status: draft
+category: Heart
+doid: DOID:9408
+symptoms:
+  - chest-pain
+  - nausea
+  - vomiting
+  - dizziness
+  - fast-heartbeat
+  - excessive-sweating
+tests:
+  - cardiac-troponin

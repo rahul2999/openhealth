@@ -1,0 +1,27 @@
+{
+  "id": "reye-syndrome",
+  "name": "Reye syndrome",
+  "aliases": [
+    "Reye's syndrome"
+  ],
+  "summary": "An acute illness affecting the liver and brain, often in children. Vomiting can precede rapid changes in alertness.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Reye syndrome",
+      "url": "https://medlineplus.gov/ency/article/001565.htm"
+    }
+  ],
+  "category": "Metabolic",
+  "doid": "DOID:14525",
+  "symptoms": [
+    "vomiting",
+    "confusion",
+    "nausea",
+    "seizures"
+  ],
+  "tests": [
+    "liver-panel",
+    "ammonia-test"
+  ]
+}

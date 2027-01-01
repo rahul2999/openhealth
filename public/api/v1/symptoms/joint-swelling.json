@@ -17,9 +17,11 @@
     }
   ],
   "diseases": [
+    "psoriatic-arthritis",
     "rheumatoid-arthritis",
     "scleroderma",
     "hemophilia",
+    "septic-arthritis",
     "poststreptococcal-glomerulonephritis",
     "gout"
   ]

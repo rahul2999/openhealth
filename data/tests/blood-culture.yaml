@@ -1,0 +1,9 @@
+id: blood-culture
+name: Blood culture
+aliases:
+  - Microbial blood culture
+summary: Looks for microorganisms in blood. A positive result requires interpretation because
+  contamination can occur.
+sources:
+  - ref-003744
+review_status: draft

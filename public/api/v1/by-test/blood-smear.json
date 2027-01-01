@@ -4,6 +4,7 @@
   "diseases": [
     "acute-lymphoblastic-leukemia",
     "acute-myeloid-leukemia",
-    "disseminated-intravascular-coagulation"
+    "disseminated-intravascular-coagulation",
+    "thrombocytopenia"
   ]
 }

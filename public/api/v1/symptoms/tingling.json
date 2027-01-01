@@ -15,6 +15,9 @@
   ],
   "diseases": [
     "hypoparathyroidism",
+    "beriberi",
+    "hypokalemia",
+    "osteomalacia",
     "vitamin-b12-deficiency"
   ]
 }

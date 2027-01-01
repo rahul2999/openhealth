@@ -1,0 +1,21 @@
+id: hepatitis
+name: Hepatitis
+aliases:
+  - Liver inflammation
+summary: Liver inflammation can have infectious, immune or other causes. Symptoms and duration vary
+  with the cause.
+sources:
+  - ref-001154
+review_status: draft
+category: Digestive
+doid: DOID:2237
+symptoms:
+  - abdominal-pain
+  - bloating
+  - dark-urine
+  - fatigue
+  - fever
+  - itching
+  - jaundice
+tests:
+  - liver-panel

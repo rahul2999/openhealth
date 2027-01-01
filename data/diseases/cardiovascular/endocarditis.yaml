@@ -1,0 +1,24 @@
+id: endocarditis
+name: Endocarditis
+aliases:
+  - Inflammation of the heart lining
+summary: Inflammation affects the heart lining and often the valves. Blood cultures can help
+  identify an infectious cause.
+sources:
+  - ref-001098
+review_status: draft
+category: Heart
+doid: DOID:10314
+symptoms:
+  - fever
+  - chills
+  - fatigue
+  - weight-loss
+  - loss-of-appetite
+  - muscle-pain
+  - joint-pain
+tests:
+  - blood-culture
+  - cbc
+  - crp
+  - esr

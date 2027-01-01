@@ -4,6 +4,7 @@ import { parse } from 'yaml'
 import { z } from 'zod'
 import type { Term } from '../src/lib/ontology.ts'
 import type { Study } from '../src/lib/clinical.ts'
+import { mondoFindings } from './mondo.ts'
 import type { annotations } from './clinical.ts'
 
 export function definitionPhrases(definition: string) {
@@ -29,6 +30,7 @@ export function additional(
   hp: Map<string, string>,
   excluded: Set<string>,
   synonyms: Map<string, Set<string>>,
+  mondoSource: string,
 ) {
   const author = new Set<string>()
   for (const [id, r] of rows) {
@@ -75,7 +77,11 @@ export function additional(
     '2f4d73ed8115f3be9a09b53d74a928ba190866f8c4c9df6993ddf43c0261659a'
   )
     throw Error('Verify DisMech extract and digest')
-  const added = { definitions: new Set<string>(), dismech: new Set<string>() }
+  const added = {
+    mondo: new Set<string>(),
+    definitions: new Set<string>(),
+    dismech: new Set<string>(),
+  }
   function add(id: string, h: string, study: Study) {
     if (!valid.has(id) || !hp.has(h))
       throw Error('Unknown evidence endpoint ' + id + ' ' + h)
@@ -87,7 +93,12 @@ export function additional(
       return
     if (!rows.has(id)) rows.set(id, { byFeature: {} })
     const row = rows.get(id)!
-    if (study.evidence === 'DISMECH') {
+    if (study.evidence.startsWith('MONDO_')) {
+      if (row.crossReference || (row.mondo && row.mondo !== study.disease))
+        throw Error('Conflicting Mondo source ' + id)
+      row.mondo = study.disease
+      added.mondo.add(id)
+    } else if (study.evidence === 'DISMECH') {
       row.mondo = study.disease
       added.dismech.add(id)
     } else added.definitions.add(id)
@@ -148,7 +159,9 @@ export function additional(
       })
     }
   }
+  mondoFindings(mondoSource, eligible, synonyms, add)
   return {
+    withMondoFindings: added.mondo.size,
     withDefinitionFeatures: added.definitions.size,
     withDismech: added.dismech.size,
     withHpo: existing.size + author.size,

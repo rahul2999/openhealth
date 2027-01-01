@@ -1,0 +1,32 @@
+{
+  "id": "testicular-cancer",
+  "name": "Testicular cancer",
+  "aliases": [
+    "Cancer of the testis"
+  ],
+  "summary": "Cancer in a testicle may appear as a painless lump. Evaluation can include ultrasound and blood tumor markers.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Testicular cancer",
+      "url": "https://medlineplus.gov/ency/article/001288.htm"
+    },
+    {
+      "title": "MedlinePlus • HCG blood test - quantitative",
+      "url": "https://medlineplus.gov/ency/article/003510.htm"
+    }
+  ],
+  "category": "Cancer",
+  "doid": "DOID:2998",
+  "symptoms": [
+    "testicular-pain",
+    "abdominal-pain",
+    "back-pain",
+    "gynecomastia"
+  ],
+  "tests": [
+    "afp",
+    "quantitative-hcg",
+    "ldh"
+  ]
+}

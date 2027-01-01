@@ -1,0 +1,19 @@
+id: secondary-syphilis
+name: Secondary syphilis
+aliases:
+  - Second stage of syphilis
+summary: A stage of syphilis that can cause a rash involving the palms or soles as well as more
+  general symptoms.
+sources:
+  - med-syphilis-tests
+review_status: draft
+category: Infection
+doid: DOID:4157
+symptoms:
+  - fever
+  - swollen-glands
+  - rash
+  - headache
+  - muscle-pain
+tests:
+  - syphilis-screen

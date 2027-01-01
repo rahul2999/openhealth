@@ -1,0 +1,23 @@
+{
+  "id": "dark-urine",
+  "name": "Dark urine",
+  "aliases": [
+    "Dark-colored urine"
+  ],
+  "summary": "Urine that appears darker than usual.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Drug-induced liver injury",
+      "url": "https://medlineplus.gov/ency/article/000226.htm"
+    },
+    {
+      "title": "MedlinePlus • Hepatitis",
+      "url": "https://medlineplus.gov/ency/article/001154.htm"
+    }
+  ],
+  "diseases": [
+    "drug-induced-hepatitis",
+    "hepatitis"
+  ]
+}

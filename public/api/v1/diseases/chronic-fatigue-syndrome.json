@@ -1,0 +1,24 @@
+{
+  "id": "chronic-fatigue-syndrome",
+  "name": "Myalgic encephalomyelitis/chronic fatigue syndrome",
+  "aliases": [
+    "ME/CFS",
+    "Chronic fatigue syndrome"
+  ],
+  "summary": "A long-term illness involving profound fatigue and worsening symptoms after exertion. Rest may provide little relief.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS)",
+      "url": "https://medlineplus.gov/ency/article/001244.htm"
+    }
+  ],
+  "category": "Neurological",
+  "doid": "DOID:8544",
+  "symptoms": [
+    "fatigue",
+    "dizziness",
+    "headache"
+  ],
+  "tests": []
+}

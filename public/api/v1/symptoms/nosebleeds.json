@@ -13,6 +13,7 @@
     }
   ],
   "diseases": [
-    "aplastic-anemia"
+    "aplastic-anemia",
+    "thrombocytopenia"
   ]
 }

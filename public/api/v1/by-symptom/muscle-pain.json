@@ -3,12 +3,16 @@
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
   "diseases": [
     "systemic-lupus",
+    "endocarditis",
+    "cryoglobulinemia",
     "dengue",
     "influenza",
     "lyme-disease",
     "malaria",
     "mumps",
+    "secondary-syphilis",
     "syphilis",
+    "toxoplasmosis",
     "muscular-dystrophy",
     "polymyalgia-rheumatica"
   ]

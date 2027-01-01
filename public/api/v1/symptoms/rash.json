@@ -21,11 +21,14 @@
     }
   ],
   "diseases": [
+    "drug-induced-hepatitis",
     "food-allergy",
+    "hereditary-angioedema",
     "dengue",
     "lyme-disease",
     "measles",
     "mononucleosis",
+    "secondary-syphilis",
     "syphilis"
   ]
 }

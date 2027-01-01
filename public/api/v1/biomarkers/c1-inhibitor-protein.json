@@ -1,0 +1,22 @@
+{
+  "id": "c1-inhibitor-protein",
+  "name": "C1 esterase inhibitor",
+  "aliases": [
+    "C1-INH"
+  ],
+  "summary": "A protein that regulates parts of the complement system. Some forms of hereditary angioedema involve reduced levels or activity.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • C1 esterase inhibitor",
+      "url": "https://medlineplus.gov/ency/article/003353.htm"
+    },
+    {
+      "title": "MedlinePlus • Hereditary angioedema",
+      "url": "https://medlineplus.gov/ency/article/001456.htm"
+    }
+  ],
+  "tests": [
+    "c1-inhibitor"
+  ]
+}

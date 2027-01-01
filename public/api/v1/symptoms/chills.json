@@ -17,11 +17,16 @@
     }
   ],
   "diseases": [
+    "endocarditis",
+    "diverticulitis",
+    "peritonitis",
     "non-hodgkin-lymphoma",
     "bacterial-sepsis",
     "covid-19",
     "influenza",
     "malaria",
+    "osteomyelitis",
+    "septic-arthritis",
     "tuberculosis",
     "pneumonia",
     "viral-pneumonia"

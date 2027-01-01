@@ -1,0 +1,10 @@
+id: catecholamines
+name: Catecholamines
+aliases:
+  - Plasma catecholamine levels
+summary: A group of substances including epinephrine, norepinephrine and dopamine.
+sources:
+  - ref-003561
+review_status: draft
+tests:
+  - catecholamine-test

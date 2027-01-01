@@ -1,0 +1,18 @@
+{
+  "id": "nail-pits",
+  "name": "Nail pitting",
+  "aliases": [
+    "Pitted nails"
+  ],
+  "summary": "Small depressions in the surface of a nail.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Psoriatic arthritis",
+      "url": "https://medlineplus.gov/ency/article/000413.htm"
+    }
+  ],
+  "diseases": [
+    "psoriatic-arthritis"
+  ]
+}

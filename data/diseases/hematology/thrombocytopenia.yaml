@@ -1,0 +1,20 @@
+id: thrombocytopenia
+name: Thrombocytopenia
+aliases:
+  - Low platelet count
+summary: A low platelet count can increase bleeding and bruising. Some people have no outward signs.
+sources:
+  - ref-000586
+review_status: draft
+category: Blood
+doid: DOID:1588
+symptoms:
+  - bleeding-gums
+  - easy-bruising
+  - nosebleeds
+  - petechiae
+tests:
+  - cbc
+  - ptt
+  - pt-inr
+  - blood-smear

@@ -1,0 +1,9 @@
+id: recurrent-infections
+name: Recurrent infections
+aliases:
+  - Repeated infections
+summary: Infections that occur repeatedly, sometimes at several sites.
+sources:
+  - ref-001307
+  - ref-001476
+review_status: draft

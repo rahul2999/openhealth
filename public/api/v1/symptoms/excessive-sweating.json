@@ -13,6 +13,9 @@
     }
   ],
   "diseases": [
-    "acromegaly"
+    "acute-myocardial-infarction",
+    "acromegaly",
+    "osteomyelitis",
+    "pulmonary-edema"
   ]
 }

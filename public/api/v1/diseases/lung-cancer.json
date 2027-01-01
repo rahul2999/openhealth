@@ -1,0 +1,30 @@
+{
+  "id": "lung-cancer",
+  "name": "Lung cancer",
+  "aliases": [
+    "Pulmonary cancer"
+  ],
+  "summary": "Cancer starting in the lung can cause a persistent cough or no early symptoms. A blood count can form part of the evaluation.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Lung cancer",
+      "url": "https://medlineplus.gov/ency/article/007270.htm"
+    }
+  ],
+  "category": "Cancer",
+  "doid": "DOID:1324",
+  "symptoms": [
+    "chest-pain",
+    "cough",
+    "hemoptysis",
+    "fatigue",
+    "weight-loss",
+    "loss-of-appetite",
+    "breathlessness",
+    "wheezing"
+  ],
+  "tests": [
+    "cbc"
+  ]
+}

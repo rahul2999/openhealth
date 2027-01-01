@@ -1,0 +1,15 @@
+id: hyperprolactinemia
+name: Hyperprolactinemia
+aliases:
+  - High blood prolactin
+summary: Elevated prolactin can interfere with reproductive function and change menstrual cycles.
+sources:
+  - prolactin-test
+review_status: draft
+category: Endocrine
+doid: DOID:12700
+symptoms:
+  - irregular-periods
+  - infertility
+tests:
+  - prolactin-test

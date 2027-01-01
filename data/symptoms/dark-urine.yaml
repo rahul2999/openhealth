@@ -1,0 +1,9 @@
+id: dark-urine
+name: Dark urine
+aliases:
+  - Dark-colored urine
+summary: Urine that appears darker than usual.
+sources:
+  - ref-000226
+  - ref-001154
+review_status: draft

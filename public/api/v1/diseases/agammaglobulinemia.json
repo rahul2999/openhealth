@@ -1,0 +1,24 @@
+{
+  "id": "agammaglobulinemia",
+  "name": "Agammaglobulinemia",
+  "aliases": [
+    "Agammaglobulinaemia"
+  ],
+  "summary": "A severe shortage of antibodies reduces protection against infections, which may recur from early childhood.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Agammaglobulinemia",
+      "url": "https://medlineplus.gov/ency/article/001307.htm"
+    }
+  ],
+  "category": "Immunology",
+  "doid": "DOID:2583",
+  "symptoms": [
+    "recurrent-infections",
+    "loose-stools"
+  ],
+  "tests": [
+    "immunoglobulins"
+  ]
+}

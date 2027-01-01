@@ -1,0 +1,24 @@
+{
+  "id": "hyperprolactinemia",
+  "name": "Hyperprolactinemia",
+  "aliases": [
+    "High blood prolactin"
+  ],
+  "summary": "Elevated prolactin can interfere with reproductive function and change menstrual cycles.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Prolactin test",
+      "url": "https://medlineplus.gov/lab-tests/prolactin-levels/"
+    }
+  ],
+  "category": "Endocrine",
+  "doid": "DOID:12700",
+  "symptoms": [
+    "irregular-periods",
+    "infertility"
+  ],
+  "tests": [
+    "prolactin-test"
+  ]
+}

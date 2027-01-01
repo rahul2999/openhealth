@@ -13,6 +13,8 @@
     }
   ],
   "diseases": [
+    "subacute-thyroiditis",
+    "hereditary-angioedema",
     "medullary-thyroid-carcinoma"
   ]
 }

@@ -1,0 +1,29 @@
+{
+  "id": "hepatitis",
+  "name": "Hepatitis",
+  "aliases": [
+    "Liver inflammation"
+  ],
+  "summary": "Liver inflammation can have infectious, immune or other causes. Symptoms and duration vary with the cause.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Hepatitis",
+      "url": "https://medlineplus.gov/ency/article/001154.htm"
+    }
+  ],
+  "category": "Digestive",
+  "doid": "DOID:2237",
+  "symptoms": [
+    "abdominal-pain",
+    "bloating",
+    "dark-urine",
+    "fatigue",
+    "fever",
+    "itching",
+    "jaundice"
+  ],
+  "tests": [
+    "liver-panel"
+  ]
+}

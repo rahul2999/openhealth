@@ -1,0 +1,23 @@
+id: toxoplasmosis
+name: Toxoplasmosis
+aliases:
+  - Toxoplasma infection
+summary: A parasitic infection that can pass unnoticed. Brain and eye complications are a particular
+  concern with weakened immunity.
+sources:
+  - ref-000637
+  - ref-003514
+review_status: draft
+category: Infection
+doid: DOID:9965
+symptoms:
+  - swollen-glands
+  - headache
+  - fever
+  - muscle-pain
+  - sore-throat
+  - vision
+  - confusion
+  - seizures
+tests:
+  - toxoplasma-serology

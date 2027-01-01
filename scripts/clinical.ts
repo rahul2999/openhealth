@@ -13,7 +13,7 @@ import { additional } from './additional.ts'
 import { sources, release } from './releases.ts'
 
 const attribution =
-  'This service uses the Human Phenotype Ontology (2026-12-09). Find out more at https://hpo.jax.org/. Human Phenotype Ontology Consortium. Disease mappings adapted from Mondo 2026-12-01 (https://mondo.monarchinitiative.org/). Includes Orphanet data via HPO (https://www.orphadata.com/). Mondo and Orphadata Science use https://creativecommons.org/licenses/by/4.0/. Additional evidence uses Disease Ontology 2026-12-22 (CC0) and AI-curated DisMech v0.1.51 (BSD-3-Clause, https://rahul2999.github.io/openhealth/dismech-license.txt).'
+  'This service uses the Human Phenotype Ontology (2026-12-09). Find out more at https://hpo.jax.org/. Human Phenotype Ontology Consortium. Disease mappings and selected findings adapted from Mondo 2026-12-01 (https://mondo.monarchinitiative.org/). Includes Orphanet data via HPO (https://www.orphadata.com/). Mondo and Orphadata Science use https://creativecommons.org/licenses/by/4.0/. Additional evidence uses Disease Ontology 2026-12-22 (CC0) and AI-curated DisMech v0.1.51 (BSD-3-Clause, https://rahul2999.github.io/openhealth/dismech-license.txt).'
 const notice =
   'Reported features may include examination or laboratory findings and are not necessarily symptoms. Measurement links identify what an assay measures. They do not establish a clinical indication. These data have no clinical review and cannot diagnose or exclude a condition.'
 const stanzas = (text: string) =>
@@ -256,8 +256,9 @@ export async function clinical(
   )
   const eligible = new Map<string, string>()
   const excluded = new Set<string>()
+  const mondoSource = await release('mappings')
   const links = crosswalk(
-    await release('mappings'),
+    mondoSource,
     new Set(terms.map((t) => t.id)),
     extra,
     eligible,
@@ -278,7 +279,15 @@ export async function clinical(
     excluded,
     selected,
   )
-  const originCounts = additional(terms, rows, eligible, hp, excluded, synonyms)
+  const originCounts = additional(
+    terms,
+    rows,
+    eligible,
+    hp,
+    excluded,
+    synonyms,
+    mondoSource,
+  )
   if (originCounts.withAuthorStatements !== selected.size)
     throw Error('Missing selected HPO statement')
   for (const term of extra.values())

@@ -13,8 +13,11 @@
     }
   ],
   "diseases": [
+    "endocarditis",
     "crohns-disease",
     "ulcerative-colitis",
+    "subacute-thyroiditis",
+    "osteomyelitis",
     "polymyalgia-rheumatica"
   ],
   "biomarkers": [

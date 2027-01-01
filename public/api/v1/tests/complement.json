@@ -13,6 +13,8 @@
     }
   ],
   "diseases": [
+    "cryoglobulinemia",
+    "hereditary-angioedema",
     "poststreptococcal-glomerulonephritis"
   ],
   "biomarkers": [

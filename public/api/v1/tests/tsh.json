@@ -18,7 +18,8 @@
     "hyperthyroidism",
     "congenital-hypothyroidism",
     "graves-disease",
-    "hypopituitarism"
+    "hypopituitarism",
+    "subacute-thyroiditis"
   ],
   "biomarkers": [
     "thyrotropin"

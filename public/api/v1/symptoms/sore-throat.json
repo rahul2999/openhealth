@@ -13,12 +13,14 @@
     }
   ],
   "diseases": [
+    "allergic-rhinitis",
     "common-cold",
     "covid-19",
     "influenza",
     "measles",
     "mononucleosis",
     "swine-influenza",
-    "syphilis"
+    "syphilis",
+    "toxoplasmosis"
   ]
 }

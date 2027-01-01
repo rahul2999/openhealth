@@ -1,0 +1,9 @@
+id: anxiety
+name: Anxiety
+aliases:
+  - Anxious feelings
+summary: Feelings of nervousness or worry that can accompany physical symptoms.
+sources:
+  - ref-000387
+  - ref-000140
+review_status: draft

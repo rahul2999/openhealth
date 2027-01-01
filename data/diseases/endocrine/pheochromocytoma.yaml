@@ -1,0 +1,26 @@
+id: pheochromocytoma
+name: Pheochromocytoma
+aliases:
+  - Phaeochromocytoma
+summary: A tumor that can release bursts of hormones. Headaches and a pounding heartbeat may occur
+  in episodes.
+sources:
+  - ref-000340
+  - ref-003561
+review_status: draft
+category: Endocrine
+doid: DOID:0050771
+symptoms:
+  - headache
+  - palpitations
+  - high-blood-pressure
+  - abdominal-pain
+  - chest-pain
+  - pallor
+  - weight-loss
+  - nausea
+  - vomiting
+  - breathlessness
+tests:
+  - catecholamine-test
+  - blood-glucose

@@ -1,0 +1,18 @@
+{
+  "id": "neck-pain",
+  "name": "Neck pain",
+  "aliases": [
+    "Pain in the neck"
+  ],
+  "summary": "Pain felt in the neck, which can sometimes spread to nearby areas.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Subacute thyroiditis",
+      "url": "https://medlineplus.gov/ency/article/000375.htm"
+    }
+  ],
+  "diseases": [
+    "subacute-thyroiditis"
+  ]
+}

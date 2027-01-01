@@ -225,6 +225,32 @@
     ]
   },
   {
+    "id": "psoriatic-arthritis",
+    "name": "Psoriatic arthritis",
+    "aliases": [
+      "PsA"
+    ],
+    "summary": "Inflammatory joint disease associated with psoriasis. Rheumatoid factor and anti-CCP help investigate alternative causes of arthritis. Neither confirms psoriatic arthritis.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Psoriatic arthritis",
+        "url": "https://medlineplus.gov/ency/article/000413.htm"
+      }
+    ],
+    "category": "Autoimmune",
+    "doid": "DOID:9008",
+    "symptoms": [
+      "joint-swelling",
+      "nail-pits",
+      "back-pain"
+    ],
+    "tests": [
+      "rheumatoid-factor",
+      "anti-ccp"
+    ]
+  },
+  {
     "id": "rheumatoid-arthritis",
     "name": "Rheumatoid arthritis",
     "aliases": [
@@ -316,6 +342,34 @@
     ]
   },
   {
+    "id": "acute-myocardial-infarction",
+    "name": "Acute myocardial infarction",
+    "aliases": [
+      "Acute heart attack"
+    ],
+    "summary": "An acute loss of blood supply damages heart muscle. Clinicians may check for changes in troponin over time.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Troponin",
+        "url": "https://medlineplus.gov/lab-tests/troponin-test/"
+      }
+    ],
+    "category": "Heart",
+    "doid": "DOID:9408",
+    "symptoms": [
+      "chest-pain",
+      "nausea",
+      "vomiting",
+      "dizziness",
+      "fast-heartbeat",
+      "excessive-sweating"
+    ],
+    "tests": [
+      "cardiac-troponin"
+    ]
+  },
+  {
     "id": "deep-vein-thrombosis",
     "name": "Deep vein thrombosis",
     "aliases": [
@@ -336,6 +390,38 @@
     ],
     "tests": [
       "d-dimer-test"
+    ]
+  },
+  {
+    "id": "endocarditis",
+    "name": "Endocarditis",
+    "aliases": [
+      "Inflammation of the heart lining"
+    ],
+    "summary": "Inflammation affects the heart lining and often the valves. Blood cultures can help identify an infectious cause.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Endocarditis",
+        "url": "https://medlineplus.gov/ency/article/001098.htm"
+      }
+    ],
+    "category": "Heart",
+    "doid": "DOID:10314",
+    "symptoms": [
+      "fever",
+      "chills",
+      "fatigue",
+      "weight-loss",
+      "loss-of-appetite",
+      "muscle-pain",
+      "joint-pain"
+    ],
+    "tests": [
+      "blood-culture",
+      "cbc",
+      "crp",
+      "esr"
     ]
   },
   {
@@ -476,6 +562,73 @@
     ]
   },
   {
+    "id": "cholecystitis",
+    "name": "Cholecystitis",
+    "aliases": [
+      "Gallbladder inflammation"
+    ],
+    "summary": "Gallbladder inflammation can occur suddenly or recur over time. The listed blood tests relate to evaluation of an acute episode.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Acute cholecystitis",
+        "url": "https://medlineplus.gov/ency/article/000264.htm"
+      },
+      {
+        "title": "MedlinePlus • Chronic cholecystitis",
+        "url": "https://medlineplus.gov/ency/article/000217.htm"
+      }
+    ],
+    "category": "Digestive",
+    "doid": "DOID:1949",
+    "symptoms": [
+      "abdominal-pain",
+      "back-pain",
+      "fever",
+      "nausea",
+      "vomiting",
+      "jaundice"
+    ],
+    "tests": [
+      "amylase-test",
+      "lipase-test",
+      "bilirubin-test",
+      "cbc",
+      "liver-panel"
+    ]
+  },
+  {
+    "id": "choledocholithiasis",
+    "name": "Choledocholithiasis",
+    "aliases": [
+      "Common bile duct stones"
+    ],
+    "summary": "A stone in the common bile duct can obstruct bile flow. Symptoms may first appear when the duct becomes blocked.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Choledocholithiasis",
+        "url": "https://medlineplus.gov/ency/article/000274.htm"
+      }
+    ],
+    "category": "Digestive",
+    "doid": "DOID:11755",
+    "symptoms": [
+      "abdominal-pain",
+      "back-pain",
+      "fever",
+      "jaundice",
+      "loss-of-appetite",
+      "nausea",
+      "vomiting"
+    ],
+    "tests": [
+      "liver-panel",
+      "amylase-test",
+      "lipase-test"
+    ]
+  },
+  {
     "id": "cholestasis",
     "name": "Cholestasis",
     "aliases": [
@@ -572,6 +725,67 @@
     ]
   },
   {
+    "id": "diverticulitis",
+    "name": "Diverticulitis",
+    "aliases": [
+      "Inflamed diverticula"
+    ],
+    "summary": "Inflammation of pouches in the bowel wall can cause new or worsening abdominal pain, often on the lower left.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Diverticulitis",
+        "url": "https://medlineplus.gov/ency/article/000257.htm"
+      }
+    ],
+    "category": "Digestive",
+    "doid": "DOID:7475",
+    "symptoms": [
+      "abdominal-pain",
+      "bloating",
+      "fever",
+      "chills",
+      "nausea",
+      "vomiting",
+      "loss-of-appetite"
+    ],
+    "tests": []
+  },
+  {
+    "id": "drug-induced-hepatitis",
+    "name": "Drug-induced hepatitis",
+    "aliases": [
+      "Medication-induced hepatitis"
+    ],
+    "summary": "A medicine can inflame the liver. Blood tests can show injury, and identifying the cause requires a medication history.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Drug-induced liver injury",
+        "url": "https://medlineplus.gov/ency/article/000226.htm"
+      }
+    ],
+    "category": "Digestive",
+    "doid": "DOID:2044",
+    "symptoms": [
+      "abdominal-pain",
+      "dark-urine",
+      "loose-stools",
+      "fatigue",
+      "fever",
+      "headache",
+      "jaundice",
+      "loss-of-appetite",
+      "nausea",
+      "vomiting",
+      "rash",
+      "itching"
+    ],
+    "tests": [
+      "liver-panel"
+    ]
+  },
+  {
     "id": "gerd",
     "name": "Gastroesophageal reflux disease",
     "aliases": [
@@ -625,6 +839,35 @@
       "cbc",
       "potassium-test",
       "serum-creatinine"
+    ]
+  },
+  {
+    "id": "hepatitis",
+    "name": "Hepatitis",
+    "aliases": [
+      "Liver inflammation"
+    ],
+    "summary": "Liver inflammation can have infectious, immune or other causes. Symptoms and duration vary with the cause.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hepatitis",
+        "url": "https://medlineplus.gov/ency/article/001154.htm"
+      }
+    ],
+    "category": "Digestive",
+    "doid": "DOID:2237",
+    "symptoms": [
+      "abdominal-pain",
+      "bloating",
+      "dark-urine",
+      "fatigue",
+      "fever",
+      "itching",
+      "jaundice"
+    ],
+    "tests": [
+      "liver-panel"
     ]
   },
   {
@@ -682,6 +925,35 @@
       "amylase-test",
       "lipase-test"
     ]
+  },
+  {
+    "id": "peritonitis",
+    "name": "Peritonitis",
+    "aliases": [
+      "Peritoneal inflammation"
+    ],
+    "summary": "Inflammation of the abdominal lining can make movement or pressure on the abdomen painful.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Peritonitis",
+        "url": "https://medlineplus.gov/ency/article/001335.htm"
+      }
+    ],
+    "category": "Digestive",
+    "doid": "DOID:8283",
+    "symptoms": [
+      "abdominal-pain",
+      "bloating",
+      "fever",
+      "chills",
+      "fatigue",
+      "nausea",
+      "vomiting",
+      "fast-heartbeat",
+      "breathlessness"
+    ],
+    "tests": []
   },
   {
     "id": "ulcerative-colitis",
@@ -959,6 +1231,30 @@
     ]
   },
   {
+    "id": "hyperprolactinemia",
+    "name": "Hyperprolactinemia",
+    "aliases": [
+      "High blood prolactin"
+    ],
+    "summary": "Elevated prolactin can interfere with reproductive function and change menstrual cycles.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Prolactin test",
+        "url": "https://medlineplus.gov/lab-tests/prolactin-levels/"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:12700",
+    "symptoms": [
+      "irregular-periods",
+      "infertility"
+    ],
+    "tests": [
+      "prolactin-test"
+    ]
+  },
+  {
     "id": "hypoglycemia",
     "name": "Hypoglycemia",
     "aliases": [
@@ -1080,6 +1376,76 @@
       "lh",
       "tsh",
       "testosterone-test"
+    ]
+  },
+  {
+    "id": "insulinoma",
+    "name": "Insulinoma",
+    "aliases": [
+      "Insulin-producing pancreatic tumor"
+    ],
+    "summary": "A pancreatic tumor that releases insulin and can cause low blood sugar, particularly when a meal is delayed.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Insulinoma",
+        "url": "https://medlineplus.gov/ency/article/000387.htm"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:3892",
+    "symptoms": [
+      "confusion",
+      "vision",
+      "seizures",
+      "dizziness",
+      "headache",
+      "weight-gain",
+      "fast-heartbeat",
+      "palpitations",
+      "anxiety"
+    ],
+    "tests": [
+      "blood-glucose",
+      "insulin-test",
+      "c-peptide"
+    ]
+  },
+  {
+    "id": "pheochromocytoma",
+    "name": "Pheochromocytoma",
+    "aliases": [
+      "Phaeochromocytoma"
+    ],
+    "summary": "A tumor that can release bursts of hormones. Headaches and a pounding heartbeat may occur in episodes.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Pheochromocytoma",
+        "url": "https://medlineplus.gov/ency/article/000340.htm"
+      },
+      {
+        "title": "MedlinePlus • Catecholamine blood test",
+        "url": "https://medlineplus.gov/ency/article/003561.htm"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:0050771",
+    "symptoms": [
+      "headache",
+      "palpitations",
+      "high-blood-pressure",
+      "abdominal-pain",
+      "chest-pain",
+      "pallor",
+      "weight-loss",
+      "nausea",
+      "vomiting",
+      "breathlessness"
+    ],
+    "tests": [
+      "catecholamine-test",
+      "blood-glucose"
     ]
   },
   {
@@ -1232,6 +1598,38 @@
     ],
     "tests": [
       "prolactin-test"
+    ]
+  },
+  {
+    "id": "subacute-thyroiditis",
+    "name": "Subacute thyroiditis",
+    "aliases": [
+      "De Quervain thyroiditis"
+    ],
+    "summary": "Inflammation can make the thyroid painful and temporarily change the amount of thyroid hormone in the blood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Subacute thyroiditis",
+        "url": "https://medlineplus.gov/ency/article/000375.htm"
+      }
+    ],
+    "category": "Endocrine",
+    "doid": "DOID:7165",
+    "symptoms": [
+      "neck-pain",
+      "swallowing",
+      "hoarseness",
+      "fatigue",
+      "fever"
+    ],
+    "tests": [
+      "tsh",
+      "free-t4",
+      "t3",
+      "thyroglobulin",
+      "esr",
+      "crp"
     ]
   },
   {
@@ -1875,6 +2273,168 @@
     ]
   },
   {
+    "id": "thrombocytopenia",
+    "name": "Thrombocytopenia",
+    "aliases": [
+      "Low platelet count"
+    ],
+    "summary": "A low platelet count can increase bleeding and bruising. Some people have no outward signs.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Thrombocytopenia",
+        "url": "https://medlineplus.gov/ency/article/000586.htm"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:1588",
+    "symptoms": [
+      "bleeding-gums",
+      "easy-bruising",
+      "nosebleeds",
+      "petechiae"
+    ],
+    "tests": [
+      "cbc",
+      "ptt",
+      "pt-inr",
+      "blood-smear"
+    ]
+  },
+  {
+    "id": "thrombocytosis",
+    "name": "Thrombocytosis",
+    "aliases": [
+      "Elevated platelet count"
+    ],
+    "summary": "Platelet counts rise above the normal range. Many people have no symptoms, but bleeding can occur at very high counts.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "NHLBI • Thrombocythemia and thrombocytosis",
+        "url": "https://www.nhlbi.nih.gov/health/thrombocythemia-thrombocytosis"
+      }
+    ],
+    "category": "Blood",
+    "doid": "DOID:2228",
+    "symptoms": [
+      "unusual-bleeding"
+    ],
+    "tests": [
+      "cbc"
+    ]
+  },
+  {
+    "id": "agammaglobulinemia",
+    "name": "Agammaglobulinemia",
+    "aliases": [
+      "Agammaglobulinaemia"
+    ],
+    "summary": "A severe shortage of antibodies reduces protection against infections, which may recur from early childhood.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Agammaglobulinemia",
+        "url": "https://medlineplus.gov/ency/article/001307.htm"
+      }
+    ],
+    "category": "Immunology",
+    "doid": "DOID:2583",
+    "symptoms": [
+      "recurrent-infections",
+      "loose-stools"
+    ],
+    "tests": [
+      "immunoglobulins"
+    ]
+  },
+  {
+    "id": "allergic-rhinitis",
+    "name": "Allergic rhinitis",
+    "aliases": [
+      "Hay fever"
+    ],
+    "summary": "An allergic reaction in the nose can cause sneezing and congestion. Specific IgE testing can help investigate possible triggers.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Allergic rhinitis",
+        "url": "https://medlineplus.gov/ency/article/000813.htm"
+      }
+    ],
+    "category": "Allergy",
+    "doid": "DOID:4481",
+    "symptoms": [
+      "itching",
+      "runny-nose",
+      "sneezing",
+      "congestion",
+      "cough",
+      "sore-throat",
+      "fatigue",
+      "headache"
+    ],
+    "tests": [
+      "specific-ige"
+    ]
+  },
+  {
+    "id": "angioedema",
+    "name": "Angioedema",
+    "aliases": [
+      "Angioneurotic edema"
+    ],
+    "summary": "Swelling develops below the surface of the skin, often around the eyes or lips. Hives can accompany some episodes.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Angioedema",
+        "url": "https://medlineplus.gov/ency/article/000846.htm"
+      }
+    ],
+    "category": "Immunology",
+    "doid": "DOID:1558",
+    "symptoms": [
+      "edema",
+      "hives",
+      "abdominal-pain",
+      "breathlessness"
+    ],
+    "tests": []
+  },
+  {
+    "id": "cryoglobulinemia",
+    "name": "Cryoglobulinemia",
+    "aliases": [
+      "Cryoglobulinaemia"
+    ],
+    "summary": "Proteins that precipitate in the cold circulate in the blood. The effects depend on the type of protein and organs involved.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Cryoglobulinemia",
+        "url": "https://medlineplus.gov/ency/article/000540.htm"
+      },
+      {
+        "title": "MedlinePlus • Cryoglobulins",
+        "url": "https://medlineplus.gov/ency/article/003555.htm"
+      }
+    ],
+    "category": "Immunology",
+    "doid": "DOID:2917",
+    "symptoms": [
+      "fatigue",
+      "muscle-pain",
+      "joint-pain",
+      "purpura"
+    ],
+    "tests": [
+      "cbc",
+      "complement",
+      "cryoglobulin-test"
+    ]
+  },
+  {
     "id": "food-allergy",
     "name": "Food allergy",
     "aliases": [
@@ -1904,6 +2464,64 @@
     ],
     "tests": [
       "specific-ige"
+    ]
+  },
+  {
+    "id": "hereditary-angioedema",
+    "name": "Hereditary angioedema",
+    "aliases": [
+      "HAE"
+    ],
+    "summary": "Inherited episodes of deeper tissue swelling can involve the gut or airway. Testing may include C1 inhibitor and the complement protein C4.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Hereditary angioedema",
+        "url": "https://medlineplus.gov/ency/article/001456.htm"
+      },
+      {
+        "title": "MedlinePlus • C1 esterase inhibitor",
+        "url": "https://medlineplus.gov/ency/article/003353.htm"
+      }
+    ],
+    "category": "Immunology",
+    "doid": "DOID:14735",
+    "symptoms": [
+      "hoarseness",
+      "abdominal-pain",
+      "edema",
+      "vomiting",
+      "dehydration",
+      "loose-stools",
+      "rash"
+    ],
+    "tests": [
+      "c1-inhibitor",
+      "complement"
+    ]
+  },
+  {
+    "id": "selective-iga-deficiency",
+    "name": "Selective IgA deficiency",
+    "aliases": [
+      "Selective immunoglobulin A deficiency"
+    ],
+    "summary": "Very low IgA may accompany repeated infections or chronic diarrhea. Many people have no symptoms.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Selective deficiency of IgA",
+        "url": "https://medlineplus.gov/ency/article/001476.htm"
+      }
+    ],
+    "category": "Immunology",
+    "doid": "DOID:11701",
+    "symptoms": [
+      "recurrent-infections",
+      "loose-stools"
+    ],
+    "tests": [
+      "immunoglobulins"
     ]
   },
   {
@@ -2288,6 +2906,36 @@
     ]
   },
   {
+    "id": "osteomyelitis",
+    "name": "Osteomyelitis",
+    "aliases": [
+      "Bone infection"
+    ],
+    "summary": "Infection in bone can cause local pain and warmth. Symptoms can vary with age.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Osteomyelitis",
+        "url": "https://medlineplus.gov/ency/article/000437.htm"
+      }
+    ],
+    "category": "Infection",
+    "doid": "DOID:1019",
+    "symptoms": [
+      "bone-pain",
+      "excessive-sweating",
+      "fever",
+      "chills"
+    ],
+    "tests": [
+      "blood-culture",
+      "cbc",
+      "differential",
+      "crp",
+      "esr"
+    ]
+  },
+  {
     "id": "pulmonary-tuberculosis",
     "name": "Pulmonary tuberculosis",
     "aliases": [
@@ -2313,6 +2961,60 @@
     ],
     "tests": [
       "igra"
+    ]
+  },
+  {
+    "id": "secondary-syphilis",
+    "name": "Secondary syphilis",
+    "aliases": [
+      "Second stage of syphilis"
+    ],
+    "summary": "A stage of syphilis that can cause a rash involving the palms or soles as well as more general symptoms.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Syphilis Tests",
+        "url": "https://medlineplus.gov/lab-tests/syphilis-tests/"
+      }
+    ],
+    "category": "Infection",
+    "doid": "DOID:4157",
+    "symptoms": [
+      "fever",
+      "swollen-glands",
+      "rash",
+      "headache",
+      "muscle-pain"
+    ],
+    "tests": [
+      "syphilis-screen"
+    ]
+  },
+  {
+    "id": "septic-arthritis",
+    "name": "Septic arthritis",
+    "aliases": [
+      "Infectious arthritis"
+    ],
+    "summary": "Infection in a joint often causes sudden pain and swelling. Evaluation can also involve testing fluid from the joint.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Septic arthritis",
+        "url": "https://medlineplus.gov/ency/article/000430.htm"
+      }
+    ],
+    "category": "Infection",
+    "doid": "DOID:813",
+    "symptoms": [
+      "joint-pain",
+      "joint-swelling",
+      "fever",
+      "chills"
+    ],
+    "tests": [
+      "cbc",
+      "blood-culture"
     ]
   },
   {
@@ -2373,6 +3075,40 @@
     ],
     "tests": [
       "syphilis-screen"
+    ]
+  },
+  {
+    "id": "toxoplasmosis",
+    "name": "Toxoplasmosis",
+    "aliases": [
+      "Toxoplasma infection"
+    ],
+    "summary": "A parasitic infection that can pass unnoticed. Brain and eye complications are a particular concern with weakened immunity.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Toxoplasmosis",
+        "url": "https://medlineplus.gov/ency/article/000637.htm"
+      },
+      {
+        "title": "MedlinePlus • Toxoplasma blood test",
+        "url": "https://medlineplus.gov/ency/article/003514.htm"
+      }
+    ],
+    "category": "Infection",
+    "doid": "DOID:9965",
+    "symptoms": [
+      "swollen-glands",
+      "headache",
+      "fever",
+      "muscle-pain",
+      "sore-throat",
+      "vision",
+      "confusion",
+      "seizures"
+    ],
+    "tests": [
+      "toxoplasma-serology"
     ]
   },
   {
@@ -2479,6 +3215,35 @@
       "liver-panel",
       "cbc",
       "pt-inr"
+    ]
+  },
+  {
+    "id": "beriberi",
+    "name": "Beriberi",
+    "aliases": [
+      "Thiamine deficiency disease"
+    ],
+    "summary": "Thiamine deficiency can affect nerves and walking in the dry form or the heart and circulation in the wet form.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Beriberi",
+        "url": "https://medlineplus.gov/ency/article/000339.htm"
+      }
+    ],
+    "category": "Metabolic",
+    "doid": "DOID:13725",
+    "symptoms": [
+      "altered-gait",
+      "confusion",
+      "tingling",
+      "vomiting",
+      "fast-heartbeat",
+      "breathlessness",
+      "leg-swelling"
+    ],
+    "tests": [
+      "thiamine-test"
     ]
   },
   {
@@ -2612,6 +3377,33 @@
     ]
   },
   {
+    "id": "hypokalemia",
+    "name": "Hypokalemia",
+    "aliases": [
+      "Low blood potassium"
+    ],
+    "summary": "Blood potassium is below the expected range. Small changes may go unnoticed, while larger falls can disrupt heart rhythm.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Low blood potassium",
+        "url": "https://medlineplus.gov/ency/article/000479.htm"
+      }
+    ],
+    "category": "Metabolic",
+    "doid": "DOID:4500",
+    "symptoms": [
+      "constipation",
+      "palpitations",
+      "fatigue",
+      "muscle-weakness",
+      "tingling"
+    ],
+    "tests": [
+      "potassium-test"
+    ]
+  },
+  {
     "id": "hypophosphatemia",
     "name": "Hypophosphatemia",
     "aliases": [
@@ -2668,6 +3460,65 @@
       "bmp",
       "ketone-test",
       "lactate-test"
+    ]
+  },
+  {
+    "id": "osteomalacia",
+    "name": "Osteomalacia",
+    "aliases": [
+      "Softening of bones"
+    ],
+    "summary": "Poor mineralization leaves bones soft and prone to fractures. Low calcium can contribute to cramps and tingling.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Osteomalacia",
+        "url": "https://medlineplus.gov/ency/article/000376.htm"
+      }
+    ],
+    "category": "Metabolic",
+    "doid": "DOID:10573",
+    "symptoms": [
+      "bone-pain",
+      "muscle-weakness",
+      "tingling",
+      "muscle-cramps"
+    ],
+    "tests": [
+      "vitamin-d",
+      "serum-creatinine",
+      "calcium-test",
+      "phosphate-test",
+      "electrolytes",
+      "alp-test",
+      "pth"
+    ]
+  },
+  {
+    "id": "reye-syndrome",
+    "name": "Reye syndrome",
+    "aliases": [
+      "Reye's syndrome"
+    ],
+    "summary": "An acute illness affecting the liver and brain, often in children. Vomiting can precede rapid changes in alertness.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Reye syndrome",
+        "url": "https://medlineplus.gov/ency/article/001565.htm"
+      }
+    ],
+    "category": "Metabolic",
+    "doid": "DOID:14525",
+    "symptoms": [
+      "vomiting",
+      "confusion",
+      "nausea",
+      "seizures"
+    ],
+    "tests": [
+      "liver-panel",
+      "ammonia-test"
     ]
   },
   {
@@ -2760,6 +3611,30 @@
     "tests": [
       "ceruloplasmin-test"
     ]
+  },
+  {
+    "id": "chronic-fatigue-syndrome",
+    "name": "Myalgic encephalomyelitis/chronic fatigue syndrome",
+    "aliases": [
+      "ME/CFS",
+      "Chronic fatigue syndrome"
+    ],
+    "summary": "A long-term illness involving profound fatigue and worsening symptoms after exertion. Rest may provide little relief.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS)",
+        "url": "https://medlineplus.gov/ency/article/001244.htm"
+      }
+    ],
+    "category": "Neurological",
+    "doid": "DOID:8544",
+    "symptoms": [
+      "fatigue",
+      "dizziness",
+      "headache"
+    ],
+    "tests": []
   },
   {
     "id": "hackmann-di-donato",
@@ -3112,6 +3987,36 @@
     ]
   },
   {
+    "id": "lung-cancer",
+    "name": "Lung cancer",
+    "aliases": [
+      "Pulmonary cancer"
+    ],
+    "summary": "Cancer starting in the lung can cause a persistent cough or no early symptoms. A blood count can form part of the evaluation.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Lung cancer",
+        "url": "https://medlineplus.gov/ency/article/007270.htm"
+      }
+    ],
+    "category": "Cancer",
+    "doid": "DOID:1324",
+    "symptoms": [
+      "chest-pain",
+      "cough",
+      "hemoptysis",
+      "fatigue",
+      "weight-loss",
+      "loss-of-appetite",
+      "breathlessness",
+      "wheezing"
+    ],
+    "tests": [
+      "cbc"
+    ]
+  },
+  {
     "id": "medullary-thyroid-carcinoma",
     "name": "Medullary thyroid carcinoma",
     "aliases": [
@@ -3253,6 +4158,66 @@
     "tests": [
       "cbc",
       "liver-panel"
+    ]
+  },
+  {
+    "id": "stomach-cancer",
+    "name": "Stomach cancer",
+    "aliases": [
+      "Gastric cancer"
+    ],
+    "summary": "Cancer in the stomach can be silent early on. A blood count can check for associated anemia.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Stomach cancer",
+        "url": "https://medlineplus.gov/ency/article/000223.htm"
+      }
+    ],
+    "category": "Cancer",
+    "doid": "DOID:10534",
+    "symptoms": [
+      "abdominal-pain",
+      "swallowing",
+      "loss-of-appetite",
+      "nausea",
+      "fatigue",
+      "weight-loss"
+    ],
+    "tests": [
+      "cbc"
+    ]
+  },
+  {
+    "id": "testicular-cancer",
+    "name": "Testicular cancer",
+    "aliases": [
+      "Cancer of the testis"
+    ],
+    "summary": "Cancer in a testicle may appear as a painless lump. Evaluation can include ultrasound and blood tumor markers.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Testicular cancer",
+        "url": "https://medlineplus.gov/ency/article/001288.htm"
+      },
+      {
+        "title": "MedlinePlus • HCG blood test - quantitative",
+        "url": "https://medlineplus.gov/ency/article/003510.htm"
+      }
+    ],
+    "category": "Cancer",
+    "doid": "DOID:2998",
+    "symptoms": [
+      "testicular-pain",
+      "abdominal-pain",
+      "back-pain",
+      "gynecomastia"
+    ],
+    "tests": [
+      "afp",
+      "quantitative-hcg",
+      "ldh"
     ]
   },
   {
@@ -3566,6 +4531,37 @@
     "tests": [
       "cbc",
       "abg"
+    ]
+  },
+  {
+    "id": "pulmonary-edema",
+    "name": "Pulmonary edema",
+    "aliases": [
+      "Pulmonary oedema"
+    ],
+    "summary": "Fluid accumulates in the lungs and can severely impair breathing, particularly when lying flat.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Pulmonary edema",
+        "url": "https://medlineplus.gov/ency/article/000140.htm"
+      }
+    ],
+    "category": "Respiratory",
+    "doid": "DOID:11396",
+    "symptoms": [
+      "hemoptysis",
+      "orthopnea",
+      "wheezing",
+      "breathlessness",
+      "anxiety",
+      "leg-swelling",
+      "pallor",
+      "excessive-sweating"
+    ],
+    "tests": [
+      "abg",
+      "cbc"
     ]
   },
   {

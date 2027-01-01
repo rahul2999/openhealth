@@ -14,6 +14,7 @@
   ],
   "diseases": [
     "iron-deficiency-anemia",
+    "pheochromocytoma",
     "alpha-thalassemia",
     "aplastic-anemia",
     "autoimmune-hemolytic-anemia",
@@ -22,6 +23,7 @@
     "sickle-cell-anemia",
     "thalassemia",
     "vitamin-b12-deficiency",
-    "renal-cell-carcinoma"
+    "renal-cell-carcinoma",
+    "pulmonary-edema"
   ]
 }

@@ -1,0 +1,29 @@
+{
+  "id": "beriberi",
+  "name": "Beriberi",
+  "aliases": [
+    "Thiamine deficiency disease"
+  ],
+  "summary": "Thiamine deficiency can affect nerves and walking in the dry form or the heart and circulation in the wet form.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Beriberi",
+      "url": "https://medlineplus.gov/ency/article/000339.htm"
+    }
+  ],
+  "category": "Metabolic",
+  "doid": "DOID:13725",
+  "symptoms": [
+    "altered-gait",
+    "confusion",
+    "tingling",
+    "vomiting",
+    "fast-heartbeat",
+    "breathlessness",
+    "leg-swelling"
+  ],
+  "tests": [
+    "thiamine-test"
+  ]
+}

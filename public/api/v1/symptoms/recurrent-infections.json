@@ -1,0 +1,23 @@
+{
+  "id": "recurrent-infections",
+  "name": "Recurrent infections",
+  "aliases": [
+    "Repeated infections"
+  ],
+  "summary": "Infections that occur repeatedly, sometimes at several sites.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Agammaglobulinemia",
+      "url": "https://medlineplus.gov/ency/article/001307.htm"
+    },
+    {
+      "title": "MedlinePlus • Selective deficiency of IgA",
+      "url": "https://medlineplus.gov/ency/article/001476.htm"
+    }
+  ],
+  "diseases": [
+    "agammaglobulinemia",
+    "selective-iga-deficiency"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "palpitations",
+  "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
+  "diseases": [
+    "insulinoma",
+    "pheochromocytoma",
+    "hypokalemia"
+  ]
+}

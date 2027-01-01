@@ -2,8 +2,10 @@
   "id": "swallowing",
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
   "diseases": [
+    "subacute-thyroiditis",
     "wilson-disease",
     "myasthenia-gravis",
-    "medullary-thyroid-carcinoma"
+    "medullary-thyroid-carcinoma",
+    "stomach-cancer"
   ]
 }

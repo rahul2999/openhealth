@@ -1,0 +1,28 @@
+{
+  "id": "stomach-cancer",
+  "name": "Stomach cancer",
+  "aliases": [
+    "Gastric cancer"
+  ],
+  "summary": "Cancer in the stomach can be silent early on. A blood count can check for associated anemia.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Stomach cancer",
+      "url": "https://medlineplus.gov/ency/article/000223.htm"
+    }
+  ],
+  "category": "Cancer",
+  "doid": "DOID:10534",
+  "symptoms": [
+    "abdominal-pain",
+    "swallowing",
+    "loss-of-appetite",
+    "nausea",
+    "fatigue",
+    "weight-loss"
+  ],
+  "tests": [
+    "cbc"
+  ]
+}

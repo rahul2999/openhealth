@@ -1,0 +1,26 @@
+id: drug-induced-hepatitis
+name: Drug-induced hepatitis
+aliases:
+  - Medication-induced hepatitis
+summary: A medicine can inflame the liver. Blood tests can show injury, and identifying the cause
+  requires a medication history.
+sources:
+  - ref-000226
+review_status: draft
+category: Digestive
+doid: DOID:2044
+symptoms:
+  - abdominal-pain
+  - dark-urine
+  - loose-stools
+  - fatigue
+  - fever
+  - headache
+  - jaundice
+  - loss-of-appetite
+  - nausea
+  - vomiting
+  - rash
+  - itching
+tests:
+  - liver-panel

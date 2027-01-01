@@ -13,6 +13,7 @@
     }
   ],
   "diseases": [
+    "secondary-syphilis",
     "syphilis"
   ],
   "biomarkers": [

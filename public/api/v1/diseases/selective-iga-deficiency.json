@@ -1,0 +1,24 @@
+{
+  "id": "selective-iga-deficiency",
+  "name": "Selective IgA deficiency",
+  "aliases": [
+    "Selective immunoglobulin A deficiency"
+  ],
+  "summary": "Very low IgA may accompany repeated infections or chronic diarrhea. Many people have no symptoms.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Selective deficiency of IgA",
+      "url": "https://medlineplus.gov/ency/article/001476.htm"
+    }
+  ],
+  "category": "Immunology",
+  "doid": "DOID:11701",
+  "symptoms": [
+    "recurrent-infections",
+    "loose-stools"
+  ],
+  "tests": [
+    "immunoglobulins"
+  ]
+}

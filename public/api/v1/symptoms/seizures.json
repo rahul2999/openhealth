@@ -15,7 +15,10 @@
   "diseases": [
     "hypoglycemia",
     "hypoparathyroidism",
+    "insulinoma",
+    "toxoplasmosis",
     "hypophosphatemia",
+    "reye-syndrome",
     "id-86"
   ]
 }

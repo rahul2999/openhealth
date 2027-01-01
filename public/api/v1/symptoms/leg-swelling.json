@@ -23,6 +23,8 @@
   "diseases": [
     "deep-vein-thrombosis",
     "heart-failure",
-    "chronic-kidney-disease"
+    "beriberi",
+    "chronic-kidney-disease",
+    "pulmonary-edema"
   ]
 }

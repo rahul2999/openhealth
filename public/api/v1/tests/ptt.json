@@ -13,7 +13,8 @@
     }
   ],
   "diseases": [
-    "disseminated-intravascular-coagulation"
+    "disseminated-intravascular-coagulation",
+    "thrombocytopenia"
   ],
   "biomarkers": [
     "ptt-marker"

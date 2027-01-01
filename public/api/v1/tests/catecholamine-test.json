@@ -1,0 +1,21 @@
+{
+  "id": "catecholamine-test",
+  "name": "Catecholamine blood test",
+  "aliases": [
+    "Plasma catecholamines"
+  ],
+  "summary": "Measures catecholamines in blood. Stress and some medicines can influence the result.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Catecholamine blood test",
+      "url": "https://medlineplus.gov/ency/article/003561.htm"
+    }
+  ],
+  "diseases": [
+    "pheochromocytoma"
+  ],
+  "biomarkers": [
+    "catecholamines"
+  ]
+}

@@ -1,0 +1,9 @@
+id: infertility
+name: Infertility
+aliases:
+  - Difficulty conceiving
+summary: Difficulty achieving pregnancy, which can involve factors affecting either partner.
+sources:
+  - ref-001191
+  - prolactin-test
+review_status: draft

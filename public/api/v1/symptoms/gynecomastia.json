@@ -1,0 +1,18 @@
+{
+  "id": "gynecomastia",
+  "name": "Gynecomastia",
+  "aliases": [
+    "Male breast enlargement"
+  ],
+  "summary": "Enlargement of breast gland tissue in males.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Testicular cancer",
+      "url": "https://medlineplus.gov/ency/article/001288.htm"
+    }
+  ],
+  "diseases": [
+    "testicular-cancer"
+  ]
+}

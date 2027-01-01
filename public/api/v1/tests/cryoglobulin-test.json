@@ -1,0 +1,21 @@
+{
+  "id": "cryoglobulin-test",
+  "name": "Cryoglobulin test",
+  "aliases": [
+    "Serum cryoglobulin test"
+  ],
+  "summary": "Checks for proteins in the blood that come out of solution in the cold.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Cryoglobulins",
+      "url": "https://medlineplus.gov/ency/article/003555.htm"
+    }
+  ],
+  "diseases": [
+    "cryoglobulinemia"
+  ],
+  "biomarkers": [
+    "cryoglobulins"
+  ]
+}

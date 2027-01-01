@@ -13,7 +13,8 @@
     }
   ],
   "diseases": [
-    "hepatocellular-carcinoma"
+    "hepatocellular-carcinoma",
+    "testicular-cancer"
   ],
   "biomarkers": [
     "afp-marker"

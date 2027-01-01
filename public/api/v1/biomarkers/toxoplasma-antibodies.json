@@ -1,0 +1,18 @@
+{
+  "id": "toxoplasma-antibodies",
+  "name": "Toxoplasma antibodies",
+  "aliases": [
+    "Toxoplasma IgG and IgM"
+  ],
+  "summary": "Antibodies that can appear in response to Toxoplasma infection. Interpretation depends on the antibody class and timing.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Toxoplasma blood test",
+      "url": "https://medlineplus.gov/ency/article/003514.htm"
+    }
+  ],
+  "tests": [
+    "toxoplasma-serology"
+  ]
+}

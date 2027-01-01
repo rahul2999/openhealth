@@ -1,0 +1,9 @@
+id: hemoptysis
+name: Coughing up blood
+aliases:
+  - Hemoptysis
+summary: Blood or blood-streaked material brought up by coughing.
+sources:
+  - ref-000140
+  - ref-007270
+review_status: draft

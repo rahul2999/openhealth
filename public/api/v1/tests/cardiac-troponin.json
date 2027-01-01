@@ -13,6 +13,7 @@
     }
   ],
   "diseases": [
+    "acute-myocardial-infarction",
     "myocardial-infarction"
   ],
   "biomarkers": [

@@ -1,0 +1,23 @@
+{
+  "id": "blood-culture",
+  "name": "Blood culture",
+  "aliases": [
+    "Microbial blood culture"
+  ],
+  "summary": "Looks for microorganisms in blood. A positive result requires interpretation because contamination can occur.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Blood culture",
+      "url": "https://medlineplus.gov/ency/article/003744.htm"
+    }
+  ],
+  "diseases": [
+    "endocarditis",
+    "osteomyelitis",
+    "septic-arthritis"
+  ],
+  "biomarkers": [
+    "blood-culture-growth"
+  ]
+}

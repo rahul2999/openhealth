@@ -1,0 +1,24 @@
+id: osteomalacia
+name: Osteomalacia
+aliases:
+  - Softening of bones
+summary: Poor mineralization leaves bones soft and prone to fractures. Low calcium can contribute to
+  cramps and tingling.
+sources:
+  - ref-000376
+review_status: draft
+category: Metabolic
+doid: DOID:10573
+symptoms:
+  - bone-pain
+  - muscle-weakness
+  - tingling
+  - muscle-cramps
+tests:
+  - vitamin-d
+  - serum-creatinine
+  - calcium-test
+  - phosphate-test
+  - electrolytes
+  - alp-test
+  - pth

@@ -1,0 +1,24 @@
+{
+  "id": "palpitations",
+  "name": "Palpitations",
+  "aliases": [
+    "Pounding heartbeat"
+  ],
+  "summary": "A noticeable heartbeat that may feel like pounding or skipped beats.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Low blood potassium",
+      "url": "https://medlineplus.gov/ency/article/000479.htm"
+    },
+    {
+      "title": "MedlinePlus • Pheochromocytoma",
+      "url": "https://medlineplus.gov/ency/article/000340.htm"
+    }
+  ],
+  "diseases": [
+    "insulinoma",
+    "pheochromocytoma",
+    "hypokalemia"
+  ]
+}

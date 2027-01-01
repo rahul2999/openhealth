@@ -2,12 +2,14 @@
   "id": "sore-throat",
   "notice": "Educational drafts without clinical review. Associations are incomplete and cannot diagnose, exclude disease or recommend tests.",
   "diseases": [
+    "allergic-rhinitis",
     "common-cold",
     "covid-19",
     "influenza",
     "measles",
     "mononucleosis",
     "swine-influenza",
-    "syphilis"
+    "syphilis",
+    "toxoplasmosis"
   ]
 }

@@ -1,0 +1,23 @@
+id: choledocholithiasis
+name: Choledocholithiasis
+aliases:
+  - Common bile duct stones
+summary: A stone in the common bile duct can obstruct bile flow. Symptoms may first appear when the
+  duct becomes blocked.
+sources:
+  - ref-000274
+review_status: draft
+category: Digestive
+doid: DOID:11755
+symptoms:
+  - abdominal-pain
+  - back-pain
+  - fever
+  - jaundice
+  - loss-of-appetite
+  - nausea
+  - vomiting
+tests:
+  - liver-panel
+  - amylase-test
+  - lipase-test

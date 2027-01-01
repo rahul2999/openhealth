@@ -1,0 +1,12 @@
+id: c1-inhibitor-protein
+name: C1 esterase inhibitor
+aliases:
+  - C1-INH
+summary: A protein that regulates parts of the complement system. Some forms of hereditary
+  angioedema involve reduced levels or activity.
+sources:
+  - ref-003353
+  - ref-001456
+review_status: draft
+tests:
+  - c1-inhibitor

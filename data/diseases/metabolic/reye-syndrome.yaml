@@ -1,0 +1,19 @@
+id: reye-syndrome
+name: Reye syndrome
+aliases:
+  - Reye's syndrome
+summary: An acute illness affecting the liver and brain, often in children. Vomiting can precede
+  rapid changes in alertness.
+sources:
+  - ref-001565
+review_status: draft
+category: Metabolic
+doid: DOID:14525
+symptoms:
+  - vomiting
+  - confusion
+  - nausea
+  - seizures
+tests:
+  - liver-panel
+  - ammonia-test

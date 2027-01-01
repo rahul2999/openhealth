@@ -1,0 +1,27 @@
+{
+  "id": "diverticulitis",
+  "name": "Diverticulitis",
+  "aliases": [
+    "Inflamed diverticula"
+  ],
+  "summary": "Inflammation of pouches in the bowel wall can cause new or worsening abdominal pain, often on the lower left.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Diverticulitis",
+      "url": "https://medlineplus.gov/ency/article/000257.htm"
+    }
+  ],
+  "category": "Digestive",
+  "doid": "DOID:7475",
+  "symptoms": [
+    "abdominal-pain",
+    "bloating",
+    "fever",
+    "chills",
+    "nausea",
+    "vomiting",
+    "loss-of-appetite"
+  ],
+  "tests": []
+}

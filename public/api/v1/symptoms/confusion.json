@@ -17,9 +17,13 @@
     "diabetic-ketoacidosis",
     "hyperparathyroidism",
     "hypoglycemia",
+    "insulinoma",
     "disseminated-intravascular-coagulation",
+    "toxoplasmosis",
+    "beriberi",
     "hypophosphatemia",
     "metabolic-acidosis",
+    "reye-syndrome",
     "vitamin-b12-deficiency"
   ]
 }

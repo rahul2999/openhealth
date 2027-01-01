@@ -1,0 +1,22 @@
+id: allergic-rhinitis
+name: Allergic rhinitis
+aliases:
+  - Hay fever
+summary: An allergic reaction in the nose can cause sneezing and congestion. Specific IgE testing
+  can help investigate possible triggers.
+sources:
+  - ref-000813
+review_status: draft
+category: Allergy
+doid: DOID:4481
+symptoms:
+  - itching
+  - runny-nose
+  - sneezing
+  - congestion
+  - cough
+  - sore-throat
+  - fatigue
+  - headache
+tests:
+  - specific-ige

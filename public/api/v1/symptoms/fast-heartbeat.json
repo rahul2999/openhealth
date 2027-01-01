@@ -21,9 +21,13 @@
     }
   ],
   "diseases": [
+    "acute-myocardial-infarction",
     "pulmonary-embolism",
     "acute-pancreatitis",
+    "peritonitis",
     "graves-disease",
-    "bacterial-sepsis"
+    "insulinoma",
+    "bacterial-sepsis",
+    "beriberi"
   ]
 }

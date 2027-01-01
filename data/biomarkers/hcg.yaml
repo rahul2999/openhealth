@@ -1,0 +1,11 @@
+id: hcg
+name: Human chorionic gonadotropin
+aliases:
+  - hCG
+summary: A hormone produced during pregnancy that can also be elevated in some tumors.
+sources:
+  - ref-003510
+  - ref-001288
+review_status: draft
+tests:
+  - quantitative-hcg

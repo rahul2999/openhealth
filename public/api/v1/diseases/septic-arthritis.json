@@ -1,0 +1,27 @@
+{
+  "id": "septic-arthritis",
+  "name": "Septic arthritis",
+  "aliases": [
+    "Infectious arthritis"
+  ],
+  "summary": "Infection in a joint often causes sudden pain and swelling. Evaluation can also involve testing fluid from the joint.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Septic arthritis",
+      "url": "https://medlineplus.gov/ency/article/000430.htm"
+    }
+  ],
+  "category": "Infection",
+  "doid": "DOID:813",
+  "symptoms": [
+    "joint-pain",
+    "joint-swelling",
+    "fever",
+    "chills"
+  ],
+  "tests": [
+    "cbc",
+    "blood-culture"
+  ]
+}

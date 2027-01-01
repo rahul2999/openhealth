@@ -1,0 +1,17 @@
+id: angioedema
+name: Angioedema
+aliases:
+  - Angioneurotic edema
+summary: Swelling develops below the surface of the skin, often around the eyes or lips. Hives can
+  accompany some episodes.
+sources:
+  - ref-000846
+review_status: draft
+category: Immunology
+doid: DOID:1558
+symptoms:
+  - edema
+  - hives
+  - abdominal-pain
+  - breathlessness
+tests: []

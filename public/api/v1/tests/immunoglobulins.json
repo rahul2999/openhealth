@@ -12,7 +12,10 @@
       "url": "https://medlineplus.gov/lab-tests/immunoglobulins-blood-test/"
     }
   ],
-  "diseases": [],
+  "diseases": [
+    "agammaglobulinemia",
+    "selective-iga-deficiency"
+  ],
   "biomarkers": [
     "iga",
     "igg",

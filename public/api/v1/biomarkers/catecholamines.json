@@ -1,0 +1,18 @@
+{
+  "id": "catecholamines",
+  "name": "Catecholamines",
+  "aliases": [
+    "Plasma catecholamine levels"
+  ],
+  "summary": "A group of substances including epinephrine, norepinephrine and dopamine.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Catecholamine blood test",
+      "url": "https://medlineplus.gov/ency/article/003561.htm"
+    }
+  ],
+  "tests": [
+    "catecholamine-test"
+  ]
+}

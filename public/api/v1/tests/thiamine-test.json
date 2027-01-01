@@ -1,0 +1,25 @@
+{
+  "id": "thiamine-test",
+  "name": "Thiamine blood test",
+  "aliases": [
+    "Vitamin B1 blood test"
+  ],
+  "summary": "Checks the level of vitamin B1 in blood when deficiency is a concern.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Beriberi",
+      "url": "https://medlineplus.gov/ency/article/000339.htm"
+    },
+    {
+      "title": "MedlinePlus • Vitamin B Test",
+      "url": "https://medlineplus.gov/lab-tests/vitamin-b-test/"
+    }
+  ],
+  "diseases": [
+    "beriberi"
+  ],
+  "biomarkers": [
+    "thiamine"
+  ]
+}

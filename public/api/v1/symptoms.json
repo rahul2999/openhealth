@@ -34,15 +34,20 @@
       "celiac-disease",
       "rheumatoid-arthritis",
       "systemic-lupus",
+      "endocarditis",
       "heart-failure",
       "restrictive-cardiomyopathy",
       "crohns-disease",
+      "drug-induced-hepatitis",
+      "hepatitis",
+      "peritonitis",
       "ulcerative-colitis",
       "addison-disease",
       "graves-disease",
       "hyperparathyroidism",
       "hypopituitarism",
       "primary-hyperparathyroidism",
+      "subacute-thyroiditis",
       "type-1-diabetes",
       "acute-lymphoblastic-leukemia",
       "acute-myeloid-leukemia",
@@ -61,6 +66,8 @@
       "sickle-cell-anemia",
       "sickle-cell-disease",
       "thalassemia",
+      "allergic-rhinitis",
+      "cryoglobulinemia",
       "covid-19",
       "hepatitis-a",
       "hepatitis-b",
@@ -77,9 +84,13 @@
       "alcoholic-ketoacidosis",
       "hemochromatosis",
       "hyperglycemia",
+      "hypokalemia",
       "vitamin-b12-deficiency",
+      "chronic-fatigue-syndrome",
       "myasthenia-gravis",
+      "lung-cancer",
       "pancreatic-cancer",
+      "stomach-cancer",
       "chronic-kidney-disease",
       "aat-deficiency",
       "copd",
@@ -103,12 +114,15 @@
     ],
     "diseases": [
       "iron-deficiency-anemia",
+      "acute-myocardial-infarction",
       "hypoglycemia",
       "hypopituitarism",
+      "insulinoma",
       "anemia",
       "hemolytic-anemia",
       "food-allergy",
-      "vitamin-b12-deficiency"
+      "vitamin-b12-deficiency",
+      "chronic-fatigue-syndrome"
     ]
   },
   {
@@ -146,6 +160,7 @@
     ],
     "diseases": [
       "iron-deficiency-anemia",
+      "pheochromocytoma",
       "alpha-thalassemia",
       "aplastic-anemia",
       "autoimmune-hemolytic-anemia",
@@ -154,7 +169,8 @@
       "sickle-cell-anemia",
       "thalassemia",
       "vitamin-b12-deficiency",
-      "renal-cell-carcinoma"
+      "renal-cell-carcinoma",
+      "pulmonary-edema"
     ]
   },
   {
@@ -178,7 +194,9 @@
       "myocardial-infarction",
       "pulmonary-embolism",
       "restrictive-cardiomyopathy",
+      "peritonitis",
       "diabetic-ketoacidosis",
+      "pheochromocytoma",
       "acute-lymphoblastic-leukemia",
       "acute-myeloid-leukemia",
       "anemia",
@@ -188,15 +206,19 @@
       "hemolytic-anemia",
       "sickle-cell-anemia",
       "thalassemia",
+      "angioedema",
       "bacterial-sepsis",
       "covid-19",
+      "beriberi",
       "vitamin-b12-deficiency",
       "myasthenia-gravis",
+      "lung-cancer",
       "medullary-thyroid-carcinoma",
       "aat-deficiency",
       "asthma",
       "copd",
       "pneumonia",
+      "pulmonary-edema",
       "viral-pneumonia"
     ]
   },
@@ -234,6 +256,7 @@
     ],
     "diseases": [
       "hypothyroidism",
+      "insulinoma",
       "polycystic-ovary-syndrome",
       "interstitial-nephritis",
       "nephrotic-syndrome"
@@ -320,10 +343,12 @@
       "type-2-diabetes",
       "granulomatosis-with-polyangiitis",
       "systemic-lupus",
+      "endocarditis",
       "chronic-pancreatitis",
       "crohns-disease",
       "addison-disease",
       "graves-disease",
+      "pheochromocytoma",
       "type-1-diabetes",
       "acute-myeloid-leukemia",
       "chronic-lymphocytic-leukemia",
@@ -336,8 +361,10 @@
       "colon-cancer",
       "colorectal-cancer",
       "hepatocellular-carcinoma",
+      "lung-cancer",
       "pancreatic-cancer",
       "renal-cell-carcinoma",
+      "stomach-cancer",
       "cystic-fibrosis",
       "polymyalgia-rheumatica"
     ]
@@ -461,17 +488,26 @@
       "autoimmune-hepatitis",
       "celiac-disease",
       "acute-pancreatitis",
+      "cholecystitis",
+      "choledocholithiasis",
       "cholestasis",
       "chronic-pancreatitis",
       "crohns-disease",
+      "diverticulitis",
+      "drug-induced-hepatitis",
+      "hepatitis",
       "lactose-intolerance",
       "pancreatitis",
+      "peritonitis",
       "ulcerative-colitis",
       "addison-disease",
       "diabetic-ketoacidosis",
       "hypoparathyroidism",
       "hypopituitarism",
+      "pheochromocytoma",
       "autoimmune-hemolytic-anemia",
+      "angioedema",
+      "hereditary-angioedema",
       "hepatitis-a",
       "hepatitis-b",
       "hepatitis-c",
@@ -486,6 +522,8 @@
       "ovarian-cancer",
       "pancreatic-cancer",
       "renal-cell-carcinoma",
+      "stomach-cancer",
+      "testicular-cancer",
       "polycystic-kidney-disease"
     ]
   },
@@ -509,7 +547,31 @@
       }
     ],
     "diseases": [
+      "beriberi",
       "nedgsaf"
+    ]
+  },
+  {
+    "id": "anxiety",
+    "name": "Anxiety",
+    "aliases": [
+      "Anxious feelings"
+    ],
+    "summary": "Feelings of nervousness or worry that can accompany physical symptoms.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Insulinoma",
+        "url": "https://medlineplus.gov/ency/article/000387.htm"
+      },
+      {
+        "title": "MedlinePlus • Pulmonary edema",
+        "url": "https://medlineplus.gov/ency/article/000140.htm"
+      }
+    ],
+    "diseases": [
+      "insulinoma",
+      "pulmonary-edema"
     ]
   },
   {
@@ -545,9 +607,13 @@
       }
     ],
     "diseases": [
+      "psoriatic-arthritis",
+      "cholecystitis",
+      "choledocholithiasis",
       "pancreatic-cancer",
       "prostate-cancer",
-      "renal-cell-carcinoma"
+      "renal-cell-carcinoma",
+      "testicular-cancer"
     ]
   },
   {
@@ -565,7 +631,8 @@
       }
     ],
     "diseases": [
-      "aplastic-anemia"
+      "aplastic-anemia",
+      "thrombocytopenia"
     ]
   },
   {
@@ -584,7 +651,10 @@
     ],
     "diseases": [
       "celiac-disease",
+      "diverticulitis",
+      "hepatitis",
       "lactose-intolerance",
+      "peritonitis",
       "ovarian-cancer"
     ]
   },
@@ -630,7 +700,9 @@
       "primary-hyperparathyroidism",
       "chronic-myeloid-leukemia",
       "multiple-myeloma",
+      "osteomyelitis",
       "hypophosphatemia",
+      "osteomalacia",
       "rickets"
     ]
   },
@@ -657,12 +729,15 @@
       }
     ],
     "diseases": [
+      "acute-myocardial-infarction",
       "myocardial-infarction",
       "pulmonary-embolism",
       "restrictive-cardiomyopathy",
+      "pheochromocytoma",
       "sickle-cell-anemia",
       "pulmonary-tuberculosis",
       "tuberculosis",
+      "lung-cancer",
       "aat-deficiency",
       "pneumonia",
       "viral-pneumonia"
@@ -705,11 +780,16 @@
       }
     ],
     "diseases": [
+      "endocarditis",
+      "diverticulitis",
+      "peritonitis",
       "non-hodgkin-lymphoma",
       "bacterial-sepsis",
       "covid-19",
       "influenza",
       "malaria",
+      "osteomyelitis",
+      "septic-arthritis",
       "tuberculosis",
       "pneumonia",
       "viral-pneumonia"
@@ -734,9 +814,13 @@
       "diabetic-ketoacidosis",
       "hyperparathyroidism",
       "hypoglycemia",
+      "insulinoma",
       "disseminated-intravascular-coagulation",
+      "toxoplasmosis",
+      "beriberi",
       "hypophosphatemia",
       "metabolic-acidosis",
+      "reye-syndrome",
       "vitamin-b12-deficiency"
     ]
   },
@@ -763,6 +847,7 @@
       }
     ],
     "diseases": [
+      "allergic-rhinitis",
       "common-cold",
       "covid-19",
       "influenza"
@@ -796,6 +881,7 @@
       "congenital-hypothyroidism",
       "primary-hyperparathyroidism",
       "hypercalcemia",
+      "hypokalemia",
       "colon-cancer",
       "colorectal-cancer",
       "ovarian-cancer"
@@ -829,6 +915,7 @@
       "pulmonary-embolism",
       "restrictive-cardiomyopathy",
       "gerd",
+      "allergic-rhinitis",
       "food-allergy",
       "common-cold",
       "covid-19",
@@ -837,12 +924,36 @@
       "pulmonary-tuberculosis",
       "swine-influenza",
       "tuberculosis",
+      "lung-cancer",
       "aat-deficiency",
       "asthma",
       "copd",
       "cystic-fibrosis",
       "pneumonia",
       "viral-pneumonia"
+    ]
+  },
+  {
+    "id": "dark-urine",
+    "name": "Dark urine",
+    "aliases": [
+      "Dark-colored urine"
+    ],
+    "summary": "Urine that appears darker than usual.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Drug-induced liver injury",
+        "url": "https://medlineplus.gov/ency/article/000226.htm"
+      },
+      {
+        "title": "MedlinePlus • Hepatitis",
+        "url": "https://medlineplus.gov/ency/article/001154.htm"
+      }
+    ],
+    "diseases": [
+      "drug-induced-hepatitis",
+      "hepatitis"
     ]
   },
   {
@@ -862,7 +973,8 @@
     "diseases": [
       "congenital-adrenal-hyperplasia",
       "diabetes-insipidus",
-      "diabetic-ketoacidosis"
+      "diabetic-ketoacidosis",
+      "hereditary-angioedema"
     ]
   },
   {
@@ -905,6 +1017,7 @@
       "chronic-lymphocytic-leukemia",
       "hemophilia",
       "leukemia",
+      "thrombocytopenia",
       "hepatocellular-carcinoma"
     ]
   },
@@ -925,6 +1038,8 @@
     ],
     "diseases": [
       "restrictive-cardiomyopathy",
+      "angioedema",
+      "hereditary-angioedema",
       "interstitial-nephritis",
       "nephrotic-syndrome",
       "poststreptococcal-glomerulonephritis"
@@ -981,7 +1096,10 @@
       }
     ],
     "diseases": [
-      "acromegaly"
+      "acute-myocardial-infarction",
+      "acromegaly",
+      "osteomyelitis",
+      "pulmonary-edema"
     ]
   },
   {
@@ -1043,10 +1161,14 @@
       }
     ],
     "diseases": [
+      "acute-myocardial-infarction",
       "pulmonary-embolism",
       "acute-pancreatitis",
+      "peritonitis",
       "graves-disease",
-      "bacterial-sepsis"
+      "insulinoma",
+      "bacterial-sepsis",
+      "beriberi"
     ]
   },
   {
@@ -1098,7 +1220,15 @@
     "diseases": [
       "granulomatosis-with-polyangiitis",
       "rheumatoid-arthritis",
+      "endocarditis",
       "acute-pancreatitis",
+      "cholecystitis",
+      "choledocholithiasis",
+      "diverticulitis",
+      "drug-induced-hepatitis",
+      "hepatitis",
+      "peritonitis",
+      "subacute-thyroiditis",
       "acute-lymphoblastic-leukemia",
       "acute-myeloid-leukemia",
       "chronic-lymphocytic-leukemia",
@@ -1120,8 +1250,12 @@
       "measles",
       "mononucleosis",
       "mumps",
+      "osteomyelitis",
       "pulmonary-tuberculosis",
+      "secondary-syphilis",
+      "septic-arthritis",
       "swine-influenza",
+      "toxoplasmosis",
       "tuberculosis",
       "viral-hepatitis",
       "renal-cell-carcinoma",
@@ -1172,6 +1306,24 @@
     ]
   },
   {
+    "id": "gynecomastia",
+    "name": "Gynecomastia",
+    "aliases": [
+      "Male breast enlargement"
+    ],
+    "summary": "Enlargement of breast gland tissue in males.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Testicular cancer",
+        "url": "https://medlineplus.gov/ency/article/001288.htm"
+      }
+    ],
+    "diseases": [
+      "testicular-cancer"
+    ]
+  },
+  {
     "id": "headache",
     "name": "Headache",
     "aliases": [
@@ -1204,15 +1356,19 @@
     "diseases": [
       "celiac-disease",
       "systemic-lupus",
+      "drug-induced-hepatitis",
       "diabetic-ketoacidosis",
       "hypoglycemia",
       "hypogonadism",
       "hypopituitarism",
+      "insulinoma",
+      "pheochromocytoma",
       "primary-aldosteronism",
       "prolactinoma",
       "anemia",
       "autoimmune-hemolytic-anemia",
       "hemolytic-anemia",
+      "allergic-rhinitis",
       "common-cold",
       "covid-19",
       "dengue",
@@ -1221,8 +1377,11 @@
       "malaria",
       "mononucleosis",
       "mumps",
+      "secondary-syphilis",
       "syphilis",
+      "toxoplasmosis",
       "hyperglycemia",
+      "chronic-fatigue-syndrome",
       "migraine",
       "viral-pneumonia"
     ]
@@ -1266,6 +1425,65 @@
     ]
   },
   {
+    "id": "hemoptysis",
+    "name": "Coughing up blood",
+    "aliases": [
+      "Hemoptysis"
+    ],
+    "summary": "Blood or blood-streaked material brought up by coughing.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Pulmonary edema",
+        "url": "https://medlineplus.gov/ency/article/000140.htm"
+      },
+      {
+        "title": "MedlinePlus • Lung cancer",
+        "url": "https://medlineplus.gov/ency/article/007270.htm"
+      }
+    ],
+    "diseases": [
+      "lung-cancer",
+      "pulmonary-edema"
+    ]
+  },
+  {
+    "id": "high-blood-pressure",
+    "name": "High blood pressure",
+    "aliases": [
+      "Hypertension"
+    ],
+    "summary": "Blood pressure above the expected range, sometimes without noticeable symptoms.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Pheochromocytoma",
+        "url": "https://medlineplus.gov/ency/article/000340.htm"
+      }
+    ],
+    "diseases": [
+      "pheochromocytoma"
+    ]
+  },
+  {
+    "id": "hives",
+    "name": "Hives",
+    "aliases": [
+      "Urticaria"
+    ],
+    "summary": "Raised welts on the skin that can itch.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Angioedema",
+        "url": "https://medlineplus.gov/ency/article/000846.htm"
+      }
+    ],
+    "diseases": [
+      "angioedema"
+    ]
+  },
+  {
     "id": "hoarseness",
     "name": "Hoarseness",
     "aliases": [
@@ -1280,7 +1498,31 @@
       }
     ],
     "diseases": [
+      "subacute-thyroiditis",
+      "hereditary-angioedema",
       "medullary-thyroid-carcinoma"
+    ]
+  },
+  {
+    "id": "infertility",
+    "name": "Infertility",
+    "aliases": [
+      "Difficulty conceiving"
+    ],
+    "summary": "Difficulty achieving pregnancy, which can involve factors affecting either partner.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Infertility",
+        "url": "https://medlineplus.gov/ency/article/001191.htm"
+      },
+      {
+        "title": "MedlinePlus • Prolactin test",
+        "url": "https://medlineplus.gov/lab-tests/prolactin-levels/"
+      }
+    ],
+    "diseases": [
+      "hyperprolactinemia"
     ]
   },
   {
@@ -1317,6 +1559,7 @@
       }
     ],
     "diseases": [
+      "hyperprolactinemia",
       "hypopituitarism",
       "polycystic-ovary-syndrome",
       "primary-ovarian-insufficiency"
@@ -1338,6 +1581,9 @@
     ],
     "diseases": [
       "cholestasis",
+      "drug-induced-hepatitis",
+      "hepatitis",
+      "allergic-rhinitis",
       "hypercholanemia-1"
     ]
   },
@@ -1357,7 +1603,11 @@
     ],
     "diseases": [
       "autoimmune-hepatitis",
+      "cholecystitis",
+      "choledocholithiasis",
       "cholestasis",
+      "drug-induced-hepatitis",
+      "hepatitis",
       "congenital-hypothyroidism",
       "alpha-thalassemia",
       "beta-thalassemia",
@@ -1410,14 +1660,17 @@
       "rheumatoid-arthritis",
       "scleroderma",
       "systemic-lupus",
+      "endocarditis",
       "primary-hyperparathyroidism",
       "hemophilia",
       "sickle-cell-anemia",
+      "cryoglobulinemia",
       "dengue",
       "hepatitis-a",
       "hepatitis-b",
       "hepatitis-c",
       "lyme-disease",
+      "septic-arthritis",
       "viral-hepatitis",
       "hemochromatosis",
       "polycystic-kidney-disease",
@@ -1464,9 +1717,11 @@
       }
     ],
     "diseases": [
+      "psoriatic-arthritis",
       "rheumatoid-arthritis",
       "scleroderma",
       "hemophilia",
+      "septic-arthritis",
       "poststreptococcal-glomerulonephritis",
       "gout"
     ]
@@ -1532,7 +1787,9 @@
     "diseases": [
       "deep-vein-thrombosis",
       "heart-failure",
-      "chronic-kidney-disease"
+      "beriberi",
+      "chronic-kidney-disease",
+      "pulmonary-edema"
     ]
   },
   {
@@ -1574,11 +1831,15 @@
     "diseases": [
       "chronic-pancreatitis",
       "crohns-disease",
+      "drug-induced-hepatitis",
       "lactose-intolerance",
       "ulcerative-colitis",
       "addison-disease",
       "congenital-adrenal-hyperplasia",
+      "agammaglobulinemia",
       "food-allergy",
+      "hereditary-angioedema",
+      "selective-iga-deficiency",
       "hepatitis-a",
       "swine-influenza",
       "colon-cancer",
@@ -1602,6 +1863,10 @@
     ],
     "diseases": [
       "autoimmune-hepatitis",
+      "endocarditis",
+      "choledocholithiasis",
+      "diverticulitis",
+      "drug-induced-hepatitis",
       "hyperparathyroidism",
       "hypopituitarism",
       "acute-myeloid-leukemia",
@@ -1610,6 +1875,8 @@
       "viral-hepatitis",
       "hypercalcemia",
       "vitamin-b12-deficiency",
+      "lung-cancer",
+      "stomach-cancer",
       "cystic-fibrosis",
       "viral-pneumonia"
     ]
@@ -1688,6 +1955,7 @@
     "diseases": [
       "hypoparathyroidism",
       "primary-aldosteronism",
+      "osteomalacia",
       "rickets",
       "chronic-kidney-disease"
     ]
@@ -1716,12 +1984,16 @@
     ],
     "diseases": [
       "systemic-lupus",
+      "endocarditis",
+      "cryoglobulinemia",
       "dengue",
       "influenza",
       "lyme-disease",
       "malaria",
       "mumps",
+      "secondary-syphilis",
       "syphilis",
+      "toxoplasmosis",
       "muscular-dystrophy",
       "polymyalgia-rheumatica"
     ]
@@ -1776,12 +2048,32 @@
       "graves-disease",
       "primary-aldosteronism",
       "primary-hyperparathyroidism",
+      "hypokalemia",
       "hypophosphatemia",
+      "osteomalacia",
       "rickets",
       "bvvls2",
       "duchenne-muscular-dystrophy",
       "muscular-dystrophy",
       "myasthenia-gravis"
+    ]
+  },
+  {
+    "id": "nail-pits",
+    "name": "Nail pitting",
+    "aliases": [
+      "Pitted nails"
+    ],
+    "summary": "Small depressions in the surface of a nail.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Psoriatic arthritis",
+        "url": "https://medlineplus.gov/ency/article/000413.htm"
+      }
+    ],
+    "diseases": [
+      "psoriatic-arthritis"
     ]
   },
   {
@@ -1824,16 +2116,23 @@
     ],
     "diseases": [
       "autoimmune-hepatitis",
+      "acute-myocardial-infarction",
       "heart-failure",
       "myocardial-infarction",
       "acute-pancreatitis",
+      "cholecystitis",
+      "choledocholithiasis",
       "cholestasis",
       "chronic-pancreatitis",
+      "diverticulitis",
+      "drug-induced-hepatitis",
       "gerd",
       "lactose-intolerance",
       "pancreatitis",
+      "peritonitis",
       "diabetic-ketoacidosis",
       "hyperparathyroidism",
+      "pheochromocytoma",
       "covid-19",
       "dengue",
       "hepatitis-a",
@@ -1844,12 +2143,32 @@
       "viral-hepatitis",
       "alcoholic-ketoacidosis",
       "hypercalcemia",
+      "reye-syndrome",
       "wilson-disease",
       "migraine",
+      "stomach-cancer",
       "chronic-kidney-disease",
       "interstitial-nephritis",
       "cystic-fibrosis",
       "pneumonia"
+    ]
+  },
+  {
+    "id": "neck-pain",
+    "name": "Neck pain",
+    "aliases": [
+      "Pain in the neck"
+    ],
+    "summary": "Pain felt in the neck, which can sometimes spread to nearby areas.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Subacute thyroiditis",
+        "url": "https://medlineplus.gov/ency/article/000375.htm"
+      }
+    ],
+    "diseases": [
+      "subacute-thyroiditis"
     ]
   },
   {
@@ -1910,7 +2229,26 @@
       }
     ],
     "diseases": [
-      "aplastic-anemia"
+      "aplastic-anemia",
+      "thrombocytopenia"
+    ]
+  },
+  {
+    "id": "orthopnea",
+    "name": "Breathlessness when lying flat",
+    "aliases": [
+      "Orthopnea"
+    ],
+    "summary": "Difficulty breathing that occurs when lying down.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Pulmonary edema",
+        "url": "https://medlineplus.gov/ency/article/000140.htm"
+      }
+    ],
+    "diseases": [
+      "pulmonary-edema"
     ]
   },
   {
@@ -1930,6 +2268,66 @@
     "diseases": [
       "prostate-cancer",
       "hemorrhagic-cystitis"
+    ]
+  },
+  {
+    "id": "palpitations",
+    "name": "Palpitations",
+    "aliases": [
+      "Pounding heartbeat"
+    ],
+    "summary": "A noticeable heartbeat that may feel like pounding or skipped beats.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Low blood potassium",
+        "url": "https://medlineplus.gov/ency/article/000479.htm"
+      },
+      {
+        "title": "MedlinePlus • Pheochromocytoma",
+        "url": "https://medlineplus.gov/ency/article/000340.htm"
+      }
+    ],
+    "diseases": [
+      "insulinoma",
+      "pheochromocytoma",
+      "hypokalemia"
+    ]
+  },
+  {
+    "id": "petechiae",
+    "name": "Petechiae",
+    "aliases": [
+      "Pinpoint bleeding spots"
+    ],
+    "summary": "Small red spots caused by bleeding under the skin.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Thrombocytopenia",
+        "url": "https://medlineplus.gov/ency/article/000586.htm"
+      }
+    ],
+    "diseases": [
+      "thrombocytopenia"
+    ]
+  },
+  {
+    "id": "purpura",
+    "name": "Purpura",
+    "aliases": [
+      "Purple bleeding spots"
+    ],
+    "summary": "Discolored patches caused by bleeding into the skin.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Cryoglobulinemia",
+        "url": "https://medlineplus.gov/ency/article/000540.htm"
+      }
+    ],
+    "diseases": [
+      "cryoglobulinemia"
     ]
   },
   {
@@ -1974,12 +2372,38 @@
       }
     ],
     "diseases": [
+      "drug-induced-hepatitis",
       "food-allergy",
+      "hereditary-angioedema",
       "dengue",
       "lyme-disease",
       "measles",
       "mononucleosis",
+      "secondary-syphilis",
       "syphilis"
+    ]
+  },
+  {
+    "id": "recurrent-infections",
+    "name": "Recurrent infections",
+    "aliases": [
+      "Repeated infections"
+    ],
+    "summary": "Infections that occur repeatedly, sometimes at several sites.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Agammaglobulinemia",
+        "url": "https://medlineplus.gov/ency/article/001307.htm"
+      },
+      {
+        "title": "MedlinePlus • Selective deficiency of IgA",
+        "url": "https://medlineplus.gov/ency/article/001476.htm"
+      }
+    ],
+    "diseases": [
+      "agammaglobulinemia",
+      "selective-iga-deficiency"
     ]
   },
   {
@@ -2015,6 +2439,7 @@
       }
     ],
     "diseases": [
+      "allergic-rhinitis",
       "swine-influenza"
     ]
   },
@@ -2035,7 +2460,10 @@
     "diseases": [
       "hypoglycemia",
       "hypoparathyroidism",
+      "insulinoma",
+      "toxoplasmosis",
       "hypophosphatemia",
+      "reye-syndrome",
       "id-86"
     ]
   },
@@ -2072,6 +2500,7 @@
       }
     ],
     "diseases": [
+      "allergic-rhinitis",
       "common-cold"
     ]
   },
@@ -2090,13 +2519,15 @@
       }
     ],
     "diseases": [
+      "allergic-rhinitis",
       "common-cold",
       "covid-19",
       "influenza",
       "measles",
       "mononucleosis",
       "swine-influenza",
-      "syphilis"
+      "syphilis",
+      "toxoplasmosis"
     ]
   },
   {
@@ -2133,9 +2564,11 @@
       }
     ],
     "diseases": [
+      "subacute-thyroiditis",
       "wilson-disease",
       "myasthenia-gravis",
-      "medullary-thyroid-carcinoma"
+      "medullary-thyroid-carcinoma",
+      "stomach-cancer"
     ]
   },
   {
@@ -2157,7 +2590,9 @@
       "chronic-lymphocytic-leukemia",
       "hodgkin-lymphoma",
       "non-hodgkin-lymphoma",
-      "mononucleosis"
+      "mononucleosis",
+      "secondary-syphilis",
+      "toxoplasmosis"
     ]
   },
   {
@@ -2179,6 +2614,24 @@
     ]
   },
   {
+    "id": "testicular-pain",
+    "name": "Testicular pain",
+    "aliases": [
+      "Testicle pain"
+    ],
+    "summary": "Pain or discomfort felt in a testicle.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Testicular cancer",
+        "url": "https://medlineplus.gov/ency/article/001288.htm"
+      }
+    ],
+    "diseases": [
+      "testicular-cancer"
+    ]
+  },
+  {
     "id": "tingling",
     "name": "Tingling",
     "aliases": [
@@ -2195,6 +2648,9 @@
     ],
     "diseases": [
       "hypoparathyroidism",
+      "beriberi",
+      "hypokalemia",
+      "osteomalacia",
       "vitamin-b12-deficiency"
     ]
   },
@@ -2219,6 +2675,7 @@
       "disseminated-intravascular-coagulation",
       "hemophilia",
       "leukemia",
+      "thrombocytosis",
       "hepatocellular-carcinoma"
     ]
   },
@@ -2238,8 +2695,10 @@
     ],
     "diseases": [
       "hypogonadism",
+      "insulinoma",
       "prolactinoma",
       "type-1-diabetes",
+      "toxoplasmosis",
       "hyperglycemia",
       "sca7",
       "myasthenia-gravis"
@@ -2264,21 +2723,31 @@
       }
     ],
     "diseases": [
+      "acute-myocardial-infarction",
       "myocardial-infarction",
       "acute-pancreatitis",
+      "cholecystitis",
+      "choledocholithiasis",
       "cholestasis",
       "chronic-pancreatitis",
+      "diverticulitis",
+      "drug-induced-hepatitis",
       "pancreatitis",
+      "peritonitis",
       "congenital-adrenal-hyperplasia",
       "diabetic-ketoacidosis",
+      "pheochromocytoma",
       "food-allergy",
+      "hereditary-angioedema",
       "hepatitis-a",
       "hepatitis-c",
       "swine-influenza",
       "viral-hepatitis",
       "alcoholic-ketoacidosis",
+      "beriberi",
       "galactosemia",
       "hypercalcemia",
+      "reye-syndrome",
       "wilson-disease",
       "migraine",
       "interstitial-nephritis",
@@ -2301,8 +2770,10 @@
     ],
     "diseases": [
       "food-allergy",
+      "lung-cancer",
       "asthma",
-      "copd"
+      "copd",
+      "pulmonary-edema"
     ]
   }
 ]

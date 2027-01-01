@@ -1,0 +1,8 @@
+id: cryoglobulin-test
+name: Cryoglobulin test
+aliases:
+  - Serum cryoglobulin test
+summary: Checks for proteins in the blood that come out of solution in the cold.
+sources:
+  - ref-003555
+review_status: draft

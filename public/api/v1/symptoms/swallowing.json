@@ -13,8 +13,10 @@
     }
   ],
   "diseases": [
+    "subacute-thyroiditis",
     "wilson-disease",
     "myasthenia-gravis",
-    "medullary-thyroid-carcinoma"
+    "medullary-thyroid-carcinoma",
+    "stomach-cancer"
   ]
 }

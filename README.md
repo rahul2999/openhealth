@@ -12,14 +12,14 @@ A static web app for exploring relationships between conditions, symptoms and bl
 | --- | --- |
 | [Library conditions](https://rahul2999.github.io/openhealth/api/v1/conditions.json) | 12,481 searchable entries. All non-root terms plus two standalone profiles. Each linked profile appears once. |
 | [Disease directory](data/ontology/) | 12,479 terms including subtypes and broader categories. All link to their Disease Ontology record. 10,209 have a definition and citations. |
-| [Condition profiles](data/diseases/) | 123 separately authored drafts used for symptom matching. 121 have explicit directory links. |
-| [Symptoms](data/symptoms/) | 89 entries with names and aliases |
-| [Blood tests](data/tests/) | 148 tests and panels |
-| [Biomarkers](data/biomarkers/) | 189 measurements, estimates and findings |
+| [Condition profiles](data/diseases/) | 157 separately authored drafts used for symptom matching. 155 have explicit directory links. |
+| [Symptoms](data/symptoms/) | 104 entries with names and aliases |
+| [Blood tests](data/tests/) | 155 tests and panels |
+| [Biomarkers](data/biomarkers/) | 196 measurements, estimates and findings |
 
-The [clinical evidence index](docs/EVIDENCE.md) covers all 12,479 terms. **6,483** have sourced symptoms or clinical findings. **1,498** have both a plain-language symptom or sign and a lab connection. **106** have disease-specific test links. A further **1,735** have measurement links alone. Missing links remain explicit. Supplemental sources include AI-curated [DisMech](https://github.com/monarch-initiative/dismech/releases/tag/v0.1.51) records. Check the cited paper before relying on an association.
+The [clinical evidence index](docs/EVIDENCE.md) covers all 12,479 terms. **7,146** have sourced symptoms or clinical findings. **1,600** have both a plain-language symptom or sign and a lab connection. **136** have disease-specific test links. A further **1,790** have measurement links alone. The remaining **5,333** terms have no sourced findings yet. Supplemental sources include AI-curated [DisMech](https://github.com/monarch-initiative/dismech/releases/tag/v0.1.51) records. Check the cited paper before relying on an association.
 
-This service uses the [Human Phenotype Ontology](https://hpo.jax.org/) (2026-12-09), including Orphanet data and selected HPO author statements citing OMIM records, and mappings from [Mondo](https://mondo.monarchinitiative.org/) (2026-12-01). See [sources and attribution](docs/EVIDENCE.md).
+This service uses the [Human Phenotype Ontology](https://hpo.jax.org/) (2026-12-09), including Orphanet data and selected HPO author statements citing OMIM records, and selected definitions, features and mappings from [Mondo](https://mondo.monarchinitiative.org/) (2026-12-01). See [sources and attribution](docs/EVIDENCE.md).
 
 ## Try it
 

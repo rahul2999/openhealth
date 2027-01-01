@@ -1,0 +1,27 @@
+{
+  "id": "hypokalemia",
+  "name": "Hypokalemia",
+  "aliases": [
+    "Low blood potassium"
+  ],
+  "summary": "Blood potassium is below the expected range. Small changes may go unnoticed, while larger falls can disrupt heart rhythm.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Low blood potassium",
+      "url": "https://medlineplus.gov/ency/article/000479.htm"
+    }
+  ],
+  "category": "Metabolic",
+  "doid": "DOID:4500",
+  "symptoms": [
+    "constipation",
+    "palpitations",
+    "fatigue",
+    "muscle-weakness",
+    "tingling"
+  ],
+  "tests": [
+    "potassium-test"
+  ]
+}

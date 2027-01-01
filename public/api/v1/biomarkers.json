@@ -677,6 +677,24 @@
     ]
   },
   {
+    "id": "blood-culture-growth",
+    "name": "Microbial growth in blood culture",
+    "aliases": [
+      "Positive blood culture"
+    ],
+    "summary": "Growth of microorganisms from a blood sample can indicate infection or contamination.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Blood culture",
+        "url": "https://medlineplus.gov/ency/article/003744.htm"
+      }
+    ],
+    "tests": [
+      "blood-culture"
+    ]
+  },
+  {
     "id": "blood-smear-marker",
     "name": "Blood cell morphology",
     "aliases": [
@@ -777,6 +795,28 @@
     ]
   },
   {
+    "id": "c1-inhibitor-protein",
+    "name": "C1 esterase inhibitor",
+    "aliases": [
+      "C1-INH"
+    ],
+    "summary": "A protein that regulates parts of the complement system. Some forms of hereditary angioedema involve reduced levels or activity.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • C1 esterase inhibitor",
+        "url": "https://medlineplus.gov/ency/article/003353.htm"
+      },
+      {
+        "title": "MedlinePlus • Hereditary angioedema",
+        "url": "https://medlineplus.gov/ency/article/001456.htm"
+      }
+    ],
+    "tests": [
+      "c1-inhibitor"
+    ]
+  },
+  {
     "id": "ca125-marker",
     "name": "Cancer antigen 125",
     "aliases": [
@@ -856,6 +896,24 @@
       "cmp",
       "bmp",
       "calcium-test"
+    ]
+  },
+  {
+    "id": "catecholamines",
+    "name": "Catecholamines",
+    "aliases": [
+      "Plasma catecholamine levels"
+    ],
+    "summary": "A group of substances including epinephrine, norepinephrine and dopamine.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Catecholamine blood test",
+        "url": "https://medlineplus.gov/ency/article/003561.htm"
+      }
+    ],
+    "tests": [
+      "catecholamine-test"
     ]
   },
   {
@@ -1120,6 +1178,24 @@
     ],
     "tests": [
       "crp"
+    ]
+  },
+  {
+    "id": "cryoglobulins",
+    "name": "Cryoglobulins",
+    "aliases": [
+      "Cold-precipitating immunoglobulins"
+    ],
+    "summary": "Antibodies that can form deposits as temperature falls and dissolve again with warming.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Cryoglobulins",
+        "url": "https://medlineplus.gov/ency/article/003555.htm"
+      }
+    ],
+    "tests": [
+      "cryoglobulin-test"
     ]
   },
   {
@@ -1779,6 +1855,28 @@
     ],
     "tests": [
       "hepatitis-b-panel"
+    ]
+  },
+  {
+    "id": "hcg",
+    "name": "Human chorionic gonadotropin",
+    "aliases": [
+      "hCG"
+    ],
+    "summary": "A hormone produced during pregnancy that can also be elevated in some tumors.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • HCG blood test - quantitative",
+        "url": "https://medlineplus.gov/ency/article/003510.htm"
+      },
+      {
+        "title": "MedlinePlus • Testicular cancer",
+        "url": "https://medlineplus.gov/ency/article/001288.htm"
+      }
+    ],
+    "tests": [
+      "quantitative-hcg"
     ]
   },
   {
@@ -3262,6 +3360,28 @@
     ]
   },
   {
+    "id": "thiamine",
+    "name": "Thiamine",
+    "aliases": [
+      "Vitamin B1"
+    ],
+    "summary": "A B vitamin involved in muscle function. Deficiency can cause beriberi.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Beriberi",
+        "url": "https://medlineplus.gov/ency/article/000339.htm"
+      },
+      {
+        "title": "MedlinePlus • Vitamin B Test",
+        "url": "https://medlineplus.gov/lab-tests/vitamin-b-test/"
+      }
+    ],
+    "tests": [
+      "thiamine-test"
+    ]
+  },
+  {
     "id": "threonine",
     "name": "Plasma threonine",
     "aliases": [
@@ -3466,6 +3586,24 @@
     ],
     "tests": [
       "total-t4"
+    ]
+  },
+  {
+    "id": "toxoplasma-antibodies",
+    "name": "Toxoplasma antibodies",
+    "aliases": [
+      "Toxoplasma IgG and IgM"
+    ],
+    "summary": "Antibodies that can appear in response to Toxoplasma infection. Interpretation depends on the antibody class and timing.",
+    "review_status": "draft",
+    "sources": [
+      {
+        "title": "MedlinePlus • Toxoplasma blood test",
+        "url": "https://medlineplus.gov/ency/article/003514.htm"
+      }
+    ],
+    "tests": [
+      "toxoplasma-serology"
     ]
   },
   {

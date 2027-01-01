@@ -1,0 +1,18 @@
+{
+  "id": "high-blood-pressure",
+  "name": "High blood pressure",
+  "aliases": [
+    "Hypertension"
+  ],
+  "summary": "Blood pressure above the expected range, sometimes without noticeable symptoms.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Pheochromocytoma",
+      "url": "https://medlineplus.gov/ency/article/000340.htm"
+    }
+  ],
+  "diseases": [
+    "pheochromocytoma"
+  ]
+}

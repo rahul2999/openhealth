@@ -1,0 +1,23 @@
+{
+  "id": "anxiety",
+  "name": "Anxiety",
+  "aliases": [
+    "Anxious feelings"
+  ],
+  "summary": "Feelings of nervousness or worry that can accompany physical symptoms.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Insulinoma",
+      "url": "https://medlineplus.gov/ency/article/000387.htm"
+    },
+    {
+      "title": "MedlinePlus • Pulmonary edema",
+      "url": "https://medlineplus.gov/ency/article/000140.htm"
+    }
+  ],
+  "diseases": [
+    "insulinoma",
+    "pulmonary-edema"
+  ]
+}

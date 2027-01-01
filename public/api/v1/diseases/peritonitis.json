@@ -1,0 +1,29 @@
+{
+  "id": "peritonitis",
+  "name": "Peritonitis",
+  "aliases": [
+    "Peritoneal inflammation"
+  ],
+  "summary": "Inflammation of the abdominal lining can make movement or pressure on the abdomen painful.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Peritonitis",
+      "url": "https://medlineplus.gov/ency/article/001335.htm"
+    }
+  ],
+  "category": "Digestive",
+  "doid": "DOID:8283",
+  "symptoms": [
+    "abdominal-pain",
+    "bloating",
+    "fever",
+    "chills",
+    "fatigue",
+    "nausea",
+    "vomiting",
+    "fast-heartbeat",
+    "breathlessness"
+  ],
+  "tests": []
+}

@@ -14,6 +14,10 @@
   ],
   "diseases": [
     "autoimmune-hepatitis",
+    "endocarditis",
+    "choledocholithiasis",
+    "diverticulitis",
+    "drug-induced-hepatitis",
     "hyperparathyroidism",
     "hypopituitarism",
     "acute-myeloid-leukemia",
@@ -22,6 +26,8 @@
     "viral-hepatitis",
     "hypercalcemia",
     "vitamin-b12-deficiency",
+    "lung-cancer",
+    "stomach-cancer",
     "cystic-fibrosis",
     "viral-pneumonia"
   ]

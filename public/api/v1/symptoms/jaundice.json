@@ -14,7 +14,11 @@
   ],
   "diseases": [
     "autoimmune-hepatitis",
+    "cholecystitis",
+    "choledocholithiasis",
     "cholestasis",
+    "drug-induced-hepatitis",
+    "hepatitis",
     "congenital-hypothyroidism",
     "alpha-thalassemia",
     "beta-thalassemia",

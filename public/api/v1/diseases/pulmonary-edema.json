@@ -1,0 +1,31 @@
+{
+  "id": "pulmonary-edema",
+  "name": "Pulmonary edema",
+  "aliases": [
+    "Pulmonary oedema"
+  ],
+  "summary": "Fluid accumulates in the lungs and can severely impair breathing, particularly when lying flat.",
+  "review_status": "draft",
+  "sources": [
+    {
+      "title": "MedlinePlus • Pulmonary edema",
+      "url": "https://medlineplus.gov/ency/article/000140.htm"
+    }
+  ],
+  "category": "Respiratory",
+  "doid": "DOID:11396",
+  "symptoms": [
+    "hemoptysis",
+    "orthopnea",
+    "wheezing",
+    "breathlessness",
+    "anxiety",
+    "leg-swelling",
+    "pallor",
+    "excessive-sweating"
+  ],
+  "tests": [
+    "abg",
+    "cbc"
+  ]
+}

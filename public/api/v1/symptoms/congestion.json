@@ -21,6 +21,7 @@
     }
   ],
   "diseases": [
+    "allergic-rhinitis",
     "common-cold",
     "covid-19",
     "influenza"

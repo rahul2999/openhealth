@@ -1,0 +1,8 @@
+id: toxoplasma-serology
+name: Toxoplasma antibody test
+aliases:
+  - Toxoplasma serology
+summary: Looks for antibodies against Toxoplasma gondii. A positive result can reflect an earlier infection.
+sources:
+  - ref-003514
+review_status: draft

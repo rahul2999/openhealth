@@ -14,11 +14,14 @@
   ],
   "diseases": [
     "iron-deficiency-anemia",
+    "acute-myocardial-infarction",
     "hypoglycemia",
     "hypopituitarism",
+    "insulinoma",
     "anemia",
     "hemolytic-anemia",
     "food-allergy",
-    "vitamin-b12-deficiency"
+    "vitamin-b12-deficiency",
+    "chronic-fatigue-syndrome"
   ]
 }
